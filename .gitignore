@@ -17,3 +17,6 @@ meetings/*/clips/
 meetings/*/* - Transcript.md
 
 .DS_Store
+
+# Downloads for Google NotebookLM (rebuilt by scripts/export_notebooklm.py)
+exports/

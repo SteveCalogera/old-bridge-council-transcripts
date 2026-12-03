@@ -62,6 +62,7 @@ Steve says a board and a time frame ("do the Zoning Board for 2025", "add the Li
    - rebuilds the application index for Planning and Zoning.
 2. Commit only this run's files: the meeting folders, `transcripts/`, `README.md`, `config/` and `docs/`. Never commit unrelated work in progress.
 3. Write a plain message, then `git push`. The repository is public: commit with the repo's configured no-reply email, and never commit logs, local Mac paths or anything outside this run's files.
+4. Run `.venv/bin/python -I scripts/export_notebooklm.py` to refresh the NotebookLM files in `exports/` (not committed), and offer Steve the new ones.
 
 ## 6. Report to Steve
 
