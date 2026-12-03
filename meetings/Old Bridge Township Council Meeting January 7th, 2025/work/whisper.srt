@@ -1,0 +1,4228 @@
+1
+00:00:00,000 --> 00:00:29,980
+ Thank you.
+
+2
+00:00:30,000 --> 00:00:59,980
+ Thank you.
+
+3
+00:01:00,000 --> 00:01:29,980
+ Thank you.
+
+4
+00:01:30,000 --> 00:01:59,980
+ Thank you.
+
+5
+00:02:00,000 --> 00:02:29,980
+ Thank you.
+
+6
+00:02:30,000 --> 00:02:59,980
+ Thank you.
+
+7
+00:03:00,000 --> 00:03:29,980
+ Thank you.
+
+8
+00:03:30,000 --> 00:03:59,980
+ Thank you.
+
+9
+00:04:00,000 --> 00:04:29,980
+ Thank you.
+
+10
+00:04:30,000 --> 00:04:59,980
+ Thank you.
+
+11
+00:05:00,000 --> 00:05:29,980
+ Thank you.
+
+12
+00:05:30,000 --> 00:05:59,980
+ Thank you.
+
+13
+00:06:00,000 --> 00:06:08,280
+ Good evening and welcome to the January 7th, 2024, Old Bridge Township Council
+
+14
+00:06:08,280 --> 00:06:13,500
+ meeting. Please rise for the Pledge of Allegiance. Please remain standing for a
+
+15
+00:06:13,500 --> 00:06:26,860
+ moment of silence. I pledge allegiance to the land of the United States of America, and to the republic for which we stand, one nation, under God, indivisible, with liberty and justice for all.
+
+16
+00:06:27,440 --> 00:06:32,960
+ As customary in this chamber, we stand for a moment of silence to remember those who
+
+17
+00:06:32,960 --> 00:06:38,500
+ are fighting our freedoms here and abroad, for those who are first responders, and for
+
+18
+00:06:38,500 --> 00:06:40,520
+ those who have made the ultimate sacrifice.
+
+19
+00:06:40,920 --> 00:06:45,020
+ This evening, Dr. Greenberg-Bell, I would also like to do a moment of silence.
+
+20
+00:06:45,020 --> 00:06:49,680
+ Yes, he was a very fair friend of Dr. Lee, Gil McGovern.
+
+21
+00:06:50,160 --> 00:06:53,400
+ Gil McGovern was on parking utility.
+
+22
+00:06:54,140 --> 00:06:55,640
+ He was very active in town.
+
+23
+00:06:55,760 --> 00:06:59,920
+ He was on the Historical Society also, and he will be missed by many.
+
+24
+00:07:00,160 --> 00:07:01,000
+ He's very sad.
+
+25
+00:07:01,180 --> 00:07:05,300
+ Yes, and all those who perished in New Orleans, please, a moment of silence.
+
+26
+00:07:10,440 --> 00:07:12,540
+ Our prayer, Mr. Paskitti.
+
+27
+00:07:13,040 --> 00:07:15,020
+ I would like to have a moment of silence also.
+
+28
+00:07:15,140 --> 00:07:16,380
+ Oh, sure, absolutely.
+
+29
+00:07:17,620 --> 00:07:19,620
+ Tonight, we remember Phil Terranova.
+
+30
+00:07:20,060 --> 00:07:24,640
+ Phil was integral in starting the Old Bridge Township Before and After program in 1989.
+
+31
+00:07:25,180 --> 00:07:31,620
+ He also was an Old Bridge schoolteacher simultaneously running the program until he retired in 2004.
+
+32
+00:07:31,620 --> 00:07:35,660
+ The program was a model of how a township could run a before-and-after program
+
+33
+00:07:35,660 --> 00:07:40,220
+ with each site located in the public school that the children attended during the school day.
+
+34
+00:07:40,220 --> 00:07:45,660
+ Mr. Taranova sadly passed away on December 13th at the age of 81.
+
+35
+00:07:45,660 --> 00:07:49,900
+ Please join me in a moment of silence as we remember Phil and his contributions
+
+36
+00:07:49,900 --> 00:07:55,020
+ to a vital program for our students and their children. A moment of silence, please.
+
+37
+00:07:55,180 --> 00:08:00,460
+ Thank you.
+
+38
+00:08:00,460 --> 00:08:05,380
+ Okay, next, Mr. Paschetti, our prayer.
+
+39
+00:08:05,380 --> 00:08:11,500
+ Dear Lord, bless thy servants in the Ministry of Public Affairs who serve you in this chamber.
+
+40
+00:08:11,500 --> 00:08:15,520
+ Give us quiet minds and hearts that may hear your voice.
+
+41
+00:08:15,520 --> 00:08:19,120
+ Help us to know when to speak, when to be silent.
+
+42
+00:08:19,120 --> 00:08:24,200
+ Give us the strength to oppose the wrong and uphold the right, and grant that we have a
+
+43
+00:08:24,200 --> 00:08:30,320
+ a good conscience and soul at peace with thee and with one another amen amen thank you please be
+
+44
+00:08:30,320 --> 00:08:45,500
+ seated this meeting is being held in conformance with the open public meetings act notice has been
+
+45
+00:08:45,500 --> 00:08:50,600
+ given to the official newspapers of the township on december 16th 2024 and is posted in public
+
+46
+00:08:50,600 --> 00:08:56,240
+ places. Next open public meeting of the Township Council will be determined after the resolution
+
+47
+00:08:56,240 --> 00:09:05,360
+ approving our 2025 Council meeting dates are addressed. Roll call. Councilman Asatouli.
+
+48
+00:09:05,540 --> 00:09:13,580
+ Present. Councilwoman DeCaro. Here. Councilman DePalma. Here. Councilman Desai.
+
+49
+00:09:13,580 --> 00:09:22,100
+ is absent. Councilman Garcia. Present. Councilman Murphy. Here. Councilman Paschetti. Here. Council
+
+50
+00:09:22,100 --> 00:09:28,240
+ Vice President Dr. Greenberg-Bellet. Present. And Council President Sohar. Yes, here. Thank you.
+
+51
+00:09:28,400 --> 00:09:33,980
+ Good evening, everyone, and welcome to the meeting. We'll begin with mayoral appointments,
+
+52
+00:09:33,980 --> 00:09:41,180
+ please. Mayor Walker. I'll begin with the appointments to the cultural arts. Evelyn Rosario,
+
+53
+00:09:42,360 --> 00:09:48,300
+ Term, three-year term, 1/1/2025 to 12/31/2027.
+
+54
+00:09:48,300 --> 00:09:53,520
+ Angela Cuso, cultural arts, three-year term, 1/1/2025
+
+55
+00:09:53,520 --> 00:09:57,140
+ to 12/31/2027.
+
+56
+00:09:57,140 --> 00:10:01,060
+ The Environmental Commission, Glenn Dantuno, three-year term,
+
+57
+00:10:01,060 --> 00:10:05,040
+ 1/1/25 to 12/31/2027.
+
+58
+00:10:05,040 --> 00:10:12,160
+ Neil Greenspan, 1/1/2025 to 12/31/2027.
+
+59
+00:10:12,360 --> 00:10:19,640
+ The Historical Commission, Richard Puccelli, three-year term, 1-1-25 to 12-31-2027.
+
+60
+00:10:19,640 --> 00:10:26,840
+ Linda McGovern, three-year term, 1-1-2025 to 12-31-2027.
+
+61
+00:10:29,100 --> 00:10:38,580
+ And then the Planning Board, Gary Hagapin, he's the mayor's designee from 1-1-2025 to 12-31-2025.
+
+62
+00:10:39,180 --> 00:10:46,660
+ Casey Lenning, Class II member, one-year term, 1-1-2025 to 12-31-2025.
+
+63
+00:10:47,400 --> 00:10:52,980
+ Tina Masilla, four-year term, 1-1-25 to 12-31-2028.
+
+64
+00:10:53,180 --> 00:11:00,000
+ Edward Ferreira, two-year term, 1-1-25 to 12-31-2026.
+
+65
+00:11:01,720 --> 00:11:04,500
+ Next is the Shade Tree Commission.
+
+66
+00:11:05,500 --> 00:11:10,880
+ Dina Talamo, five years, 1-1-2025 to 12-31-2029.
+
+67
+00:11:11,520 --> 00:11:17,660
+ William Holman, five-year term, 1-1-25 to 12-31-2029.
+
+68
+00:11:19,160 --> 00:11:23,160
+ And then I have the appointments with the council consent now.
+
+69
+00:11:24,360 --> 00:11:29,040
+ So for the library board, for the on-expired term,
+
+70
+00:11:29,040 --> 00:11:35,500
+ Gina Talamo, I have a five-year term, 1-1-24 to 12-31-2028.
+
+71
+00:11:36,040 --> 00:11:37,480
+ I need that council consent.
+
+72
+00:11:41,740 --> 00:11:45,320
+ Gina Talamo is an unexpired term.
+
+73
+00:11:45,440 --> 00:11:50,480
+ She's filling the seat, so from 1-1-2024 to 12-31-2028.
+
+74
+00:11:50,940 --> 00:11:54,520
+ The mayor's recommendation is for Ms. Gina Talamo,
+
+75
+00:11:54,520 --> 00:11:59,960
+ and I just need a motion from council to approve the mayor's recommendation.
+
+76
+00:12:01,080 --> 00:12:01,720
+ Second.
+
+77
+00:12:02,340 --> 00:12:03,320
+ Moved by not.
+
+78
+00:12:03,760 --> 00:12:04,280
+ Second.
+
+79
+00:12:06,880 --> 00:12:07,800
+ Roll call.
+
+80
+00:12:08,040 --> 00:12:09,140
+ Councilman Asatouli.
+
+81
+00:12:09,260 --> 00:12:09,480
+ Yes.
+
+82
+00:12:09,900 --> 00:12:11,080
+ Councilwoman DeCaro.
+
+83
+00:12:11,320 --> 00:12:11,740
+ Upsteen.
+
+84
+00:12:12,900 --> 00:12:14,100
+ Councilman DePalma.
+
+85
+00:12:14,260 --> 00:12:14,540
+ Yes.
+
+86
+00:12:15,420 --> 00:12:16,300
+ Councilman Garcia.
+
+87
+00:12:16,700 --> 00:12:16,920
+ Yes.
+
+88
+00:12:17,260 --> 00:12:18,040
+ Councilman Murphy.
+
+89
+00:12:18,440 --> 00:12:18,780
+ Yes.
+
+90
+00:12:19,080 --> 00:12:20,040
+ Councilman Pascati.
+
+91
+00:12:20,220 --> 00:12:20,460
+ Yes.
+
+92
+00:12:20,760 --> 00:12:22,640
+ Council Vice President Dr. Greenberg-Belli.
+
+93
+00:12:22,880 --> 00:12:23,220
+ Yes.
+
+94
+00:12:23,220 --> 00:12:31,000
+ Next, I have the Redevelopment Agency, Nancy Sheehan Weber, five-year term,
+
+95
+00:12:31,680 --> 00:12:36,720
+ Class B, Commissioner, 1-1-2025 to 12-31-2029.
+
+96
+00:12:37,040 --> 00:12:38,080
+ I guess we'll do them individually.
+
+97
+00:12:38,740 --> 00:12:39,640
+ Do I have a motion?
+
+98
+00:12:39,820 --> 00:12:40,200
+ Move it.
+
+99
+00:12:40,260 --> 00:12:40,540
+ Second.
+
+100
+00:12:44,660 --> 00:12:45,580
+ Roll call.
+
+101
+00:12:45,760 --> 00:12:47,340
+ Councilman Calcetuli.
+
+102
+00:12:47,500 --> 00:12:47,700
+ Yes.
+
+103
+00:12:48,220 --> 00:12:49,320
+ Councilwoman DeCaro.
+
+104
+00:12:49,820 --> 00:12:50,220
+ Abstain.
+
+105
+00:12:51,260 --> 00:12:52,340
+ Councilman DePalma.
+
+106
+00:12:52,340 --> 00:12:52,820
+ Yes.
+
+107
+00:12:53,220 --> 00:13:03,000
+ Councilman Garcia. Yes. Councilman Murphy. Yes. Councilman Paschetti. Yes. Council Vice President Dr. Greenberg-Bellay. Yes. And Council President Sohar. Yes.
+
+108
+00:13:03,720 --> 00:13:12,860
+ Next, Anthony Constantino, Class B Commissioner, five-year term, 1-1-2025 to 12-31-2029. Move it. Second.
+
+109
+00:13:16,820 --> 00:13:17,900
+ Mr. Paschetti.
+
+110
+00:13:19,040 --> 00:13:19,880
+ Okay, roll call.
+
+111
+00:13:20,020 --> 00:13:21,060
+ Councilman Assetulli.
+
+112
+00:13:21,100 --> 00:13:21,320
+ Yes.
+
+113
+00:13:21,760 --> 00:13:22,800
+ Councilwoman DeCaro.
+
+114
+00:13:23,140 --> 00:13:23,400
+ Yes.
+
+115
+00:13:24,340 --> 00:13:25,340
+ Councilman DePalma.
+
+116
+00:13:25,520 --> 00:13:25,820
+ Yes.
+
+117
+00:13:26,200 --> 00:13:27,080
+ Councilman Garcia.
+
+118
+00:13:27,500 --> 00:13:27,720
+ Yes.
+
+119
+00:13:28,180 --> 00:13:28,980
+ Councilman Murphy.
+
+120
+00:13:29,240 --> 00:13:29,560
+ Yes.
+
+121
+00:13:29,800 --> 00:13:30,860
+ Councilman Paschetti.
+
+122
+00:13:31,060 --> 00:13:31,300
+ Yes.
+
+123
+00:13:31,520 --> 00:13:33,440
+ Council Vice President Dr. Greenberg-Belli.
+
+124
+00:13:33,700 --> 00:13:34,060
+ Yes.
+
+125
+00:13:34,160 --> 00:13:35,500
+ And Council President Sohar.
+
+126
+00:13:35,600 --> 00:13:35,880
+ Yes.
+
+127
+00:13:37,000 --> 00:13:43,820
+ Next, Redevelopment Agency, Class B Commissioner, Andrew LaFonti, five-year term, 1-1-2025 to
+
+128
+00:13:43,820 --> 00:13:45,740
+ 12-31-2029.
+
+129
+00:13:46,120 --> 00:13:46,520
+ Move it.
+
+130
+00:13:46,620 --> 00:13:46,800
+ Second.
+
+131
+00:13:46,820 --> 00:13:50,900
+ Moved by Dr. Greenberg-Belli, second by Mr. Paschetti.
+
+132
+00:13:51,380 --> 00:13:51,880
+ Roll call.
+
+133
+00:13:52,020 --> 00:13:53,080
+ Councilman Assetulli.
+
+134
+00:13:53,100 --> 00:13:53,340
+ Yes.
+
+135
+00:13:53,820 --> 00:13:54,960
+ Councilwoman DeCaro.
+
+136
+00:13:55,200 --> 00:13:55,520
+ Abstain.
+
+137
+00:13:56,220 --> 00:13:57,360
+ Councilman DePalma.
+
+138
+00:13:57,540 --> 00:13:57,780
+ Yes.
+
+139
+00:13:58,340 --> 00:13:59,400
+ Councilman Garcia.
+
+140
+00:13:59,680 --> 00:14:00,160
+ Abstain.
+
+141
+00:14:00,620 --> 00:14:01,120
+ Abstain.
+
+142
+00:14:01,480 --> 00:14:01,640
+ Yes.
+
+143
+00:14:01,840 --> 00:14:02,680
+ Councilman Murphy.
+
+144
+00:14:03,160 --> 00:14:03,460
+ Yes.
+
+145
+00:14:03,720 --> 00:14:04,760
+ Councilman Paschetti.
+
+146
+00:14:05,000 --> 00:14:05,280
+ Yes.
+
+147
+00:14:05,540 --> 00:14:07,540
+ Council Vice President Dr. Greenberg-Belli.
+
+148
+00:14:07,780 --> 00:14:08,120
+ Yes.
+
+149
+00:14:08,300 --> 00:14:09,680
+ And Council President Sohar.
+
+150
+00:14:09,860 --> 00:14:10,140
+ Yes.
+
+151
+00:14:10,280 --> 00:14:10,680
+ Thank you.
+
+152
+00:14:10,680 --> 00:14:11,540
+ Now, recreation.
+
+153
+00:14:13,120 --> 00:14:17,520
+ Mayor, did you have the student appointment for the Recreation Board?
+
+154
+00:14:18,640 --> 00:14:19,320
+ Yes, I do.
+
+155
+00:14:19,620 --> 00:14:20,040
+ I do.
+
+156
+00:14:20,280 --> 00:14:20,500
+ Okay.
+
+157
+00:14:20,820 --> 00:14:21,480
+ That's next.
+
+158
+00:14:21,500 --> 00:14:22,200
+ That one also.
+
+159
+00:14:22,320 --> 00:14:23,160
+ I'll do that right now.
+
+160
+00:14:23,340 --> 00:14:23,560
+ Okay.
+
+161
+00:14:23,820 --> 00:14:24,160
+ Thank you.
+
+162
+00:14:24,480 --> 00:14:33,240
+ Rachel Renna, she's the associate high school member, one-year term, 1-1-25 to 12-31-2025.
+
+163
+00:14:34,280 --> 00:14:36,840
+ That was just the mayor's appointment.
+
+164
+00:14:36,840 --> 00:14:38,660
+ We don't need to move.
+
+165
+00:14:39,040 --> 00:14:39,360
+ Okay.
+
+166
+00:14:39,520 --> 00:14:41,180
+ So that's who she has, Renna, correct?
+
+167
+00:14:41,620 --> 00:14:41,900
+ Yes.
+
+168
+00:14:42,160 --> 00:14:42,460
+ Okay.
+
+169
+00:14:42,640 --> 00:14:43,700
+ And that concludes it.
+
+170
+00:14:45,200 --> 00:14:47,920
+ Okay, next will be appointments by the council.
+
+171
+00:14:48,720 --> 00:14:51,120
+ Resolution appointing the township clerk,
+
+172
+00:14:51,580 --> 00:14:54,880
+ Attherin Hutchinson, as tax assessment officer.
+
+173
+00:14:55,180 --> 00:14:55,520
+ Move it.
+
+174
+00:14:55,720 --> 00:14:55,940
+ Second.
+
+175
+00:14:55,940 --> 00:14:56,780
+ And the dates are?
+
+176
+00:14:57,540 --> 00:15:03,260
+ It's 1-1-2025 through 12-31-2025.
+
+177
+00:15:03,700 --> 00:15:04,100
+ Okay.
+
+178
+00:15:04,700 --> 00:15:05,560
+ Do I have a motion?
+
+179
+00:15:05,720 --> 00:15:06,060
+ Move it.
+
+180
+00:15:06,200 --> 00:15:06,460
+ Second.
+
+181
+00:15:06,740 --> 00:15:08,520
+ Okay, moved by Dr. Greenberg-Belli,
+
+182
+00:15:08,720 --> 00:15:12,020
+ seconded by Mr. De Palma.
+
+183
+00:15:12,560 --> 00:15:14,040
+ Roll call, Councilman Asatouli.
+
+184
+00:15:14,060 --> 00:15:14,300
+ Yes.
+
+185
+00:15:14,880 --> 00:15:15,860
+ Councilwoman DeCaro.
+
+186
+00:15:17,100 --> 00:15:17,660
+ Yes.
+
+187
+00:15:18,560 --> 00:15:19,520
+ Councilman DePalma.
+
+188
+00:15:19,760 --> 00:15:20,040
+ Yes.
+
+189
+00:15:20,300 --> 00:15:21,140
+ Councilman Garcia.
+
+190
+00:15:21,540 --> 00:15:21,780
+ Yes.
+
+191
+00:15:22,120 --> 00:15:22,940
+ Councilman Murphy.
+
+192
+00:15:23,460 --> 00:15:23,760
+ Yes.
+
+193
+00:15:24,180 --> 00:15:25,200
+ Councilman Pascati.
+
+194
+00:15:25,440 --> 00:15:25,680
+ Yes.
+
+195
+00:15:25,940 --> 00:15:27,960
+ Council Vice President Dr. Greenberg-Belli.
+
+196
+00:15:28,160 --> 00:15:28,480
+ Yes.
+
+197
+00:15:28,580 --> 00:15:29,960
+ And Council President Sohar.
+
+198
+00:15:30,060 --> 00:15:30,340
+ Yes.
+
+199
+00:15:31,140 --> 00:15:35,460
+ Resolution appointing the Chief Financial Officer, Dawn Swoboda.
+
+200
+00:15:35,760 --> 00:15:36,140
+ Move it.
+
+201
+00:15:36,140 --> 00:15:48,360
+ As Public Agency Compliance Officer, pursuant to NJAC 17, 27-3.3 for the year 2025.
+
+202
+00:15:48,900 --> 00:15:49,220
+ Move it.
+
+203
+00:15:49,460 --> 00:15:49,660
+ Second.
+
+204
+00:15:49,940 --> 00:15:53,720
+ Okay, moved by Dr. Greenberg-Belli, seconded by Mr. Paschetti.
+
+205
+00:15:54,300 --> 00:15:54,740
+ Roll call.
+
+206
+00:15:54,880 --> 00:15:55,860
+ Councilman Asatul.
+
+207
+00:15:55,880 --> 00:15:56,040
+ Yes.
+
+208
+00:15:56,620 --> 00:15:57,680
+ Councilwoman DeCaro.
+
+209
+00:15:59,260 --> 00:15:59,900
+ Yes.
+
+210
+00:16:00,420 --> 00:16:01,440
+ Councilman DePalma.
+
+211
+00:16:01,660 --> 00:16:02,000
+ Yes.
+
+212
+00:16:02,240 --> 00:16:03,080
+ Councilman Garcia.
+
+213
+00:16:03,520 --> 00:16:03,760
+ Yes.
+
+214
+00:16:04,020 --> 00:16:04,860
+ Councilman Murphy.
+
+215
+00:16:05,180 --> 00:16:05,500
+ Yes.
+
+216
+00:16:05,500 --> 00:16:34,820
+ Councilman Paschetti. Yes. Council Vice President Dr. Greenberg-Belli. Yes. And Council President Sohar. Yes. Resolution appointing the Assistant Tax Collector, Amanda Howell, as Tax Search Officer for the year 2025. Move it. Second. Moved by Dr. Greenberg-Belli. Second by Mr. Paschetti. Roll call. Councilman Assetulli. Yes. Councilwoman DeCaro. Yes. Councilman DePalma. Yes.
+
+217
+00:16:34,820 --> 00:16:41,660
+ councilman garcia yes councilman murphy yes councilman paschetti yes council vice president
+
+218
+00:16:41,660 --> 00:16:47,140
+ dr greenberg belli yes and council president sohar yes that's eight yeses okay resolution
+
+219
+00:16:47,140 --> 00:16:54,620
+ appointing township planner vena savant as municipal housing liaison for the year 2025
+
+220
+00:16:54,620 --> 00:17:04,620
+ okay for the year 2025 do i have a second okay moved by dr greenberg belli second by mr garcia
+
+221
+00:17:04,820 --> 00:17:07,080
+ - Roll call, Councilman Asatulli.
+
+222
+00:17:07,080 --> 00:17:07,920
+ - Yes.
+
+223
+00:17:07,920 --> 00:17:09,080
+ - Councilwoman DeCaro.
+
+224
+00:17:09,080 --> 00:17:09,920
+ - Yes.
+
+225
+00:17:09,920 --> 00:17:10,820
+ - Councilman DePalma.
+
+226
+00:17:10,820 --> 00:17:11,660
+ - Yes.
+
+227
+00:17:11,660 --> 00:17:12,780
+ - Councilman Garcia.
+
+228
+00:17:12,780 --> 00:17:13,620
+ - Yes.
+
+229
+00:17:13,620 --> 00:17:14,700
+ - Councilman Murphy.
+
+230
+00:17:14,700 --> 00:17:15,540
+ - Yes.
+
+231
+00:17:15,540 --> 00:17:16,540
+ - Councilman Paschetti.
+
+232
+00:17:16,540 --> 00:17:17,380
+ - Yes.
+
+233
+00:17:17,380 --> 00:17:19,380
+ - Council Vice President Dr. Greenberg-Belli.
+
+234
+00:17:19,380 --> 00:17:20,220
+ - Yes.
+
+235
+00:17:20,220 --> 00:17:21,180
+ - And Council President Sohar.
+
+236
+00:17:21,180 --> 00:17:22,020
+ - Yes.
+
+237
+00:17:22,020 --> 00:17:22,860
+ - Eight yeses.
+
+238
+00:17:22,860 --> 00:17:24,020
+ - Okay.
+
+239
+00:17:24,020 --> 00:17:26,340
+ Next is Ethics Standards Board.
+
+240
+00:17:26,340 --> 00:17:29,540
+ I need a nomination for board member.
+
+241
+00:17:34,820 --> 00:17:44,540
+ I'll nominate Gunas Dienz as a board member, and the term is five years.
+
+242
+00:17:44,540 --> 00:17:50,220
+ Appointment is 1/1/2025, expiration 12/31/2029.
+
+243
+00:17:50,220 --> 00:17:51,220
+ Second.
+
+244
+00:17:51,220 --> 00:18:00,620
+ You only need -- with this, you just need one person to make it the motion.
+
+245
+00:18:00,620 --> 00:18:04,060
+ Any other nominations for that specific term?
+
+246
+00:18:04,060 --> 00:18:12,480
+ hearing none roll call councilman Assetulli yes councilwoman Decaro yes
+
+247
+00:18:12,480 --> 00:18:17,940
+ councilman De Palma yes councilman Garcia yes councilman Murphy yes
+
+248
+00:18:17,940 --> 00:18:22,620
+ councilman Paschetti yes council vice president dr. Greenberg Belli yes and
+
+249
+00:18:22,620 --> 00:18:28,060
+ council president Sohar yes yeses okay I now have another appointment to the
+
+250
+00:18:28,060 --> 00:18:39,020
+ ethics board and this would be five years also january 1st 2025 through 1231 2029 i'll nominate
+
+251
+00:18:39,020 --> 00:18:47,020
+ robin novo okay roll call please councilman acetulli yes councilwoman de caro abstain
+
+252
+00:18:48,620 --> 00:18:56,060
+ councilman de palma yes councilman garcia yes councilman murphy yes councilman paschetti yes
+
+253
+00:18:56,060 --> 00:18:58,180
+ Council Vice President, Dr. Greenberg-Belley.
+
+254
+00:18:58,240 --> 00:18:58,540
+ Yes.
+
+255
+00:18:58,660 --> 00:19:00,080
+ Council President Sohar.
+
+256
+00:19:00,160 --> 00:19:05,180
+ Yes, I just want to make a note that that board is comprised of different backgrounds
+
+257
+00:19:05,180 --> 00:19:08,540
+ and different parties so that there is a balance there,
+
+258
+00:19:08,540 --> 00:19:11,100
+ and it's not just a one-sided type of a board.
+
+259
+00:19:11,420 --> 00:19:13,740
+ It has to be, there has to be a balance there.
+
+260
+00:19:14,200 --> 00:19:14,820
+ Okay, thank you.
+
+261
+00:19:15,540 --> 00:19:19,160
+ All right, next is resolution appointing council representatives
+
+262
+00:19:19,160 --> 00:19:22,000
+ and members to the Open Space Committee.
+
+263
+00:19:22,840 --> 00:19:26,300
+ I'm going to nominate Mary Sohar, Council President Mary Sohar.
+
+264
+00:19:26,560 --> 00:19:27,720
+ Okay, roll call, please.
+
+265
+00:19:28,780 --> 00:19:30,720
+ That's also for a one-year term.
+
+266
+00:19:30,780 --> 00:19:36,300
+ Yes, one-year term, right, 1-1-20-25, 12-31-20-25.
+
+267
+00:19:36,560 --> 00:19:37,620
+ Councilman Asatouli?
+
+268
+00:19:37,640 --> 00:19:37,900
+ Yes.
+
+269
+00:19:38,360 --> 00:19:39,440
+ Councilwoman DeCaro?
+
+270
+00:19:39,780 --> 00:19:40,080
+ Yes.
+
+271
+00:19:40,580 --> 00:19:41,580
+ Councilman DePalma?
+
+272
+00:19:41,720 --> 00:19:41,960
+ Yes.
+
+273
+00:19:42,420 --> 00:19:43,340
+ Councilman Garcia?
+
+274
+00:19:43,740 --> 00:19:43,980
+ Yes.
+
+275
+00:19:44,200 --> 00:19:45,020
+ Councilman Murphy?
+
+276
+00:19:45,460 --> 00:19:45,740
+ Yes.
+
+277
+00:19:45,980 --> 00:19:47,080
+ Councilman Paschetti?
+
+278
+00:19:47,240 --> 00:19:47,500
+ Yes.
+
+279
+00:19:47,720 --> 00:19:49,800
+ Council Vice President Dr. Greenberg-Belli?
+
+280
+00:19:50,000 --> 00:19:50,320
+ Yes.
+
+281
+00:19:50,440 --> 00:19:51,800
+ And Council President Sohar?
+
+282
+00:19:51,920 --> 00:19:52,220
+ Yes.
+
+283
+00:19:52,220 --> 00:19:58,540
+ eight yeses resolution appointing another open space council member and the term is the same
+
+284
+00:19:58,540 --> 00:20:07,020
+ it's a one-year term 1-1-2025 12-31-2025 i'd like to nominate jilda caro
+
+285
+00:20:09,100 --> 00:20:14,380
+ i would um any other nominations i'd nominate anita greenberg
+
+286
+00:20:16,220 --> 00:20:21,420
+ so now when i read through your name just let me know who you uh wish to cast your vote for
+
+287
+00:20:22,220 --> 00:20:23,540
+ Councilman Asatouli.
+
+288
+00:20:24,320 --> 00:20:24,980
+ Anita Greenberg.
+
+289
+00:20:25,720 --> 00:20:26,980
+ Councilwoman DeCaro.
+
+290
+00:20:28,680 --> 00:20:29,440
+ Jill DeCaro.
+
+291
+00:20:30,220 --> 00:20:31,260
+ Councilman DePalma.
+
+292
+00:20:32,000 --> 00:20:32,600
+ Dr. Belli.
+
+293
+00:20:33,400 --> 00:20:34,560
+ Councilman Garcia.
+
+294
+00:20:35,100 --> 00:20:35,780
+ Dr. Belli.
+
+295
+00:20:36,340 --> 00:20:37,220
+ Councilman Murphy.
+
+296
+00:20:38,180 --> 00:20:38,880
+ Dr. Belli.
+
+297
+00:20:39,800 --> 00:20:40,960
+ Councilman Paschetti.
+
+298
+00:20:41,980 --> 00:20:43,480
+ Dr. Anita Greenberg-Belli.
+
+299
+00:20:44,000 --> 00:20:46,220
+ Council Vice President, Dr. Greenberg-Belli.
+
+300
+00:20:47,440 --> 00:20:48,260
+ I'll vote for myself.
+
+301
+00:20:48,480 --> 00:20:49,100
+ I'll vote for yourself.
+
+302
+00:20:49,600 --> 00:20:50,500
+ President Soho.
+
+303
+00:20:50,600 --> 00:20:52,080
+ Dr. Greenberg-Belli, please.
+
+304
+00:20:52,220 --> 00:20:55,400
+ Seven yeses for Dr. Anita Greenberg-Belli.
+
+305
+00:20:56,180 --> 00:21:00,680
+ Now, do you have, on here, do you have one for a member of the board?
+
+306
+00:21:01,880 --> 00:21:02,640
+ Open space.
+
+307
+00:21:02,900 --> 00:21:03,780
+ The member, okay.
+
+308
+00:21:04,180 --> 00:21:08,520
+ We have one open space for a member open non-council,
+
+309
+00:21:09,260 --> 00:21:17,260
+ and that term is the three-year term, 1-1-2025 to 12-31-2027.
+
+310
+00:21:17,660 --> 00:21:20,900
+ Do I have a person that wants to nominate?
+
+311
+00:21:20,900 --> 00:21:29,380
+ i nominate neil greenspan okay anyone else any other nominations roll call please councilman
+
+312
+00:21:29,380 --> 00:21:39,620
+ assetuli yes councilwoman de caro abstain councilman de palma yes councilman garcia yes councilman
+
+313
+00:21:39,620 --> 00:21:45,860
+ murphy yes councilman paschetti yes council vice president dr greenberg belli yes and council
+
+314
+00:21:45,860 --> 00:21:46,860
+ Council President Sohar?
+
+315
+00:21:46,860 --> 00:21:47,860
+ Yes.
+
+316
+00:21:47,860 --> 00:21:49,860
+ Seven yeses, one abstention.
+
+317
+00:21:49,860 --> 00:21:55,560
+ Resolution, appointing a council representative to the planning board and that's the same,
+
+318
+00:21:55,560 --> 00:21:56,860
+ it's one year, correct?
+
+319
+00:21:56,860 --> 00:21:57,860
+ Yes.
+
+320
+00:21:57,860 --> 00:21:58,860
+ It doesn't happen on here.
+
+321
+00:21:58,860 --> 00:21:59,860
+ Okay.
+
+322
+00:21:59,860 --> 00:22:03,860
+ So that's a one year, 1-20-25-12-31-2022.
+
+323
+00:22:03,860 --> 00:22:08,360
+ I nominate Councilman Eric De Palma.
+
+324
+00:22:08,360 --> 00:22:12,260
+ Any other nominations?
+
+325
+00:22:12,260 --> 00:22:14,360
+ Hearing none, roll call, Councilman Assetulli?
+
+326
+00:22:14,360 --> 00:22:15,360
+ Yes.
+
+327
+00:22:15,360 --> 00:22:16,700
+ Councilwoman DeCaro.
+
+328
+00:22:16,940 --> 00:22:17,240
+ Yes.
+
+329
+00:22:17,780 --> 00:22:18,840
+ Councilman DePalma.
+
+330
+00:22:18,980 --> 00:22:19,240
+ Yes.
+
+331
+00:22:19,840 --> 00:22:20,680
+ Councilman Garcia.
+
+332
+00:22:21,180 --> 00:22:21,400
+ Yes.
+
+333
+00:22:21,700 --> 00:22:22,540
+ Councilman Murphy.
+
+334
+00:22:22,960 --> 00:22:23,260
+ Yes.
+
+335
+00:22:23,480 --> 00:22:24,540
+ Councilman Paschetti.
+
+336
+00:22:24,800 --> 00:22:25,040
+ Yes.
+
+337
+00:22:25,240 --> 00:22:27,260
+ Council Vice President Dr. Greenberg-Belli.
+
+338
+00:22:27,600 --> 00:22:27,920
+ Yes.
+
+339
+00:22:28,020 --> 00:22:29,320
+ And Council President Sohar.
+
+340
+00:22:29,460 --> 00:22:29,760
+ Yes.
+
+341
+00:22:29,980 --> 00:22:30,900
+ Eight yeses.
+
+342
+00:22:31,160 --> 00:22:31,380
+ Okay.
+
+343
+00:22:32,520 --> 00:22:33,120
+ Next.
+
+344
+00:22:33,680 --> 00:22:34,580
+ Who's the recreation?
+
+345
+00:22:35,260 --> 00:22:36,040
+ The council.
+
+346
+00:22:36,280 --> 00:22:37,300
+ Recreation committee.
+
+347
+00:22:37,600 --> 00:22:37,820
+ Mm-hmm.
+
+348
+00:22:37,880 --> 00:22:38,500
+ The council.
+
+349
+00:22:39,000 --> 00:22:40,220
+ Start with the council.
+
+350
+00:22:40,500 --> 00:22:40,820
+ Right.
+
+351
+00:22:40,820 --> 00:22:45,140
+ So resolution appointing council representative and members to the
+
+352
+00:22:45,140 --> 00:22:49,300
+ recreation board it'll be council representatives first do I have a
+
+353
+00:22:49,300 --> 00:22:56,520
+ nomination I nominate councilman Darren Asatouli any other nominations I
+
+354
+00:22:56,520 --> 00:23:04,200
+ nominate councilman just for this one seat right one at a time so he's anyone
+
+355
+00:23:04,200 --> 00:23:08,920
+ else nominating for this particular seat okay
+
+356
+00:23:08,920 --> 00:23:16,160
+ Councilman Assetulli. Yes. Councilwoman DeCaro. Abstain. Councilman DePama. Yes.
+
+357
+00:23:16,160 --> 00:23:23,040
+ Councilman Garcia. Yes. Councilman Murphy. Yes. Councilman Paschetti. Yes. Council
+
+358
+00:23:23,040 --> 00:23:28,060
+ Vice President Dr. Greenberg-Belli. Yes. And Council President Sohar. Yes. Seven
+
+359
+00:23:28,060 --> 00:23:32,520
+ yeses, one abstention. Okay, we have three council members to appoint to this
+
+360
+00:23:32,520 --> 00:23:37,560
+ board, so we've appointed one for one seat. Now we have a second seat available.
+
+361
+00:23:37,560 --> 00:23:44,820
+ I nominate Councilman Eric De Palma anyone else for this nominated for this
+
+362
+00:23:44,820 --> 00:23:50,840
+ seat any other nominations okay hearing none roll call Councilman Assetulli yes
+
+363
+00:23:50,840 --> 00:23:57,660
+ councilwoman Decaro yes councilman De Palma yes councilman Garcia yes
+
+364
+00:23:57,660 --> 00:24:03,120
+ councilman Murphy yes councilman Pascati yes council vice president dr.
+
+365
+00:24:03,120 --> 00:24:09,040
+ greenberg belly yes and council president sohar yes eight guesses right now there's a third seat
+
+366
+00:24:09,040 --> 00:24:14,880
+ available for council member on the recreation board do we have someone someone want to nominate
+
+367
+00:24:17,440 --> 00:24:22,400
+ councilman garcia okay okay any other nominations for that seat
+
+368
+00:24:25,440 --> 00:24:26,680
+ Hearing none, roll call.
+
+369
+00:24:26,920 --> 00:24:28,020
+ Councilman Asatouli?
+
+370
+00:24:28,040 --> 00:24:28,260
+ Yes.
+
+371
+00:24:28,880 --> 00:24:29,960
+ Councilwoman DeCaro?
+
+372
+00:24:31,080 --> 00:24:31,560
+ Yes.
+
+373
+00:24:32,120 --> 00:24:33,160
+ Councilman DePalma?
+
+374
+00:24:33,480 --> 00:24:33,820
+ Yes.
+
+375
+00:24:34,120 --> 00:24:34,960
+ Councilman Garcia?
+
+376
+00:24:35,380 --> 00:24:35,620
+ Yes.
+
+377
+00:24:35,860 --> 00:24:36,720
+ Councilman Murphy?
+
+378
+00:24:37,060 --> 00:24:37,360
+ Yes.
+
+379
+00:24:37,560 --> 00:24:38,640
+ Councilman Paschetti?
+
+380
+00:24:38,840 --> 00:24:39,080
+ Yes.
+
+381
+00:24:39,260 --> 00:24:41,460
+ Council Vice President Dr. Greenberg-Bellai?
+
+382
+00:24:41,540 --> 00:24:41,880
+ Yes.
+
+383
+00:24:41,980 --> 00:24:43,340
+ Council President Sohar?
+
+384
+00:24:43,500 --> 00:24:43,820
+ Yes.
+
+385
+00:24:44,180 --> 00:24:44,900
+ Eight yeses.
+
+386
+00:24:45,000 --> 00:24:50,000
+ Next will be members, volunteer members for the Recreation Board.
+
+387
+00:24:50,640 --> 00:24:53,500
+ And the first one is a term that's two years.
+
+388
+00:24:54,300 --> 00:24:59,300
+ It's January 1st, 2025, through December 31st, 2026.
+
+389
+00:25:01,060 --> 00:25:02,580
+ Do I have a nomination?
+
+390
+00:25:04,360 --> 00:25:06,100
+ - Yes, I nominate Ralph Gallo.
+
+391
+00:25:10,320 --> 00:25:11,420
+ - Anyone else?
+
+392
+00:25:12,460 --> 00:25:13,940
+ I'm sorry. - That's okay.
+
+393
+00:25:13,940 --> 00:25:15,160
+ - We do one at a time.
+
+394
+00:25:15,160 --> 00:25:16,640
+ - Yes, one at a time.
+
+395
+00:25:16,640 --> 00:25:18,680
+ Okay, hearing none, roll call.
+
+396
+00:25:18,680 --> 00:25:20,600
+ Councilman Assetulli. - Yes.
+
+397
+00:25:20,600 --> 00:25:23,540
+ - Councilwoman DeCaro. - Abstain.
+
+398
+00:25:23,540 --> 00:25:24,600
+ Councilman De Palma?
+
+399
+00:25:24,800 --> 00:25:25,100
+ Yes.
+
+400
+00:25:25,460 --> 00:25:26,280
+ Councilman Garcia?
+
+401
+00:25:26,780 --> 00:25:27,040
+ Yes.
+
+402
+00:25:27,420 --> 00:25:28,240
+ Councilman Murphy?
+
+403
+00:25:28,660 --> 00:25:29,080
+ Yes.
+
+404
+00:25:29,320 --> 00:25:30,360
+ Councilman Paschetti?
+
+405
+00:25:30,620 --> 00:25:30,880
+ Yes.
+
+406
+00:25:31,080 --> 00:25:33,180
+ Council Vice President Dr. Greenberg-Bellay?
+
+407
+00:25:33,240 --> 00:25:33,560
+ Yes.
+
+408
+00:25:33,680 --> 00:25:35,100
+ And Council President Soar?
+
+409
+00:25:35,260 --> 00:25:35,580
+ Yes.
+
+410
+00:25:35,720 --> 00:25:37,300
+ Seven yeses, one abstention.
+
+411
+00:25:37,460 --> 00:25:37,760
+ Okay.
+
+412
+00:25:37,760 --> 00:25:48,040
+ Now, next is committee member, and again, a two-year term, 1-1-2025 through 12-31-2026.
+
+413
+00:25:48,260 --> 00:25:49,520
+ Do I have a nomination?
+
+414
+00:25:49,880 --> 00:25:50,700
+ Vincent Forrester?
+
+415
+00:25:51,100 --> 00:25:51,580
+ Okay.
+
+416
+00:25:52,740 --> 00:25:55,300
+ Is there anyone else nominated for this seat?
+
+417
+00:25:58,000 --> 00:25:59,460
+ Hearing none, roll call.
+
+418
+00:25:59,620 --> 00:26:00,600
+ Councilman Asatula.
+
+419
+00:26:00,660 --> 00:26:00,860
+ Yes.
+
+420
+00:26:01,400 --> 00:26:02,460
+ Councilwoman DeCaro.
+
+421
+00:26:02,880 --> 00:26:03,280
+ Yes.
+
+422
+00:26:03,880 --> 00:26:04,920
+ Councilman DePalma.
+
+423
+00:26:05,160 --> 00:26:05,460
+ Yes.
+
+424
+00:26:05,840 --> 00:26:06,680
+ Councilman Garcia.
+
+425
+00:26:07,160 --> 00:26:07,400
+ Yes.
+
+426
+00:26:07,680 --> 00:26:08,480
+ Councilman Murphy.
+
+427
+00:26:09,340 --> 00:26:09,740
+ Yes.
+
+428
+00:26:10,220 --> 00:26:11,280
+ Councilman Paschetti.
+
+429
+00:26:11,460 --> 00:26:11,740
+ Yes.
+
+430
+00:26:12,040 --> 00:26:14,100
+ Council Vice President Dr. Greenberg-Bellay.
+
+431
+00:26:14,200 --> 00:26:14,480
+ Yes.
+
+432
+00:26:14,600 --> 00:26:15,960
+ And Council President Sohar.
+
+433
+00:26:16,100 --> 00:26:16,380
+ Yes.
+
+434
+00:26:16,520 --> 00:26:17,120
+ Eight yeses.
+
+435
+00:26:17,420 --> 00:26:20,380
+ Next is a committee seat, same term, two years.
+
+436
+00:26:20,380 --> 00:26:27,360
+ Is there anyone that wants to nominate I nominate Laura Lovallum? Okay, anyone else for this seat?
+
+437
+00:26:29,140 --> 00:26:31,140
+ Okay hearing none
+
+438
+00:26:31,200 --> 00:26:36,300
+ Roll call Councilman Assetulli yes councilwoman Decaro abstain
+
+439
+00:26:37,340 --> 00:26:46,720
+ Councilman De Palma yes councilman Garcia yes councilman Murphy yes councilman Pascati yes council vice president dr. Greenberg Belli
+
+440
+00:26:47,260 --> 00:26:48,740
+ And Council President Sohar?
+
+441
+00:26:48,860 --> 00:26:49,160
+ Yes.
+
+442
+00:26:49,300 --> 00:26:50,800
+ Seven yeses, one abstention.
+
+443
+00:26:50,980 --> 00:26:51,380
+ Okay.
+
+444
+00:26:51,480 --> 00:26:54,040
+ Another committee member for the Recreation Committee?
+
+445
+00:26:55,120 --> 00:26:55,980
+ Laura Alberti?
+
+446
+00:26:58,100 --> 00:26:59,180
+ Anyone else?
+
+447
+00:27:01,240 --> 00:27:02,840
+ Hearing none, roll call.
+
+448
+00:27:03,460 --> 00:27:05,080
+ Councilman Asatouli?
+
+449
+00:27:05,160 --> 00:27:05,420
+ Yes.
+
+450
+00:27:07,100 --> 00:27:08,180
+ Councilwoman DeCaro?
+
+451
+00:27:09,800 --> 00:27:10,280
+ Abstain.
+
+452
+00:27:11,020 --> 00:27:12,200
+ Councilman DePalma?
+
+453
+00:27:12,440 --> 00:27:12,760
+ Yes.
+
+454
+00:27:13,220 --> 00:27:14,060
+ Councilman Garcia?
+
+455
+00:27:14,540 --> 00:27:14,820
+ Yes.
+
+456
+00:27:15,180 --> 00:27:16,000
+ Councilman Murphy?
+
+457
+00:27:16,420 --> 00:27:16,780
+ Yes.
+
+458
+00:27:17,120 --> 00:27:18,180
+ Councilman Paschetti?
+
+459
+00:27:18,380 --> 00:27:18,660
+ Yes.
+
+460
+00:27:18,900 --> 00:27:21,040
+ Council Vice President Dr. Greenberg-Bellai?
+
+461
+00:27:21,100 --> 00:27:21,440
+ Yes.
+
+462
+00:27:21,540 --> 00:27:22,880
+ And Council President Sohar?
+
+463
+00:27:23,040 --> 00:27:23,340
+ Yes.
+
+464
+00:27:23,480 --> 00:27:25,020
+ Seven yeses, one abstention.
+
+465
+00:27:25,240 --> 00:27:25,580
+ Okay.
+
+466
+00:27:26,180 --> 00:27:34,980
+ Another nomination for the Recreation Committee, same term, two years, 1-1-2025, 12-31-2026.
+
+467
+00:27:35,240 --> 00:27:36,820
+ I nominate Carvon Stanton.
+
+468
+00:27:38,200 --> 00:27:39,940
+ Anyone else for this seat?
+
+469
+00:27:41,360 --> 00:27:43,520
+ Hearing none, roll call.
+
+470
+00:27:43,660 --> 00:27:44,660
+ Councilman Asatoula?
+
+471
+00:27:44,680 --> 00:27:44,940
+ Yes.
+
+472
+00:27:45,540 --> 00:27:46,680
+ Councilwoman DeCaro?
+
+473
+00:27:47,120 --> 00:27:48,620
+ Abstain
+
+474
+00:27:48,620 --> 00:27:54,180
+ Councilman De Palma. Yes. Councilman Garcia. Yes. Councilman Murphy stain
+
+475
+00:27:55,760 --> 00:28:00,400
+ Councilman Pasketti. Yes. Council Vice President dr. Greenberg Belli
+
+476
+00:28:01,280 --> 00:28:07,960
+ Council President so hard. Yes six yeses to abstentions. We have another recreation seat available
+
+477
+00:28:08,420 --> 00:28:11,980
+ Do we have any nominations Sam Ferraro, okay?
+
+478
+00:28:13,780 --> 00:28:15,780
+ Anyone else
+
+479
+00:28:16,460 --> 00:28:34,800
+ Hearing none, roll call. Councilman Assetulli. Yes. Councilwoman DeCaro. Yes. Councilman DePalma. Yes. Councilman Garcia. Yes. Councilman Murphy. Yes. Councilman Paschetti. Yes. Council Vice President Dr. Greenberg-Belli. Yes. And Council President Sohar. Yes. Eight yeses.
+
+480
+00:28:34,800 --> 00:28:45,040
+ We have another recreation committee seat. Do I have a nomination for that one? Tony Tansanelli. Tony Tansanelli. Okay.
+
+481
+00:28:46,460 --> 00:28:57,860
+ and Sally. It's two years. And same thing, two years. 1-1-2025, 12-31-2026. Anybody else? Hearing
+
+482
+00:28:57,860 --> 00:29:05,000
+ none. Councilman Assetulli. Yes. Councilwoman DeCaro. Abstain. Councilman DePalma. Yes.
+
+483
+00:29:05,420 --> 00:29:12,340
+ Councilman Garcia. Yes. Councilman Murphy. What was the name? Tony Tansanelli. Abstain.
+
+484
+00:29:13,600 --> 00:29:14,840
+ Councilman Paschetti?
+
+485
+00:29:15,060 --> 00:29:15,340
+ Yes.
+
+486
+00:29:15,740 --> 00:29:17,720
+ Council Vice President Dr. Greenberg-Belli?
+
+487
+00:29:18,080 --> 00:29:18,400
+ Yes.
+
+488
+00:29:18,540 --> 00:29:19,760
+ Council President Sohar?
+
+489
+00:29:19,920 --> 00:29:20,220
+ Yes.
+
+490
+00:29:20,380 --> 00:29:22,980
+ Seven yeses, or six yeses, two abstentions.
+
+491
+00:29:23,120 --> 00:29:23,500
+ Okay.
+
+492
+00:29:24,060 --> 00:29:30,640
+ Next is a seat again, Recreation, 1-1-2025, 12-31-2026.
+
+493
+00:29:30,940 --> 00:29:32,020
+ Nominate Frank Santoro.
+
+494
+00:29:34,020 --> 00:29:35,160
+ Anyone else?
+
+495
+00:29:36,080 --> 00:29:38,260
+ Hearing none, Councilman Assetulli?
+
+496
+00:29:38,560 --> 00:29:38,820
+ Yes.
+
+497
+00:29:39,360 --> 00:29:40,440
+ Councilwoman DeCaro?
+
+498
+00:29:40,900 --> 00:29:41,280
+ Abstain.
+
+499
+00:29:41,940 --> 00:29:43,060
+ Councilman DePalma?
+
+500
+00:29:43,280 --> 00:29:43,580
+ Yes.
+
+501
+00:29:44,120 --> 00:29:45,040
+ Councilman Garcia?
+
+502
+00:29:45,400 --> 00:29:45,600
+ Yes.
+
+503
+00:29:46,000 --> 00:29:46,880
+ Councilman Murphy?
+
+504
+00:29:47,180 --> 00:29:47,520
+ Yes.
+
+505
+00:29:48,040 --> 00:29:49,100
+ Councilman Paschetti?
+
+506
+00:29:49,280 --> 00:29:49,560
+ Yes.
+
+507
+00:29:49,920 --> 00:29:52,060
+ Council Vice President Dr. Greenberg-Bellai?
+
+508
+00:29:52,260 --> 00:29:52,600
+ Yes.
+
+509
+00:29:52,720 --> 00:29:54,000
+ Council President Sohar?
+
+510
+00:29:54,140 --> 00:29:54,420
+ Yes.
+
+511
+00:29:54,580 --> 00:29:56,120
+ Seven yeses, one abstention.
+
+512
+00:29:56,240 --> 00:29:56,580
+ Okay.
+
+513
+00:29:57,180 --> 00:29:59,180
+ This is the last seat for the recreation.
+
+514
+00:29:59,860 --> 00:30:07,220
+ Again, it's the same term, two years, 1-1-2025, 12-31-2026.
+
+515
+00:30:08,580 --> 00:30:09,760
+ Nominate Nick Boddy.
+
+516
+00:30:12,140 --> 00:30:13,260
+ Anyone else?
+
+517
+00:30:13,600 --> 00:30:16,220
+ Hearing none, Councilman Assetulli.
+
+518
+00:30:16,560 --> 00:30:16,820
+ Yes.
+
+519
+00:30:17,380 --> 00:30:18,460
+ Councilwoman DeCaro.
+
+520
+00:30:18,880 --> 00:30:19,160
+ Yes.
+
+521
+00:30:19,880 --> 00:30:20,840
+ Councilman DePalma.
+
+522
+00:30:21,100 --> 00:30:21,340
+ Yes.
+
+523
+00:30:21,720 --> 00:30:22,540
+ Councilman Garcia.
+
+524
+00:30:23,060 --> 00:30:23,280
+ Yes.
+
+525
+00:30:23,700 --> 00:30:24,500
+ Councilman Murphy.
+
+526
+00:30:24,820 --> 00:30:25,080
+ Yes.
+
+527
+00:30:25,440 --> 00:30:26,540
+ Councilman Paschetti.
+
+528
+00:30:26,780 --> 00:30:27,000
+ Yes.
+
+529
+00:30:27,380 --> 00:30:29,440
+ Council Vice President Dr. Greenberg-Belli.
+
+530
+00:30:29,700 --> 00:30:30,040
+ Yes.
+
+531
+00:30:30,280 --> 00:30:31,540
+ Council President Sohar.
+
+532
+00:30:31,760 --> 00:30:32,060
+ Yes.
+
+533
+00:30:32,220 --> 00:30:32,980
+ Eight yeses.
+
+534
+00:30:33,840 --> 00:30:39,260
+ Next is appointing members to the Rent Stabilization Board.
+
+535
+00:30:40,040 --> 00:30:49,500
+ There is a tenant position, which is three years, 1-1-2025, 12-31-2027.
+
+536
+00:30:50,700 --> 00:30:53,140
+ I'll nominate Glenda Page.
+
+537
+00:30:54,420 --> 00:30:56,300
+ Anyone else for this position?
+
+538
+00:30:57,580 --> 00:31:00,300
+ Hearing none, Councilman Assetulli.
+
+539
+00:31:00,380 --> 00:31:00,600
+ Yes.
+
+540
+00:31:00,920 --> 00:31:02,080
+ Councilwoman DeCaro.
+
+541
+00:31:02,820 --> 00:31:03,420
+ Epstein.
+
+542
+00:31:04,180 --> 00:31:05,300
+ Councilman DePalma.
+
+543
+00:31:05,540 --> 00:31:05,840
+ Yes.
+
+544
+00:31:06,280 --> 00:31:07,140
+ Councilman Garcia.
+
+545
+00:31:07,780 --> 00:31:08,040
+ Yes.
+
+546
+00:31:08,300 --> 00:31:09,120
+ Councilman Murphy.
+
+547
+00:31:09,460 --> 00:31:09,720
+ Yes.
+
+548
+00:31:10,040 --> 00:31:11,060
+ Councilman Paschetti?
+
+549
+00:31:11,200 --> 00:31:11,520
+ Yes.
+
+550
+00:31:11,720 --> 00:31:13,860
+ Council Vice President Dr. Greenberg-Bellai?
+
+551
+00:31:14,000 --> 00:31:14,320
+ Yes.
+
+552
+00:31:14,420 --> 00:31:15,900
+ And Council President Sohar?
+
+553
+00:31:16,000 --> 00:31:16,300
+ Yes.
+
+554
+00:31:16,440 --> 00:31:17,920
+ Seven yeses, one abstention.
+
+555
+00:31:17,920 --> 00:31:28,300
+ Next is an alternate tenant rent stabilization board three years, 1-1-2025, 12-31-2027.
+
+556
+00:31:28,660 --> 00:31:29,960
+ Nominate Ellen Stover.
+
+557
+00:31:31,760 --> 00:31:33,060
+ Anyone else?
+
+558
+00:31:34,360 --> 00:31:37,020
+ Hearing none, Councilman Asatouli?
+
+559
+00:31:37,080 --> 00:31:37,260
+ Yes.
+
+560
+00:31:37,620 --> 00:31:38,780
+ Councilwoman DeCaro?
+
+561
+00:31:39,680 --> 00:31:40,140
+ Abstain.
+
+562
+00:31:41,160 --> 00:31:42,280
+ Councilman De Palma.
+
+563
+00:31:42,500 --> 00:31:42,780
+ Yes.
+
+564
+00:31:43,340 --> 00:31:44,280
+ Councilman Garcia.
+
+565
+00:31:44,800 --> 00:31:45,040
+ Yes.
+
+566
+00:31:45,540 --> 00:31:46,380
+ Councilman Murphy.
+
+567
+00:31:46,700 --> 00:31:46,980
+ Yeah.
+
+568
+00:31:47,340 --> 00:31:48,460
+ Councilman Paschetti.
+
+569
+00:31:48,700 --> 00:31:48,960
+ Yes.
+
+570
+00:31:49,300 --> 00:31:51,400
+ Council Vice President Dr. Greenberg-Bellet.
+
+571
+00:31:51,560 --> 00:31:51,920
+ Yes.
+
+572
+00:31:52,020 --> 00:31:53,340
+ And Council President Sohar.
+
+573
+00:31:53,460 --> 00:31:53,760
+ Yes.
+
+574
+00:31:53,900 --> 00:31:55,460
+ Seven yeses, one abstention.
+
+575
+00:31:55,460 --> 00:32:05,900
+ Next is rent stabilization landlord, a three-year term, 1-1-2025, 12-31-2027.
+
+576
+00:32:07,440 --> 00:32:09,520
+ I nominate Gina Talama.
+
+577
+00:32:09,680 --> 00:32:10,680
+ Okay.
+
+578
+00:32:10,680 --> 00:32:13,800
+ Anyone else for this position?
+
+579
+00:32:13,800 --> 00:32:15,680
+ Hearing none, Councilman Asetulli.
+
+580
+00:32:15,680 --> 00:32:16,680
+ Yes.
+
+581
+00:32:16,680 --> 00:32:17,680
+ Councilwoman DeCaro.
+
+582
+00:32:17,680 --> 00:32:18,680
+ Abstain.
+
+583
+00:32:18,680 --> 00:32:19,680
+ Councilman DePalma.
+
+584
+00:32:19,680 --> 00:32:20,680
+ Yes.
+
+585
+00:32:20,680 --> 00:32:21,680
+ Councilman Garcia.
+
+586
+00:32:21,680 --> 00:32:22,680
+ Yes.
+
+587
+00:32:22,680 --> 00:32:23,680
+ Councilman Murphy.
+
+588
+00:32:23,680 --> 00:32:24,680
+ Yes.
+
+589
+00:32:24,680 --> 00:32:25,680
+ Councilman Paschetti.
+
+590
+00:32:25,680 --> 00:32:26,680
+ Yes.
+
+591
+00:32:26,680 --> 00:32:28,680
+ Council Vice President Dr. Greenberg-Belle.
+
+592
+00:32:28,680 --> 00:32:29,680
+ Yes.
+
+593
+00:32:29,680 --> 00:32:30,680
+ Council President Sohar.
+
+594
+00:32:30,680 --> 00:32:31,680
+ Yes.
+
+595
+00:32:31,680 --> 00:32:33,680
+ Seven yeses, one abstention.
+
+596
+00:32:33,680 --> 00:32:38,680
+ Zoning Board of Adjustments, a member, it's a four-year position, 1-1-2025.
+
+597
+00:32:38,680 --> 00:32:50,840
+ 20 25 12 31 20 28. I'd like to nominate James Sullivan. Anyone else for this position? Hearing
+
+598
+00:32:50,840 --> 00:32:59,120
+ none. Councilman Assetulli? Yes. Councilwoman DeCaro? Epstein. Councilman DePalma? Yes. Councilman
+
+599
+00:32:59,120 --> 00:33:08,620
+ Garcia? Yes. Councilman Murphy? Yes. Councilman Pascati? No. No. Council Vice President Dr.
+
+600
+00:33:08,620 --> 00:33:09,620
+ Mr. Greenberg-Belli?
+
+601
+00:33:09,620 --> 00:33:10,620
+ Yes.
+
+602
+00:33:10,620 --> 00:33:11,620
+ And Council President Sohar?
+
+603
+00:33:11,620 --> 00:33:12,620
+ Yes.
+
+604
+00:33:12,620 --> 00:33:15,620
+ Six yeses, one abstention, and one no.
+
+605
+00:33:15,620 --> 00:33:24,620
+ Zoning Board of Adjustments, member, four-year term, 1/1/2025, 12/31/2028.
+
+606
+00:33:24,620 --> 00:33:26,620
+ I can't believe I'm saying 20/28.
+
+607
+00:33:26,620 --> 00:33:30,860
+ I'd like to nominate Dolores Gomez.
+
+608
+00:33:30,860 --> 00:33:33,420
+ Anyone else for this position?
+
+609
+00:33:33,420 --> 00:33:34,860
+ Hearing none, Councilman Asatula?
+
+610
+00:33:34,860 --> 00:33:35,860
+ Yes.
+
+611
+00:33:35,860 --> 00:33:37,420
+ Councilwoman DeCaro?
+
+612
+00:33:37,960 --> 00:33:38,400
+ Abstain.
+
+613
+00:33:39,120 --> 00:33:40,320
+ Councilman DePalma?
+
+614
+00:33:40,480 --> 00:33:40,800
+ Yes.
+
+615
+00:33:41,360 --> 00:33:42,220
+ Councilman Garcia?
+
+616
+00:33:42,660 --> 00:33:42,880
+ Yes.
+
+617
+00:33:43,260 --> 00:33:44,080
+ Councilman Murphy?
+
+618
+00:33:44,800 --> 00:33:45,180
+ Yes.
+
+619
+00:33:45,600 --> 00:33:46,720
+ Councilman Paschetti?
+
+620
+00:33:46,960 --> 00:33:47,240
+ Yes.
+
+621
+00:33:47,460 --> 00:33:49,640
+ Council Vice President Dr. Greenberg-Bellai?
+
+622
+00:33:49,780 --> 00:33:50,120
+ Yes.
+
+623
+00:33:50,340 --> 00:33:51,600
+ Council President Sohar?
+
+624
+00:33:51,700 --> 00:33:52,000
+ Yes.
+
+625
+00:33:52,200 --> 00:33:54,000
+ Seven yeses, one abstention.
+
+626
+00:33:54,480 --> 00:33:58,780
+ Okay, Class A member of the Governing Body Redevelopment Agency.
+
+627
+00:33:58,780 --> 00:34:05,800
+ One year, 1-1-20-25, 12-31-20-25.
+
+628
+00:34:05,860 --> 00:34:19,260
+ Hearing none roll call councilman Assetulli yes councilwoman DiCaro
+
+629
+00:34:19,260 --> 00:34:28,380
+ abstain councilman De Palma yes councilman Garcia yes councilman Murphy yes councilman
+
+630
+00:34:28,380 --> 00:34:35,260
+ Pascati yes council vice president dr. Greenberg Belli yes and council president Sohar yes seven
+
+631
+00:34:35,260 --> 00:34:40,600
+ yeses, one abstention. Okay, so this will complete the appointment of members to
+
+632
+00:34:40,600 --> 00:34:46,960
+ different boards. Thank you very much. Next will be our bill list, Mr. Garcia.
+
+633
+00:34:46,960 --> 00:34:56,660
+ Let me find it here. Okay, thank you. Bill list as of December 31st, 2024.
+
+634
+00:34:56,660 --> 00:35:04,060
+ Accounts payable, December 31, 2024, $756,202.03.
+
+635
+00:35:04,840 --> 00:35:13,420
+ Payroll, December 20, 2024, $1,232,543.75.
+
+636
+00:35:14,380 --> 00:35:23,260
+ Payroll overtime, December 20, 2024, $158,864.59.
+
+637
+00:35:23,260 --> 00:35:25,200
+ And that completes my report. Thank you.
+
+638
+00:35:26,660 --> 00:35:28,660
+ Thank you very much, Mr. Garcia.
+
+639
+00:35:29,380 --> 00:35:33,520
+ Anna, our BA, can we have a breakdown of the overtime, please?
+
+640
+00:35:34,020 --> 00:35:37,000
+ Sure. There were no major upticks in our last payroll.
+
+641
+00:35:37,180 --> 00:35:41,860
+ The amount is on the higher side due to the end-of-the-year com-time payouts.
+
+642
+00:35:42,580 --> 00:35:48,740
+ The sworn police overtime for this payroll was $74,837.40.
+
+643
+00:35:49,540 --> 00:35:53,180
+ The DUC grants, $1,538.38.
+
+644
+00:35:53,180 --> 00:35:58,640
+ cents deduct eto fifty seven thousand five hundred and twenty eight dollars and sixty three cents
+
+645
+00:35:58,640 --> 00:36:04,320
+ for a total of fifteen thousand seven hundred and seventy dollars and thirty nine cents which was
+
+646
+00:36:04,320 --> 00:36:10,360
+ a hundred and ninety six men and women hours we currently have three officers on my duty and two
+
+647
+00:36:10,360 --> 00:36:16,200
+ injured on duty thank you okay thank you very much do i have a motion to approve the list second
+
+648
+00:36:16,200 --> 00:36:20,380
+ Okay, moved by Mr. Paschetti, seconded by Mr. Assetulli.
+
+649
+00:36:21,080 --> 00:36:21,920
+ Roll call.
+
+650
+00:36:22,100 --> 00:36:23,220
+ Councilman Assetulli?
+
+651
+00:36:23,280 --> 00:36:23,500
+ Yes.
+
+652
+00:36:23,920 --> 00:36:24,980
+ Councilwoman DeCaro?
+
+653
+00:36:25,280 --> 00:36:25,600
+ Yes.
+
+654
+00:36:26,000 --> 00:36:27,060
+ Councilman DePalma?
+
+655
+00:36:27,240 --> 00:36:27,540
+ Yes.
+
+656
+00:36:28,060 --> 00:36:28,960
+ Councilman Garcia?
+
+657
+00:36:29,380 --> 00:36:29,600
+ Yes.
+
+658
+00:36:30,020 --> 00:36:30,860
+ Councilman Murphy?
+
+659
+00:36:31,140 --> 00:36:31,460
+ Yes.
+
+660
+00:36:31,680 --> 00:36:32,740
+ Councilman Paschetti?
+
+661
+00:36:32,960 --> 00:36:33,260
+ Yes.
+
+662
+00:36:33,440 --> 00:36:35,540
+ Council Vice President Dr. Greenberg-Belli?
+
+663
+00:36:35,820 --> 00:36:36,180
+ Yes.
+
+664
+00:36:36,540 --> 00:36:37,940
+ And Council President Sohar?
+
+665
+00:36:37,980 --> 00:36:38,280
+ Yes.
+
+666
+00:36:38,440 --> 00:36:39,120
+ Eight yeses.
+
+667
+00:36:39,660 --> 00:36:42,280
+ Next will be report of the township clerk.
+
+668
+00:36:43,160 --> 00:36:44,300
+ I have no report, Mayor.
+
+669
+00:36:44,300 --> 00:36:47,060
+ Okay, report of the township attorney.
+
+670
+00:36:47,280 --> 00:36:48,440
+ Nothing to report, Madam President.
+
+671
+00:36:48,820 --> 00:36:50,940
+ And our administrative report, Anna.
+
+672
+00:36:51,540 --> 00:36:52,400
+ Yes, thank you.
+
+673
+00:36:52,480 --> 00:36:54,220
+ I have a short report for you this evening.
+
+674
+00:36:54,600 --> 00:36:56,360
+ First of all, Happy New Year, everybody.
+
+675
+00:36:57,080 --> 00:36:58,980
+ Number one, Christmas tree collection.
+
+676
+00:36:59,260 --> 00:37:02,500
+ Christmas tree collection begins this week in all wards, weather permitting.
+
+677
+00:37:02,980 --> 00:37:06,580
+ The Department of Public Works will continue to pick up through January 24th.
+
+678
+00:37:06,920 --> 00:37:10,340
+ For more information, please email publicworks at obridge.com.
+
+679
+00:37:10,600 --> 00:37:15,520
+ Number two, Old Bridge High School Varsity Hockey captures the Community Cup for the first time.
+
+680
+00:37:16,020 --> 00:37:20,840
+ Four years ago, Old Bridge High School Hockey Program started a friendly Community Cup game with Manalapin.
+
+681
+00:37:21,960 --> 00:37:25,360
+ They played in other tournaments that went on during the holiday break,
+
+682
+00:37:25,720 --> 00:37:28,220
+ but then with the recommendation of our Recreation Department,
+
+683
+00:37:28,440 --> 00:37:32,700
+ they asked the Old Bridge High School hockey team if they wanted to create the Community Cup
+
+684
+00:37:32,700 --> 00:37:36,520
+ to coincide with one of the biggest community blood drives in New Jersey,
+
+685
+00:37:36,660 --> 00:37:40,940
+ the Jessica Lenegros Community Blood Drive that runs twice a year in Old Bridge.
+
+686
+00:37:41,500 --> 00:37:43,500
+ Manalapin has won the last three games.
+
+687
+00:37:43,780 --> 00:37:46,980
+ This year, the game was tied 1-1 after regulation in overtime
+
+688
+00:37:46,980 --> 00:37:50,660
+ and went to a shootout where strong goaltending by Logan Schroeder
+
+689
+00:37:50,660 --> 00:37:56,340
+ and goals by Nick Gallo, Max Gorelick, and Kenny Doctors in four rounds
+
+690
+00:37:56,340 --> 00:37:58,860
+ led to a win and brought the Community Club to Old Bridge.
+
+691
+00:37:58,860 --> 00:37:59,940
+ Yay, we have to.
+
+692
+00:38:06,260 --> 00:38:11,860
+ Old Bridge is now 5-1-2 and first place in the Greater Middlesex Conference standings.
+
+693
+00:38:12,380 --> 00:38:17,920
+ Jessica LaNegra was a long-life resident of Old Bridge who passed away on December 29, 2014.
+
+694
+00:38:19,000 --> 00:38:23,520
+ She was a teacher at Sherrod Elementary School and a cheerleading coach at Salt Middle School.
+
+695
+00:38:23,760 --> 00:38:28,200
+ Her family and friends began running blood drives in 2015 to honor her memory and help those in need.
+
+696
+00:38:28,600 --> 00:38:33,720
+ This Community Cup is another way to honor Jessica's legacy, and we are excited to have the Cup back in Old Bridge.
+
+697
+00:38:33,720 --> 00:38:46,680
+ congratulations to the overage high school varsity hockey team okay thank you very much
+
+698
+00:38:46,680 --> 00:38:54,280
+ you does anyone have a question or a comment for anna no okay seeing no hands i'll take a motion to
+
+699
+00:38:54,280 --> 00:39:01,560
+ approve her administrative report okay okay moved by dr greenberg belli second by mr paschetti
+
+700
+00:39:03,000 --> 00:39:32,680
+ Roll call. Councilman Assetulli? Yes. Councilwoman DeCaro? Yes. Councilman DePalma? Yes. Councilman Garcia? Yes. Councilman Murphy? Yes. Councilman Paschetti? Yes. Council Vice President Dr. Greenberg-Belli? Yes. Council President Sohar? Yes. Eight yeses. Next will be the consent agenda. I would like to get a motion and second, and then we'll bring it back for people if they want separations. Move it. Second. Moved by Dr. Greenberg-Belli. Second by Mr. Assetulli.
+
+701
+00:39:33,000 --> 00:39:35,480
+ Councilman Asatouli, any items for separation?
+
+702
+00:39:35,900 --> 00:39:36,480
+ No, thank you.
+
+703
+00:39:36,960 --> 00:39:39,160
+ Councilwoman DeCara, any items for separation?
+
+704
+00:39:40,440 --> 00:39:41,060
+ No, thank you.
+
+705
+00:39:41,580 --> 00:39:42,560
+ Councilman DePalma?
+
+706
+00:39:43,040 --> 00:39:45,240
+ Yes, C-16 and C-27.
+
+707
+00:39:45,700 --> 00:39:48,300
+ C-16, C-27.
+
+708
+00:39:49,300 --> 00:39:50,140
+ Councilman...
+
+709
+00:39:50,140 --> 00:39:54,760
+ C-16 and C-27.
+
+710
+00:39:58,100 --> 00:39:59,080
+ Councilman Garcia?
+
+711
+00:39:59,540 --> 00:40:00,440
+ I have none, thank you.
+
+712
+00:40:00,820 --> 00:40:01,660
+ Councilman Murphy?
+
+713
+00:40:02,600 --> 00:40:03,760
+ - No, thank you.
+
+714
+00:40:03,760 --> 00:40:05,440
+ - Councilman Paschetti.
+
+715
+00:40:05,440 --> 00:40:06,560
+ - C9.
+
+716
+00:40:06,560 --> 00:40:07,480
+ - C9.
+
+717
+00:40:08,500 --> 00:40:10,820
+ Council Vice President, Dr. Greenberg-Bellet.
+
+718
+00:40:10,820 --> 00:40:11,660
+ - No, thank you.
+
+719
+00:40:11,660 --> 00:40:13,020
+ - And Council President Sohar.
+
+720
+00:40:13,020 --> 00:40:14,780
+ - No, I'm good, thank you.
+
+721
+00:40:14,780 --> 00:40:17,480
+ - Okay, so now we're gonna take a vote
+
+722
+00:40:17,480 --> 00:40:19,980
+ on the balance of the consent agenda
+
+723
+00:40:19,980 --> 00:40:24,980
+ with the removal of C9, C16, and C27.
+
+724
+00:40:24,980 --> 00:40:26,840
+ Roll call, Councilman Asatuli.
+
+725
+00:40:26,840 --> 00:40:27,920
+ - Yes.
+
+726
+00:40:27,920 --> 00:40:29,420
+ - Councilwoman DeCaro.
+
+727
+00:40:29,420 --> 00:40:30,260
+ - Yes.
+
+728
+00:40:30,260 --> 00:40:31,380
+ - Councilman DePalma.
+
+729
+00:40:31,380 --> 00:40:32,260
+ - Yes.
+
+730
+00:40:32,260 --> 00:40:33,260
+ Councilman Garcia.
+
+731
+00:40:33,260 --> 00:40:34,260
+ Yes.
+
+732
+00:40:34,260 --> 00:40:35,260
+ Councilman Murphy.
+
+733
+00:40:35,260 --> 00:40:36,260
+ Yes.
+
+734
+00:40:36,260 --> 00:40:37,260
+ Councilman Paschetti.
+
+735
+00:40:37,260 --> 00:40:38,260
+ Yes.
+
+736
+00:40:38,260 --> 00:40:39,260
+ Council Vice President Dr. Greenberg-Belli.
+
+737
+00:40:39,260 --> 00:40:40,260
+ Yes.
+
+738
+00:40:40,260 --> 00:40:41,260
+ And Council President Sohar.
+
+739
+00:40:41,260 --> 00:40:42,260
+ Yes.
+
+740
+00:40:42,260 --> 00:40:43,260
+ Eight yeses.
+
+741
+00:40:43,260 --> 00:40:45,260
+ And next will be C9.
+
+742
+00:40:45,260 --> 00:40:46,260
+ Mr. Paschetti.
+
+743
+00:40:46,260 --> 00:40:54,260
+ Yeah, I separated this because I wanted a little more information on what exactly these folks
+
+744
+00:40:54,260 --> 00:41:05,340
+ do for us. In my recollection, the last seven or so years, it's been under $40,000, and now
+
+745
+00:41:05,340 --> 00:41:10,400
+ it's at $70,000. I would like to know what they're doing. So I'm going to give me a brief.
+
+746
+00:41:12,260 --> 00:41:17,520
+ Sure. Nicole, would you mind coming up for questions? As you know, they assist with our
+
+747
+00:41:17,520 --> 00:41:23,060
+ affordable housing, and we had quite a bit of around this year. This past year, people applying
+
+748
+00:41:23,060 --> 00:41:28,760
+ for you know all different types I believe all the different renovations and all those things
+
+749
+00:41:28,760 --> 00:41:36,280
+ so Nicole can speak more on that actually she's the one that works good evening happy new year
+
+750
+00:41:36,280 --> 00:41:43,580
+ Mrs. Shapiro so as Anna was saying CGP and H's are affordable housing administrative agents
+
+751
+00:41:43,580 --> 00:41:49,020
+ they assist us when developments come in and are constructed and then there's an affordable
+
+752
+00:41:49,020 --> 00:41:54,860
+ component 20 percent of usually the units in an apartment building or in a residential development
+
+753
+00:41:54,860 --> 00:42:00,760
+ are affordable so they help us and assist us to work with the developers to ensure that there's
+
+754
+00:42:00,760 --> 00:42:07,260
+ deed restrictions on those units as well as the housing for sale and they guide us in that
+
+755
+00:42:07,260 --> 00:42:14,800
+ direction they also work with us on our home improvement program so currently we offer
+
+756
+00:42:14,800 --> 00:42:21,160
+ assistance for residential homeowners for up to 25,000 that's case by case it's
+
+757
+00:42:21,160 --> 00:42:25,000
+ usually about 20 it's capped at 20 and then there's a special needs waiver that
+
+758
+00:42:25,000 --> 00:42:32,040
+ goes to 25,000 they do everything soup to nuts review the applications then they
+
+759
+00:42:32,040 --> 00:42:36,760
+ see if the buyer qualifies they have to income qualify for the home improvement
+
+760
+00:42:36,760 --> 00:42:40,660
+ program then they walk the homeowners through what improvements they need in
+
+761
+00:42:40,660 --> 00:42:44,020
+ their homes and then they see if that qualifies for the home improvement
+
+762
+00:42:44,020 --> 00:42:48,440
+ program and then they go out to a contractor that's qualified with the township to perform the
+
+763
+00:42:48,440 --> 00:42:54,380
+ work and then with that they award the project to that contractor they take it all the way down to
+
+764
+00:42:54,380 --> 00:43:01,640
+ filing um the the lien on the property so that at the end if the homeowner was to sell the property
+
+765
+00:43:01,640 --> 00:43:08,940
+ old bridge township then gets paid back for that um assistance their fee actually comes out of the
+
+766
+00:43:08,940 --> 00:43:15,520
+ affordable uh trust fund that we gather and that money is from the developers so if the developer
+
+767
+00:43:15,520 --> 00:43:21,520
+ chooses not to build the affordable units they pay into the trust fund that money then funds um
+
+768
+00:43:21,520 --> 00:43:28,800
+ cgpnhs i don't recall them being 40 000 i i could have sworn for the last few years they were around
+
+769
+00:43:28,800 --> 00:43:34,800
+ 70 000 and that's because we had instituted back the affordable assistant program for the housing
+
+770
+00:43:34,800 --> 00:43:39,900
+ improvement program, and that's why their fee is a little bit higher. It's case by case. Each case
+
+771
+00:43:39,900 --> 00:43:44,700
+ is probably capped, their fee is capped at about 5k, and I assure you it's a lot of work.
+
+772
+00:43:45,220 --> 00:43:49,400
+ Okay. Thank you. I'm satisfied. That's a good program. Yeah, I'd like to move it.
+
+773
+00:43:50,220 --> 00:43:55,360
+ People should take more advantage of it if they qualify, because it really is something that is
+
+774
+00:43:55,360 --> 00:44:00,780
+ good to offer everyone who has, you know, an affordability issue and needs to do repairs on
+
+775
+00:44:00,780 --> 00:44:08,160
+ their home. Thank you, Nicole. Thank you. Do I have a motion? Yes, I moved it. Second. Oh, I'm sorry.
+
+776
+00:44:08,160 --> 00:44:14,400
+ Somebody else have a question? No, Tony moved it. Oh, that's right. Yeah, exactly. John seconded it.
+
+777
+00:44:14,680 --> 00:44:22,200
+ John, okay. Roll call. Councilman Asatula. Yes. Councilwoman DeCaro. Yes. Councilman DePama. Yes.
+
+778
+00:44:22,500 --> 00:44:28,620
+ Councilman Garcia. Yes. Councilman Murphy. Yes. Councilman Paschetti. Yes. Council Vice President
+
+779
+00:44:28,620 --> 00:44:36,640
+ Dr. Greenberg-Belli. Yes. And Council President Sohar. Yes. Eight yeses. Okay. Next is C16. Mr. De Palma.
+
+780
+00:44:37,500 --> 00:44:44,980
+ Yes. So the reason I separated this, I would like to move this to the next meeting,
+
+781
+00:44:45,060 --> 00:44:49,720
+ a table into the next meeting if possible, because the health care has been
+
+782
+00:44:49,720 --> 00:44:57,880
+ a pain in everybody's side in all aspects. The RFPs, when I was looking at them,
+
+783
+00:44:57,880 --> 00:45:00,120
+ They're 40 some odd pages long.
+
+784
+00:45:00,120 --> 00:45:01,600
+ I could not get through them.
+
+785
+00:45:01,600 --> 00:45:03,960
+ I wanna make sure that we understand what we're doing.
+
+786
+00:45:03,960 --> 00:45:07,500
+ So is it okay that we can table this for next week,
+
+787
+00:45:07,500 --> 00:45:09,040
+ for the next meeting on the 28th?
+
+788
+00:45:09,040 --> 00:45:11,120
+ - You can if-- - I move it.
+
+789
+00:45:11,120 --> 00:45:15,900
+ - Council opts that they do not wanna proceed.
+
+790
+00:45:15,900 --> 00:45:17,720
+ At this time, they can move the table
+
+791
+00:45:17,720 --> 00:45:21,900
+ and then the next meeting can put it back on the table.
+
+792
+00:45:21,900 --> 00:45:25,820
+ - Yeah, I think there was 138 pages of RFP
+
+793
+00:45:25,820 --> 00:45:29,420
+ for only three vendors, and getting through that is...
+
+794
+00:45:29,420 --> 00:45:30,980
+ - It doesn't hinder anyone's life
+
+795
+00:45:30,980 --> 00:45:33,500
+ in health insurance if we table it.
+
+796
+00:45:33,500 --> 00:45:36,360
+ - No, because they're our consultant, right?
+
+797
+00:45:36,360 --> 00:45:38,380
+ And then being on the state health benefits plan
+
+798
+00:45:38,380 --> 00:45:39,880
+ makes it a little bit easier,
+
+799
+00:45:39,880 --> 00:45:41,880
+ 'cause we're not going out to shop.
+
+800
+00:45:41,880 --> 00:45:45,920
+ So that's when risk management will play a larger part.
+
+801
+00:45:45,920 --> 00:45:47,380
+ But being that we're on the state health benefits
+
+802
+00:45:47,380 --> 00:45:49,520
+ makes it a little bit easier.
+
+803
+00:45:49,520 --> 00:45:51,720
+ - Continuation of benefits is crucial.
+
+804
+00:45:51,720 --> 00:45:54,460
+ So as long as we know that, then it's something--
+
+805
+00:45:54,460 --> 00:45:56,120
+ - So are you making a motion?
+
+806
+00:45:56,120 --> 00:45:57,940
+ - I will motion to table.
+
+807
+00:45:57,940 --> 00:45:58,900
+ - Second.
+
+808
+00:45:58,900 --> 00:45:59,900
+ - Second.
+
+809
+00:45:59,900 --> 00:46:01,960
+ - By Councilman Murphy.
+
+810
+00:46:01,960 --> 00:46:03,780
+ Roll call, Councilman Assetulli.
+
+811
+00:46:03,780 --> 00:46:04,620
+ - Yes.
+
+812
+00:46:04,620 --> 00:46:05,780
+ - Councilwoman DeCaro.
+
+813
+00:46:05,780 --> 00:46:06,620
+ - Yes.
+
+814
+00:46:06,620 --> 00:46:07,460
+ - Councilman DePalma.
+
+815
+00:46:07,460 --> 00:46:08,300
+ - Yes.
+
+816
+00:46:08,300 --> 00:46:09,220
+ - Councilman Garcia.
+
+817
+00:46:09,220 --> 00:46:10,060
+ - Yes.
+
+818
+00:46:10,060 --> 00:46:10,900
+ - Councilman Murphy.
+
+819
+00:46:10,900 --> 00:46:11,740
+ - Yes.
+
+820
+00:46:11,740 --> 00:46:12,580
+ - Councilman Paschetti.
+
+821
+00:46:12,580 --> 00:46:13,420
+ - No.
+
+822
+00:46:14,940 --> 00:46:17,460
+ - Council Vice President Dr. Greenberg-Belli.
+
+823
+00:46:17,460 --> 00:46:18,420
+ - Yes.
+
+824
+00:46:18,420 --> 00:46:19,660
+ - Council President Sohar.
+
+825
+00:46:19,660 --> 00:46:20,500
+ - Yes.
+
+826
+00:46:20,500 --> 00:46:23,500
+ - So we had seven yeses to table
+
+827
+00:46:23,500 --> 00:46:27,220
+ to the January 28th meeting and one no.
+
+828
+00:46:27,220 --> 00:46:29,360
+ - Okay, and make it very clear to everyone
+
+829
+00:46:29,360 --> 00:46:32,940
+ that this does not change their healthcare in any way.
+
+830
+00:46:32,940 --> 00:46:36,840
+ So nothing is going to change or anything of that nature.
+
+831
+00:46:36,840 --> 00:46:40,100
+ I just want to make sure everybody knows that, okay?
+
+832
+00:46:40,100 --> 00:46:41,780
+ All right, thank you, all right?
+
+833
+00:46:43,840 --> 00:46:46,560
+ Next is C27, Mr. DePalma.
+
+834
+00:46:46,560 --> 00:46:50,400
+ - I separated just to abstain.
+
+835
+00:46:50,400 --> 00:46:53,060
+ So if no one has any, I will, I'll move it.
+
+836
+00:46:53,580 --> 00:46:58,760
+ Okay, moved by Mr. De Palma, seconded by Mr. Asatouli.
+
+837
+00:46:59,260 --> 00:47:00,200
+ Okay, roll call.
+
+838
+00:47:00,360 --> 00:47:01,340
+ Councilman Asatouli?
+
+839
+00:47:01,360 --> 00:47:01,620
+ Yes.
+
+840
+00:47:02,080 --> 00:47:03,120
+ Councilwoman DeCaro?
+
+841
+00:47:03,460 --> 00:47:03,780
+ Yes.
+
+842
+00:47:04,240 --> 00:47:05,900
+ Councilman De Palma is abstaining.
+
+843
+00:47:06,640 --> 00:47:07,520
+ Councilman Garcia?
+
+844
+00:47:08,160 --> 00:47:08,460
+ Yes.
+
+845
+00:47:08,960 --> 00:47:09,800
+ Councilman Murphy?
+
+846
+00:47:10,860 --> 00:47:11,420
+ Yes.
+
+847
+00:47:11,420 --> 00:47:12,480
+ Councilman Paschetti?
+
+848
+00:47:12,700 --> 00:47:12,960
+ Yes.
+
+849
+00:47:13,260 --> 00:47:15,300
+ Council Vice President Dr. Greenberg-Belli?
+
+850
+00:47:15,520 --> 00:47:15,860
+ Yes.
+
+851
+00:47:16,020 --> 00:47:17,300
+ Council President Sohar?
+
+852
+00:47:17,380 --> 00:47:17,600
+ Yes.
+
+853
+00:47:17,740 --> 00:47:19,260
+ Seven yeses, one abstention.
+
+854
+00:47:19,480 --> 00:47:27,500
+ Okay, next will be public comment on any subject matter for a maximum period of 3 minutes.
+
+855
+00:47:27,500 --> 00:47:33,560
+ Is there anyone in the public this evening who wishes to come up and be heard?
+
+856
+00:47:33,560 --> 00:47:40,920
+ Okay, the public comment portion of our meeting is to allow the public to bring to the council's
+
+857
+00:47:40,920 --> 00:47:43,280
+ attention their concerns or comments.
+
+858
+00:47:43,280 --> 00:47:46,760
+ This section is open for any topic or items in the consent agenda.
+
+859
+00:47:46,760 --> 00:47:52,660
+ In accordance with NJSA 10:4-12A and the Old Bridge Rules of Council, the council asks
+
+860
+00:47:52,660 --> 00:47:56,440
+ the public to limit their comments to three minutes or less.
+
+861
+00:47:56,440 --> 00:47:59,940
+ Only one member of the public shall approach to speak to council at a time.
+
+862
+00:47:59,940 --> 00:48:04,000
+ The council will respect the public's time by refraining from any comment until the speaker
+
+863
+00:48:04,000 --> 00:48:05,660
+ has finished with their allotted time.
+
+864
+00:48:05,660 --> 00:48:09,600
+ It should be further noted that the public comment portion of your meeting is not structured
+
+865
+00:48:09,600 --> 00:48:11,560
+ as a question and answer session.
+
+866
+00:48:11,560 --> 00:48:15,880
+ If a member of the public has questions they seek answers to, an appointment can be made
+
+867
+00:48:15,880 --> 00:48:17,620
+ with the corresponding department's office
+
+868
+00:48:17,620 --> 00:48:19,280
+ during regular business hours.
+
+869
+00:48:19,280 --> 00:48:20,920
+ Township clerk will regulate the time
+
+870
+00:48:20,920 --> 00:48:22,880
+ during the comment portion of your meeting.
+
+871
+00:48:24,220 --> 00:48:27,800
+ Are we still giving the marketing names, or are we--
+
+872
+00:48:27,800 --> 00:48:29,560
+ - I don't have no problem giving my name.
+
+873
+00:48:31,420 --> 00:48:32,760
+ - Are you in the portal?
+
+874
+00:48:32,760 --> 00:48:33,800
+ - I am, but I can give my name.
+
+875
+00:48:33,800 --> 00:48:36,040
+ I won't give my address, that's all.
+
+876
+00:48:36,040 --> 00:48:37,940
+ Mark Rizzoli, retired law enforcement.
+
+877
+00:48:37,940 --> 00:48:41,380
+ I'm here to comment upon the outrageous bill
+
+878
+00:48:41,380 --> 00:48:45,200
+ sponsored by Alex Zawicki about the COLA.
+
+879
+00:48:45,200 --> 00:48:47,460
+ The fact that he called it historical is insulting,
+
+880
+00:48:47,460 --> 00:48:49,880
+ that you need 10 years to receive a COLA
+
+881
+00:48:49,880 --> 00:48:52,000
+ coming from a part-time employee,
+
+882
+00:48:52,160 --> 00:48:55,520
+ coming from individuals who celebrated Chapter 78
+
+883
+00:48:55,520 --> 00:48:57,940
+ but give themselves a raise, a part-time employee,
+
+884
+00:48:58,460 --> 00:49:02,100
+ and he's going to tell people who did 25-plus years
+
+885
+00:49:02,100 --> 00:49:04,320
+ he or she can't have a COLA
+
+886
+00:49:04,320 --> 00:49:06,820
+ until they're at least 10 years out.
+
+887
+00:49:06,900 --> 00:49:08,520
+ There's all kinds of other constraints.
+
+888
+00:49:08,960 --> 00:49:10,780
+ It's historically insulting.
+
+889
+00:49:11,680 --> 00:49:14,480
+ You have men and women who sacrificed everything
+
+890
+00:49:14,480 --> 00:49:17,080
+ and put their lives on the line on a daily basis.
+
+891
+00:49:18,080 --> 00:49:21,460
+ And in the blink of an eye, Chapter 78 took everything away.
+
+892
+00:49:21,820 --> 00:49:24,340
+ I hear conversations about health insurance.
+
+893
+00:49:24,440 --> 00:49:27,860
+ We all see the rise in the outrageous fees of health insurance.
+
+894
+00:49:28,000 --> 00:49:30,980
+ We're in a state where this toll increases yearly.
+
+895
+00:49:31,400 --> 00:49:32,180
+ Gas tax.
+
+896
+00:49:32,520 --> 00:49:34,060
+ I can go on and on.
+
+897
+00:49:34,180 --> 00:49:37,400
+ And I talk about this because Alex Sawicki represents Old Bridge.
+
+898
+00:49:37,400 --> 00:49:40,420
+ The man is beyond incompetent, okay?
+
+899
+00:49:40,820 --> 00:49:44,760
+ I'm here tonight because most retirees don't have a platform to speak upon.
+
+900
+00:49:45,600 --> 00:49:49,080
+ Let's face it, once you retire, most unions don't represent you.
+
+901
+00:49:49,160 --> 00:49:50,860
+ You're pretty much out there representing yourself.
+
+902
+00:49:51,000 --> 00:49:53,640
+ So I'm here to speak for those who can't speak for themselves.
+
+903
+00:49:54,180 --> 00:49:58,740
+ The fact of the matter is, Alex Sawicki should never get support again.
+
+904
+00:49:59,080 --> 00:50:07,800
+ This is nothing more than a political stunt with wasted bill after bill that he put up looking for a soundbite.
+
+905
+00:50:08,440 --> 00:50:14,620
+ When you read the bill, it's just so insulting to anyone who paid into the system.
+
+906
+00:50:15,000 --> 00:50:18,820
+ For those who don't realize it, we make the highest pension payments in the state,
+
+907
+00:50:20,220 --> 00:50:23,320
+ and probably in America, and we're getting nothing for it.
+
+908
+00:50:24,600 --> 00:50:28,380
+ I mean, myself, I've gone on almost 10 years retired, but it's not about me.
+
+909
+00:50:28,600 --> 00:50:31,460
+ It's about everybody, everybody who paid into the system.
+
+910
+00:50:31,460 --> 00:50:48,960
+ We have guys out 20, 30 years who retired counting on COLA, and to have a guy who represents this town to sponsor a bill, who's a part-time employee, who conveniently gave himself a nice increase, as the state legislature did.
+
+911
+00:50:49,320 --> 00:50:56,760
+ This is the state of New Jersey who has tens of millions of dollars to finance their sanctuary state program, and you had members of council here who support it.
+
+912
+00:50:56,760 --> 00:51:03,820
+ We've had protests outside this building to fund the police, an anti-police protest sponsored by the local Democrat Party.
+
+913
+00:51:04,300 --> 00:51:05,420
+ So I am not going to tolerate.
+
+914
+00:51:05,660 --> 00:51:08,000
+ Public safety crosses party lines.
+
+915
+00:51:08,720 --> 00:51:10,240
+ Okay, Kevin's a retired cop.
+
+916
+00:51:10,800 --> 00:51:12,400
+ You have family that was on the job.
+
+917
+00:51:12,480 --> 00:51:14,880
+ We have people on the job here who have family who are retired.
+
+918
+00:51:15,480 --> 00:51:17,660
+ I can't tell you how many people are struggling.
+
+919
+00:51:18,580 --> 00:51:22,380
+ And when this guy Sawicki shows up looking for support, he should be turned away.
+
+920
+00:51:23,280 --> 00:51:26,740
+ Okay, public safety has been under attack since then.
+
+921
+00:51:26,760 --> 00:51:33,040
+ one. Chapter 78, contracts have been gutted. That's the new way now to defund the police.
+
+922
+00:51:33,140 --> 00:51:38,460
+ That's how they sneak in. They gut contracts to where you can't recruit anyone. And that's
+
+923
+00:51:38,460 --> 00:51:44,160
+ going on throughout the state, regardless of where it's at. We see it in major cities.
+
+924
+00:51:45,240 --> 00:51:49,760
+ And to have people disrespected- I'm sorry, that's your time, Mr. Rizzoli. I'm sorry.
+
+925
+00:51:49,960 --> 00:51:55,580
+ Thank you very much. Is there anyone else that wishes to come up this evening and be heard?
+
+926
+00:51:56,760 --> 00:52:04,340
+ Seeing no hands, then I will close the public portion.
+
+927
+00:52:04,340 --> 00:52:09,220
+ Okay, next is council member comments.
+
+928
+00:52:09,220 --> 00:52:11,180
+ Councilman Asatouli.
+
+929
+00:52:11,180 --> 00:52:12,180
+ Yes.
+
+930
+00:52:12,180 --> 00:52:19,520
+ First, I want to say Happy New Year to everybody in 2025, and I want to say thank you.
+
+931
+00:52:19,520 --> 00:52:26,740
+ I'm very excited to officially serve my first term as an elected official here in Old Bridge.
+
+932
+00:52:26,760 --> 00:52:28,960
+ And I have to share something with everybody real quick.
+
+933
+00:52:29,860 --> 00:52:34,080
+ The people in this country and in these towns have spoken.
+
+934
+00:52:35,160 --> 00:52:44,300
+ They have voted, and the two most important things that they want, safe and prosperous town and country.
+
+935
+00:52:45,160 --> 00:52:46,640
+ That's the most important thing.
+
+936
+00:52:46,700 --> 00:52:47,520
+ I know you would all agree.
+
+937
+00:52:48,420 --> 00:52:53,100
+ So as elected officials on this dais, there's two jobs.
+
+938
+00:52:54,660 --> 00:53:00,560
+ for the people the will of the people and we're elected to serve the people
+
+939
+00:53:00,560 --> 00:53:04,740
+ there was a saying from Abraham Lincoln many years ago and I just figured it
+
+940
+00:53:04,740 --> 00:53:10,600
+ would work in 2025 and should always work democracy is a rule of the people
+
+941
+00:53:10,600 --> 00:53:16,500
+ for the people and by the people it means that democracy is a form of
+
+942
+00:53:16,500 --> 00:53:21,300
+ government in which the rulers are elected by the people the citizens of
+
+943
+00:53:21,300 --> 00:53:24,060
+ of the country and the towns elect the government
+
+944
+00:53:24,060 --> 00:53:27,160
+ to rule the country and the elected government work
+
+945
+00:53:27,160 --> 00:53:29,400
+ for the welfare of the people.
+
+946
+00:53:29,400 --> 00:53:31,620
+ I can guarantee you something.
+
+947
+00:53:31,620 --> 00:53:34,980
+ That's our job, and we will do that very eloquently
+
+948
+00:53:34,980 --> 00:53:38,300
+ because we answer to the taxpayers.
+
+949
+00:53:38,300 --> 00:53:42,200
+ And the taxpayers have spoken, and what they want most
+
+950
+00:53:42,200 --> 00:53:45,560
+ is safety and a prosperous new year.
+
+951
+00:53:45,560 --> 00:53:47,260
+ And with this beautiful police department,
+
+952
+00:53:47,260 --> 00:53:50,640
+ and I see them all here, and the community that we have,
+
+953
+00:53:50,640 --> 00:53:53,460
+ and we're extremely fiscally responsible,
+
+954
+00:53:53,460 --> 00:53:55,880
+ I'm very excited to serve in this town.
+
+955
+00:53:55,880 --> 00:53:58,040
+ And the administration that's standing right there,
+
+956
+00:53:58,040 --> 00:54:01,420
+ thank you for all you have done for this town.
+
+957
+00:54:02,520 --> 00:54:05,240
+ Because the number one thing that we must do,
+
+958
+00:54:05,240 --> 00:54:09,640
+ don't get it twisted, is we work for the people.
+
+959
+00:54:09,640 --> 00:54:11,080
+ Period, full stop.
+
+960
+00:54:13,040 --> 00:54:16,480
+ I thank you and everybody really have a wonderful new year.
+
+961
+00:54:16,480 --> 00:54:17,320
+ Thank you.
+
+962
+00:54:18,400 --> 00:54:19,880
+ - Councilwoman DeCaro.
+
+963
+00:54:20,640 --> 00:54:30,160
+ hi thank you um first of all as the only democrat up here i can say that i am completely for um
+
+964
+00:54:30,160 --> 00:54:36,000
+ cost of living um adjustments so um i know that there was reference to democrats defunding the
+
+965
+00:54:36,000 --> 00:54:42,960
+ police so i just want to stand here and say not not this democrat um i also want to say i see we
+
+966
+00:54:42,960 --> 00:54:50,000
+ have our our law enforcement people here today I appreciate you guys and again you
+
+967
+00:54:50,000 --> 00:54:55,280
+ know as a Democrat you know I support you guys wholeheartedly and you know I
+
+968
+00:54:55,280 --> 00:55:03,520
+ wish you all the best I hope that we work to increase our our staffing I hope
+
+969
+00:55:03,520 --> 00:55:10,740
+ that we work to increase our our wages for our officers and you know I know that
+
+970
+00:55:10,740 --> 00:55:17,460
+ you guys are here today to um to just represent yourselves and uh i just want you to know that
+
+971
+00:55:17,460 --> 00:55:25,300
+ i do support you guys um other than that i just want to wish everyone a happy new year and um
+
+972
+00:55:26,740 --> 00:55:34,260
+ you know let's have a great 2025 thank you councilman de palma thank you just want to
+
+973
+00:55:34,260 --> 00:55:41,100
+ to wish everyone a happy and healthy 2025 into our offices you know please be safe through this
+
+974
+00:55:41,100 --> 00:55:51,020
+ year and thank you all for your service thank you councilman garcia yes good evening everybody
+
+975
+00:55:51,020 --> 00:55:56,980
+ and happy new year to everyone like mark said speaker earlier i uh i as well support cola
+
+976
+00:55:56,980 --> 00:56:02,100
+ i haven't gotten raised in 10 years so i i know what he's talking about i was unaware of that bill
+
+977
+00:56:02,100 --> 00:56:03,880
+ I sure only wouldn't support it
+
+978
+00:56:03,880 --> 00:56:05,940
+ but with that
+
+979
+00:56:05,940 --> 00:56:08,080
+ we up here support
+
+980
+00:56:08,080 --> 00:56:10,000
+ the police. Guarantee
+
+981
+00:56:10,000 --> 00:56:11,840
+ we support the police and we support all the residents
+
+982
+00:56:11,840 --> 00:56:13,940
+ in Norbridge. Like Councilman
+
+983
+00:56:13,940 --> 00:56:15,740
+ else truly said earlier, we do what's right
+
+984
+00:56:15,740 --> 00:56:17,920
+ for everybody. We try to do what's right for everybody
+
+985
+00:56:17,920 --> 00:56:19,980
+ it may not seem like it but we try to do the best we
+
+986
+00:56:19,980 --> 00:56:21,320
+ can with what we have
+
+987
+00:56:21,320 --> 00:56:24,160
+ so just keep in mind guys, we are on your side
+
+988
+00:56:24,160 --> 00:56:25,660
+ we will try for you
+
+989
+00:56:25,660 --> 00:56:27,920
+ for everybody in town, we try to help
+
+990
+00:56:27,920 --> 00:56:30,080
+ everybody as best we can and we're here for the residents
+
+991
+00:56:30,080 --> 00:56:31,420
+ that's really what it comes down to
+
+992
+00:56:31,420 --> 00:56:36,080
+ So thank you again and by all means have a happy New Year and all that fun stuff. Thank you
+
+993
+00:56:37,360 --> 00:56:38,920
+ Councilman Murphy
+
+994
+00:56:38,920 --> 00:56:44,080
+ Yes, I just like to wish everybody Merry Christmas and Happy New Year, but I don't understand
+
+995
+00:56:44,500 --> 00:56:49,660
+ There's usually seven or eight people that I don't know what the crowd is here for I see MUA
+
+996
+00:56:49,660 --> 00:56:51,880
+ I see the cops and I appreciate both of you
+
+997
+00:56:52,180 --> 00:56:56,660
+ But if you just came here to wish me a Merry Christmas and a Happy New Year, I appreciate it
+
+998
+00:56:59,200 --> 00:57:01,200
+ Okay, thank you anyway.
+
+999
+00:57:02,940 --> 00:57:04,080
+ Councilman Paschetti.
+
+1000
+00:57:06,740 --> 00:57:08,260
+ And Happy New Year, everyone.
+
+1001
+00:57:08,660 --> 00:57:09,820
+ Thank you all for coming.
+
+1002
+00:57:12,260 --> 00:57:16,500
+ Like it's been said, you know, we absolutely support you guys.
+
+1003
+00:57:17,720 --> 00:57:20,680
+ You know, I personally pray for you, for your safety.
+
+1004
+00:57:20,680 --> 00:57:29,680
+ You know, when I see those photographs of people plowing into police cruisers,
+
+1005
+00:57:30,560 --> 00:57:33,660
+ you know, it's a miracle no one got hurt.
+
+1006
+00:57:35,400 --> 00:57:37,180
+ So I really appreciate you.
+
+1007
+00:57:37,280 --> 00:57:41,920
+ We all appreciate you for what you do and go out there and protect us and the residents.
+
+1008
+00:57:42,880 --> 00:57:46,520
+ We really do appreciate what you do, and we don't take it lightly.
+
+1009
+00:57:47,420 --> 00:57:48,040
+ Thank you.
+
+1010
+00:57:50,100 --> 00:57:53,940
+ - Council Vice President, Dr. Greenberg-Bellai.
+
+1011
+00:57:53,940 --> 00:57:55,620
+ - First of all, it's good to see everyone
+
+1012
+00:57:55,620 --> 00:57:58,600
+ starting off the year, everyone together.
+
+1013
+00:57:58,600 --> 00:58:01,260
+ So I'm glad you're here so I can wish you,
+
+1014
+00:58:01,260 --> 00:58:03,820
+ each one of you personally, a happy new year.
+
+1015
+00:58:03,820 --> 00:58:07,100
+ Hope you're blessed with good health and good times
+
+1016
+00:58:07,100 --> 00:58:09,660
+ and fortune, good fortune.
+
+1017
+00:58:09,660 --> 00:58:11,980
+ And we are all on the same team
+
+1018
+00:58:11,980 --> 00:58:13,740
+ and we all want to work together
+
+1019
+00:58:13,740 --> 00:58:15,740
+ for what's best for the town.
+
+1020
+00:58:15,740 --> 00:58:17,020
+ Many blessings to you.
+
+1021
+00:58:18,740 --> 00:58:20,560
+ - Council Vice President Sohar.
+
+1022
+00:58:22,720 --> 00:58:24,460
+ - Thank you all for being here tonight,
+
+1023
+00:58:24,460 --> 00:58:26,840
+ and again, Happy New Year to everyone.
+
+1024
+00:58:26,840 --> 00:58:31,400
+ And I'm very happy in the current new administration
+
+1025
+00:58:31,400 --> 00:58:33,280
+ in your department.
+
+1026
+00:58:33,280 --> 00:58:36,240
+ I think that was a very big plus and a positive,
+
+1027
+00:58:36,240 --> 00:58:39,220
+ and I think that's a start in a good direction.
+
+1028
+00:58:39,220 --> 00:58:42,880
+ So I'm hoping that this year we can work together
+
+1029
+00:58:42,880 --> 00:58:46,240
+ and support each other and come up with some very good
+
+1030
+00:58:46,240 --> 00:58:53,200
+ initiatives that are good for you and also good for the residents. So I'm just really happy about
+
+1031
+00:58:53,200 --> 00:58:58,300
+ this new administration. And I think under that leadership, we are going to have a lot of good
+
+1032
+00:58:58,300 --> 00:59:03,760
+ things happen. And that's a positive. And I just really hope we can continue on in a positive
+
+1033
+00:59:03,760 --> 00:59:10,540
+ direction. I support, everyone does. We support the mayor. We support the police chief. We want
+
+1034
+00:59:10,540 --> 00:59:16,340
+ to have a very good positive relationship so hopefully we'll see you again and again happy
+
+1035
+00:59:16,340 --> 00:59:21,240
+ new year and a healthy new year to everyone have a great evening and thank you for being here and
+
+1036
+00:59:21,240 --> 00:59:27,060
+ thank you for telling letting us know how you feel have a good night and i have a motion to adjourn
+
+1037
+00:59:27,060 --> 00:59:34,580
+ moved by dr greenberg belli second by councilman acetulli roll call councilman acetulli yes
+
+1038
+00:59:34,580 --> 00:59:35,580
+ Yes.
+
+1039
+00:59:35,580 --> 00:59:36,580
+ Councilwoman DeCaro.
+
+1040
+00:59:36,580 --> 00:59:37,580
+ Yes.
+
+1041
+00:59:37,580 --> 00:59:38,580
+ Councilman DePalma.
+
+1042
+00:59:38,580 --> 00:59:39,580
+ Yes.
+
+1043
+00:59:39,580 --> 00:59:40,580
+ Councilman Garcia.
+
+1044
+00:59:40,580 --> 00:59:41,580
+ Yes.
+
+1045
+00:59:41,580 --> 00:59:42,580
+ Councilman Murphy.
+
+1046
+00:59:42,580 --> 00:59:43,580
+ Yes.
+
+1047
+00:59:43,580 --> 00:59:44,580
+ Councilman Paschetti.
+
+1048
+00:59:44,580 --> 00:59:45,580
+ Yes.
+
+1049
+00:59:45,580 --> 00:59:46,580
+ Council Vice President Dr. Greenberg-Bellai.
+
+1050
+00:59:46,580 --> 00:59:47,580
+ Yes.
+
+1051
+00:59:47,580 --> 00:59:48,580
+ Council President Sohar.
+
+1052
+00:59:48,580 --> 00:59:49,580
+ Yes.
+
+1053
+00:59:49,580 --> 00:59:50,580
+ Thank you and good night to everyone.
+
+1054
+00:59:50,580 --> 00:59:51,580
+ Have a safe trip home.
+
+1055
+00:59:51,580 --> 00:59:55,060
+ On day 26, next meeting, January 28th, 2025.
+
+1056
+01:00:21,580 --> 01:00:51,560
+ Thank you.
+
+1057
+01:00:51,580 --> 01:01:20,870
+ Thank you.
+

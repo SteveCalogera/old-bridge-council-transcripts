@@ -166,7 +166,7 @@ Then run `./transcribe.sh --rename "meetings/Old Bridge Township Council Meeting
 - just before, Speaker 4: "…nstall. You would have said the same thing no matter who won that game, right? - All teams were from your league, right?"
   - **[02:27:59]** "- Yeah, it's one team. They're in two different championships, but yes. - Okay, great."
 
-## Speaker 57: Maricama Wicks (public comment)
+## Speaker 57: Mariah Kamau-Wicks (public comment)
 2.3 min of speech, 1 paragraphs, first at 01:59:06. Name source: names.json.
 
 - just before, Speaker 56: "…Oh, okay. Can I start, or? Good evening. Okay."

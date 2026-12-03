@@ -157,7 +157,7 @@ Then run `./transcribe.sh --rename "meetings/Old Bridge Township Council Meeting
 - just before, Speaker 58: "…ly, elected officials were made aware of this issue for the 16 years that I lived in Old Bridge with excuses. Thank you."
   - **[02:03:21]** "Good evening. Akshar Zoshi, I'm a resident here in Old Beach Township. I live at 81 Spring Hill Road. So my property got flooding and it flooded on July 6th, July 9th, July 18th, and again today. So there is a huge construction site right in for across my property. I believe the contractor did not t"
 
-## Speaker 62: Kyler Dineen (public comment)
+## Speaker 62: Kyla Dineen (public comment)
 2.9 min of speech, 1 paragraphs, first at 02:14:11. Name source: names.json.
 
 - just before, Speaker 1: "…Is there anyone else in the public who wishes to be heard this evening? Good evening."

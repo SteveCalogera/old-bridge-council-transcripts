@@ -65,7 +65,7 @@ Then run `./transcribe.sh --rename "meetings/Old Bridge Township Council Meeting
 - just before, Speaker 1: "…I agree with her."
   - **[00:31:27]** "good evening hi paul morvek here um just a couple things uh i mentioned this before but i think we have somewhat of a problem of communication of what's going on in here versus what people are thinking you're doing and that's the reason why so many people are asking for this town hall just about a w"
 
-## Speaker 16: Freshta Tayeb (public comment)
+## Speaker 16: Freshta Tayyib (public comment)
 2.9 min of speech, 1 paragraphs, first at 00:24:24. Name source: names.json.
 
 - just before, Speaker 2: "…oll call. Councilman, I'm sorry, all in favor? Aye. Any opposed? Hearing none, we're now open to public comment portion."

@@ -1,0 +1,381 @@
+load_backend: loaded BLAS backend from /opt/homebrew/Cellar/ggml/1.1.1/libexec/libggml-blas.so
+ggml_metal_device_init: tensor API disabled for pre-M5 and pre-A19 devices
+ggml_metal_library_init: using embedded metal library
+ggml_metal_library_compile_all: compiled 'fa_aux' library in 0.066 sec
+ggml_metal_library_compile_all: compiled 'fa_f16' library in 0.023 sec
+ggml_metal_library_compile_all: compiled 'fa_f32' library in 0.019 sec
+ggml_metal_library_compile_all: compiled 'fa_q4_0' library in 0.065 sec
+ggml_metal_library_compile_all: compiled 'fa_q4_1' library in 0.064 sec
+ggml_metal_library_compile_all: compiled 'fa_q5_0' library in 0.018 sec
+ggml_metal_library_compile_all: compiled 'fa_q5_1' library in 0.041 sec
+ggml_metal_library_compile_all: compiled 'fa_q8_0' library in 0.033 sec
+ggml_metal_library_compile_all: compiled 'fa_tensor' library in 0.011 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_f16' library in 0.054 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_f32' library in 0.056 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q4_0' library in 0.046 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q4_1' library in 0.016 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q5_0' library in 0.032 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q5_1' library in 0.027 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q8_0' library in 0.050 sec
+ggml_metal_library_compile_all: compiled 'mul_mv' library in 0.069 sec
+ggml_metal_library_compile_all: compiled 'mul_mv_mma' library in 0.061 sec
+ggml_metal_library_compile_all: compiled 'mul_mm' library in 0.040 sec
+ggml_metal_library_compile_all: compiled 'mul_mm_tensor' library in 0.042 sec
+ggml_metal_library_compile_all: compiled 'quantize' library in 0.062 sec
+ggml_metal_library_compile_all: compiled 'softmax' library in 0.028 sec
+ggml_metal_library_compile_all: compiled 'norm' library in 0.055 sec
+ggml_metal_library_compile_all: compiled 'unary' library in 0.016 sec
+ggml_metal_library_compile_all: compiled 'binbcast' library in 0.063 sec
+ggml_metal_library_compile_all: compiled 'reduce' library in 0.015 sec
+ggml_metal_library_compile_all: compiled 'tri' library in 0.041 sec
+ggml_metal_library_compile_all: compiled 'ssm' library in 0.040 sec
+ggml_metal_library_compile_all: compiled 'wkv' library in 0.040 sec
+ggml_metal_library_compile_all: compiled 'gated_delta_net' library in 0.023 sec
+ggml_metal_library_compile_all: compiled 'solve_tri' library in 0.051 sec
+ggml_metal_library_compile_all: compiled 'rope' library in 0.051 sec
+ggml_metal_library_compile_all: compiled 'conv' library in 0.014 sec
+ggml_metal_library_compile_all: compiled 'upscale' library in 0.051 sec
+ggml_metal_library_compile_all: compiled 'argsort' library in 0.013 sec
+ggml_metal_library_compile_all: compiled 'pool' library in 0.019 sec
+ggml_metal_library_compile_all: compiled 'misc' library in 0.013 sec
+ggml_metal_library_compile_all: loaded 37 libraries from embedded data in 0.069 sec (max single = 0.069 sec)
+ggml_metal_rsets_init: creating a residency set collection (keep_alive = 180 s)
+ggml_metal_device_init: GPU name:   MTL0 (Apple M2 Pro)
+ggml_metal_device_init: GPU family: MTLGPUFamilyApple8  (1008)
+ggml_metal_device_init: GPU family: MTLGPUFamilyMetal4  (5002)
+ggml_metal_device_init: simdgroup reduction   = true
+ggml_metal_device_init: simdgroup matrix mul. = true
+ggml_metal_device_init: has unified memory    = true
+ggml_metal_device_init: has bfloat            = true
+ggml_metal_device_init: has tensor            = false
+ggml_metal_device_init: use residency sets    = true
+ggml_metal_device_init: use shared buffers    = true
+ggml_metal_device_init: recommendedMaxWorkingSetSize  = 12713.12 MB
+load_backend: loaded MTL backend from /opt/homebrew/Cellar/ggml/1.1.1/libexec/libggml-metal.so
+load_backend: loaded CPU backend from /opt/homebrew/Cellar/ggml/1.1.1/libexec/libggml-cpu-apple_m2_m3.so
+whisper_init_from_file_with_params_no_state: loading model from 'models/ggml-large-v3-turbo.bin'
+whisper_init_with_params_no_state: use gpu    = 1
+whisper_init_with_params_no_state: flash attn = 1
+whisper_init_with_params_no_state: gpu_device = 0
+whisper_init_with_params_no_state: dtw        = 0
+whisper_init_with_params_no_state: devices    = 3
+whisper_init_with_params_no_state: backends   = 3
+whisper_model_load: loading model
+whisper_model_load: n_vocab       = 51866
+whisper_model_load: n_audio_ctx   = 1500
+whisper_model_load: n_audio_state = 1280
+whisper_model_load: n_audio_head  = 20
+whisper_model_load: n_audio_layer = 32
+whisper_model_load: n_text_ctx    = 448
+whisper_model_load: n_text_state  = 1280
+whisper_model_load: n_text_head   = 20
+whisper_model_load: n_text_layer  = 4
+whisper_model_load: n_mels        = 128
+whisper_model_load: ftype         = 1
+whisper_model_load: qntvr         = 0
+whisper_model_load: type          = 5 (large v3)
+whisper_model_load: adding 1609 extra tokens
+whisper_model_load: n_langs       = 100
+whisper_model_load:         MTL0 total size =  1623.92 MB
+whisper_model_load: model size    = 1623.92 MB
+whisper_backend_init_gpu: device 0: BLAS (type: 3)
+whisper_backend_init_gpu: device 1: MTL0 (type: 1)
+whisper_backend_init_gpu: found GPU device 1: MTL0 (type: 1, cnt: 0)
+whisper_backend_init_gpu: using MTL0 backend
+ggml_metal_init: allocating
+ggml_metal_init: found device: Apple M2 Pro
+ggml_metal_init: picking default device: Apple M2 Pro
+ggml_metal_init: use fusion         = true
+ggml_metal_init: use concurrency    = true
+ggml_metal_init: use graph optimize = true
+whisper_backend_init: using BLAS backend
+whisper_init_state: kv self size  =   10.49 MB
+whisper_init_state: kv cross size =   31.46 MB
+whisper_init_state: kv pad  size  =    7.86 MB
+whisper_init_state: compute buffer (conv)   =   37.69 MB
+whisper_init_state: compute buffer (encode) =   67.31 MB
+whisper_init_state: compute buffer (cross)  =   63.03 MB
+whisper_init_state: compute buffer (decode) =  100.04 MB
+read_audio_data: reading audio data from 'meetings/Old Bridge Township Special Council Meeting December 30th, 2025/work/audio.wav' ...
+read_audio_data: trying to decode with miniaudio
+
+system_info: n_threads = 8 / 10 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | 
+
+main: processing 'meetings/Old Bridge Township Special Council Meeting December 30th, 2025/work/audio.wav' (76615076 samples, 4788.4 sec), 8 threads, 1 processors, 5 beams + best of 5, lang = en, task = transcribe, timestamps = 1 ...
+
+
+[00:00:00.000 --> 00:00:29.980]   Thank you.
+[00:00:30.000 --> 00:00:59.980]   Thank you.
+[00:01:00.000 --> 00:01:29.980]   Thank you.
+[00:01:30.000 --> 00:01:59.980]   Thank you.
+[00:02:00.000 --> 00:02:29.980]   Thank you.
+[00:02:30.000 --> 00:02:59.980]   Thank you.
+[00:03:00.000 --> 00:03:29.980]   Thank you.
+[00:03:30.000 --> 00:03:59.980]   Thank you.
+[00:04:00.000 --> 00:04:29.980]   Thank you.
+[00:04:30.000 --> 00:04:59.980]   Thank you.
+[00:05:00.000 --> 00:05:29.880]   I don't think anybody's here.
+[00:05:30.000 --> 00:05:31.240]   But anyway, all right.
+[00:05:31.340 --> 00:05:36.820]   So anyway, this meeting is being held in conformance with the Open Public Meetings Act.
+[00:05:37.580 --> 00:05:43.960]   Notice has been given to the official newspapers of the township on December 23rd, 2025,
+[00:05:45.000 --> 00:05:47.380]   and has been posted in public places.
+[00:05:47.380 --> 00:05:57.780]   Next open public meeting of the township council will be held on Thursday, January 1st, 2026, at 12 p.m.
+[00:05:58.180 --> 00:06:04.240]   We'll begin with salute to the flag, followed by a prayer and our moment of silence.
+[00:06:04.980 --> 00:06:16.620]   I pledge allegiance to the flag of the United States of America, and to the republic for which we stand, one nation, under God, indivisible, with liberty and justice for all.
+[00:06:17.000 --> 00:06:23.980]   As customary in this chamber, we stand for a moment to remember those who are protecting our freedoms, both here and abroad.
+[00:06:23.980 --> 00:06:29.200]   for our first responders, for those who have made the ultimate sacrifice,
+[00:06:29.880 --> 00:06:32.920]   and for all of those who are suffering around the world.
+[00:06:38.820 --> 00:06:41.440]   Our prayer, Mr. Garcia.
+[00:06:46.620 --> 00:06:50.380]   O Lord, bless thy servants in the Ministry of Public Affairs
+[00:06:50.380 --> 00:06:52.860]   and who serve thee in the chamber.
+[00:06:53.420 --> 00:06:56.760]   Give us quiet minds and hearts that we may hear thy voice.
+[00:06:57.360 --> 00:07:00.120]   Help us to know when to speak, when to be silent.
+[00:07:00.700 --> 00:07:03.560]   Give us strength to oppose the wrong and uphold the right.
+[00:07:04.380 --> 00:07:09.460]   And grant that we have a good conscience and soul at peace with thee and with one another.
+[00:07:09.740 --> 00:07:09.940]   Amen.
+[00:07:10.260 --> 00:07:10.540]   Amen.
+[00:07:11.200 --> 00:07:12.060]   Please be seated.
+[00:07:16.060 --> 00:07:17.540]   Good evening, everyone.
+[00:07:18.020 --> 00:07:18.820]   Roll call.
+[00:07:19.040 --> 00:07:19.600]   We'll begin.
+[00:07:19.700 --> 00:07:20.940]   Councilman Asatouli?
+[00:07:21.260 --> 00:07:21.640]   Yes.
+[00:07:22.460 --> 00:07:24.700]   Councilwoman DiCaro. Here.
+[00:07:25.380 --> 00:07:27.400]   Councilman DiPalma is absent.
+[00:07:28.260 --> 00:07:30.020]   Councilman Desai. Here.
+[00:07:30.680 --> 00:07:32.440]   Councilman Garcia. Here.
+[00:07:33.400 --> 00:07:35.340]   Councilman Murphy is absent.
+[00:07:36.280 --> 00:07:38.780]   Councilman Paschetti is absent.
+[00:07:39.540 --> 00:07:42.740]   Council Vice President Dr. Greenberg-Belley.
+[00:07:43.000 --> 00:07:43.240]   Here.
+[00:07:43.900 --> 00:07:46.580]   And Council President Mary Sohor here.
+[00:07:46.960 --> 00:07:49.720]   We do have a quorum to conduct business this evening.
+[00:07:49.720 --> 00:07:57.880]   I will now start by asking for a motion to go into an executive session okay so
+[00:07:57.880 --> 00:08:03.520]   we have moved by dr. Greenberg Bell eyes second by councilman asset to Lee roll
+[00:08:03.520 --> 00:08:10.880]   call please councilman asset to yes councilwoman to Carol yes councilman
+[00:08:10.880 --> 00:08:19.460]   Desai. Councilman Garcia. Yes. Council Vice President Dr. Greenberg Belli. Yes.
+[00:08:19.460 --> 00:08:27.880]   And Council President Mary Sohor. Yes. So we are now in a closed session.
+[00:08:40.880 --> 00:09:10.860]   Thank you.
+[00:09:10.880 --> 00:09:40.860]   Thank you.
+[00:09:40.880 --> 00:10:10.860]   Thank you.
+[00:10:10.880 --> 00:10:40.860]   Thank you.
+[00:10:40.880 --> 00:11:10.860]   Thank you.
+[00:11:10.880 --> 00:11:40.860]   Thank you.
+[00:11:40.880 --> 00:12:10.860]   Thank you.
+[00:12:10.880 --> 00:12:40.860]   Thank you.
+[00:12:40.880 --> 00:13:10.860]   Thank you.
+[00:13:10.880 --> 00:13:40.860]   Thank you.
+[00:13:40.880 --> 00:14:10.860]   Thank you.
+[00:14:10.880 --> 00:14:40.860]   Thank you.
+[00:14:40.880 --> 00:15:10.860]   Thank you.
+[00:15:10.880 --> 00:15:40.860]   Thank you.
+[00:15:40.880 --> 00:16:10.860]   Thank you.
+[00:16:10.880 --> 00:16:40.860]   Thank you.
+[00:16:40.880 --> 00:17:10.860]   Thank you.
+[00:17:10.880 --> 00:17:40.860]   Thank you.
+[00:17:40.880 --> 00:18:10.860]   Thank you.
+[00:18:10.880 --> 00:18:40.860]   Thank you.
+[00:18:40.880 --> 00:19:10.860]   Thank you.
+[00:19:10.880 --> 00:19:40.860]   Thank you.
+[00:19:40.880 --> 00:20:10.860]   Thank you.
+[00:20:10.880 --> 00:20:40.860]   Thank you.
+[00:20:40.880 --> 00:21:10.860]   Thank you.
+[00:21:10.880 --> 00:21:40.860]   Thank you.
+[00:21:40.880 --> 00:22:10.860]   Thank you.
+[00:22:10.880 --> 00:22:40.860]   Thank you.
+[00:22:40.880 --> 00:23:10.860]   Thank you.
+[00:23:10.880 --> 00:23:40.860]   Thank you.
+[00:23:40.880 --> 00:24:10.860]   Thank you.
+[00:24:10.880 --> 00:24:40.860]   Thank you.
+[00:24:40.880 --> 00:25:10.860]   Thank you.
+[00:25:10.880 --> 00:25:40.860]   Thank you.
+[00:25:40.880 --> 00:26:10.860]   Thank you.
+[00:26:10.880 --> 00:26:40.860]   Thank you.
+[00:26:40.880 --> 00:27:10.860]   Thank you.
+[00:27:10.880 --> 00:27:40.860]   Thank you.
+[00:27:40.880 --> 00:28:10.860]   Thank you.
+[00:28:10.880 --> 00:28:40.860]   Thank you.
+[00:28:40.880 --> 00:29:10.860]   Thank you.
+[00:29:10.880 --> 00:29:40.860]   Thank you.
+[00:29:40.880 --> 00:30:10.860]   Thank you.
+[00:30:10.880 --> 00:30:40.860]   Thank you.
+[00:30:40.880 --> 00:31:10.860]   Thank you.
+[00:31:10.880 --> 00:31:40.860]   Thank you.
+[00:31:40.880 --> 00:32:10.860]   Thank you.
+[00:32:10.880 --> 00:32:40.860]   Thank you.
+[00:32:40.880 --> 00:33:10.860]   Thank you.
+[00:33:10.880 --> 00:33:40.860]   Thank you.
+[00:33:40.880 --> 00:34:10.860]   Thank you.
+[00:34:10.880 --> 00:34:40.860]   Thank you.
+[00:34:40.880 --> 00:35:10.860]   Thank you.
+[00:35:10.880 --> 00:35:40.860]   Thank you.
+[00:35:40.880 --> 00:36:10.860]   Thank you.
+[00:36:10.880 --> 00:36:40.860]   Thank you.
+[00:36:40.880 --> 00:37:10.860]   Thank you.
+[00:37:10.880 --> 00:37:40.860]   Thank you.
+[00:37:40.880 --> 00:38:10.860]   Thank you.
+[00:38:10.880 --> 00:38:40.860]   Thank you.
+[00:38:40.880 --> 00:39:10.860]   Thank you.
+[00:39:10.880 --> 00:39:40.860]   Thank you.
+[00:39:40.880 --> 00:40:10.860]   Thank you.
+[00:40:10.880 --> 00:40:40.860]   Thank you.
+[00:40:40.880 --> 00:41:10.860]   Thank you.
+[00:41:10.880 --> 00:41:40.860]   Thank you.
+[00:41:40.880 --> 00:42:10.860]   Thank you.
+[00:42:10.880 --> 00:42:40.860]   Thank you.
+[00:42:40.880 --> 00:43:10.860]   Thank you.
+[00:43:10.880 --> 00:43:40.860]   Thank you.
+[00:43:40.880 --> 00:44:10.860]   Thank you.
+[00:44:10.880 --> 00:44:40.860]   Thank you.
+[00:44:40.880 --> 00:45:10.860]   Thank you.
+[00:45:10.880 --> 00:45:40.860]   Thank you.
+[00:45:40.880 --> 00:46:10.860]   Thank you.
+[00:46:10.880 --> 00:46:40.860]   Thank you.
+[00:46:40.880 --> 00:47:10.860]   Thank you.
+[00:47:10.880 --> 00:47:40.860]   Thank you.
+[00:47:40.880 --> 00:48:10.860]   Thank you.
+[00:48:10.880 --> 00:48:40.860]   Thank you.
+[00:48:40.880 --> 00:49:10.860]   Thank you.
+[00:49:10.880 --> 00:49:40.860]   Thank you.
+[00:49:40.880 --> 00:50:10.860]   Thank you.
+[00:50:10.880 --> 00:50:40.860]   Thank you.
+[00:50:40.880 --> 00:51:10.860]   Thank you.
+[00:51:10.880 --> 00:51:40.860]   Thank you.
+[00:51:40.880 --> 00:52:10.860]   Thank you.
+[00:52:10.880 --> 00:52:40.860]   Thank you.
+[00:52:40.880 --> 00:53:10.860]   Thank you.
+[00:53:10.880 --> 00:53:40.860]   Thank you.
+[00:53:40.880 --> 00:54:10.860]   Thank you.
+[00:54:10.880 --> 00:54:40.860]   Thank you.
+[00:54:40.880 --> 00:55:10.860]   Thank you.
+[00:55:10.880 --> 00:55:40.860]   Thank you.
+[00:55:40.880 --> 00:56:10.860]   Thank you.
+[00:56:10.880 --> 00:56:40.860]   Thank you.
+[00:56:40.880 --> 00:57:10.860]   Thank you.
+[00:57:10.880 --> 00:57:40.860]   Thank you.
+[00:57:40.880 --> 00:58:10.860]   Thank you.
+[00:58:10.880 --> 00:58:40.860]   Thank you.
+[00:58:40.880 --> 00:59:10.860]   Thank you.
+[00:59:10.880 --> 00:59:40.860]   Thank you.
+[00:59:40.880 --> 01:00:10.860]   Thank you.
+[01:00:10.880 --> 01:00:40.860]   Thank you.
+[01:00:40.880 --> 01:01:10.860]   Thank you.
+[01:01:10.880 --> 01:01:40.860]   Thank you.
+[01:01:40.880 --> 01:02:10.860]   Thank you.
+[01:02:10.880 --> 01:02:40.860]   Thank you.
+[01:02:40.880 --> 01:03:10.860]   Thank you.
+[01:03:10.880 --> 01:03:40.860]   Thank you.
+[01:03:40.880 --> 01:04:10.860]   Thank you.
+[01:04:10.880 --> 01:04:40.860]   Thank you.
+[01:04:40.880 --> 01:05:10.860]   Thank you.
+[01:05:10.880 --> 01:05:40.860]   Thank you.
+[01:05:40.880 --> 01:06:10.860]   Thank you.
+[01:06:10.880 --> 01:06:40.860]   Thank you.
+[01:06:40.880 --> 01:07:10.860]   Thank you.
+[01:07:10.880 --> 01:07:40.860]   Thank you.
+[01:07:40.880 --> 01:08:10.860]   Thank you.
+[01:08:10.880 --> 01:08:40.860]   Thank you.
+[01:08:40.880 --> 01:09:10.860]   Thank you.
+[01:09:10.880 --> 01:09:40.860]   Thank you.
+[01:09:40.880 --> 01:10:10.860]   Thank you.
+[01:10:10.880 --> 01:10:40.860]   Thank you.
+[01:10:40.880 --> 01:11:10.860]   Thank you.
+[01:11:10.880 --> 01:11:40.860]   Thank you.
+[01:11:40.880 --> 01:12:10.860]   Thank you.
+[01:12:10.880 --> 01:12:40.860]   Thank you.
+[01:12:40.880 --> 01:13:10.860]   Thank you.
+[01:13:10.880 --> 01:13:40.860]   Thank you.
+[01:13:40.880 --> 01:14:10.860]   Thank you.
+[01:14:10.880 --> 01:14:40.860]   Thank you.
+[01:14:40.880 --> 01:15:10.860]   Thank you.
+[01:15:10.880 --> 01:15:40.860]   Thank you.
+[01:15:40.880 --> 01:16:10.860]   Thank you.
+[01:16:10.860 --> 01:16:17.140]   We're returning to a regular portion of the meeting, and at this time, we would need a
+[01:16:17.140 --> 01:16:18.260]   motion to reconvene.
+[01:16:18.620 --> 01:16:19.160]   Move it.
+[01:16:21.480 --> 01:16:22.440]   Roll call.
+[01:16:23.780 --> 01:16:25.620]   Councilman Asatouli.
+[01:16:25.740 --> 01:16:26.000]   Yes.
+[01:16:26.920 --> 01:16:27.780]   Councilman Macario.
+[01:16:28.100 --> 01:16:28.320]   Here.
+[01:16:29.400 --> 01:16:29.700]   Yay.
+[01:16:31.020 --> 01:16:31.660]   Yay.
+[01:16:33.460 --> 01:16:34.880]   He's particular.
+[01:16:35.160 --> 01:16:36.680]   Councilman De Palma absent.
+[01:16:37.600 --> 01:16:38.640]   Councilman Desai.
+[01:16:39.080 --> 01:16:39.340]   Yes.
+[01:16:40.020 --> 01:16:41.040]   Councilman Garcia.
+[01:16:41.040 --> 01:16:42.260]   - Yes.
+[01:16:42.260 --> 01:16:44.140]   - Councilman Murphy, absent.
+[01:16:46.200 --> 01:16:48.500]   Councilman Pisciti, absent.
+[01:16:48.500 --> 01:16:50.680]   Council Vice President Dr. Greenberg-Belli.
+[01:16:50.680 --> 01:16:51.500]   - Yes.
+[01:16:51.500 --> 01:16:52.420]   - And President Sohar.
+[01:16:52.420 --> 01:16:53.980]   - Yes.
+[01:16:53.980 --> 01:16:56.740]   - All right, one for a second.
+[01:16:59.840 --> 01:17:01.060]   You got it, okay.
+[01:17:01.060 --> 01:17:03.120]   Next, yeah, I got the first and the second, thank you.
+[01:17:03.120 --> 01:17:04.520]   - And we came back that much.
+[01:17:04.520 --> 01:17:08.360]   - Yeah, it was seven, yep, I got that.
+[01:17:08.360 --> 01:17:13.160]   Next, we have the resolution that will be voting on a resolution to authorize a mediation agreement
+[01:17:13.160 --> 01:17:17.840]   with Fair Share Housing Center with regard to Old Bridge Township housing element and
+[01:17:17.840 --> 01:17:21.480]   fair share plan, which was discussed in executive session.
+[01:17:24.000 --> 01:17:31.400]   So at this time, can we have a motion to adopt the resolution authorizing mediation agreement
+[01:17:31.400 --> 01:17:35.260]   with Fair Share Housing Center with regard to Old Bridge Township's housing element and
+[01:17:35.260 --> 01:17:35.900]   fair share plan?
+[01:17:38.360 --> 01:17:39.560]   Take a second.
+[01:17:46.860 --> 01:17:48.380]   Councilman Asatouli.
+[01:17:48.520 --> 01:17:48.800]   Yes.
+[01:17:49.260 --> 01:17:50.400]   Councilwoman DeCairo.
+[01:17:51.180 --> 01:17:51.580]   Yes.
+[01:17:52.320 --> 01:17:54.060]   Councilman DePalma is absent.
+[01:17:54.740 --> 01:17:55.580]   Councilman Desai.
+[01:17:56.700 --> 01:18:00.120]   Yes, because it is mandated by the court.
+[01:18:00.740 --> 01:18:01.800]   Thank you.
+[01:18:02.500 --> 01:18:03.600]   Councilman Garcia.
+[01:18:04.000 --> 01:18:04.280]   Yes.
+[01:18:05.380 --> 01:18:07.040]   Councilman Murphy is absent.
+[01:18:07.040 --> 01:18:09.040]   Councilman Pisciti is absent.
+[01:18:09.040 --> 01:18:11.380]   Council Vice President Dr. Greenberg-Bellai.
+[01:18:11.380 --> 01:18:13.520]   - Yes, we have three votes.
+[01:18:13.520 --> 01:18:14.620]   - Council President Sohar.
+[01:18:14.620 --> 01:18:16.340]   - Yes.
+[01:18:16.340 --> 01:18:20.180]   - All right, so that is one, three, four, five, six.
+[01:18:21.420 --> 01:18:24.500]   Six yeses and three absents.
+[01:18:24.500 --> 01:18:25.660]   Zero nays.
+[01:18:25.660 --> 01:18:27.060]   Motion adopted.
+[01:18:27.060 --> 01:18:30.000]   And then now you need a motion to open to public.
+[01:18:30.000 --> 01:18:31.700]   - Open to public, move it.
+[01:18:31.700 --> 01:18:32.760]   - No. - Second.
+[01:18:32.760 --> 01:18:33.860]   All in favor?
+[01:18:33.860 --> 01:18:34.700]   - Aye.
+[01:18:34.700 --> 01:18:36.100]   - All in favor?
+[01:18:36.100 --> 01:18:37.400]   No public, no public.
+[01:18:37.620 --> 01:18:38.360]   Motion to close.
+[01:18:39.000 --> 01:18:39.480]   Move it.
+[01:18:40.380 --> 01:18:40.700]   Second.
+[01:18:41.980 --> 01:18:42.860]   All aye.
+[01:18:43.060 --> 01:18:43.440]   Aye.
+[01:18:44.440 --> 01:18:45.980]   And now, motion to adjourn.
+[01:18:46.400 --> 01:18:46.820]   Move it.
+[01:18:47.540 --> 01:18:48.040]   Second.
+[01:18:49.720 --> 01:18:51.140]   Happy New Year, everybody.
+[01:18:51.480 --> 01:18:52.020]   All aye.
+[01:18:52.500 --> 01:18:53.020]   Aye.
+[01:18:53.740 --> 01:18:54.440]   Meeting adjourned.
+[01:18:54.440 --> 01:18:54.840]   Happy New Year.
+[01:19:06.100 --> 01:19:36.080]   Thank you.
+[01:19:36.100 --> 01:19:48.440]   Thank you.
+output_txt: saving output to 'meetings/Old Bridge Township Special Council Meeting December 30th, 2025/work/whisper.part.txt'
+output_srt: saving output to 'meetings/Old Bridge Township Special Council Meeting December 30th, 2025/work/whisper.part.srt'
+
+whisper_print_timings:     load time =   549.98 ms
+whisper_print_timings:     fallbacks =   0 p /   1 h
+whisper_print_timings:      mel time =  1434.00 ms
+whisper_print_timings:   sample time =  2761.08 ms / 10506 runs (     0.26 ms per run)
+whisper_print_timings:   encode time = 108580.59 ms /   161 runs (   674.41 ms per run)
+whisper_print_timings:   decode time =  1642.80 ms /   450 runs (     3.65 ms per run)
+whisper_print_timings:   batchd time =  8978.41 ms /  9734 runs (     0.92 ms per run)
+whisper_print_timings:   prompt time =     0.00 ms /     1 runs (     0.00 ms per run)
+whisper_print_timings:    total time = 124334.34 ms
+ggml_metal_free: deallocating

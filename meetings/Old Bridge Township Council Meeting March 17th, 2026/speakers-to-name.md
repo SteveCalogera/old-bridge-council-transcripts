@@ -102,7 +102,7 @@ Then run `./transcribe.sh --rename "meetings/Old Bridge Township Council Meeting
 - just before, Speaker 3: "…azzoli, second by Councilman Pascati. All in favor? Any opposed? Hearing none, we're now open to public comment portion."
   - **[00:32:38]** "Okay. My name is Deborah Phillip. Over the last few months, Old Bridge residents have seen the same kind of story again and again. A few months ago, there was that ugly incident where a township appointee went after a local mother speaking about affordable housing and told her she should have used b"
 
-## Speaker 24: Natalie (public comment)
+## Speaker 24: Natalie Flieser (public comment)
 2.0 min of speech, 1 paragraphs, first at 00:37:05. Name source: names.json.
 
 - just before, Speaker 1: "…Thank you. Is there anyone else in the audience?"

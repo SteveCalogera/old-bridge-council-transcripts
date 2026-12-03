@@ -37,7 +37,10 @@ def load(p):
 
 
 def save(p, obj):
-    Path(p).write_text(json.dumps(obj, indent=1, ensure_ascii=False), encoding="utf-8")
+    # write then rename, so another process never reads a half-written file
+    tmp = Path(str(p) + ".tmp")
+    tmp.write_text(json.dumps(obj, indent=1, ensure_ascii=False), encoding="utf-8")
+    tmp.replace(p)
 
 
 def hms(sec):
@@ -186,7 +189,8 @@ def paragraphs(lines, key):
 
 # ---------------------------------------------------------------- name
 
-NAME_RE = re.compile(r"\b[Mm]y name is ([A-Z][a-z]+(?:[ -][A-Z][a-z]+){0,2})")
+# Surnames may have inner capitals (McFarland, DeCruz, O'Brien).
+NAME_RE = re.compile(r"\b[Mm]y name is ([A-Z][a-z]+(?:[ -](?:Mc|Mac|De|Di|Van|O')?[A-Z][a-z]+){0,2})")
 
 
 def cmd_name(m):
@@ -319,7 +323,8 @@ def cmd_learn(m):
     for sid, (c, wt) in cents.items():
         n = names.get(str(sid), "")
         if (not n or n == "Unidentified" or is_public(n) or n.startswith("Speaker ")
-                or "(honoree)" in n or "(guest)" in n or "(name not stated)" in n):
+                or "honoree" in n or "guest" in n or "name not stated" in n
+                or "(applicant)" in n):
             continue
         acc, tw = per_name.get(n, (0, 0))
         per_name[n] = (acc + c * wt, tw + wt)

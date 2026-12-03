@@ -189,7 +189,7 @@ Then run `./transcribe.sh --rename "meetings/Old Bridge Township Council Meeting
 - just before, Speaker 12: "…d then the other three are kind of a little bit far, but I'll see if my schedule can allow. But we're going to continue."
   - **[02:50:35]** "Thank you. And I really hope that you can work on the opioid issue. It's very serious. Thank you."
 
-## Speaker 72: Vincent Chiasulo (public comment)
+## Speaker 72: Vincent Giasullo (public comment)
 2.1 min of speech, 1 paragraphs, first at 02:20:50. Name source: names.json.
 
 - just before, Speaker 4: "…e thank you thank you thank you we got three minutes right it doesn't start until you come to the microphone you're good"

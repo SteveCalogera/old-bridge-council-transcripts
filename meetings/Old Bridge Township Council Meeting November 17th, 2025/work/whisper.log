@@ -1,0 +1,1332 @@
+load_backend: loaded BLAS backend from /opt/homebrew/Cellar/ggml/1.1.1/libexec/libggml-blas.so
+ggml_metal_device_init: tensor API disabled for pre-M5 and pre-A19 devices
+ggml_metal_library_init: using embedded metal library
+ggml_metal_library_compile_all: compiled 'fa_aux' library in 0.022 sec
+ggml_metal_library_compile_all: compiled 'fa_f16' library in 0.049 sec
+ggml_metal_library_compile_all: compiled 'fa_f32' library in 0.072 sec
+ggml_metal_library_compile_all: compiled 'fa_q4_0' library in 0.047 sec
+ggml_metal_library_compile_all: compiled 'fa_q4_1' library in 0.012 sec
+ggml_metal_library_compile_all: compiled 'fa_q5_0' library in 0.050 sec
+ggml_metal_library_compile_all: compiled 'fa_q5_1' library in 0.023 sec
+ggml_metal_library_compile_all: compiled 'fa_q8_0' library in 0.013 sec
+ggml_metal_library_compile_all: compiled 'fa_tensor' library in 0.008 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_f16' library in 0.028 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_f32' library in 0.021 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q4_0' library in 0.071 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q4_1' library in 0.066 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q5_0' library in 0.035 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q5_1' library in 0.062 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q8_0' library in 0.046 sec
+ggml_metal_library_compile_all: compiled 'mul_mv' library in 0.018 sec
+ggml_metal_library_compile_all: compiled 'mul_mv_mma' library in 0.041 sec
+ggml_metal_library_compile_all: compiled 'mul_mm' library in 0.058 sec
+ggml_metal_library_compile_all: compiled 'mul_mm_tensor' library in 0.018 sec
+ggml_metal_library_compile_all: compiled 'quantize' library in 0.052 sec
+ggml_metal_library_compile_all: compiled 'softmax' library in 0.010 sec
+ggml_metal_library_compile_all: compiled 'norm' library in 0.013 sec
+ggml_metal_library_compile_all: compiled 'unary' library in 0.010 sec
+ggml_metal_library_compile_all: compiled 'binbcast' library in 0.028 sec
+ggml_metal_library_compile_all: compiled 'reduce' library in 0.028 sec
+ggml_metal_library_compile_all: compiled 'tri' library in 0.010 sec
+ggml_metal_library_compile_all: compiled 'ssm' library in 0.012 sec
+ggml_metal_library_compile_all: compiled 'wkv' library in 0.020 sec
+ggml_metal_library_compile_all: compiled 'gated_delta_net' library in 0.020 sec
+ggml_metal_library_compile_all: compiled 'solve_tri' library in 0.020 sec
+ggml_metal_library_compile_all: compiled 'rope' library in 0.033 sec
+ggml_metal_library_compile_all: compiled 'conv' library in 0.033 sec
+ggml_metal_library_compile_all: compiled 'upscale' library in 0.020 sec
+ggml_metal_library_compile_all: compiled 'argsort' library in 0.020 sec
+ggml_metal_library_compile_all: compiled 'pool' library in 0.011 sec
+ggml_metal_library_compile_all: compiled 'misc' library in 0.010 sec
+ggml_metal_library_compile_all: loaded 37 libraries from embedded data in 0.072 sec (max single = 0.072 sec)
+ggml_metal_rsets_init: creating a residency set collection (keep_alive = 180 s)
+ggml_metal_device_init: GPU name:   MTL0 (Apple M2 Pro)
+ggml_metal_device_init: GPU family: MTLGPUFamilyApple8  (1008)
+ggml_metal_device_init: GPU family: MTLGPUFamilyMetal4  (5002)
+ggml_metal_device_init: simdgroup reduction   = true
+ggml_metal_device_init: simdgroup matrix mul. = true
+ggml_metal_device_init: has unified memory    = true
+ggml_metal_device_init: has bfloat            = true
+ggml_metal_device_init: has tensor            = false
+ggml_metal_device_init: use residency sets    = true
+ggml_metal_device_init: use shared buffers    = true
+ggml_metal_device_init: recommendedMaxWorkingSetSize  = 12713.12 MB
+load_backend: loaded MTL backend from /opt/homebrew/Cellar/ggml/1.1.1/libexec/libggml-metal.so
+load_backend: loaded CPU backend from /opt/homebrew/Cellar/ggml/1.1.1/libexec/libggml-cpu-apple_m2_m3.so
+whisper_init_from_file_with_params_no_state: loading model from 'models/ggml-large-v3-turbo.bin'
+whisper_init_with_params_no_state: use gpu    = 1
+whisper_init_with_params_no_state: flash attn = 1
+whisper_init_with_params_no_state: gpu_device = 0
+whisper_init_with_params_no_state: dtw        = 0
+whisper_init_with_params_no_state: devices    = 3
+whisper_init_with_params_no_state: backends   = 3
+whisper_model_load: loading model
+whisper_model_load: n_vocab       = 51866
+whisper_model_load: n_audio_ctx   = 1500
+whisper_model_load: n_audio_state = 1280
+whisper_model_load: n_audio_head  = 20
+whisper_model_load: n_audio_layer = 32
+whisper_model_load: n_text_ctx    = 448
+whisper_model_load: n_text_state  = 1280
+whisper_model_load: n_text_head   = 20
+whisper_model_load: n_text_layer  = 4
+whisper_model_load: n_mels        = 128
+whisper_model_load: ftype         = 1
+whisper_model_load: qntvr         = 0
+whisper_model_load: type          = 5 (large v3)
+whisper_model_load: adding 1609 extra tokens
+whisper_model_load: n_langs       = 100
+whisper_model_load:         MTL0 total size =  1623.92 MB
+whisper_model_load: model size    = 1623.92 MB
+whisper_backend_init_gpu: device 0: BLAS (type: 3)
+whisper_backend_init_gpu: device 1: MTL0 (type: 1)
+whisper_backend_init_gpu: found GPU device 1: MTL0 (type: 1, cnt: 0)
+whisper_backend_init_gpu: using MTL0 backend
+ggml_metal_init: allocating
+ggml_metal_init: found device: Apple M2 Pro
+ggml_metal_init: picking default device: Apple M2 Pro
+ggml_metal_init: use fusion         = true
+ggml_metal_init: use concurrency    = true
+ggml_metal_init: use graph optimize = true
+whisper_backend_init: using BLAS backend
+whisper_init_state: kv self size  =   10.49 MB
+whisper_init_state: kv cross size =   31.46 MB
+whisper_init_state: kv pad  size  =    7.86 MB
+whisper_init_state: compute buffer (conv)   =   37.69 MB
+whisper_init_state: compute buffer (encode) =   67.31 MB
+whisper_init_state: compute buffer (cross)  =   63.03 MB
+whisper_init_state: compute buffer (decode) =  100.04 MB
+read_audio_data: reading audio data from 'meetings/Old Bridge Township Council Meeting November 17th, 2025/work/audio.wav' ...
+read_audio_data: trying to decode with miniaudio
+
+system_info: n_threads = 8 / 10 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | 
+
+main: processing 'meetings/Old Bridge Township Council Meeting November 17th, 2025/work/audio.wav' (83620815 samples, 5226.3 sec), 8 threads, 1 processors, 5 beams + best of 5, lang = en, task = transcribe, timestamps = 1 ...
+
+
+[00:00:00.000 --> 00:00:29.980]   Thank you.
+[00:00:30.000 --> 00:00:59.980]   Thank you.
+[00:01:00.000 --> 00:01:29.980]   Thank you.
+[00:01:30.000 --> 00:01:59.980]   Thank you.
+[00:02:00.000 --> 00:02:29.980]   Thank you.
+[00:02:30.000 --> 00:02:59.980]   Thank you.
+[00:03:00.000 --> 00:03:20.100]   ...to remember those who are protecting our freedoms, both here and abroad, for our first
+[00:03:20.100 --> 00:03:26.220]   responders, for those who have made the ultimate sacrifice, and for everyone suffering around
+[00:03:26.220 --> 00:03:35.540]   the world. A moment of silence. Our prayer, Mr. Assetulli.
+[00:03:37.620 --> 00:03:43.900]   O Lord, bless thy servants in the Ministry of Public Affairs who serve thee in the chamber.
+[00:03:44.660 --> 00:03:51.380]   Give us quiet minds and hearts that we may hear thy voice. Help us to know when to speak,
+[00:03:51.700 --> 00:03:57.280]   When to be silent, give us strength to oppose the wrong and uphold the right.
+[00:03:58.060 --> 00:04:03.740]   And grant that we have a good conscience and soul at peace with thee and with one another.
+[00:04:04.280 --> 00:04:04.500]   Amen.
+[00:04:05.960 --> 00:04:06.700]   Thank you.
+[00:04:06.760 --> 00:04:07.520]   And please be seated.
+[00:04:07.660 --> 00:04:08.120]   Good evening.
+[00:04:12.140 --> 00:04:12.980]   Roll call.
+[00:04:13.140 --> 00:04:14.300]   Councilman Asatouli?
+[00:04:14.480 --> 00:04:14.660]   Yeah.
+[00:04:15.820 --> 00:04:18.580]   Councilwoman DeCaro is absent.
+[00:04:19.660 --> 00:04:20.720]   Councilman DePalma?
+[00:04:20.720 --> 00:04:21.160]   Here.
+[00:04:21.700 --> 00:04:28.180]   let the record reflect councilman desai is absent councilman garcia is absent councilman
+[00:04:28.180 --> 00:04:34.580]   murphy here let the record reflect councilman peschetti is absent council vice president dr
+[00:04:34.580 --> 00:04:40.100]   greenberg belli and council president so this meeting is being held in conformance with the
+[00:04:40.100 --> 00:04:44.580]   open public meetings act notice has been given to the official newspapers of the township on november
+[00:04:44.580 --> 00:04:49.860]   5th 2025 and has been posted in public places next open public meeting of the township council
+[00:04:49.860 --> 00:04:55.380]   will be held on Monday, on Tuesday, December 2nd, 2025, at 7.30 p.m.
+[00:04:57.260 --> 00:04:58.020]   Thank you.
+[00:04:58.260 --> 00:04:59.740]   Okay, good evening, everyone.
+[00:04:59.880 --> 00:05:00.740]   Welcome to the meeting.
+[00:05:01.300 --> 00:05:03.280]   The first, we'll do a public hearing.
+[00:05:03.800 --> 00:05:11.440]   It's H-1, Performance Guarantee Reduction, Oak Tree Plaza, EOM, and, oh, I need new glasses,
+[00:05:11.440 --> 00:05:24.940]   This is Boy 538, Road 34, LLC, Block 11252, Lot 21.11, and application number 39-18Z.
+[00:05:25.140 --> 00:05:26.820]   I'm changing glasses like I'm crazy.
+[00:05:27.540 --> 00:05:29.040]   Oh, yeah, this is much better.
+[00:05:29.520 --> 00:05:30.560]   Thank you, everyone.
+[00:05:30.800 --> 00:05:31.680]   Good evening, Nicole.
+[00:05:31.840 --> 00:05:32.600]   Good evening, Peter.
+[00:05:32.920 --> 00:05:33.300]   Good evening.
+[00:05:33.500 --> 00:05:35.380]   I'm switching glasses back and forth.
+[00:05:35.380 --> 00:05:37.000]   I borrowed somebody who's 45.
+[00:05:37.180 --> 00:05:37.980]   I should have known better.
+[00:05:39.660 --> 00:05:40.400]   Or 44, sorry.
+[00:05:41.320 --> 00:05:49.280]   good evening good evening thank you council president um we're here tonight for uh the
+[00:05:49.280 --> 00:05:55.200]   request for a release of a performance guarantee associated with oak tree plaza it is a mixed-use
+[00:05:55.200 --> 00:06:01.360]   development located on new jersey state highway route 34 off of it um on the south um
+[00:06:01.360 --> 00:06:09.740]   the southbound side of it um it contains a an apartment complex um along with two commercial
+[00:06:09.740 --> 00:06:17.700]   buildings uh the developer for uh that complex had come to the zoning board in 2018 got his
+[00:06:17.700 --> 00:06:24.640]   approvals he was back in front of the zoning board in 2021 to subdivide the property and separate the
+[00:06:24.640 --> 00:06:30.800]   commercial piece from the residential piece he got approvals for that subdivision he had since
+[00:06:30.800 --> 00:06:37.740]   sold the commercial piece and then completed his development of the residential piece
+[00:06:37.740 --> 00:06:45.140]   along with a landscape berm, parking lot, lighting, curbing, sidewalk, etc.
+[00:06:45.980 --> 00:06:48.480]   He's here tonight to get that bond release.
+[00:06:48.620 --> 00:06:52.720]   He has since sold then the residential portion of the entire development
+[00:06:52.720 --> 00:07:00.040]   and he is here seeking to get released a performance guarantee for the project
+[00:07:00.040 --> 00:07:05.220]   in the amount of $156,082.84.
+[00:07:06.500 --> 00:07:12.760]   It was 90% in the form of bond, $140,474.56.
+[00:07:13.280 --> 00:07:18.920]   10% cash portion was the amount of $15,608.28.
+[00:07:20.640 --> 00:07:24.980]   The release would be contingent upon a maintenance bond for a two-year period.
+[00:07:25.460 --> 00:07:27.300]   That maintenance bond would be in the, I'm sorry,
+[00:07:27.680 --> 00:07:30.740]   a maintenance bond in the amount of 15% of the original bond
+[00:07:30.740 --> 00:07:34.640]   in the amount of $23,412.43,
+[00:07:34.640 --> 00:07:41.360]   cents and then also the posting of an inspection escrow fees to allow us to go out there at the
+[00:07:41.360 --> 00:07:47.700]   end of the maintenance bond to ensure that especially the perimeter buffer has been
+[00:07:47.700 --> 00:07:55.140]   established and that estimate for the escrow would be $2,500 and then also should the should
+[00:07:55.140 --> 00:08:01.320]   the council look favorably on the release we would then ask that he pays all outstanding escrows
+[00:08:01.320 --> 00:08:08.000]   before anything can be on for memorialization or for release of the cash portion that is important
+[00:08:08.000 --> 00:08:16.120]   because i know as of today we are in arrears on his escrow payment i know that um mr clauser is
+[00:08:16.120 --> 00:08:22.140]   here and i'd have him introduce himself as the applicant's attorney uh good evening counsel uh
+[00:08:22.140 --> 00:08:26.400]   peter clauser with the firm halber and paper on behalf of the developer i wasn't the attorney for
+[00:08:26.400 --> 00:08:31.280]   the original application or the original owner it was the second person who ended up taking over and
+[00:08:31.280 --> 00:08:35.340]   developing the site. I represented them back in front of the zoning board for that subdivision
+[00:08:35.340 --> 00:08:39.140]   that Ms. Shapiro mentioned. I'm in agreement with
+[00:08:39.140 --> 00:08:43.680]   the findings of the ERI report
+[00:08:43.680 --> 00:08:47.680]   and the conditions that the maintenance bond would have to be posted, that there would have
+[00:08:47.680 --> 00:08:51.740]   to be additional escrow provided to make sure that Ms. Shapiro can keep doing her inspections
+[00:08:51.740 --> 00:08:55.260]   and that all of his back fees have to be paid.
+[00:08:56.260 --> 00:08:59.380]   I would just ask that the council act favorably on the releases
+[00:08:59.380 --> 00:09:01.380]   is recommended by your engineer.
+[00:09:01.380 --> 00:09:02.380]   Okay.
+[00:09:02.380 --> 00:09:05.220]   Well, I'm going to open it first.
+[00:09:05.220 --> 00:09:07.880]   I think I would like to open it up to the, to the.
+[00:09:07.880 --> 00:09:08.880]   Go ahead.
+[00:09:08.880 --> 00:09:13.780]   Madam President, if I could, and just for the council and for the public, Nicole, there
+[00:09:13.780 --> 00:09:18.140]   was some contention with this particular site.
+[00:09:18.140 --> 00:09:25.300]   If you can explain the fact that we, the punch list item was produced, I think some back,
+[00:09:25.300 --> 00:09:30.540]   I think over the summer I believe run for items had to be finished just if you
+[00:09:30.540 --> 00:09:35.580]   can write the council public certainly had quite a few punch list that was
+[00:09:35.580 --> 00:09:41.320]   created as part of this ERI our consulting engineers and they had had
+[00:09:41.320 --> 00:09:47.500]   their inspector out there the entire time of the build we had asked for
+[00:09:47.500 --> 00:09:52.000]   additional plantings on the berm we had asked them to raise the berm slightly
+[00:09:52.000 --> 00:09:55.100]   higher so that they could have the plantings on there and they could
+[00:09:55.100 --> 00:10:02.600]   act as a better buffer to the commercial property from the residential properties
+[00:10:02.600 --> 00:10:10.520]   that are on Sheila Court they had recently removed over early summer
+[00:10:10.520 --> 00:10:18.920]   removed the vegetation on that berm that was dying or I guess destroyed by deer
+[00:10:18.920 --> 00:10:23.420]   and then they had replanted and we had asked them to put an irrigation system
+[00:10:23.420 --> 00:10:30.140]   on that berm so that it could act or encourage a successful growth we had Gary Lavallo our
+[00:10:30.140 --> 00:10:39.780]   conservation officer on site to suggest plantings that would better suit success on this berm as
+[00:10:39.780 --> 00:10:48.340]   well as there was some landscaping that was along the western side of the property that was quite
+[00:10:48.340 --> 00:10:57.160]   heavy and so we suggested instead of putting it this heavy landscaped area up against this wooded
+[00:10:57.160 --> 00:11:04.620]   area to then take some of those plants and relocate it. At the same time we did do a thorough review
+[00:11:04.620 --> 00:11:10.220]   of the entire residential site itself and any deficiencies and came up with a punch list not
+[00:11:10.220 --> 00:11:17.580]   only for the berm area but for the entire site and so ERI did go out and they did witness the
+[00:11:17.580 --> 00:11:22.560]   planting Gary Lavallo was out there as well the irrigation system which is called a drip system
+[00:11:22.560 --> 00:11:28.120]   is out there and it is functioning today I actually had our inspector go out and take
+[00:11:28.120 --> 00:11:34.160]   some pictures as well because you know now it's the winter is coming upon us the leaves are falling
+[00:11:34.160 --> 00:11:43.080]   a lot of what Mr. Lavallo had planted out there were were green all year round so that sort of
+[00:11:43.080 --> 00:11:48.660]   helped with the thickening of the buffer but there are some deciduous trees out there so the leaves
+[00:11:48.660 --> 00:11:55.280]   have fallen from from what I see it's in good condition it went through the summer months and
+[00:11:55.280 --> 00:12:01.320]   the heat and now we're in sort of the dorm the start of the dormant season that's why I put a
+[00:12:01.320 --> 00:12:09.100]   heavy escrow here and a maintenance bond for this because it's important that we see that it's
+[00:12:09.100 --> 00:12:12.220]   established there were promises that were made by the developer during the
+[00:12:12.220 --> 00:12:17.440]   zoning board stage who is not the developer that constructed and so there
+[00:12:17.440 --> 00:12:20.740]   was sort of a disconnect on what was promised at the board phase and what was
+[00:12:20.740 --> 00:12:26.740]   being constructed out there we certainly wanted to see by this time a better
+[00:12:26.740 --> 00:12:32.980]   growth but it's getting there and and when I look at the berm it's not
+[00:12:32.980 --> 00:12:37.040]   obviously ideal probably to the homeowners that are behind there but I do
+[00:12:37.040 --> 00:12:44.480]   do see it in the path of being successful so with that said I have no
+[00:12:44.480 --> 00:12:49.760]   objections tonight of course we're going to open to public but I just want the
+[00:12:49.760 --> 00:12:56.660]   council to know that we will still be monitoring it and its success and the
+[00:12:56.660 --> 00:13:01.680]   only thing I do is remind council in public is that these are what being
+[00:13:01.680 --> 00:13:06.740]   discussed are those items that were bondable they're not items that are that
+[00:13:06.740 --> 00:13:09.080]   may be associated with the development,
+[00:13:09.080 --> 00:13:10.780]   but they're not subject to bond.
+[00:13:10.780 --> 00:13:12.640]   Those are different issues.
+[00:13:12.640 --> 00:13:15.500]   This is just for items as part of the approval
+[00:13:15.500 --> 00:13:18.180]   that were subject to a performance bond.
+[00:13:18.180 --> 00:13:20.480]   So I just wanted to make sure.
+[00:13:20.480 --> 00:13:24.840]   And if you, the new owners, they did close,
+[00:13:24.840 --> 00:13:28.700]   got out with some time, early summer if I recall.
+[00:13:29.740 --> 00:13:32.300]   And so they're in place too.
+[00:13:32.300 --> 00:13:35.980]   So issues related to ongoing issues
+[00:13:35.980 --> 00:13:39.940]   are not necessarily part of the bond or even the maintenance you know that
+[00:13:39.940 --> 00:13:46.860]   there's a there's a different party that and and that relationship has been okay
+[00:13:46.860 --> 00:13:53.380]   so far I know that there were a lot of promises being made when when the
+[00:13:53.380 --> 00:13:59.620]   purchase was going on and I know that they have recently got a good contract
+[00:13:59.620 --> 00:14:03.400]   with somebody to come and maintain the property where I wasn't seeing that when
+[00:14:03.400 --> 00:14:10.460]   they first started so you know the berm is being cut you know hopefully regularly today I did see
+[00:14:10.460 --> 00:14:18.880]   it in good condition so I know that that contract is probably what's key to this right and come and
+[00:14:18.880 --> 00:14:23.900]   the commercial has a different owner and I don't have a different owner and there's a boundary line
+[00:14:23.900 --> 00:14:29.260]   and I've defined it with both owners so that they are aware what their responsibilities are as far
+[00:14:29.260 --> 00:14:34.440]   as maintenance.
+[00:14:34.440 --> 00:14:35.440]   Thank you very much.
+[00:14:35.440 --> 00:14:37.480]   I think that's good that everyone does understand.
+[00:14:37.480 --> 00:14:42.380]   It's related to what we're talking about, one aspect, and what the bond encompasses.
+[00:14:42.380 --> 00:14:43.380]   Thank you.
+[00:14:43.380 --> 00:14:44.380]   Okay.
+[00:14:44.380 --> 00:14:50.040]   So with that being said, I will now.
+[00:14:50.040 --> 00:14:55.460]   Yeah, I want to open it up.
+[00:14:55.460 --> 00:14:58.300]   I need a motion to open up to the public.
+[00:14:58.300 --> 00:15:10.920]   second hi anyone in the public wish to come forward please do now
+[00:15:18.060 --> 00:15:24.040]   the court I'm behind the property my issue is the berm is not being kept up
+[00:15:24.040 --> 00:15:32.020]   but it's not being mowed it's all overgrown it's dead bushes and the trees are fine it's just
+[00:15:32.020 --> 00:15:36.640]   they're not keeping up with the berm I've never seen it watered I mean we've been through with
+[00:15:36.640 --> 00:15:43.280]   this builder but now we're at the point where I'm looking I don't know if you can tell but it's all
+[00:15:43.280 --> 00:15:50.300]   I've never seen grass on the berm never it's always been dirt nothing's grown the trees were
+[00:15:50.300 --> 00:15:56.060]   replaced and more trees are put in. I don't know about an irrigation system because I never see
+[00:15:56.060 --> 00:16:02.460]   water, but it's not being mowed. It's not being maintained. And I spend a lot of money on my
+[00:16:02.460 --> 00:16:08.360]   property. I hire landscapers. I have my lawn treated. And it's an eyesore. It's on top of my
+[00:16:08.360 --> 00:16:14.300]   fence. And I've never seen it look good since it started, since this started. And there's multiple
+[00:16:14.300 --> 00:16:23.180]   pictures here and that's my issue is why not just let the grass grow maintain it and mow it that's
+[00:16:23.180 --> 00:16:28.720]   all we're asking i just want it to look nice i mean i invested a lot of money in my property i
+[00:16:28.720 --> 00:16:34.300]   take pride in my property i have people come over the first thing they say is what is that
+[00:16:34.300 --> 00:16:42.040]   it's horrible i mean we've had multiple problems that aren't have nothing to do with this but at
+[00:16:42.040 --> 00:16:48.580]   this point, this is a problem. And, you know, it should be just taken care of. I don't want
+[00:16:48.580 --> 00:16:52.100]   to be here tonight. I don't want to be here complaining. I want to see them succeed. They're
+[00:16:52.100 --> 00:17:02.200]   behind me. Just be good neighbors and be considerate to the homeowners behind you who have spent
+[00:17:02.200 --> 00:17:05.720]   money and still spend money all the time. And this is what I have to look at.
+[00:17:07.660 --> 00:17:11.600]   Sonya would you can those from thank you
+[00:17:17.740 --> 00:17:22.020]   If you can just let the let the council have a look, please
+[00:17:26.240 --> 00:17:28.240]   Good evening
+[00:17:28.900 --> 00:17:34.960]   Good evening everybody. I'm a Lisa take a swung from six Sheila court directly behind the berm
+[00:17:35.800 --> 00:17:40.260]   We've patiently gone through this project with all the builders.
+[00:17:40.720 --> 00:17:46.520]   We've watched the trees die two sets of times where they've all had to have been replaced
+[00:17:46.520 --> 00:17:50.300]   because they were, under various circumstances, something wrong.
+[00:17:51.220 --> 00:17:57.340]   Recently, maybe about four weeks ago, one of the dead trees was finally replaced.
+[00:17:57.340 --> 00:18:08.040]   we have put in multiple complaints to this engineering branch with no response back
+[00:18:08.040 --> 00:18:16.060]   whatsoever as a taxpayer here of paying over 20,000 in taxes a year contributing toward this
+[00:18:16.060 --> 00:18:23.880]   town that we love so much and being a professional real estate agent of 33 years having to look at a
+[00:18:23.880 --> 00:18:33.300]   complete eyesore behind me this these pictures were taken two days ago and it's never been cut
+[00:18:33.300 --> 00:18:42.100]   they are weeds about four feet tall I'm not sure that people have really gone out to look
+[00:18:42.100 --> 00:18:47.920]   because a picture is worth a thousand words and you can say the berm it looks good and it's okay
+[00:18:47.920 --> 00:18:56.260]   you have to be blind we are just tired of it we want good neighbors i drive by berms on 79 route
+[00:18:56.260 --> 00:19:03.740]   34 and they all look in good standings this is ridiculous and we're just tired of it it depreciates
+[00:19:03.740 --> 00:19:10.560]   the value of our homes so we are very upset our homes are over 1.2 million dollars thank god
+[00:19:10.560 --> 00:19:17.800]   at this point in time but i know for a fact your view will deteriorate if you have a bad view
+[00:19:17.800 --> 00:19:23.700]   it deteriorates the property value. I would like to submit these so that you can actually clearly
+[00:19:23.700 --> 00:19:30.060]   see what's going on and I disagree with what was said that they are not in good standing and we
+[00:19:30.060 --> 00:19:36.340]   would like that very much. Thank you. Thank you. Thank you very much. Is there anyone else who
+[00:19:36.340 --> 00:19:43.780]   wishes to be heard? Good evening. Good evening everyone. My name is Joseph Gabor. I'm a local
+[00:19:43.780 --> 00:19:48.020]   attorney here in old bridge my wife and i both have businesses in old bridge we love old bridge
+[00:19:48.740 --> 00:19:55.540]   i own two sheila court so i am neighbors with both teal and melisa i do have to concur with
+[00:19:55.540 --> 00:20:01.060]   what they are saying they are not maintaining the berm we have spent i'll talk about myself
+[00:20:01.060 --> 00:20:06.740]   i have spent in excess of four hundred thousand dollars on my backyard alone and that when people
+[00:20:06.740 --> 00:20:10.900]   go into the backyard it's a gorgeous backyard until you look up and you see what's behind it
+[00:20:11.460 --> 00:20:17.300]   and that's not that's not worthy of old bridge it's not worthy of the prices that we paid for
+[00:20:17.300 --> 00:20:21.940]   our homes and how much money we've invested in the homes and it's not worthy of the taxes that
+[00:20:21.940 --> 00:20:28.740]   we are paying that just went up substantially so again all we want are good neighbors we want them
+[00:20:28.740 --> 00:20:33.540]   we want the place behind i was so happy when they said they were going to do this because it's been
+[00:20:33.540 --> 00:20:40.740]   an eyesore for many many years however having said that it should be well maintained it shouldn't be
+[00:20:40.740 --> 00:20:46.920]   and I soar to the people that have been there for an excess of 15 years looking at that.
+[00:20:47.080 --> 00:20:49.520]   So I concur with Melissa, I concur with Thiel.
+[00:20:49.980 --> 00:20:51.220]   We just want good neighbors.
+[00:20:52.040 --> 00:20:52.420]   Thank you.
+[00:20:53.180 --> 00:20:54.560]   Thank you very much.
+[00:20:56.420 --> 00:20:59.240]   Anyone else in the public who wishes to be heard?
+[00:21:00.420 --> 00:21:00.960]   Good evening.
+[00:21:04.320 --> 00:21:05.480]   Good evening, everyone.
+[00:21:05.480 --> 00:21:06.940]   My name is Syed Ali.
+[00:21:07.260 --> 00:21:15.760]   I'm a resident of Majaponic States on the far side of Old Bridge across Texas Road.
+[00:21:16.480 --> 00:21:23.260]   Not to interrupt you, we'll be rude, but this is on the hearing on the bond release for the property on Route 34.
+[00:21:23.440 --> 00:21:23.980]   Oh, I'm sorry.
+[00:21:24.080 --> 00:21:26.220]   The public portion will come later, okay?
+[00:21:26.240 --> 00:21:26.620]   I'm sorry.
+[00:21:26.620 --> 00:21:27.880]   Yeah, no, no worries.
+[00:21:28.360 --> 00:21:29.520]   Yep, absolutely.
+[00:21:29.960 --> 00:21:30.960]   Thank you very much.
+[00:21:31.140 --> 00:21:35.100]   Is there anyone else who's here for this bond release to speak?
+[00:21:35.860 --> 00:21:39.460]   Okay, seeing no hands, I'll ask for a motion to close the public.
+[00:21:39.660 --> 00:21:40.040]   Move it.
+[00:21:42.900 --> 00:21:45.900]   Councilman De Palma, second by Councilman Asatouli.
+[00:21:46.040 --> 00:21:46.680]   All in favor?
+[00:21:46.920 --> 00:21:47.160]   Aye.
+[00:21:47.780 --> 00:21:49.240]   Public comment portion is closed.
+[00:21:49.380 --> 00:21:51.580]   All right, now we'll go to Councilman Asatouli.
+[00:21:51.580 --> 00:21:57.740]   This is an absolute disaster for the residents, full stop.
+[00:21:58.760 --> 00:22:00.200]   They've been going through this for years.
+[00:22:01.840 --> 00:22:04.340]   There's a checklist that needs to be taken care of.
+[00:22:05.300 --> 00:22:09.640]   How many times we have to tell them to do the same thing, and it becomes a train wreck, and again, and again.
+[00:22:09.720 --> 00:22:10.880]   It's four years, if I'm not mistaken.
+[00:22:12.040 --> 00:22:13.420]   At the end of the day, I'm not comfortable.
+[00:22:13.540 --> 00:22:14.220]   I see these pictures.
+[00:22:14.880 --> 00:22:16.180]   They email us all the time.
+[00:22:16.300 --> 00:22:19.600]   We get back to them all the time, and he has a checklist that he needs to follow through.
+[00:22:20.420 --> 00:22:21.480]   This is just my take on it.
+[00:22:22.000 --> 00:22:23.580]   It's an absolute disgrace, and he's right.
+[00:22:24.160 --> 00:22:25.040]   It shouldn't be this way.
+[00:22:25.560 --> 00:22:26.500]   It's not rocket science.
+[00:22:26.960 --> 00:22:27.540]   You're the developer.
+[00:22:28.040 --> 00:22:28.700]   You have a checklist.
+[00:22:29.280 --> 00:22:30.260]   Get it done for the residents.
+[00:22:30.680 --> 00:22:31.760]   Fix it and make it look pretty.
+[00:22:32.380 --> 00:22:34.900]   If you see those pictures, it's a disaster.
+[00:22:35.300 --> 00:22:39.720]   how many more times do they have to come here they're taking time out of their day to come here
+[00:22:39.720 --> 00:22:45.200]   and again and again and again it's a berm it's irrigation make it look nice because you know
+[00:22:45.200 --> 00:22:51.280]   what it's not today this is years in the making how many more times they have to come here how
+[00:22:51.280 --> 00:22:56.140]   many more times they have to go through this it's really uncomfortable for them and it's not right
+[00:22:56.140 --> 00:23:00.620]   it should have been done and there's a checklist if i'm not mistaken mr mark there is a checklist
+[00:23:00.620 --> 00:23:05.180]   that has to be done. Am I correct? Again, there was a punch list prepared
+[00:23:05.180 --> 00:23:11.560]   by the engineering firm to make sure that they completed the items that were bondable.
+[00:23:11.560 --> 00:23:17.240]   Now, I think we're talking about two different things. My understanding is that the items
+[00:23:17.240 --> 00:23:21.540]   that they were supposed to complete, they did complete in accordance with the plan.
+[00:23:21.540 --> 00:23:28.800]   Maintenance is not bondable. It's another issue that doesn't pertain to the bond. Now,
+[00:23:28.800 --> 00:23:32.860]   Nicole had indicated that she reached out to the new owners about maintenance.
+[00:23:33.540 --> 00:23:37.660]   And I'm not sure if you said you had a conversation with them on this issue.
+[00:23:39.380 --> 00:23:43.460]   I've had conversations with them since they've taken over.
+[00:23:43.460 --> 00:23:47.760]   And even before they've taken over, how important the berm is to the residents of Sheila.
+[00:23:49.500 --> 00:23:55.220]   I do realize that they are cutting the grass.
+[00:23:55.400 --> 00:23:57.620]   And there is a drip system so that nobody will see.
+[00:23:57.740 --> 00:24:03.340]   not a traditional like sprinkler system they won't see the water it's actually a drip system that's on
+[00:24:03.340 --> 00:24:10.540]   the ground so um i'm not sure i mean i i don't know what pictures you're seeing i have pictures
+[00:24:10.540 --> 00:24:19.020]   from today as well and the grass looks cut there does look like there's brush up against the the
+[00:24:19.020 --> 00:24:25.820]   bushes in the area of the trees that i would like to see cut down for sure there's certainly
+[00:24:27.500 --> 00:24:32.140]   higher grass area by the fencing but i don't think that they would see that from their side
+[00:24:32.140 --> 00:24:38.620]   but that could be cut down as well um so there's certainly points that i could point out to the
+[00:24:38.620 --> 00:24:46.780]   new owners but as far as cutting the grass as of today i i see it so i mean we don't constantly go
+[00:24:46.780 --> 00:24:53.420]   out and look at the grass i would have to charge them for that so once they go and tell us if
+[00:24:53.420 --> 00:24:57.420]   something's going on we directly go to the new property owners and tell them
+[00:24:57.420 --> 00:25:03.260]   maintain it now when the new owners took over they had a problem getting some a
+[00:25:03.260 --> 00:25:07.940]   maintenance company to come so there was an interval yes where the grass was high
+[00:25:07.940 --> 00:25:12.980]   so I mean I don't know if you want me to pass these photos to you these were
+[00:25:12.980 --> 00:25:17.660]   taken from this morning can I just may just direct this to Peter and it may be
+[00:25:17.660 --> 00:25:23.820]   be unusual. I mean, given that, you know, I know your client's here, and I understand there's a new
+[00:25:23.820 --> 00:25:30.780]   owner, but given the issues that we've had in the past, and I don't know the extent of the
+[00:25:30.780 --> 00:25:35.460]   maintenance that needs to be done, that's something that your client would be willing to undertake,
+[00:25:35.800 --> 00:25:42.380]   at least for purposes of taking care of the bond release. Yeah, the maintenance bond will be posted,
+[00:25:42.380 --> 00:25:46.840]   But as the new property owner, it would take over that responsibility.
+[00:25:47.360 --> 00:25:48.380]   I understand that.
+[00:25:48.460 --> 00:25:55.440]   Again, I'm making the request on behalf of the township to the extent that I know he's in here for a bond release.
+[00:25:56.260 --> 00:25:58.040]   Obviously, it's a maintenance issue.
+[00:25:58.160 --> 00:25:58.980]   I agree with that.
+[00:25:59.760 --> 00:26:09.380]   But is your client, as an additional condition for the bond release, to the extent that he'll have to go to the new owner and ask the new owner to do it,
+[00:26:09.380 --> 00:26:13.980]   But as a condition, as an additional condition, that's something he's willing to undertake to get done.
+[00:26:14.280 --> 00:26:15.020]   What exactly?
+[00:26:15.540 --> 00:26:16.360]   That's what I'm...
+[00:26:16.360 --> 00:26:17.200]   I don't...
+[00:26:17.200 --> 00:26:22.760]   Like the direction that Nicole was just pointing out, maybe cutting a certain area away or cutting shrubs back or something to that effect.
+[00:26:22.760 --> 00:26:36.240]   I think that's the concern that I've heard tonight had to do with maintenance issues relative, not as far as the completion, but Nicole can certainly outline those items.
+[00:26:36.580 --> 00:26:38.220]   Again, she was out at the site.
+[00:26:39.380 --> 00:26:44.240]   i don't know if he can articulate it he has pictures i think i mean are there things that
+[00:26:44.240 --> 00:26:49.560]   you could point out that you would like to see done now there's some underbrush near the trees
+[00:26:49.560 --> 00:26:53.860]   themselves that need to be cut down it looks like when the landscaper comes he might i don't know if
+[00:26:53.860 --> 00:26:59.520]   he has a weed whacker it's not neat and organized and i've explained that to the new owners what i'm
+[00:26:59.520 --> 00:27:07.600]   thinking mark and let me know if this is okay um in the in the maintenance bonds we have a
+[00:27:07.600 --> 00:27:14.700]   maintenance guarantee of $23,412.43. And we've certainly worked with bonding and how hard it is.
+[00:27:14.820 --> 00:27:21.180]   And if we need to do something and pull from the bond, it's not an easy task. But for example,
+[00:27:21.180 --> 00:27:28.680]   in the cash portion, it's $15,608.28. So maybe we keep the cash portion and the balance of that
+[00:27:28.680 --> 00:27:35.320]   then becomes the bond itself, right? Which would be something like, I don't know, like short of
+[00:27:35.320 --> 00:27:40.880]   $8,000 in bonds and leave the cash portion so that we have something readily available
+[00:27:40.880 --> 00:27:45.540]   should the berm fail and we would have to go and do something, then we would pull from
+[00:27:45.540 --> 00:27:48.840]   that performance guarantee or the maintenance bond that's remaining.
+[00:27:49.560 --> 00:27:55.700]   I don't know if that's something that would be acceptable to council, but then also we
+[00:27:55.700 --> 00:28:01.120]   could certainly work in the interim to have them cut a little bit better around where
+[00:28:01.120 --> 00:28:03.060]   the trees are and maintain it that way.
+[00:28:03.880 --> 00:28:08.840]   I know that after November 15th, the grass really goes dormant for the winter season.
+[00:28:09.480 --> 00:28:18.560]   So when you notice the pictures that I have sent, you know, most of it is sort of browned out at this point.
+[00:28:18.760 --> 00:28:26.860]   So it's hard to tell at this point unless we hit the spring season to see what comes back and how it's going to thrive.
+[00:28:27.320 --> 00:28:33.620]   So maybe having a little bit more cash on hand would be better in this scenario.
+[00:28:33.880 --> 00:28:41.320]   just throwing out my deer well i i think from i mean immediately i think it's nothing more than
+[00:28:41.320 --> 00:28:50.040]   doing fall cleaning right right so it's a matter of going out and well i clean my yard all the time
+[00:28:50.040 --> 00:28:54.920]   i mean going out if something needs to be trimmed back let's trim it back if there's if there's growth
+[00:28:54.920 --> 00:28:59.480]   that's next to the maybe because it's a hill i don't maybe doesn't go up the berm and cut it i'm
+[00:28:59.480 --> 00:29:12.520]   I'm not sure, but if it's a matter of cleaning that out, cutting it back, working with the applicant, advising the new homeowner, a new property owner about it being done, you're right.
+[00:29:12.720 --> 00:29:17.200]   It seems foolish that it's not done or it hasn't been completed.
+[00:29:19.060 --> 00:29:22.560]   I guess the one good thing is it grew, so that's a positive.
+[00:29:23.080 --> 00:29:30.260]   But I think it's a matter of maintaining what's there and doing a fall clean out rather than just, you know, walking away and just leave it there.
+[00:29:30.620 --> 00:29:31.940]   I don't think there's any issue with that.
+[00:29:31.980 --> 00:29:35.500]   If we got direction from Nicole, keeping cash is inconsistent with the law.
+[00:29:35.620 --> 00:29:35.820]   Right.
+[00:29:36.160 --> 00:29:38.900]   You know, but certainly the maintenance bond would be posted.
+[00:29:39.780 --> 00:29:51.300]   And then, yeah, if Nicole wants to walk the property with the property owner or the current applicant here in order for him to be able to get his money released and he's got to go do that fall clean out, I'll represent that.
+[00:29:51.460 --> 00:29:52.560]   I don't see an issue with that.
+[00:29:53.080 --> 00:29:54.140]   Yeah, at all.
+[00:29:54.520 --> 00:30:02.780]   And then in the meantime, we'll also reach out and get the contact that Nicole has with the new property owner and follow up with them as well.
+[00:30:05.560 --> 00:30:09.560]   I understand what everybody's saying, but what's the guarantee that this is going to be maintained?
+[00:30:10.000 --> 00:30:11.380]   Because it hasn't been maintained.
+[00:30:12.280 --> 00:30:14.260]   So let me just address it.
+[00:30:14.260 --> 00:30:15.480]   So there's two different issues, right?
+[00:30:15.480 --> 00:30:30.920]   So, again, that's why the issue relative to the bonding has to do with the construction of the item itself and then ensuring that, number one, it's built and built according to the plan.
+[00:30:31.600 --> 00:30:43.520]   Under the municipal land use law, once that's occurred and an engineer has reviewed it and says, yes, it was built and it was built according to the plan, then that's what all has to happen, right?
+[00:30:43.520 --> 00:30:46.400]   So they make the recommendation to release it.
+[00:30:46.980 --> 00:30:51.240]   Now, unless there's something structurally wrong with the development or the thing that's being built,
+[00:30:51.660 --> 00:30:56.240]   or it wasn't built according to what the plan was proved, if there's something missing,
+[00:30:56.860 --> 00:31:01.920]   there is no real basis to deny the release of the performance bond, right?
+[00:31:02.040 --> 00:31:04.000]   Again, it's to perform to do the work.
+[00:31:04.540 --> 00:31:12.700]   Maintenance and the maintenance bond that's posted really has to do with maintenance of what was built or what was constructed, right?
+[00:31:12.700 --> 00:31:19.220]   So that within the two-year period, after two years, you go back out, or tree's dead, you have to replace it.
+[00:31:19.460 --> 00:31:20.920]   Is the drip system still working?
+[00:31:21.040 --> 00:31:22.220]   If no, it has to be replaced.
+[00:31:22.320 --> 00:31:23.680]   That's what that maintenance pond's for.
+[00:31:24.140 --> 00:31:30.000]   Now, in the interim, general maintenance, that would typically, that falls to the property owner, right?
+[00:31:30.420 --> 00:31:32.860]   The property owner is no longer the developer.
+[00:31:33.500 --> 00:31:34.660]   He sold the project.
+[00:31:34.860 --> 00:31:37.240]   So then it's a maintenance issue, right?
+[00:31:37.460 --> 00:31:41.100]   Literally maintenance, cutting the grass, doing the trimming and all that stuff.
+[00:31:41.100 --> 00:31:46.860]   And that becomes an issue relative to, obviously, you know, we can reach out to the proprietor
+[00:31:46.860 --> 00:31:48.620]   and say, hey, make sure you maintain it.
+[00:31:49.260 --> 00:31:49.840]   Cut the grass.
+[00:31:49.920 --> 00:31:50.840]   Do what you're supposed to do.
+[00:31:51.220 --> 00:31:53.540]   That's not really related to the bond.
+[00:31:53.920 --> 00:31:58.960]   That's why I had asked Mr. Klauser if his client has a condition to releasing the bond.
+[00:31:59.460 --> 00:32:04.220]   It's not required if he would go, at least for now, to do those general maintenance.
+[00:32:04.480 --> 00:32:08.580]   When I say maintenance, cutting back what's out there as an additional condition.
+[00:32:08.820 --> 00:32:10.740]   Represented as a client would be willing to do that.
+[00:32:11.100 --> 00:32:19.120]   Going forward, really, that would be the property owner's responsibility, not the developer's
+[00:32:19.120 --> 00:32:23.100]   business, since the developer is no longer the property owner.
+[00:32:23.100 --> 00:32:29.520]   I hope they were able to do that.
+[00:32:29.520 --> 00:32:33.020]   Before we approve the reduction, who's responsible for doing the work now?
+[00:32:33.020 --> 00:32:36.160]   It would be the property owner.
+[00:32:36.160 --> 00:32:38.020]   Who's the new property owner?
+[00:32:38.020 --> 00:32:39.020]   Him?
+[00:32:39.020 --> 00:32:40.020]   No, no, no.
+[00:32:40.020 --> 00:32:48.700]   it's a third party well I don't represent the new property owner now who does they don't necessarily
+[00:32:48.700 --> 00:32:54.480]   need to have an attorney in order to own property I can't see giving a reduction with it's not being
+[00:32:54.480 --> 00:33:01.700]   done well I mean I'll leave that to mr. Roselli but I would caution the council that if you have
+[00:33:01.700 --> 00:33:07.340]   an engineer's report that indicates that everything was built correctly then you're obligated to
+[00:33:07.340 --> 00:33:13.080]   release those funds, maintenance then goes over to your zoning department, frankly, like any other
+[00:33:13.080 --> 00:33:18.880]   homeowner that doesn't maintain their property. But bonds are not for maintenance, but for the
+[00:33:18.880 --> 00:33:23.760]   two-year maintenance bond, which will be posted to provide the protection that the township is
+[00:33:23.760 --> 00:33:28.400]   looking for. And then I think it's a reasonable request of this council for me to tell the
+[00:33:28.400 --> 00:33:34.160]   current developer, the person that I represent it, to walk the property with Nicole and take out
+[00:33:34.160 --> 00:33:39.540]   whatever trash needs to be taken out and Nicole would then be in a position to sign off to Miss
+[00:33:39.540 --> 00:33:44.160]   Hutchinson's office and say he did what he said he would do what Peter said he would do and you
+[00:33:44.160 --> 00:33:48.040]   can release that money subject to all the other conditions so I'm very comfortable with that
+[00:33:48.040 --> 00:33:52.760]   because Nicole's been here forever I've worked with her forever I think it's a creative solution
+[00:33:52.760 --> 00:33:59.200]   that I appreciate Mr. Roselli brought up but bonds are not for cutting grass it's uh you know it's
+[00:33:59.200 --> 00:34:05.620]   responsibility of the property owner I I I don't like it I wish it looked a lot
+[00:34:05.620 --> 00:34:12.200]   better I wish you didn't have to have that commentary toward me but it is what
+[00:34:12.200 --> 00:34:16.300]   it is that property was constructed in accordance with the engineered plans
+[00:34:16.300 --> 00:34:21.000]   you're obligated under statute give them this money back so if I just if I could
+[00:34:21.000 --> 00:34:27.720]   here would be possible between now and because it has to be memorialized and
+[00:34:27.720 --> 00:34:33.300]   resolution, which would be the next meeting, to get the work done so that at the next meeting
+[00:34:33.300 --> 00:34:38.760]   we can adopt, they can do a memorializing resolution so that the neighbors know that
+[00:34:38.760 --> 00:34:41.700]   the work's done and we can go ahead and adopt the resolution.
+[00:34:41.880 --> 00:34:43.420]   You all know me.
+[00:34:43.980 --> 00:34:48.320]   I will take that message back to the developer, that that is his responsibility.
+[00:34:48.860 --> 00:34:50.700]   I will tell him what he is supposed to do.
+[00:34:50.800 --> 00:34:52.560]   I can't force anybody to do anything.
+[00:34:52.560 --> 00:34:58.200]   I suspect from the time that I worked with him that he will do that, and he's got a pretty
+[00:34:58.200 --> 00:35:01.140]   big carrot out there to go get that job done.
+[00:35:01.660 --> 00:35:08.560]   So yes, I will tell him immediately when I leave here that he's got to reach out to Nicole's
+[00:35:08.560 --> 00:35:11.900]   office and go take care of that before anything is memorialized.
+[00:35:12.060 --> 00:35:12.180]   Okay.
+[00:35:12.680 --> 00:35:14.200]   So I don't have an issue with that at all.
+[00:35:14.200 --> 00:35:14.340]   Appreciate that.
+[00:35:14.540 --> 00:35:14.740]   Yeah.
+[00:35:15.400 --> 00:35:15.640]   Okay.
+[00:35:17.700 --> 00:35:19.740]   Do we have any other questions?
+[00:35:19.740 --> 00:35:20.840]   So that'll just be additional questions.
+[00:35:21.040 --> 00:35:21.340]   Thank you.
+[00:35:21.380 --> 00:35:22.080]   I appreciate it, Ms. Cloud.
+[00:35:22.080 --> 00:35:31.020]   no thanks for the idea we have any other anybody else with any questions as far
+[00:35:31.020 --> 00:35:36.480]   as this that it's all in order and that everything that was supposed to be done
+[00:35:36.480 --> 00:35:46.300]   was done engineering how do we know it how long has it been done okay so - how
+[00:35:46.300 --> 00:35:52.620]   we know that this is all going to work out they're telling us that there's no
+[00:35:52.620 --> 00:35:58.840]   water there that's not being again there is it there there is a irrigation system
+[00:35:58.840 --> 00:36:04.120]   drip system yeah no I understand that but what I'm saying is they're telling us
+[00:36:04.120 --> 00:36:09.700]   that none of this none of this is being utilized evidently no grass has grown
+[00:36:09.700 --> 00:36:15.880]   nothing is right over there how could this be I don't know there's in the
+[00:36:15.880 --> 00:36:20.860]   photos that were taken today so there is grass on the berm so I'm not sure and
+[00:36:20.860 --> 00:36:26.940]   and I'm not sure if it's because it's not green now all of it is not green I'm
+[00:36:26.940 --> 00:36:35.020]   just I'm just really very concerned so no again yeah I understand that well so
+[00:36:35.020 --> 00:36:40.440]   So, because, again, no, listen, there's two different things.
+[00:36:40.500 --> 00:36:45.360]   You guys, don't conflate the issues because they'll go to court and we'll lose.
+[00:36:45.480 --> 00:36:46.320]   I'm just telling you right now.
+[00:36:47.340 --> 00:36:53.780]   So, the developer agreed to conditions to address the maintenance issue.
+[00:36:54.380 --> 00:36:56.020]   Maintenance is not bondable.
+[00:36:56.420 --> 00:36:57.920]   That is not part of the bond.
+[00:36:58.700 --> 00:37:02.620]   Again, what was bondable is they have to build a berm,
+[00:37:03.120 --> 00:37:08.580]   have to be a certain height, you have to put the irrigation system in, a drip system was called for,
+[00:37:08.580 --> 00:37:14.380]   there has to be so many trees planted, you know, get seeded.
+[00:37:15.040 --> 00:37:18.780]   That was done. It was inspected.
+[00:37:19.500 --> 00:37:22.980]   The engineer said it was done according to the plan, it was done appropriately.
+[00:37:23.720 --> 00:37:29.940]   Now, the maintenance aspect of it, the bond again, that's on for after it's released,
+[00:37:30.480 --> 00:37:31.900]   will address those issues.
+[00:37:31.900 --> 00:37:33.500]   It's like any landscaping.
+[00:37:34.840 --> 00:37:36.640]   I mean, you know, does grass grow?
+[00:37:36.640 --> 00:37:38.800]   Sometimes it does, sometimes it doesn't, right?
+[00:37:38.800 --> 00:37:39.820]   Those are issues.
+[00:37:39.820 --> 00:37:41.980]   Now, you would think, in the interim,
+[00:37:41.980 --> 00:37:45.300]   you have a property owner who will address those items,
+[00:37:45.300 --> 00:37:46.880]   and Mr. Klauser's right.
+[00:37:46.880 --> 00:37:48.540]   To the extent that there's a zoning issue,
+[00:37:48.540 --> 00:37:52.220]   our zoning officer can always go out there and force that.
+[00:37:52.220 --> 00:37:54.480]   At the end of the two-year period,
+[00:37:54.480 --> 00:37:57.380]   let's say trees are dead,
+[00:37:57.380 --> 00:37:59.760]   and there's areas of the grass
+[00:37:59.760 --> 00:38:01.660]   that hasn't grown.
+[00:38:01.660 --> 00:38:05.380]   Well, that falls to this developer
+[00:38:05.380 --> 00:38:07.680]   under his maintenance bond to address those
+[00:38:07.680 --> 00:38:10.360]   before that maintenance bond gets released.
+[00:38:10.360 --> 00:38:13.600]   That's the process, that's how it flows.
+[00:38:13.600 --> 00:38:16.640]   But as far as what was supposed to be constructed
+[00:38:16.640 --> 00:38:18.800]   and what was supposed to be planted,
+[00:38:18.800 --> 00:38:21.860]   it was inspected and they've met that requirement.
+[00:38:24.680 --> 00:38:26.500]   - Do you want inspected?
+[00:38:26.500 --> 00:38:27.340]   - Yes.
+[00:38:29.360 --> 00:38:34.260]   And I just, I'll say it, you know, and Mr. Roselli and I have done this before.
+[00:38:34.480 --> 00:38:36.360]   We've been in court on this issue before.
+[00:38:36.960 --> 00:38:40.820]   You should not take responsibility for the behavior of the developer here.
+[00:38:40.900 --> 00:38:41.840]   That is not on you.
+[00:38:42.300 --> 00:38:48.020]   You are following the law of what you are required to do based on the information that you got from your engineer.
+[00:38:48.200 --> 00:38:53.320]   So I don't want anyone in this courtroom to think that you're endorsing any particular behavior or development.
+[00:38:53.320 --> 00:38:54.500]   That is not on you.
+[00:38:54.500 --> 00:38:58.960]   You have a responsibility under the law, as Mr. Roselli has pointed out to you,
+[00:38:59.000 --> 00:39:04.520]   if your engineer says it was constructed correctly you have to release it i think there's a creative
+[00:39:04.520 --> 00:39:09.480]   additional condition which we will comply with and then there is a maintenance bond that's in
+[00:39:09.480 --> 00:39:14.200]   place and then you have a zoning system in place it's it's just the way that it works you shouldn't
+[00:39:14.200 --> 00:39:20.440]   you're not to take that responsibility it's not on you um you there's a certain law you're using
+[00:39:20.440 --> 00:39:26.760]   someone else's money to protect it we have to look at it from that aspect and those funds need to be
+[00:39:26.760 --> 00:39:35.320]   returned but i i appreciate mr roselli's explanation proposed condition um and i will
+[00:39:35.320 --> 00:39:41.280]   carry that on to the car the developer of the property not the current owner that he's got to
+[00:39:41.280 --> 00:39:47.780]   go make nicole happy in order to get his check back anyone else have any questions i just feel
+[00:39:47.780 --> 00:39:53.560]   awful about this i just do i know you're telling me about you know that it's all in order and
+[00:39:53.560 --> 00:39:58.700]   everything is fine. And I look out at these residents and living in back of that, I wouldn't
+[00:39:58.700 --> 00:40:04.000]   want to live that way. And I think it's absolutely disgusting that they have to live like that.
+[00:40:04.000 --> 00:40:10.860]   And I'm sorry, I am really upset about this. I'm just so tired of, I understand they put everything
+[00:40:10.860 --> 00:40:15.800]   in, they said everything was fine. Look at the place. Did you look at, have you seen, really seen
+[00:40:15.800 --> 00:40:21.400]   that? I've seen the photos that Nicole showed. This is five years of this. And now you're telling
+[00:40:21.400 --> 00:40:26.920]   me more escrow and you're saying he's in escrow arrears. So what is the story with that? Like,
+[00:40:26.920 --> 00:40:33.620]   how does this, how is this going to protect them? That's my only concern. It's just to protect the
+[00:40:33.620 --> 00:40:40.200]   residents. That's all. I understand the law. I've sat here 15 years. I understand it. What I can't
+[00:40:40.200 --> 00:40:47.660]   understand is that how this got to this place for them. And now here we are and they're facing this
+[00:40:47.660 --> 00:40:53.020]   again if he decides he's not he's not going to do everything what what's our recourse what do we do
+[00:40:53.020 --> 00:40:59.280]   for these residents that's my my my real concern tonight that commitment that mr roselli asked me
+[00:40:59.280 --> 00:41:04.200]   included as an additional and i appreciate that's not done and if those escrow arrears are not paid
+[00:41:04.200 --> 00:41:11.040]   then when you when you vote in favor of of following nicole's report that's not the end of
+[00:41:11.040 --> 00:41:15.760]   it we don't he doesn't come and pick up a check tomorrow he's got to pay those back escrows he's
+[00:41:15.760 --> 00:41:23.580]   got to post a maintenance bond, and now he's got to make Nicole happy from a fall clean-out section.
+[00:41:24.740 --> 00:41:27.500]   I want to make the residents happy. They live there.
+[00:41:28.580 --> 00:41:35.700]   For me, I personally have gone and visited, and if you were living there, I am convinced you would
+[00:41:35.700 --> 00:41:41.820]   not want this in your backyard. After investing in your home, investing in your backyard, which is
+[00:41:41.820 --> 00:41:47.860]   your peace, which is your haven, where you find solitude. And then to look in the backyard and
+[00:41:47.860 --> 00:41:54.160]   see the disaster, I've been over there. It is not nice to look at. And really, they've been patient.
+[00:41:54.580 --> 00:41:59.000]   They've been patient. This should have been the priority with the first builder. It should have
+[00:41:59.000 --> 00:42:02.920]   been done right the first time. They shouldn't have to be doing this horse and pony show.
+[00:42:02.920 --> 00:42:09.820]   So you have to understand, we represent the residents of Old Bridge. We understand what
+[00:42:09.820 --> 00:42:16.340]   they're going through this isn't something that i'm just looking at a photo in november i saw it
+[00:42:16.340 --> 00:42:23.000]   during the summer i've seen it every season it is not fair it is not just so we're put in a situation
+[00:42:23.000 --> 00:42:28.740]   yes we're bonded by the law but this hasn't been been right from the beginning whether it's the
+[00:42:28.740 --> 00:42:33.700]   vegetation whether it's the height of the berm there's a reason for that berm when you put it
+[00:42:33.700 --> 00:42:39.140]   behind houses commercial development even the apartments that are over there they need a
+[00:42:39.140 --> 00:42:44.940]   protection too and that's why this went through we gave approval where they can go ahead and build
+[00:42:44.940 --> 00:42:50.960]   based on these conditions and it was supposed to be aesthetically pleasing and it's not it's a
+[00:42:50.960 --> 00:42:56.280]   disaster you could say oh they're not mowing it correctly um you know we're seeing it at a bad
+[00:42:56.280 --> 00:43:01.180]   time yes the drip system you're not going to see water spraying it goes to the soil but my
+[00:43:01.180 --> 00:43:06.420]   understanding even when they plant these plants from the beginning they put the wrong soil in
+[00:43:06.420 --> 00:43:12.040]   at the time. They put it back in after digging the holes for the trees. It is a disaster. And
+[00:43:12.040 --> 00:43:17.300]   really, you wouldn't want to live there under those circumstances where they put so much time
+[00:43:17.300 --> 00:43:24.720]   and energy into their home and invest into their home and their backyard and then have to see that.
+[00:43:24.920 --> 00:43:28.760]   I wouldn't want it either. And I probably would have been more vocal than they would have been
+[00:43:28.760 --> 00:43:34.680]   every day. And the engineer department, yes, they're doing their punch list. They expected
+[00:43:34.680 --> 00:43:36.460]   the developer to do this, but
+[00:43:36.460 --> 00:43:38.720]   we expected it right the first time,
+[00:43:38.940 --> 00:43:40.180]   not five years later.
+[00:43:40.560 --> 00:43:42.620]   And it's still not right. And they're
+[00:43:42.620 --> 00:43:44.020]   still going under that.
+[00:43:44.420 --> 00:43:46.460]   When some of you want to enjoy your backyard,
+[00:43:46.820 --> 00:43:48.600]   and like they say, they have company or a
+[00:43:48.600 --> 00:43:51.000]   function at their house, a celebration,
+[00:43:51.240 --> 00:43:52.060]   and you look at that.
+[00:43:52.460 --> 00:43:54.680]   It's just not right. And it makes
+[00:43:54.680 --> 00:43:56.280]   it very uncomfortable for us.
+[00:43:57.080 --> 00:43:58.840]   Thank you. Mr. Roselli,
+[00:43:59.160 --> 00:44:00.800]   if we vote this down,
+[00:44:00.900 --> 00:44:01.800]   is it against the law?
+[00:44:03.080 --> 00:44:04.160]   If we vote,
+[00:44:04.680 --> 00:44:09.120]   My opinion is, yes, it's not in keeping with what the law requires.
+[00:44:09.120 --> 00:44:18.120]   That being said, Ms. Clauser, so that, counsel, that's your decision, I'll give you my advice.
+[00:44:18.120 --> 00:44:25.180]   But that being said, would it be, would your client be willing to do the work and carry
+[00:44:25.180 --> 00:44:31.780]   this until the next meeting, have the work be completed?
+[00:44:31.780 --> 00:44:37.720]   completed they don't have to re-notice and then we'll continue it until the next
+[00:44:37.720 --> 00:44:42.940]   meeting ensure that the work gets done and then we continue then we can take
+[00:44:42.940 --> 00:44:49.900]   that additional I'd be a fool not to give him that advice so residents to be
+[00:44:49.900 --> 00:44:54.500]   you know the residents to feel that we're doing right by that whether you
+[00:44:54.500 --> 00:44:55.980]   I completely understand.
+[00:44:58.400 --> 00:45:00.120]   Sure, when's the next meeting?
+[00:45:01.300 --> 00:45:02.180]   December 2nd.
+[00:45:02.180 --> 00:45:06.600]   See, my question would have been all along because they know what the neighbors were going through.
+[00:45:07.380 --> 00:45:12.140]   If I was developing that property, I would have said, are you satisfied with this?
+[00:45:12.260 --> 00:45:20.400]   I would have brought them into the circle of getting this accomplished instead of waiting, going on, back and forth, back and forth, attorneys coming here, engineers.
+[00:45:20.640 --> 00:45:23.520]   I would have said, is this satisfactory to you?
+[00:45:23.880 --> 00:45:28.600]   And maybe they should have gone in their backyard and looked and said, oh, if I lived here, would I want to see this?
+[00:45:28.940 --> 00:45:32.120]   No, they wouldn't have, until it was right the way that it is.
+[00:45:32.400 --> 00:45:34.820]   So that's my suggestion.
+[00:45:35.480 --> 00:45:37.440]   And by the way, there was never grass there.
+[00:45:38.540 --> 00:45:39.380]   You've seen it.
+[00:45:39.500 --> 00:45:40.580]   You've been down there.
+[00:45:40.920 --> 00:45:42.440]   There was never grass there.
+[00:45:42.740 --> 00:45:45.300]   All we're saying is we understand the rule of law.
+[00:45:45.460 --> 00:45:46.580]   We have our attorney.
+[00:45:47.080 --> 00:45:49.240]   But just it's not rocket science.
+[00:45:49.660 --> 00:45:50.180]   Just get it done.
+[00:45:50.880 --> 00:45:53.500]   Four years it takes to get a berm and make it look nice.
+[00:45:53.880 --> 00:45:55.700]   It shouldn't be that complicated, to be quite honest with you.
+[00:45:57.140 --> 00:45:58.320]   I make a motion.
+[00:45:58.740 --> 00:46:00.320]   We put this off until next meeting.
+[00:46:01.040 --> 00:46:01.940]   December 2nd.
+[00:46:02.100 --> 00:46:02.780]   December 2nd.
+[00:46:03.680 --> 00:46:07.480]   We want to make sure the residents are truly represented
+[00:46:07.480 --> 00:46:11.280]   and have a chance for the developer to make good on it.
+[00:46:11.400 --> 00:46:13.440]   Like you said, the residents said,
+[00:46:13.440 --> 00:46:18.820]   all they want is something nice and something that looks presentable,
+[00:46:18.940 --> 00:46:21.220]   not that they're embarrassed to go in their backyard
+[00:46:21.220 --> 00:46:24.920]   and have people look over and say, oh my God, what is this mess?
+[00:46:25.220 --> 00:46:26.320]   So that was our goal.
+[00:46:26.440 --> 00:46:28.240]   It's not to not follow the law.
+[00:46:28.620 --> 00:46:31.560]   It's just to make sure that it protects residents.
+[00:46:31.560 --> 00:46:33.480]   No, I understand that, but it's also my responsibility.
+[00:46:33.680 --> 00:46:34.580]   No, no, absolutely.
+[00:46:34.820 --> 00:46:35.380]   Thank you.
+[00:46:35.560 --> 00:46:35.640]   No?
+[00:46:36.900 --> 00:46:40.180]   I've been down this road with Mr. Clouser and other people,
+[00:46:40.340 --> 00:46:41.520]   and I know where it ends up.
+[00:46:41.880 --> 00:46:44.120]   I do know the end of the story,
+[00:46:44.260 --> 00:46:48.980]   so I appreciate Mr. Clouser's willingness to work with the municipality.
+[00:46:48.980 --> 00:46:51.660]   We just want to make those residents...
+[00:46:51.660 --> 00:46:55.340]   It's not the first time for me either.
+[00:46:55.340 --> 00:47:05.540]   So the motion is to continue it until the December 2nd meeting and that no further notice
+[00:47:05.540 --> 00:47:09.240]   would be required by the applicant for...
+[00:47:09.240 --> 00:47:15.180]   Will the residents be notified when this is going on so they can be aware and see what's...
+[00:47:15.180 --> 00:47:18.560]   Yeah, I think it'll just be the interim and then when we come back on December 2nd, whether
+[00:47:18.560 --> 00:47:23.120]   activities actually the needle's been moved so we have a motion by councilman
+[00:47:23.120 --> 00:47:28.640]   Murphy second by councilman De Palma roll call councilman Acetoli yes councilman
+[00:47:28.640 --> 00:47:33.560]   De Palma yes councilman Murphy yes council vice president Dr. Greenberg yes
+[00:47:33.560 --> 00:47:40.160]   thank you mr. Clouse thanks everybody I'll bring back your your entry here I'll
+[00:47:40.160 --> 00:47:44.360]   bring back your recommendations and your counsel to to my client and thank you
+[00:47:44.360 --> 00:47:44.880]   Do have a nice Thanksgiving.
+[00:47:44.880 --> 00:47:46.680]   I think it was a good, you know, balance.
+[00:47:47.000 --> 00:47:48.640]   Have a very nice Thanksgiving.
+[00:47:51.160 --> 00:47:51.980]   Thank you, Nicole.
+[00:47:54.840 --> 00:47:55.320]   Okay.
+[00:47:55.760 --> 00:47:57.820]   Next will be our bill list.
+[00:47:58.640 --> 00:48:00.320]   Mr. De Palma.
+[00:48:01.920 --> 00:48:02.360]   Yes.
+[00:48:03.160 --> 00:48:06.260]   Bill list as of November 17th, 2025.
+[00:48:07.100 --> 00:48:09.940]   Accounts payable, November 17th, 2025.
+[00:48:10.280 --> 00:48:27.260]   $4,375,121.99, payroll November 7th, 2025, $1,353,768.89, and payroll overtime November 7th,
+[00:48:27.260 --> 00:48:39.820]   2025, $48,368.19. And that is my report. Move it. Anna, can we have a breakdown of the
+[00:48:39.820 --> 00:48:46.520]   overtime? Yes. Yeah, Mr. Murphy, just let her do the overtime, okay? Thank you. We did not have any
+[00:48:46.520 --> 00:48:54.840]   major upticks in our overtime, Ms. Payroll. The sworn police overtime was $29,278.70. Deduct grant,
+[00:48:54.980 --> 00:49:08.180]   $6,300. Deduct ETO, $1,065.75. Deduct accreditation, $1,862.91 for a total of $20,050.04.
+[00:49:08.760 --> 00:49:14.040]   We have one officer on my duty. Thank you very much. Do I have a motion of it?
+[00:49:14.940 --> 00:49:18.080]   Moved by Mr. Murphy second by mr. Asatoui
+[00:49:18.780 --> 00:49:20.780]   Call Councilman. Yes
+[00:49:23.000 --> 00:49:25.000]   Councilman Murphy yes
+[00:49:27.880 --> 00:49:34.640]   Yes a consent agenda I will ask for a motion in a second and then come back for separations
+[00:49:38.760 --> 00:49:44.760]   second by Councilman De Palma. Councilman Assetulli, any items for separation?
+[00:49:44.760 --> 00:49:49.760]   No, thank you. Councilman De Palma? No, thank you. Councilman Murphy? No, thanks.
+[00:49:49.760 --> 00:49:55.760]   Council Vice President, Dr. Greenberg-Belli? No, thank you. And Council President Sohar? No, I'm good, thank you.
+[00:49:55.760 --> 00:50:01.760]   So, we're voting on the entire consent agenda. Roll call, Councilman Assetulli? Yes.
+[00:50:01.760 --> 00:50:06.760]   Councilman De Palma? Yes. Councilman Murphy? Yes.
+[00:50:06.760 --> 00:50:07.760]   Yes.
+[00:50:07.760 --> 00:50:09.760]   Council Vice President, Dr. Greenberg-Belli.
+[00:50:09.760 --> 00:50:10.760]   Yes.
+[00:50:10.760 --> 00:50:11.760]   Council President, Sohar.
+[00:50:11.760 --> 00:50:12.760]   Yes.
+[00:50:12.760 --> 00:50:13.760]   Five yeses.
+[00:50:13.760 --> 00:50:15.760]   Report of the township clerk.
+[00:50:15.760 --> 00:50:22.160]   So I have two items, one to remind everybody of the townwide rabies clinic, which is going
+[00:50:22.160 --> 00:50:29.260]   to be held this Saturday, December 6th from 12:00 to 4:00 in the Public Works garage.
+[00:50:29.260 --> 00:50:35.260]   There is a sign-up requirement, and when you bring your pets, all cats must be in carriers
+[00:50:35.260 --> 00:50:37.320]   and dogs must be on leashes,
+[00:50:37.320 --> 00:50:39.140]   just reach out to the clerk's office
+[00:50:39.140 --> 00:50:41.060]   to get yourself on the list
+[00:50:41.060 --> 00:50:44.200]   so we know how many people to expect.
+[00:50:44.200 --> 00:50:47.660]   And we just went through another election cycle,
+[00:50:47.660 --> 00:50:49.920]   and I just wanted to thank all the help
+[00:50:49.920 --> 00:50:54.080]   that we had received from our fellow employees
+[00:50:54.080 --> 00:50:55.940]   to make it a smooth election.
+[00:50:55.940 --> 00:50:57.620]   And as always, the help that we get
+[00:50:57.620 --> 00:50:59.160]   from our public works director,
+[00:50:59.160 --> 00:51:02.080]   our parks and rec director, our administration,
+[00:51:02.080 --> 00:51:03.640]   our business administrator, the mayor,
+[00:51:03.640 --> 00:51:05.240]   and the entire council.
+[00:51:05.240 --> 00:51:08.020]   Without them, we wouldn't be able to have
+[00:51:08.020 --> 00:51:09.520]   such a nice, smooth process.
+[00:51:09.520 --> 00:51:11.380]   I wanted to thank everybody for that.
+[00:51:11.380 --> 00:51:14.260]   - Okay, everyone did a wonderful job.
+[00:51:14.260 --> 00:51:15.220]   Thank you all.
+[00:51:15.220 --> 00:51:17.780]   I'll take a motion to accept her report.
+[00:51:17.780 --> 00:51:19.220]   - Move it.
+[00:51:19.220 --> 00:51:21.720]   - Moved by Council Vice President Dr. Greenberg-Belli,
+[00:51:21.720 --> 00:51:23.460]   second by Councilman Assetulli.
+[00:51:23.460 --> 00:51:24.620]   All in favor?
+[00:51:24.620 --> 00:51:25.800]   - Aye.
+[00:51:25.800 --> 00:51:28.140]   - Okay, Township Attorney?
+[00:51:28.140 --> 00:51:29.660]   - Nothing, Ms. Madam President.
+[00:51:29.660 --> 00:51:30.800]   - Okay.
+[00:51:30.800 --> 00:51:33.200]   - You said it now.
+[00:51:33.200 --> 00:51:34.060]   He's done with me.
+[00:51:34.060 --> 00:51:34.620]   He's winded.
+[00:51:37.100 --> 00:51:37.560]   Oh, my God.
+[00:51:37.560 --> 00:51:38.060]   He's like, I'm good.
+[00:51:38.820 --> 00:51:40.900]   Okay, administrative report.
+[00:51:42.140 --> 00:51:44.400]   It's just a couple items this evening.
+[00:51:44.400 --> 00:51:48.720]   In accordance with the U.S. Department of Housing and Urban Development's
+[00:51:48.720 --> 00:51:50.400]   Community Development Block Grant Regulations,
+[00:51:51.180 --> 00:51:53.760]   the Township of Ulbricht has prepared a substantial amendment
+[00:51:53.760 --> 00:51:58.040]   to the fiscal year's 2020 and 2025 annual action plans
+[00:51:58.040 --> 00:52:00.640]   for its Community Development Block Grant program.
+[00:52:01.120 --> 00:52:13.760]   The public comment period for the FY 2020 and the FY 2025 substantial amendment will be held from November 7th, 2025 through December 8th, 2025 for a period of no less than 30 days.
+[00:52:13.980 --> 00:52:20.980]   Copies of the draft substantial amendment is posted on the township's website at oldbridge.com
+[00:52:20.980 --> 00:52:25.420]   slash projects, and paper copies will be available by request for inspection at the Business
+[00:52:25.420 --> 00:52:30.540]   Administration Office in the Municipal Building, as well as at the front desk within the Old
+[00:52:30.540 --> 00:52:35.240]   Bridge Public Library located in the Municipal Complex at 1 Old Bridge Plaza.
+[00:52:36.000 --> 00:52:39.840]   Citizens have 30 days to review the document and submit comments.
+[00:52:40.080 --> 00:52:47.960]   Resident comments on the amendment should be submitted to myself at the Old Bridge Township Municipal Building located at 1 Old Bridge Plaza.
+[00:52:48.500 --> 00:52:53.560]   Comments can also be submitted via email to businessadmin at oldbridge.com.
+[00:52:54.120 --> 00:52:58.980]   All resident comments submitted on or before 4.30 p.m. on December 8th will be considered.
+[00:52:59.720 --> 00:53:04.240]   We had a last-minute addition to my report this evening.
+[00:53:04.980 --> 00:53:25.200]   Today, this afternoon, we were actually notified that the Township of Ulbricht has been selected to receive $799,221 in funding from the New Jersey Department of Transportation's Fiscal Year 2026 Municipal Aid Program for Ocean Boulevard Roadway Reconstruction Phase 1.
+[00:53:25.400 --> 00:53:34.680]   This application is for reconstruction of Ocean Boulevard between Lake Avenue and the municipal border, assisting of .28 miles.
+[00:53:34.980 --> 00:53:41.120]   and includes but is not limited to a complete removal and replacement of 20-foot-wide concrete roadway slab,
+[00:53:41.620 --> 00:53:46.380]   milling and resurfacing of flexible shoulder pavement, replacement of timber guardrail,
+[00:53:46.880 --> 00:53:53.260]   repairs to portions of stabilized base cores that exist, that exist, I'm sorry,
+[00:53:53.260 --> 00:54:00.920]   that exhibits alligator cracking, construction of ADA-compliant curb ramps, and traffic stripping and signage.
+[00:54:01.220 --> 00:54:05.340]   Construction is anticipated to begin in Spring, 2027.
+[00:54:05.340 --> 00:54:08.680]   Another great job on our engineering department
+[00:54:08.680 --> 00:54:11.880]   for this application and getting us this funding.
+[00:54:11.880 --> 00:54:14.540]   And then just finally, I just wanted to take a moment
+[00:54:14.540 --> 00:54:19.540]   to announce our very first annual Holiday in the Park event
+[00:54:19.640 --> 00:54:21.680]   at Cottrell Farm Park.
+[00:54:21.680 --> 00:54:24.720]   The Old Bridge Township Parks and Recreation Department
+[00:54:24.720 --> 00:54:27.680]   in collaboration with the Public Works Department
+[00:54:27.680 --> 00:54:30.380]   will be hosting its first Holiday in the Park event
+[00:54:30.380 --> 00:54:36.260]   on Sunday, December 14th from 1 to 4 p.m. at Couturell Farm Park. It is an outdoor event,
+[00:54:36.380 --> 00:54:41.600]   so please come just for the weather. It is December. We will have activities, entertainment,
+[00:54:41.880 --> 00:54:47.880]   holiday treats. We will have carolers. Obviously, Santa will make an appearance, so you can do
+[00:54:47.880 --> 00:54:57.720]   pictures with Santa. And we also are going to have a wagon carriage ride throughout the park,
+[00:54:57.720 --> 00:55:02.780]   so you can see all of our blow-up displays that we're going to have and all the fun that will be displayed throughout the park as well.
+[00:55:03.620 --> 00:55:08.500]   Overflow parking will be at the municipal parking lot the same way that we did the Halloween event this year,
+[00:55:08.620 --> 00:55:10.100]   and shuttle buses will be provided.
+[00:55:10.760 --> 00:55:14.440]   This event is also being co-sponsored by the Old Bridge Chamber of Commerce,
+[00:55:14.560 --> 00:55:18.200]   who will be holding their toys for Tots Drive that day,
+[00:55:18.280 --> 00:55:24.880]   so please bring a gently-used or new toy so that we can share them with our families in need.
+[00:55:24.880 --> 00:55:26.880]   So we are super excited about this event.
+[00:55:27.000 --> 00:55:27.840]   please come out.
+[00:55:27.840 --> 00:55:30.380]   Our Halloween event had probably close to 2,000
+[00:55:30.380 --> 00:55:31.660]   something people there.
+[00:55:31.660 --> 00:55:34.860]   And I think this is gonna be another great event.
+[00:55:34.860 --> 00:55:37.420]   And this does not take the place of our tree lighting
+[00:55:37.420 --> 00:55:38.420]   and menorah lighting.
+[00:55:38.420 --> 00:55:42.240]   We will still be having that on December 16th,
+[00:55:42.240 --> 00:55:44.580]   Tuesday, December 16th, right before the council meeting
+[00:55:44.580 --> 00:55:47.520]   at 6:30 PM, right here in the courtyard,
+[00:55:47.520 --> 00:55:51.360]   where all of our holiday activities are being shifted over
+[00:55:51.360 --> 00:55:55.640]   to our beautiful park and being put together
+[00:55:55.640 --> 00:55:56.640]   in a much bigger event.
+[00:55:56.640 --> 00:55:58.880]   So we're excited for that.
+[00:55:58.880 --> 00:56:00.160]   Yep.
+[00:56:00.160 --> 00:56:02.460]   - I just wanna say we're so excited about this.
+[00:56:02.460 --> 00:56:04.540]   I guess me and Anna thought about having something
+[00:56:04.540 --> 00:56:07.000]   like this a few months ago to give to the people
+[00:56:07.000 --> 00:56:08.540]   to have fun things to do.
+[00:56:08.540 --> 00:56:10.760]   But we're gonna also have some surprises there too.
+[00:56:10.760 --> 00:56:12.600]   So please come bring your family.
+[00:56:12.600 --> 00:56:14.280]   It's gonna be really exciting.
+[00:56:15.720 --> 00:56:17.700]   - Okay, thank you Anna.
+[00:56:17.700 --> 00:56:21.080]   Anyone have any comments or questions on Anna's report?
+[00:56:21.080 --> 00:56:22.880]   Then I'll take a motion to accept it.
+[00:56:22.880 --> 00:56:25.120]   - Move it. - Second.
+[00:56:25.120 --> 00:56:27.560]   - Moved by Council Vice President Dr. Greenberg-Bellai,
+[00:56:27.560 --> 00:56:30.160]   seconded by Councilman Asatouli, all in favor?
+[00:56:30.160 --> 00:56:31.000]   - Aye.
+[00:56:32.680 --> 00:56:34.500]   - Okay, next will be public comment
+[00:56:34.500 --> 00:56:38.300]   on any subject matter for a maximum period of three minutes.
+[00:56:38.300 --> 00:56:40.000]   - The public comment portion of our meeting
+[00:56:40.000 --> 00:56:42.420]   is to allow the public to bring to the Council's attention
+[00:56:42.420 --> 00:56:44.260]   their concerns or comments.
+[00:56:44.260 --> 00:56:46.560]   This section is open for any topic or items
+[00:56:46.560 --> 00:56:48.180]   on the consent agenda.
+[00:56:48.180 --> 00:56:51.220]   In accordance with NJSA 10-4-12A
+[00:56:51.220 --> 00:56:52.640]   and the Old Bridge Rules of Council,
+[00:56:52.640 --> 00:56:54.940]   the Council asks the public to limit their comments
+[00:56:54.940 --> 00:56:56.620]   to three minutes or less.
+[00:56:56.620 --> 00:56:58.500]   Only one member of the public shall approach
+[00:56:58.500 --> 00:57:00.460]   to speak to council at a time.
+[00:57:00.460 --> 00:57:02.640]   The council will respect the public's time
+[00:57:02.640 --> 00:57:04.240]   by refraining from any comment
+[00:57:04.240 --> 00:57:06.920]   until the speaker has finished with their allotted time.
+[00:57:06.920 --> 00:57:09.340]   Should be further noted that the public comment portion
+[00:57:09.340 --> 00:57:10.760]   of our meeting is not structured
+[00:57:10.760 --> 00:57:12.760]   as a question and answer session.
+[00:57:12.760 --> 00:57:14.560]   If a member of the public has questions,
+[00:57:14.560 --> 00:57:16.640]   they seek answers to an appointment can be made
+[00:57:16.640 --> 00:57:18.520]   with the corresponding department's office
+[00:57:18.520 --> 00:57:20.400]   during regular business hours.
+[00:57:20.400 --> 00:57:22.040]   The township clerk will regulate the time
+[00:57:22.040 --> 00:57:24.040]   during the comment portion of our meeting.
+[00:57:24.040 --> 00:57:26.180]   As you approach the microphone, please state your name,
+[00:57:26.180 --> 00:57:27.400]   no addresses.
+[00:57:29.220 --> 00:57:31.200]   So I need a motion to open to public.
+[00:57:31.200 --> 00:57:32.300]   - Move.
+[00:57:32.300 --> 00:57:33.680]   - Second.
+[00:57:33.680 --> 00:57:34.640]   - Attempt number two.
+[00:57:40.720 --> 00:57:41.560]   - Aye.
+[00:57:41.560 --> 00:57:42.400]   - Good evening.
+[00:57:42.400 --> 00:57:43.560]   - Good evening.
+[00:57:43.560 --> 00:57:45.520]   So my name is Syed Ali.
+[00:57:45.520 --> 00:57:47.860]   I live on the far side of Old Bridge.
+[00:57:47.860 --> 00:57:52.000]   I'm here because while we all love the town
+[00:57:52.000 --> 00:57:57.000]   and we enjoy a relatively more safer community
+[00:57:57.260 --> 00:57:59.960]   compared to some other townships in New Jersey.
+[00:57:59.960 --> 00:58:04.320]   Lately, we have had a lot of crimes in our community.
+[00:58:05.460 --> 00:58:07.880]   In my neighborhood, two streets down,
+[00:58:07.880 --> 00:58:10.820]   a house down the street, late night break-ins,
+[00:58:10.820 --> 00:58:14.580]   there are a lot of unusual, suspicious activity,
+[00:58:14.580 --> 00:58:19.580]   cars driving by, and those criminals are not at all afraid.
+[00:58:20.360 --> 00:58:24.800]   So every other house, as you know, has ring cameras or some kind of security system.
+[00:58:25.100 --> 00:58:29.240]   They're walking the driveway, checking the car doors, breaking in, taking belongings.
+[00:58:30.560 --> 00:58:35.900]   One of my neighbors has had an incident where they were literally trying to break the main door.
+[00:58:36.600 --> 00:58:37.980]   The residents were inside.
+[00:58:38.860 --> 00:58:40.360]   They yelled at them.
+[00:58:41.300 --> 00:58:42.320]   No reaction.
+[00:58:42.320 --> 00:58:47.120]   They're not afraid of being caught or being punished or anything.
+[00:58:47.860 --> 00:58:49.580]   But what's that doing to our community?
+[00:58:49.780 --> 00:58:54.860]   I mean, as other residents also said, a relatively higher taxed township.
+[00:58:55.320 --> 00:58:56.560]   Our taxes just went up.
+[00:58:57.360 --> 00:58:58.160]   We live here.
+[00:58:58.220 --> 00:59:01.860]   Our children live here, and we feel not safe.
+[00:59:02.720 --> 00:59:06.220]   I mean, I shouldn't have to worry about my car parked in my driveway,
+[00:59:06.420 --> 00:59:08.080]   whether somebody's going to break into it.
+[00:59:08.460 --> 00:59:11.500]   I wake up in the night thinking when I hear something,
+[00:59:11.860 --> 00:59:14.780]   these days I feel like, oh, somebody's breaking in or something.
+[00:59:14.880 --> 00:59:17.040]   I check my backyard, check my cameras.
+[00:59:17.500 --> 00:59:20.760]   So it's wreaking havoc, and it's just not me.
+[00:59:20.760 --> 00:59:23.480]   A lot of my neighbors were planning to come,
+[00:59:23.480 --> 00:59:26.020]   but the meeting got adjourned a few times.
+[00:59:26.020 --> 00:59:28.780]   Unfortunately, not many people could make it today.
+[00:59:28.780 --> 00:59:31.700]   But I speak on everybody's behalf that we're really concerned.
+[00:59:31.700 --> 00:59:33.880]   I don't know what we can do.
+[00:59:33.880 --> 00:59:38.200]   Maybe a police taking a round.
+[00:59:38.200 --> 00:59:39.540]   I really don't know.
+[00:59:39.540 --> 00:59:41.080]   I just wanted to raise my concern
+[00:59:41.080 --> 00:59:45.500]   that it has become a very annoying thing,
+[00:59:45.500 --> 00:59:48.500]   And those criminals are not afraid.
+[00:59:48.500 --> 00:59:49.760]   Which development was it?
+[00:59:49.760 --> 00:59:50.160]   I missed that.
+[00:59:50.160 --> 00:59:54.120]   This is Metroponic States.
+[00:59:54.120 --> 00:59:57.760]   I'm the ward over there.
+[00:59:57.760 --> 00:59:58.860]   I'm in charge of the ward.
+[00:59:58.860 --> 01:00:00.420]   It's every development over there.
+[01:00:00.420 --> 01:00:01.820]   I've got a call to the chief.
+[01:00:01.820 --> 01:00:07.900]   And I wanted to talk to Gigi, Timmy McCauley.
+[01:00:07.900 --> 01:00:09.740]   There's a lot of break-ins going on.
+[01:00:09.740 --> 01:00:12.860]   They stole six cars last week.
+[01:00:12.860 --> 01:00:15.820]   They broke into four houses, and nothing's getting done.
+[01:00:15.820 --> 01:00:17.560]   I'm waiting for the chief to get back to me.
+[01:00:17.560 --> 01:00:21.020]   You could just bring that to him.
+[01:00:21.020 --> 01:00:22.360]   It's not in Mazaponics Hills.
+[01:00:22.360 --> 01:00:23.740]   It's on the other side.
+[01:00:23.740 --> 01:00:25.760]   But there's all kinds of break-ins,
+[01:00:25.760 --> 01:00:28.980]   and they want to know why nobody's taking care of it.
+[01:00:28.980 --> 01:00:30.560]   Just talk to him.
+[01:00:30.560 --> 01:00:31.260]   Thank you.
+[01:00:31.260 --> 01:00:32.560]   We did talk to the police.
+[01:00:32.560 --> 01:00:35.080]   I just wanted to raise it to you guys.
+[01:00:35.080 --> 01:00:36.060]   I have a call-in to him.
+[01:00:36.060 --> 01:00:37.500]   I'm waiting for him to get back to me.
+[01:00:37.500 --> 01:00:38.080]   Thank you.
+[01:00:38.080 --> 01:00:38.540]   Thank you.
+[01:00:38.540 --> 01:00:39.100]   Yeah, no, no.
+[01:00:39.100 --> 01:00:39.600]   Thank you.
+[01:00:42.860 --> 01:00:46.720]   Is there anyone else in the public who wishes to be heard this evening?
+[01:00:47.720 --> 01:00:48.580]   Good evening.
+[01:01:12.860 --> 01:01:15.680]   Go ahead, sir. Just state your name, please.
+[01:01:15.920 --> 01:01:16.900]   Good evening, everybody.
+[01:01:17.860 --> 01:01:21.420]   My name is Enrique Mercado, and I've been a resident of Old Bridge for 12 years.
+[01:01:21.680 --> 01:01:31.160]   I'm following up on behalf of my wife, Crystal Mercado, who has previously raised concerns regarding the significant price discrepancies within the township's before and after care program options.
+[01:01:31.680 --> 01:01:42.620]   We've been advocating our concern to you to address the financial burden placed on the before care families who are effectively subsidizing about 38% of the combined program tuition for before and after care.
+[01:01:42.860 --> 01:01:46.940]   to support this information I prepared spreadsheets outlining the actual
+[01:01:46.940 --> 01:01:50.580]   hourly monthly rates for all three program options in September and October
+[01:01:50.580 --> 01:01:54.840]   based solely on the enrollment data total outgoing costs and billable hours
+[01:01:54.840 --> 01:01:59.880]   provided by your offices these documents also reference our Oprah requests which
+[01:01:59.880 --> 01:02:05.340]   was proposed that included $45,000 food budget for this school year since before
+[01:02:05.340 --> 01:02:08.680]   care students do not receive food the cost should not be factored into their
+[01:02:08.680 --> 01:02:14.080]   tuition. On the right side of page one of the document I provided, you will see, based on the
+[01:02:14.080 --> 01:02:19.860]   district's own numbers, the fair monthly fees for five days a week in September. They outline, as it
+[01:02:19.860 --> 01:02:27.380]   shows, $2.60 for before care, $3.90 for after care, and $6.50 for the combined program. On page two of
+[01:02:27.380 --> 01:02:32.520]   the document that's been provided, based on the district's own numbers, for October, it would be
+[01:02:32.520 --> 01:02:40.600]   250 for before care 375 for aftercare and 625 for the combined program currently on the left side of
+[01:02:40.600 --> 01:02:47.080]   the document these families are charged 340 for before care 390 for aftercare and only 450 for
+[01:02:47.080 --> 01:02:52.680]   the combined option which is a 38 discount that proportionally that disproportionately impacts
+[01:02:52.680 --> 01:02:57.720]   before care families at this point the only program that is fairly priced is just strictly
+[01:02:57.720 --> 01:03:02.980]   the aftercare program. My wife and I have invested significant time in addressing this issue because
+[01:03:02.980 --> 01:03:07.920]   it affects not only our family's finances, but all beforecare families who have been overcharged
+[01:03:07.920 --> 01:03:12.280]   for years. While we understand that a full analysis is underway for next year's rates,
+[01:03:12.460 --> 01:03:17.080]   we want to share with you the factual current rates of what should be in place each month for
+[01:03:17.080 --> 01:03:21.780]   the school year based on the program's total monthly expenses. Now, I understand that hindsight
+[01:03:21.780 --> 01:03:25.840]   is always 20-20, so it's easy to backtrack all of the numbers and figure it out this way,
+[01:03:25.940 --> 01:03:34.980]   But this is just to show you how grossly overcharged we've been for the before care program and how undercharged the before and after care combined rates actually are.
+[01:03:35.120 --> 01:03:36.100]   Thank you for your time.
+[01:03:41.340 --> 01:03:44.320]   Is there anyone else in the public who wishes to be heard?
+[01:03:55.940 --> 01:04:06.040]   My name is Gitanjali Verma, and I live in Winding Brook next to Rocky Creek.
+[01:04:06.340 --> 01:04:15.180]   It's almost the same development as Saeed, and it's just a big growing concern about the
+[01:04:15.180 --> 01:04:16.360]   safety in our neighborhood.
+[01:04:16.640 --> 01:04:19.840]   These break-ins are happening during the day.
+[01:04:19.840 --> 01:04:26.720]   I have a video of a guy coming at 10 30 and stealing someone's car and then I have videos
+[01:04:26.720 --> 01:04:34.160]   of them coming down our street and we live in a cul-de-sac and that street has the most number of
+[01:04:34.160 --> 01:04:43.140]   kids small kids playing outside and these guys come during the day imagine you have children
+[01:04:43.140 --> 01:04:47.480]   grandchildren would you like to be living on the street we pay the highest number of taxes
+[01:04:47.480 --> 01:04:50.060]   it's a beautiful community
+[01:04:50.060 --> 01:04:52.540]   we're all very close
+[01:04:52.540 --> 01:04:54.420]   knit but it is scary
+[01:04:54.420 --> 01:04:58.560]   I mean when are they going to do something
+[01:04:58.560 --> 01:05:00.380]   this was
+[01:05:00.380 --> 01:05:02.600]   when we first moved in
+[01:05:02.600 --> 01:05:04.100]   there were grandparents
+[01:05:04.100 --> 01:05:06.300]   that were taken to the basement
+[01:05:06.300 --> 01:05:07.900]   and held
+[01:05:07.900 --> 01:05:10.380]   and then after that
+[01:05:10.380 --> 01:05:12.100]   I heard that we got security
+[01:05:12.100 --> 01:05:13.400]   I mean police coming
+[01:05:13.400 --> 01:05:14.860]   surveillance at night
+[01:05:14.860 --> 01:05:16.640]   now we don't see that anymore
+[01:05:16.640 --> 01:05:24.000]   I mean, they're becoming a lot braver and more gutsier and coming down cul-de-sacs,
+[01:05:24.480 --> 01:05:27.620]   not, you know, streets that have just intersections.
+[01:05:28.040 --> 01:05:29.100]   Are you in Rocky Creek?
+[01:05:29.360 --> 01:05:30.460]   I'm in Winding Brook.
+[01:05:30.620 --> 01:05:32.120]   Okay, well, they like that.
+[01:05:38.900 --> 01:05:42.660]   Yeah, but I mean, okay, what is your action?
+[01:05:43.540 --> 01:05:44.960]   How are you going to proceed?
+[01:05:44.960 --> 01:05:46.180]   What's our next step?
+[01:05:46.340 --> 01:05:47.980]   What's plan A, B, C?
+[01:05:51.460 --> 01:05:54.020]   I mean, can we at least have police surveillance
+[01:05:54.020 --> 01:05:56.980]   during the day, too, and night?
+[01:05:58.260 --> 01:06:00.240]   John, can I, I'm sorry, Councilman Murphy.
+[01:06:00.240 --> 01:06:02.580]   I don't even know if that's going to help.
+[01:06:05.260 --> 01:06:08.780]   I'm going to follow up with Chief Montagna and patrol.
+[01:06:09.040 --> 01:06:10.860]   I mean, we have so many kids.
+[01:06:10.860 --> 01:06:13.680]   Today was freezing cold, and there are kids
+[01:06:13.680 --> 01:06:15.480]   playing outside on our street.
+[01:06:16.340 --> 01:06:20.580]   I love our street, but, you know, it's scary.
+[01:06:22.780 --> 01:06:24.600]   I'm going to get, excuse me, I'm sorry.
+[01:06:24.840 --> 01:06:26.160]   I'm Anna, the business administrator.
+[01:06:26.280 --> 01:06:27.140]   I'm going to give you my card.
+[01:06:27.220 --> 01:06:28.260]   Can you just shoot me an email?
+[01:06:28.380 --> 01:06:31.660]   Because I'll follow up with the chief and patrol tomorrow.
+[01:06:32.460 --> 01:06:35.080]   And that way you have my contact information.
+[01:06:35.200 --> 01:06:38.720]   You could send me an email so I have, you know, to get back to you.
+[01:06:38.720 --> 01:06:41.400]   There are neighbors that have invested in guns.
+[01:06:43.260 --> 01:06:45.260]   I mean, do I have to go out and buy one?
+[01:06:46.340 --> 01:06:59.580]   I don't want to do that.
+[01:06:59.580 --> 01:07:05.820]   Just on that issue, I mean, obviously Anna will speak to the police chief, but you certainly
+[01:07:05.820 --> 01:07:09.620]   don't want to disclose publicly the way it's going to be addressed, right?
+[01:07:09.620 --> 01:07:14.660]   I mean, there needs to be communication, but things don't want to be disclosed publicly
+[01:07:14.660 --> 01:07:16.660]   so that the bad guys know what's going on.
+[01:07:16.660 --> 01:07:19.980]   So you just have to be sensitive to that as well, right?
+[01:07:19.980 --> 01:07:25.540]   They can easily watch these meetings on YouTube, and you always have to have the discretion
+[01:07:25.540 --> 01:07:35.680]   in who you have discussions with because, unfortunately, you just never know, right?
+[01:07:35.680 --> 01:07:39.760]   Is there anyone else in the public who wishes to be heard?
+[01:07:39.760 --> 01:07:40.760]   Anyone?
+[01:07:40.760 --> 01:07:41.760]   No?
+[01:07:41.760 --> 01:07:45.620]   No, okay. See no hands. I'll ask for a motion. Oh
+[01:07:48.780 --> 01:07:52.760]   My name is Sagar Kumar. I'm in the same development as my neighbor
+[01:07:55.080 --> 01:07:59.600]   So I've been an old resident of old bridge for about over 20 years
+[01:07:59.600 --> 01:08:05.240]   I recently moved into this development hasn't even been a year and I can reference
+[01:08:05.520 --> 01:08:14.620]   five it's five to six incidents within a 30-day time like spanning from 2 30 a.m. to even 1 p.m.
+[01:08:15.300 --> 01:08:19.780]   people coming in like we have we have it I can show you a video somebody coming to a driveway
+[01:08:19.780 --> 01:08:27.080]   checking a car to try to open it up secondly we have videos of actually a car being taken away
+[01:08:27.080 --> 01:08:33.460]   we have videos of you know obviously suspicious activity people roaming around like I've lived
+[01:08:33.460 --> 01:08:39.380]   old bridge for 20 years i never i never felt like this way that i had to come here on a one day
+[01:08:39.380 --> 01:08:46.740]   evening and talk to you guys so it's i know i know you've followed up with the chief i know there
+[01:08:46.740 --> 01:08:51.620]   there's a process around that you've shared your email but like you got to reassure like the public
+[01:08:51.620 --> 01:08:57.860]   a little bit more especially being old bridge such a safe sound community can i ask a question if i
+[01:08:57.860 --> 01:09:04.620]   could I'm sorry prior to coming tonight did you relay this information these
+[01:09:04.620 --> 01:09:08.960]   videos have you provided information to the police department our neighbors have
+[01:09:08.960 --> 01:09:16.880]   yes they have yeah I know I just just wanted because no one had indicated that
+[01:09:16.880 --> 01:09:23.660]   that were this case I mean see if you like understood 12 past 12 1:00 a.m. to
+[01:09:23.660 --> 01:09:28.700]   and 3 and that's like we hear about that in all of the townships but if some if you have to feel
+[01:09:28.700 --> 01:09:33.920]   if you have to like think twice to just have a walk in the afternoon in your own development
+[01:09:33.920 --> 01:09:38.460]   right and something might happen that's just ridiculous yeah i just want to make sure that
+[01:09:38.460 --> 01:09:45.740]   the information was provided to the right yeah okay i feel your pain i feel your pain and i'm
+[01:09:45.740 --> 01:09:53.320]   sure the police department does also i know many incidents when they have encountered people have
+[01:09:53.320 --> 01:09:59.020]   done illegal things and brought them to the county, and it's like a revolving door, unfortunately.
+[01:09:59.280 --> 01:10:00.340]   They're very emboldened.
+[01:10:00.340 --> 01:10:06.500]   I know the mayor even spoke to the attorney general about this, because what happens is
+[01:10:06.500 --> 01:10:14.980]   these group of people use juveniles, I'll say juveniles, like 17, 18, going to get cars,
+[01:10:15.080 --> 01:10:21.860]   so they don't get the same penalty that adults would, and it's wrong, and I don't want anyone
+[01:10:21.860 --> 01:10:28.220]   to live in fair we all take public safety very seriously in this town i know that i've had
+[01:10:28.220 --> 01:10:33.300]   conversations with the chief and just as the attorney said we can't disclose like you know
+[01:10:33.300 --> 01:10:39.260]   at a meeting what's going on but we're not ignoring you we're addressing it i'm sure the
+[01:10:39.260 --> 01:10:45.300]   policemen that are here today understand what's going on and it is scary but they're getting more
+[01:10:45.300 --> 01:10:49.700]   and more emboldened you hear it on the news all the time that it's a revolving door that they
+[01:10:49.700 --> 01:10:54.940]   catch these people and then they let them out it's unacceptable and we would like to change that it
+[01:10:54.940 --> 01:11:01.820]   puts the police at risk you at risk but um it's very very frustrating so we are addressing it and
+[01:11:01.820 --> 01:11:07.900]   there are things that are going to be done and I'm so glad that you do have the videos and everything
+[01:11:07.900 --> 01:11:14.200]   I can only suggest if you have cars um if you have room in your garage put them in the garage
+[01:11:14.200 --> 01:11:19.540]   lock them at night, and then, you know, have a community watch when you do see these things,
+[01:11:19.880 --> 01:11:25.800]   report them ASAP. And I'm very sorry that you're going through this, but we're not ignoring it
+[01:11:25.800 --> 01:11:31.020]   up here, and the police are not ignoring it. I appreciate that, but just like you said,
+[01:11:31.080 --> 01:11:36.780]   it's like the catch-22. It is. It is. It's very frustrating. And I can tell you in this town,
+[01:11:37.120 --> 01:11:41.800]   we send them to the county when they are caught, and then they let them out. It's unacceptable.
+[01:11:42.220 --> 01:11:45.400]   It's unacceptable in civil society even conduct like that.
+[01:11:45.400 --> 01:11:48.760]   So doesn't that warrant, like, updating the laws or something like that?
+[01:11:48.880 --> 01:11:49.980]   Yeah, we're a municipality.
+[01:11:50.400 --> 01:11:51.880]   We're dealing with the state.
+[01:11:52.000 --> 01:11:52.740]   That's the problem.
+[01:11:53.460 --> 01:11:55.240]   You know, we agree with you.
+[01:11:55.600 --> 01:11:56.460]   We agree with you.
+[01:11:57.360 --> 01:11:57.880]   Okay?
+[01:11:58.340 --> 01:12:03.520]   I just want to add, our police officers' hands are tied because of the rules of the attorney general.
+[01:12:03.520 --> 01:12:08.480]   Like Councilman Greenberg said, they get arrested and then they're turned loose again.
+[01:12:08.680 --> 01:12:10.880]   Well, then we escalate, right?
+[01:12:11.120 --> 01:12:13.660]   We shouldn't just stop at that first branch.
+[01:12:14.040 --> 01:12:19.400]   Do what needs to be done to reassure the security of the overage and the residents.
+[01:12:20.060 --> 01:12:22.040]   That's all comes down from the Attorney General.
+[01:12:22.280 --> 01:12:27.100]   Yeah, and we pay north of $24,000 in taxes a year, right?
+[01:12:28.040 --> 01:12:28.920]   I agree.
+[01:12:29.600 --> 01:12:33.040]   Well, these gangs, what they do is they hire juveniles
+[01:12:33.040 --> 01:12:36.980]   because they know they're going to get out the next day or that night.
+[01:12:36.980 --> 01:12:38.740]   Yeah, you know, that's one thing.
+[01:12:38.860 --> 01:12:41.780]   I mean, the thing is, the governor has to change it.
+[01:12:42.180 --> 01:12:44.320]   He has to have stronger rules.
+[01:12:47.380 --> 01:12:48.920]   And I think...
+[01:12:52.920 --> 01:12:59.420]   I can't come up more than once.
+[01:13:00.140 --> 01:13:01.440]   What needs to be done?
+[01:13:01.600 --> 01:13:02.000]   Oh, sorry.
+[01:13:03.220 --> 01:13:03.800]   Oh, you can't?
+[01:13:03.800 --> 01:13:05.100]   Yeah, there's only...
+[01:13:05.100 --> 01:13:07.200]   Someone else can come up if you want.
+[01:13:08.860 --> 01:13:09.580]   but no exchange.
+[01:13:09.680 --> 01:13:11.500]   Let's try to deal with them talking.
+[01:13:11.820 --> 01:13:13.860]   I also represent the same group.
+[01:13:13.920 --> 01:13:14.080]   Yeah.
+[01:13:14.160 --> 01:13:16.980]   I'm from Winding Group, and I've lived in Old Bridge.
+[01:13:17.120 --> 01:13:18.960]   My name is Sunita Kurulani, by the way.
+[01:13:19.100 --> 01:13:20.240]   Sorry, I'm Sunita.
+[01:13:20.820 --> 01:13:24.140]   And we've lived in Old Bridge for 21 years.
+[01:13:24.560 --> 01:13:27.000]   Both my kids were born and brought up here.
+[01:13:27.740 --> 01:13:28.840]   We call this home.
+[01:13:29.500 --> 01:13:33.080]   And in the past, I think, like, five years,
+[01:13:33.080 --> 01:13:34.480]   it's been, like, really bad.
+[01:13:35.640 --> 01:13:38.900]   Prior to that, we didn't see anything as bad.
+[01:13:40.600 --> 01:13:45.400]   Kids, we were allowed to play outside without watching
+[01:13:45.400 --> 01:13:46.760]   because we live in a cul-de-sac.
+[01:13:47.460 --> 01:13:50.540]   And now it's really, really getting scary.
+[01:13:50.800 --> 01:13:53.280]   Right now, me and my husband are out,
+[01:13:53.880 --> 01:13:55.960]   and my daughter just came back from college,
+[01:13:56.140 --> 01:13:58.420]   and immediately I had to put the security on
+[01:13:58.420 --> 01:14:01.140]   because kids, they don't put the security on.
+[01:14:01.140 --> 01:14:01.960]   They forget.
+[01:14:02.680 --> 01:14:05.600]   But I'm not talking about right now.
+[01:14:05.640 --> 01:14:09.800]   you know it's night at least in the mornings also we have to make sure when the kids are like just
+[01:14:09.800 --> 01:14:17.900]   home we always have to make sure that security is on you know because it's like they just come and
+[01:14:17.900 --> 01:14:24.380]   open the door and try opening the cars try opening any door that is left open you know like meaning
+[01:14:24.380 --> 01:14:31.540]   unlocked so it's kind of every time you have to keep an eye on the you know camera and driveway
+[01:14:31.540 --> 01:14:34.780]   and who is coming into the cul-de-sac,
+[01:14:34.900 --> 01:14:38.960]   any contractors, anybody that we don't know
+[01:14:38.960 --> 01:14:40.780]   who comes for a mowing or,
+[01:14:41.320 --> 01:14:43.620]   it's like, it's not easy, right?
+[01:14:43.780 --> 01:14:45.240]   Paying so much of taxes
+[01:14:45.240 --> 01:14:46.640]   and we don't have the peace of mind
+[01:14:46.640 --> 01:14:47.620]   that we used to have.
+[01:14:48.480 --> 01:14:53.320]   So just, yeah, just please let us know,
+[01:14:53.400 --> 01:14:56.620]   you know, like, I mean, we want to see some change,
+[01:14:56.700 --> 01:14:59.700]   you know, we haven't seen anything really happening.
+[01:14:59.860 --> 01:15:03.160]   so we really appreciate if something could change
+[01:15:03.160 --> 01:15:04.900]   and make our lives more peaceful.
+[01:15:05.920 --> 01:15:07.160]   Thank you.
+[01:15:07.160 --> 01:15:08.800]   - Everybody, thank you very much.
+[01:15:12.300 --> 01:15:14.580]   Anyone else from the public wish to be heard?
+[01:15:16.680 --> 01:15:19.020]   Okay, seeing no hands, I'll ask for a motion,
+[01:15:19.020 --> 01:15:20.180]   close the public.
+[01:15:21.580 --> 01:15:23.540]   - Moved by Council Vice President,
+[01:15:23.540 --> 01:15:26.140]   second by Councilman Asatouli, all in favor?
+[01:15:26.140 --> 01:15:27.220]   - Aye.
+[01:15:27.220 --> 01:15:29.240]   - Public comment, portions closed.
+[01:15:29.240 --> 01:15:31.900]   - Council member comments, Councilman Asatouli.
+[01:15:31.900 --> 01:15:32.900]   - Yes, thank you.
+[01:15:33.880 --> 01:15:35.240]   I'm really sorry to hear what's happening to you,
+[01:15:35.240 --> 01:15:37.800]   we all are, but I know this police department,
+[01:15:37.800 --> 01:15:39.420]   they're aware of it, and I know 100%,
+[01:15:39.420 --> 01:15:41.440]   we've made them aware of things, and they're on it.
+[01:15:41.440 --> 01:15:42.320]   Can't tell you what's happening,
+[01:15:42.320 --> 01:15:44.280]   but there's definitely something happening, for sure.
+[01:15:47.500 --> 01:15:49.720]   I just want to say, on a lighter note,
+[01:15:49.720 --> 01:15:52.100]   I just want to say congratulations
+[01:15:52.100 --> 01:15:55.000]   to the girls' high school volleyball team.
+[01:15:55.000 --> 01:15:58.080]   State champs, come on, on Old Bridge, New Jersey,
+[01:15:58.080 --> 01:16:00.880]   First time, first time in history, I think I knocked my mic out.
+[01:16:01.440 --> 01:16:02.840]   First time in, look, I knocked it out.
+[01:16:03.400 --> 01:16:05.640]   First time in history, they won state champs.
+[01:16:05.680 --> 01:16:07.280]   I was at the game, it went five sets.
+[01:16:07.620 --> 01:16:08.440]   It was phenomenal.
+[01:16:08.640 --> 01:16:10.640]   One, two, one, it was like 500 people there.
+[01:16:10.940 --> 01:16:12.900]   But these girls played till the end.
+[01:16:13.280 --> 01:16:14.840]   It was like, Oprah's proud.
+[01:16:15.040 --> 01:16:16.360]   It was so exciting to watch them.
+[01:16:16.720 --> 01:16:19.680]   First time in history, state champs, they got rings, parades.
+[01:16:20.060 --> 01:16:20.940]   It was just phenomenal.
+[01:16:20.940 --> 01:16:25.880]   You know, my daughter's done JV, next year she's on varsity.
+[01:16:26.060 --> 01:16:28.040]   So yeah, but it was exciting because a lot of sports,
+[01:16:28.080 --> 01:16:33.400]   towns. A lot of good stuff is happening. And I just wanted to say also, I just wanted to thank
+[01:16:33.400 --> 01:16:42.720]   everybody, my colleagues, my friends, my supporters, my family, Anita, Mary, Eric, everybody on this
+[01:16:42.720 --> 01:16:50.280]   council, the administration, all of you, the cops, public safety, everybody in town for your support.
+[01:16:51.000 --> 01:16:56.040]   I wouldn't be able to do my job and get reelected and do it right if it wasn't for all of you.
+[01:16:56.300 --> 01:16:58.100]   You make my job really easy.
+[01:16:58.300 --> 01:17:03.780]   And Danny, Nicole, all you little young'uns in Conor going out to Brook, hustling.
+[01:17:04.400 --> 01:17:05.740]   We were doing it for the right reasons.
+[01:17:05.920 --> 01:17:06.700]   Never forget that.
+[01:17:07.440 --> 01:17:09.620]   It always wins when you do the right thing.
+[01:17:10.240 --> 01:17:13.260]   And I'm so thankful that I was able to win.
+[01:17:13.340 --> 01:17:14.180]   It's not a win for me.
+[01:17:15.260 --> 01:17:16.420]   It's a win for Old Bridge.
+[01:17:17.080 --> 01:17:19.720]   As I was campaigning and going around, I asked one question.
+[01:17:20.100 --> 01:17:21.220]   And they go, well, what are you going to do?
+[01:17:22.260 --> 01:17:23.780]   And I turned around and said one thing.
+[01:17:24.420 --> 01:17:25.520]   It's not what I'm going to do.
+[01:17:26.020 --> 01:17:31.620]   it's what's important to you and when you ask that question just like the residents coming up
+[01:17:31.620 --> 01:17:36.500]   it's not about what we can do it's what we can do for you and we appreciate it so to the
+[01:17:36.500 --> 01:17:42.500]   administration thank you to everybody on the dais everybody at home and to my family my wife my kids
+[01:17:42.500 --> 01:17:47.780]   i love you i know i'm wild at times but um this is the right thing to do and i'm so proud to serve
+[01:17:47.780 --> 01:17:52.020]   here for the next four years because i do believe old bridge is one of the most beautiful towns and
+[01:17:52.020 --> 01:17:57.380]   and I've been here 21 years, and I'm proud to call this my home for me, my family, and my future.
+[01:17:57.560 --> 01:18:03.000]   So God bless America, God bless Old Bridge, and God bless every single one of you.
+[01:18:03.220 --> 01:18:07.300]   And I thank you, and I promise you, I will never let you down.
+[01:18:08.020 --> 01:18:09.360]   Thank you all. God bless.
+[01:18:10.420 --> 01:18:11.480]   Councilman De Palma.
+[01:18:12.240 --> 01:18:12.760]   Thank you.
+[01:18:13.480 --> 01:18:16.820]   I won't be as enthusiastic as Councilman Assetulli,
+[01:18:16.820 --> 01:18:22.880]   But congratulations to the Old Bridge Girls Volleyball team on your state championship.
+[01:18:23.780 --> 01:18:31.060]   Also, congratulations to the Old Bridge Marching Knights on your national championship of the U.S. bands.
+[01:18:33.880 --> 01:18:38.540]   It's not always going to be about sports when we're congratulating folks, but it's still about the high school.
+[01:18:38.700 --> 01:18:40.260]   So congratulations to them.
+[01:18:40.260 --> 01:18:47.340]   And then prior to that, we had a state championships with the girls' soccer, winning the GNCs for the first time.
+[01:18:47.420 --> 01:18:49.000]   So there's a lot of stuff going on.
+[01:18:49.740 --> 01:18:54.540]   I wish I could be talking about the football team, but they had one heck of a season this year.
+[01:18:54.680 --> 01:18:57.620]   I was down at the game on Friday night down in Washington Township.
+[01:18:59.160 --> 01:19:01.720]   Disappointing loss, but those kids fought to the end.
+[01:19:02.360 --> 01:19:06.420]   And, you know, congratulations to everyone in the fall seasons.
+[01:19:09.280 --> 01:19:17.780]   Also, the mayor and I had the privilege last week of being at the high school for the ribbon cutting of the Ulbridge High School Military Wall of Honor.
+[01:19:18.360 --> 01:19:19.820]   It was such a nice event.
+[01:19:19.820 --> 01:19:32.340]   Dr. Sasso did a wonderful job with his administration as well as Woodshop creating all the different plaques and getting everything together.
+[01:19:32.600 --> 01:19:37.860]   It was a wonderful event with a lot of our military that graduated the high school.
+[01:19:38.540 --> 01:19:41.040]   I know that they are still looking for folks
+[01:19:41.040 --> 01:19:44.500]   that may have graduated, that went on to serve the country.
+[01:19:44.500 --> 01:19:48.080]   So if you are listening and you have not either
+[01:19:48.080 --> 01:19:49.200]   reached out to the high school
+[01:19:49.200 --> 01:19:50.540]   or they have not reached out to you,
+[01:19:50.540 --> 01:19:53.300]   please get in contact with them.
+[01:19:53.300 --> 01:19:56.720]   They're looking to add as many of the folks
+[01:19:56.720 --> 01:19:59.920]   that went to Old Bridge, it could be Cedar Ridge
+[01:19:59.920 --> 01:20:03.460]   and Madison as well, not just Old Bridge High School,
+[01:20:03.460 --> 01:20:06.360]   that graduated and went on to serve our country.
+[01:20:07.260 --> 01:20:10.080]   And with that, just also thank you to our veterans.
+[01:20:10.080 --> 01:20:14.360]   We didn't have a meeting prior to Veterans Day,
+[01:20:14.360 --> 01:20:17.080]   so thank you all very much for your service.
+[01:20:18.200 --> 01:20:19.480]   Also with the schools,
+[01:20:19.480 --> 01:20:22.380]   just also a congratulations to Dr. Sasso
+[01:20:22.380 --> 01:20:24.880]   for being named the new superintendent.
+[01:20:24.880 --> 01:20:27.080]   I'm sure each one of us up here are looking forward
+[01:20:27.080 --> 01:20:29.020]   to working with him in the future
+[01:20:29.020 --> 01:20:31.020]   and getting some real collaboration
+[01:20:31.020 --> 01:20:34.220]   between the township as well as the Board of Education.
+[01:20:37.140 --> 01:20:40.520]   Just to address one issue, so I know the before and after care,
+[01:20:40.520 --> 01:20:44.900]   I've had conversations with the residents that came up here.
+[01:20:44.900 --> 01:20:47.460]   So we are working on a number of solutions,
+[01:20:47.460 --> 01:20:48.460]   calculations of it.
+[01:20:48.460 --> 01:20:51.940]   There's just a lot going on when it comes.
+[01:20:51.940 --> 01:20:54.320]   I know we're looking to get some things done,
+[01:20:54.320 --> 01:20:57.160]   but obviously some of these things
+[01:20:57.160 --> 01:20:58.840]   may take longer than everybody wants,
+[01:20:58.840 --> 01:21:00.840]   but we are working on it.
+[01:21:02.060 --> 01:21:06.140]   Nothing that comes up here will go on deaf ears.
+[01:21:06.140 --> 01:21:08.380]   we are looking to address everything
+[01:21:08.380 --> 01:21:11.340]   that our residents do come up and talk to us.
+[01:21:12.620 --> 01:21:14.960]   And for the residents that came up specifically
+[01:21:14.960 --> 01:21:16.380]   about some of the stuff that's happening
+[01:21:16.380 --> 01:21:19.820]   in their neighborhood, obviously we have two officers
+[01:21:19.820 --> 01:21:21.900]   that sit in this courtroom with us
+[01:21:21.900 --> 01:21:24.480]   every single time we have a council meeting.
+[01:21:24.480 --> 01:21:25.800]   They will be taking that back.
+[01:21:25.800 --> 01:21:28.580]   I know probably a number of us, if not,
+[01:21:28.580 --> 01:21:29.960]   have already reached out to the chief
+[01:21:29.960 --> 01:21:32.320]   by text message or email.
+[01:21:32.320 --> 01:21:34.300]   Things like that will be addressed.
+[01:21:34.300 --> 01:21:38.600]   As our attorney said, it's kind of hard for us to come up here and say, well, we're going
+[01:21:38.600 --> 01:21:42.060]   to send patrols in there three times a night or four times a night or whatever that might
+[01:21:42.060 --> 01:21:45.340]   be just because we can't let anyone know what's going on.
+[01:21:45.340 --> 01:21:47.760]   But those concerns will be addressed.
+[01:21:47.960 --> 01:21:52.460]   Our police department has been phenomenal in addressing any and all concerns.
+[01:21:53.240 --> 01:21:56.840]   Sometimes it may not be as fast as folks would like.
+[01:21:57.280 --> 01:22:00.140]   It's just a matter of catching those folks in the act.
+[01:22:01.020 --> 01:22:02.300]   It's happened in my neighborhood.
+[01:22:02.860 --> 01:22:06.940]   We were lucky enough that that person was caught in the act.
+[01:22:07.560 --> 01:22:10.940]   It just, circumstances have to dictate us
+[01:22:10.940 --> 01:22:13.520]   in order to be the right place at the right time
+[01:22:13.520 --> 01:22:14.900]   and those folks to get caught.
+[01:22:14.980 --> 01:22:17.540]   I know our police department will do everything they can,
+[01:22:18.100 --> 01:22:20.780]   whether it's regular patrol, anti-crime patrol,
+[01:22:20.880 --> 01:22:21.700]   whatever that might be,
+[01:22:21.760 --> 01:22:23.300]   to address the concerns of those residents.
+[01:22:25.380 --> 01:22:29.760]   And finally, just everyone have a wonderful and happy holiday.
+[01:22:30.280 --> 01:22:31.440]   Happy Thanksgiving to everyone.
+[01:22:31.560 --> 01:22:33.400]   and I hope you enjoy it with your family.
+[01:22:33.400 --> 01:22:34.160]   Thank you.
+[01:22:35.460 --> 01:22:37.800]   - Councilman Murphy.
+[01:22:37.800 --> 01:22:40.360]   - First of all, everybody have a happy Thanksgiving.
+[01:22:41.800 --> 01:22:43.720]   I'm finishing up my second term.
+[01:22:43.720 --> 01:22:47.860]   My last meeting will probably be December 9th,
+[01:22:47.860 --> 01:22:49.460]   I think it is.
+[01:22:49.460 --> 01:22:50.740]   I just want to thank everybody
+[01:22:50.740 --> 01:22:52.580]   for being so supportive of me.
+[01:22:56.360 --> 01:23:00.840]   I've lived in Old Bridge over 66 years now,
+[01:23:00.840 --> 01:23:02.660]   And I think it's a great town.
+[01:23:02.760 --> 01:23:05.060]   There's some little problems here and there.
+[01:23:05.120 --> 01:23:07.840]   But other than that, I really believe that it's a great town.
+[01:23:08.660 --> 01:23:12.760]   So, again, thanks for everything, and I appreciate everybody.
+[01:23:13.160 --> 01:23:14.000]   Have a good Thanksgiving.
+[01:23:16.500 --> 01:23:18.800]   Council Vice President, Dr. Greenberg-Delley.
+[01:23:21.560 --> 01:23:27.940]   First of all, I feel the pain that the people in that neighborhood, all our neighborhoods, are going through a win for anything.
+[01:23:28.260 --> 01:23:35.940]   Public safety is our priority, and I'm sure the police department is focused on that for
+[01:23:35.940 --> 01:23:42.160]   your protection and safety, and I hope we do catch these criminals and they are prosecuted.
+[01:23:42.460 --> 01:23:48.540]   I want to say also congratulations to Dr. Sasso on becoming our next superintendent.
+[01:23:48.780 --> 01:23:54.180]   We look forward to working with him, and most of all, I wish everyone a healthy and happy
+[01:23:54.180 --> 01:23:57.920]   Thanksgiving, and keep in mind we have a lot to be thankful for.
+[01:23:58.260 --> 01:23:59.140]   Happy holiday.
+[01:24:00.360 --> 01:24:01.780]   Council President Silher.
+[01:24:01.940 --> 01:24:02.680]   Yeah, I agree.
+[01:24:02.800 --> 01:24:04.640]   We do have a lot to be thankful for.
+[01:24:05.180 --> 01:24:11.300]   And again, not to be, but we definitely heard you this evening and your concerns that you
+[01:24:11.300 --> 01:24:12.160]   shared with us.
+[01:24:12.460 --> 01:24:16.760]   And as residents, we have an obligation to just what we did with the other residents
+[01:24:16.760 --> 01:24:17.400]   with bonds.
+[01:24:17.860 --> 01:24:20.420]   We're here to hopefully help and protect you.
+[01:24:20.860 --> 01:24:22.780]   So I think that the message went out.
+[01:24:22.780 --> 01:24:27.900]   And I think that they're, as Dr. Greenberg said, I think they had already started doing
+[01:24:27.900 --> 01:24:33.760]   things of course not everything is publicized so hopefully we will have some you know some good
+[01:24:33.760 --> 01:24:39.520]   things that happen for you over there definitely we're going to try and I just wanted to mention
+[01:24:39.520 --> 01:24:46.460]   there was an international date event on Saturday and it's the mayor's cultural arts group and I
+[01:24:46.460 --> 01:24:52.880]   have to tell you this committee is absolutely fantastic they have so much enthusiasm they made
+[01:24:52.880 --> 01:24:57.860]   such a beautiful event sharing all the different cultures with us and that's so
+[01:24:57.860 --> 01:25:02.420]   important because there are so many it's so diverse in this town and that's what
+[01:25:02.420 --> 01:25:07.700]   makes us so great and we had absolutely a great time there was from music to
+[01:25:07.700 --> 01:25:12.860]   dance to food Nick anytime you see a cultural arts thing please try and stop
+[01:25:12.860 --> 01:25:20.100]   by and excuse me the best was Councilman Assetuli doing the electric slide that
+[01:25:20.100 --> 01:25:29.440]   That was quite a show, but anyway, it was a wonderful event, and that group really works
+[01:25:29.440 --> 01:25:33.460]   ultra hard to make it, you know, make Old Bridge a great place.
+[01:25:33.460 --> 01:25:39.520]   I want to thank everybody for coming tonight, and wish you a happy and a healthy Thanksgiving.
+[01:25:39.520 --> 01:25:40.520]   Thank you.
+[01:25:40.520 --> 01:25:41.520]   Motion?
+[01:25:41.520 --> 01:25:42.520]   Motion.
+[01:25:42.520 --> 01:25:43.520]   Motion.
+[01:25:43.520 --> 01:25:44.520]   Second.
+[01:25:44.520 --> 01:25:49.220]   Vice President, Dr. Greenberg-Belli, seconded by Councilman De Palma.
+[01:25:49.800 --> 01:25:50.920]   Councilman Asatouli?
+[01:25:51.300 --> 01:25:51.660]   Yes.
+[01:25:51.860 --> 01:25:52.900]   Councilman De Palma?
+[01:25:53.000 --> 01:25:53.280]   Yes.
+[01:25:53.700 --> 01:25:54.560]   Councilman Murphy?
+[01:25:54.860 --> 01:25:55.140]   Yes.
+[01:25:55.260 --> 01:25:57.140]   Council Vice President, Dr. Greenberg-Belli?
+[01:25:58.420 --> 01:25:59.060]   Yes.
+[01:25:59.480 --> 01:26:00.680]   Council Vice President, yes.
+[01:26:00.680 --> 01:26:00.940]   Yes.
+[01:26:01.460 --> 01:26:02.740]   Council President Sohar.
+[01:26:03.380 --> 01:26:10.760]   Meeting adjourned at 9.54, 8.54 p.m., sorry.
+[01:26:14.520 --> 01:26:44.500]   Thank you.
+[01:26:44.520 --> 01:27:06.300]   Thank you.
+output_txt: saving output to 'meetings/Old Bridge Township Council Meeting November 17th, 2025/work/whisper.part.txt'
+output_srt: saving output to 'meetings/Old Bridge Township Council Meeting November 17th, 2025/work/whisper.part.srt'
+
+whisper_print_timings:     load time =   780.75 ms
+whisper_print_timings:     fallbacks =   0 p /   0 h
+whisper_print_timings:      mel time =  1601.96 ms
+whisper_print_timings:   sample time = 22191.24 ms / 94170 runs (     0.24 ms per run)
+whisper_print_timings:   encode time = 126077.37 ms /   189 runs (   667.08 ms per run)
+whisper_print_timings:   decode time =   874.97 ms /   240 runs (     3.65 ms per run)
+whisper_print_timings:   batchd time = 76324.96 ms / 93552 runs (     0.82 ms per run)
+whisper_print_timings:   prompt time =     0.00 ms /     1 runs (     0.00 ms per run)
+whisper_print_timings:    total time = 228356.02 ms
+ggml_metal_free: deallocating

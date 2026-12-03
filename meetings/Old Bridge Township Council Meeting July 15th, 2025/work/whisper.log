@@ -1,0 +1,1459 @@
+load_backend: loaded BLAS backend from /opt/homebrew/Cellar/ggml/1.1.1/libexec/libggml-blas.so
+ggml_metal_device_init: tensor API disabled for pre-M5 and pre-A19 devices
+ggml_metal_library_init: using embedded metal library
+ggml_metal_library_compile_all: compiled 'fa_aux' library in 0.023 sec
+ggml_metal_library_compile_all: compiled 'fa_f16' library in 0.083 sec
+ggml_metal_library_compile_all: compiled 'fa_f32' library in 0.022 sec
+ggml_metal_library_compile_all: compiled 'fa_q4_0' library in 0.090 sec
+ggml_metal_library_compile_all: compiled 'fa_q4_1' library in 0.098 sec
+ggml_metal_library_compile_all: compiled 'fa_q5_0' library in 0.093 sec
+ggml_metal_library_compile_all: compiled 'fa_q5_1' library in 0.096 sec
+ggml_metal_library_compile_all: compiled 'fa_q8_0' library in 0.039 sec
+ggml_metal_library_compile_all: compiled 'fa_tensor' library in 0.006 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_f16' library in 0.030 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_f32' library in 0.074 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q4_0' library in 0.080 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q4_1' library in 0.037 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q5_0' library in 0.050 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q5_1' library in 0.020 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q8_0' library in 0.060 sec
+ggml_metal_library_compile_all: compiled 'mul_mv' library in 0.044 sec
+ggml_metal_library_compile_all: compiled 'mul_mv_mma' library in 0.108 sec
+ggml_metal_library_compile_all: compiled 'mul_mm' library in 0.072 sec
+ggml_metal_library_compile_all: compiled 'mul_mm_tensor' library in 0.072 sec
+ggml_metal_library_compile_all: compiled 'quantize' library in 0.088 sec
+ggml_metal_library_compile_all: compiled 'softmax' library in 0.022 sec
+ggml_metal_library_compile_all: compiled 'norm' library in 0.009 sec
+ggml_metal_library_compile_all: compiled 'unary' library in 0.011 sec
+ggml_metal_library_compile_all: compiled 'binbcast' library in 0.085 sec
+ggml_metal_library_compile_all: compiled 'reduce' library in 0.076 sec
+ggml_metal_library_compile_all: compiled 'tri' library in 0.076 sec
+ggml_metal_library_compile_all: compiled 'ssm' library in 0.068 sec
+ggml_metal_library_compile_all: compiled 'wkv' library in 0.064 sec
+ggml_metal_library_compile_all: compiled 'gated_delta_net' library in 0.052 sec
+ggml_metal_library_compile_all: compiled 'solve_tri' library in 0.014 sec
+ggml_metal_library_compile_all: compiled 'rope' library in 0.050 sec
+ggml_metal_library_compile_all: compiled 'conv' library in 0.046 sec
+ggml_metal_library_compile_all: compiled 'upscale' library in 0.025 sec
+ggml_metal_library_compile_all: compiled 'argsort' library in 0.078 sec
+ggml_metal_library_compile_all: compiled 'pool' library in 0.017 sec
+ggml_metal_library_compile_all: compiled 'misc' library in 0.017 sec
+ggml_metal_library_compile_all: loaded 37 libraries from embedded data in 0.108 sec (max single = 0.108 sec)
+ggml_metal_rsets_init: creating a residency set collection (keep_alive = 180 s)
+ggml_metal_device_init: GPU name:   MTL0 (Apple M2 Pro)
+ggml_metal_device_init: GPU family: MTLGPUFamilyApple8  (1008)
+ggml_metal_device_init: GPU family: MTLGPUFamilyMetal4  (5002)
+ggml_metal_device_init: simdgroup reduction   = true
+ggml_metal_device_init: simdgroup matrix mul. = true
+ggml_metal_device_init: has unified memory    = true
+ggml_metal_device_init: has bfloat            = true
+ggml_metal_device_init: has tensor            = false
+ggml_metal_device_init: use residency sets    = true
+ggml_metal_device_init: use shared buffers    = true
+ggml_metal_device_init: recommendedMaxWorkingSetSize  = 12713.12 MB
+load_backend: loaded MTL backend from /opt/homebrew/Cellar/ggml/1.1.1/libexec/libggml-metal.so
+load_backend: loaded CPU backend from /opt/homebrew/Cellar/ggml/1.1.1/libexec/libggml-cpu-apple_m2_m3.so
+whisper_init_from_file_with_params_no_state: loading model from 'models/ggml-large-v3-turbo.bin'
+whisper_init_with_params_no_state: use gpu    = 1
+whisper_init_with_params_no_state: flash attn = 1
+whisper_init_with_params_no_state: gpu_device = 0
+whisper_init_with_params_no_state: dtw        = 0
+whisper_init_with_params_no_state: devices    = 3
+whisper_init_with_params_no_state: backends   = 3
+whisper_model_load: loading model
+whisper_model_load: n_vocab       = 51866
+whisper_model_load: n_audio_ctx   = 1500
+whisper_model_load: n_audio_state = 1280
+whisper_model_load: n_audio_head  = 20
+whisper_model_load: n_audio_layer = 32
+whisper_model_load: n_text_ctx    = 448
+whisper_model_load: n_text_state  = 1280
+whisper_model_load: n_text_head   = 20
+whisper_model_load: n_text_layer  = 4
+whisper_model_load: n_mels        = 128
+whisper_model_load: ftype         = 1
+whisper_model_load: qntvr         = 0
+whisper_model_load: type          = 5 (large v3)
+whisper_model_load: adding 1609 extra tokens
+whisper_model_load: n_langs       = 100
+whisper_model_load:         MTL0 total size =  1623.92 MB
+whisper_model_load: model size    = 1623.92 MB
+whisper_backend_init_gpu: device 0: BLAS (type: 3)
+whisper_backend_init_gpu: device 1: MTL0 (type: 1)
+whisper_backend_init_gpu: found GPU device 1: MTL0 (type: 1, cnt: 0)
+whisper_backend_init_gpu: using MTL0 backend
+ggml_metal_init: allocating
+ggml_metal_init: found device: Apple M2 Pro
+ggml_metal_init: picking default device: Apple M2 Pro
+ggml_metal_init: use fusion         = true
+ggml_metal_init: use concurrency    = true
+ggml_metal_init: use graph optimize = true
+whisper_backend_init: using BLAS backend
+whisper_init_state: kv self size  =   10.49 MB
+whisper_init_state: kv cross size =   31.46 MB
+whisper_init_state: kv pad  size  =    7.86 MB
+whisper_init_state: compute buffer (conv)   =   37.69 MB
+whisper_init_state: compute buffer (encode) =   67.31 MB
+whisper_init_state: compute buffer (cross)  =   63.03 MB
+whisper_init_state: compute buffer (decode) =  100.04 MB
+read_audio_data: reading audio data from 'meetings/Old Bridge Township Council Meeting July 15th, 2025/work/audio.wav' ...
+read_audio_data: trying to decode with miniaudio
+
+system_info: n_threads = 8 / 10 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | 
+
+main: processing 'meetings/Old Bridge Township Council Meeting July 15th, 2025/work/audio.wav' (98875025 samples, 6179.7 sec), 8 threads, 1 processors, 5 beams + best of 5, lang = en, task = transcribe, timestamps = 1 ...
+
+
+[00:00:00.000 --> 00:00:29.980]   Thank you.
+[00:00:30.000 --> 00:00:59.980]   Thank you.
+[00:01:00.000 --> 00:01:29.980]   Thank you.
+[00:01:30.000 --> 00:01:59.980]   Thank you.
+[00:02:00.000 --> 00:02:29.980]   Thank you.
+[00:02:30.000 --> 00:02:59.980]   Thank you.
+[00:03:00.000 --> 00:03:29.980]   Thank you.
+[00:03:30.000 --> 00:03:52.440]   Good evening.
+[00:03:52.440 --> 00:03:57.920]   I'd like to call to order the Old Bridge Township Council meeting for July 15, 2025.
+[00:03:57.920 --> 00:04:04.000]   If you could please rise, we'll do a Pledge of Allegiance, we'll do a prayer, and a moment of silence.
+[00:04:04.200 --> 00:04:10.780]   I pledge allegiance to the flag of the United States of America, and to the republic for which it stands,
+[00:04:11.180 --> 00:04:16.280]   one nation, under God, indivisible, with liberty and justice for all.
+[00:04:16.780 --> 00:04:23.360]   As custom in this chamber, we stand for a moment to remember those who are protecting our freedoms, both here and abroad.
+[00:04:23.640 --> 00:04:29.500]   For our first responders, for those who have made the ultimate sacrifice, for those who
+[00:04:29.500 --> 00:04:34.700]   have lost their lives in the Texas tragedy floods, and for people suffering all over
+[00:04:34.700 --> 00:04:35.700]   the world.
+[00:04:35.700 --> 00:04:42.520]   A moment of silence, please.
+[00:04:42.520 --> 00:04:44.680]   Mr. Peskiddy, our prayer.
+[00:04:44.680 --> 00:04:51.700]   Dear Lord, bless thy servants in the Ministry of Public Affairs, who serve thee in this
+[00:04:51.700 --> 00:04:52.700]   chamber.
+[00:04:52.700 --> 00:04:56.200]   Give us quiet minds and hearts, that we may hear your voice.
+[00:04:56.200 --> 00:04:59.820]   Help us to know when to speak, when to be silent.
+[00:04:59.820 --> 00:05:03.840]   Give us strength to oppose the wrong, and uphold the right.
+[00:05:03.840 --> 00:05:07.940]   And grant that we have a good conscience, and soul at peace with thee, and with one
+[00:05:07.940 --> 00:05:08.940]   another.
+[00:05:08.940 --> 00:05:09.940]   Amen.
+[00:05:09.940 --> 00:05:10.940]   Thank you.
+[00:05:10.940 --> 00:05:13.200]   Please be seated.
+[00:05:13.200 --> 00:05:25.220]   roll call councilman asatouli yes councilwoman de caro here councilman de palma here councilman
+[00:05:25.220 --> 00:05:32.460]   desai councilman garcia present councilman murphy here councilman paschetti present council vice
+[00:05:32.460 --> 00:05:37.160]   president dr greenberg belli here council president sohar here this meeting is being
+[00:05:37.160 --> 00:05:41.900]   held in conformance with the open public meetings act notice has been given to the official newspapers
+[00:05:41.900 --> 00:05:46.060]   of the Township on January 14, 2025, and has been posted in public places.
+[00:05:46.540 --> 00:05:51.500]   Next open public meeting of the Township Council will be held on Tuesday, August 12, 2025 at
+[00:05:51.500 --> 00:05:52.600]   7.30 p.m.
+[00:05:53.500 --> 00:05:54.580]   Thank you very much.
+[00:05:54.660 --> 00:05:56.520]   Good evening, everyone, and welcome to the meeting.
+[00:05:56.880 --> 00:06:01.500]   We're going to start this evening with something very special, our proclamations and presentations,
+[00:06:01.820 --> 00:06:08.980]   and I'd like to turn it over now to the Mayor and to our Business Administrator and to Matt,
+[00:06:09.060 --> 00:06:09.880]   our Recreation.
+[00:06:11.900 --> 00:06:31.040]   Good evening.
+[00:06:31.040 --> 00:06:34.920]   Tonight we're here to recognize a program, Girls on the Run.
+[00:06:34.920 --> 00:06:40.340]   Girls on the Run is a nonprofit program that empowers girls in grades three to five to build
+[00:06:40.340 --> 00:06:46.260]   confidence develop life skills and foster healthy habits through fun interactive lessons and running
+[00:06:46.260 --> 00:06:53.540]   activities the program culminates in a celebratory 5k which they ran on june 8th giving the girls a
+[00:06:53.540 --> 00:06:58.980]   tangible sense of accomplishment and strength i am now going to call up matt mercurio our parks and
+[00:06:58.980 --> 00:07:04.340]   recreation director and rosemary rivoli the mayor's health and wellness coordinator to say a few words
+[00:07:04.340 --> 00:07:14.180]   about the program well first of all thank you guys all for coming out all the teachers administration
+[00:07:15.300 --> 00:07:22.100]   i'll just talk like this um roe came to me with this idea a while back um it was a great idea
+[00:07:22.660 --> 00:07:27.140]   and thanks to roe the administrative team the volunteer teachers and more importantly all the
+[00:07:27.140 --> 00:07:33.060]   girls that decided to sign up um that's why the program was such a great success we're going to
+[00:07:33.060 --> 00:07:37.320]   show a quick three-minute video that the girls and and the teachers have put
+[00:07:37.320 --> 00:07:40.620]   together for us then Rose gonna say a few words and the girls are going to get
+[00:07:40.620 --> 00:07:43.760]   their certificates
+[00:08:03.060 --> 00:08:33.040]   Thank you.
+[00:08:33.060 --> 00:09:02.940]   Hello, I'm Maureen McKiernan, one of the coaches of the Girls on the Run program here at McDivitt
+[00:09:02.940 --> 00:09:07.920]   elementary school. We are here today to celebrate the accomplishments of the
+[00:09:07.920 --> 00:09:13.380]   girls who completed the program which includes running a 5k at the end. Through
+[00:09:13.380 --> 00:09:18.240]   this journey we witnessed the growth of each girl coming together and creating
+[00:09:18.240 --> 00:09:23.520]   something truly special. Let's ask the girls a few questions about their
+[00:09:23.520 --> 00:09:28.620]   experiences during this year's debut of the Girls on the Run program.
+[00:09:28.620 --> 00:09:36.720]   Probably the I can power. The I can power is like if you say you can't do it, you replace it with I can do it.
+[00:09:37.040 --> 00:09:47.980]   Probably the power of yet because when you think you can't do hard things, just add I can't do hard things yet.
+[00:09:48.360 --> 00:09:58.460]   Well, I was in the back of the line in the 5K, but then I met someone. I said hi to her, we agreed, and then I just kind of jogged with her.
+[00:09:58.620 --> 00:10:00.720]   and then we were really close.
+[00:10:00.720 --> 00:10:04.160]   - I made lots of new friends that I never knew about,
+[00:10:04.160 --> 00:10:07.220]   and they really, like, helped me with the running.
+[00:10:07.220 --> 00:10:08.720]   - As you saw when we were filming,
+[00:10:08.720 --> 00:10:11.140]   like, you could see they all really get along,
+[00:10:11.140 --> 00:10:13.800]   and they're all friends now, where they didn't know,
+[00:10:13.800 --> 00:10:15.760]   many of them didn't know each other before.
+[00:10:15.760 --> 00:10:19.740]   - We had medals, like, for finishing the 5K,
+[00:10:19.740 --> 00:10:23.280]   and it was, and I was really happy seeing my dad waiting
+[00:10:23.280 --> 00:10:26.140]   for me and seeing my mom running with me,
+[00:10:26.140 --> 00:10:27.700]   and it was really fun.
+[00:10:27.700 --> 00:10:31.940]   - I felt like happy because that was my first race
+[00:10:31.940 --> 00:10:34.020]   and I did three miles.
+[00:10:34.020 --> 00:10:36.580]   - To watch the girls cross that finish line
+[00:10:36.580 --> 00:10:38.360]   and to see the looks on their faces
+[00:10:38.360 --> 00:10:40.420]   meant the world to them and to us,
+[00:10:40.420 --> 00:10:41.840]   to know that they accomplished something
+[00:10:41.840 --> 00:10:43.920]   that they were striving to do.
+[00:10:43.920 --> 00:10:46.640]   - If you're mad or sad or anxious,
+[00:10:46.640 --> 00:10:48.880]   you can use the five finger breathing
+[00:10:48.880 --> 00:10:52.020]   or if you say, "I can't do something,"
+[00:10:52.020 --> 00:10:54.580]   you can say, "I can't do this yet."
+[00:10:54.580 --> 00:10:55.420]   - In.
+[00:10:57.100 --> 00:11:09.620]   Exhale, in, out, in, out, in, and out.
+[00:11:09.620 --> 00:11:11.260]   How does that make you feel?
+[00:11:11.260 --> 00:11:13.640]   It feels relaxing because sometimes
+[00:11:13.640 --> 00:11:17.180]   if I'm stressed on something I probably can't do yet,
+[00:11:17.180 --> 00:11:20.260]   it helps me bring my stress down a little bit.
+[00:11:20.260 --> 00:11:24.340]   So we encourage your teachers to make
+[00:11:24.340 --> 00:11:27.480]   that voluntary commitment, if they can,
+[00:11:27.480 --> 00:11:31.300]   really to improve and empower the young girls
+[00:11:31.300 --> 00:11:34.380]   that we see and we teach every day.
+[00:11:34.380 --> 00:11:37.820]   - We are Girls on the Run!
+[00:11:53.740 --> 00:11:55.760]   You did a great job, girls!
+[00:12:00.920 --> 00:12:04.280]   So, by no means are we trying to reinvent the wheel.
+[00:12:04.280 --> 00:12:06.680]   Instead, we have taken a proven program
+[00:12:06.680 --> 00:12:08.540]   that's around almost 30 years,
+[00:12:08.540 --> 00:12:10.380]   and we're rolling it into Old Bridge.
+[00:12:10.380 --> 00:12:12.060]   And as you saw from the video,
+[00:12:12.060 --> 00:12:15.700]   these kids took it and ran with it, literally, right?
+[00:12:20.740 --> 00:12:24.980]   So a collaboration is the key to any successful endeavor.
+[00:12:24.980 --> 00:12:27.140]   Where the children are concerned,
+[00:12:27.140 --> 00:12:28.760]   you never have to look far,
+[00:12:28.760 --> 00:12:31.180]   as you will always see walking beside them
+[00:12:31.180 --> 00:12:34.780]   our school districts, dedicated administration,
+[00:12:34.780 --> 00:12:37.040]   and our amazing teachers.
+[00:12:37.040 --> 00:12:39.020]   Always willing to step up and go beyond
+[00:12:39.020 --> 00:12:41.720]   to provide the students with any opportunity
+[00:12:41.720 --> 00:12:44.140]   that will nurture their growth.
+[00:12:44.140 --> 00:12:47.980]   To host a before school program,
+[00:12:47.980 --> 00:12:50.340]   there are many logistics that are involved
+[00:12:50.340 --> 00:12:53.780]   in scheduling to have a principal who stepped up
+[00:12:53.780 --> 00:12:57.680]   and said, "Yes, let's pilot this program here."
+[00:12:57.680 --> 00:12:58.960]   Well, that was the beginning
+[00:12:58.960 --> 00:13:01.560]   of something really, really special.
+[00:13:01.560 --> 00:13:05.180]   So, it is my pleasure to introduce the principal
+[00:13:05.180 --> 00:13:08.740]   of James A. McDivitt Elementary School
+[00:13:08.740 --> 00:13:11.240]   and the Municipal Alliance Chairwoman
+[00:13:11.240 --> 00:13:14.340]   for the past 26 years, 27?
+[00:13:16.300 --> 00:13:19.040]   Our principal, Ms. Laurie Ann Colletti.
+[00:13:20.340 --> 00:13:43.740]   well listen we really from the bottom of our hearts you made this possible so now that we've
+[00:13:43.740 --> 00:13:49.560]   had it in your school our goal so everyone knows is our goal is to bring this to all of our schools
+[00:13:49.560 --> 00:13:51.640]   in our district, including our Catholic schools.
+[00:13:52.060 --> 00:13:53.480]   So if we start doing this,
+[00:13:53.540 --> 00:13:55.700]   we're empowering our youth from third to fifth grade,
+[00:13:56.140 --> 00:13:57.980]   and we're setting a precedent across the board.
+[00:13:58.180 --> 00:14:00.080]   So really, thank you so very much.
+[00:14:00.100 --> 00:14:02.740]   It was my pleasure, and I really owe all of it
+[00:14:02.740 --> 00:14:07.600]   to Maureen and Mary and Antoinette.
+[00:14:07.760 --> 00:14:09.200]   And the girls were wonderful.
+[00:14:11.480 --> 00:14:14.100]   We want to thank you for taking this program on,
+[00:14:14.120 --> 00:14:16.180]   and we really hope it expands throughout the town.
+[00:14:16.180 --> 00:14:18.280]   We can see how excited the girls were,
+[00:14:18.380 --> 00:14:21.300]   And I think it's a really good thing, because running makes you committed.
+[00:14:21.780 --> 00:14:25.000]   And I find that people that run are committed to their studies and things like that.
+[00:14:25.020 --> 00:14:26.720]   And I think it's a good thing to be involved in.
+[00:14:27.100 --> 00:14:30.860]   And I want to thank you and your coaches, because without the coaches, we wouldn't be able to do it.
+[00:14:30.920 --> 00:14:31.560]   They were terrific.
+[00:14:31.680 --> 00:14:32.860]   Everybody did a great job.
+[00:14:33.060 --> 00:14:39.380]   And I'm going to take your video, and I'm going to share it with administration and the other principals,
+[00:14:39.380 --> 00:14:41.720]   and hopefully we can get it rolling.
+[00:14:41.980 --> 00:14:43.960]   It's great, because we have a lot of schools in town.
+[00:14:44.180 --> 00:14:44.560]   We do.
+[00:14:44.640 --> 00:14:47.420]   Next year, we have the room full with all the girls that did the 5K.
+[00:14:47.600 --> 00:14:48.260]   That'd be great.
+[00:14:48.380 --> 00:14:51.560]   So we have the, you want to call up everyone and give the certificates?
+[00:14:52.560 --> 00:14:54.240]   This one is for Maureen McKiernan.
+[00:14:56.540 --> 00:14:57.400]   I'm sorry.
+[00:14:57.780 --> 00:15:00.540]   I don't, my voice is not as good as it used to be.
+[00:15:01.580 --> 00:15:02.560]   Maureen McKiernan.
+[00:15:08.260 --> 00:15:09.280]   Antonette Larkin.
+[00:15:14.220 --> 00:15:15.340]   Mary Applegate.
+[00:15:18.380 --> 00:15:26.420]   okay so now the teachers are going to call up the girls yeah i just i just want to say a few things
+[00:15:26.420 --> 00:15:30.520]   if i if i may just about the teachers because it's really important you know we have three
+[00:15:30.520 --> 00:15:35.740]   wonderful coaches here who volunteered their time they did they they took their own personal time to
+[00:15:35.740 --> 00:15:41.620]   do this and make this commitment they taught these young girls um these young minds how with some
+[00:15:41.620 --> 00:15:47.880]   patience some time and dedication you can conquer your fears you can overcome difficult situations
+[00:15:47.880 --> 00:15:49.540]   and you could achieve your goals.
+[00:15:50.240 --> 00:15:53.600]   These life lessons were taught in and out of the classroom
+[00:15:53.600 --> 00:15:56.180]   as they prepared for celebratory 5K.
+[00:15:56.580 --> 00:15:57.900]   So as you saw on the video,
+[00:15:58.360 --> 00:15:59.680]   the coaches had the same excitement
+[00:15:59.680 --> 00:16:01.680]   watching the girls cross the finish line
+[00:16:01.680 --> 00:16:04.660]   as the girls felt competing in their very first 5K, right?
+[00:16:05.260 --> 00:16:06.840]   How many people was their first 5K?
+[00:16:08.060 --> 00:16:08.660]   All of them.
+[00:16:11.660 --> 00:16:16.660]   So Henry Adams is a prominent American historian and author
+[00:16:16.660 --> 00:16:24.380]   and he said a teacher affects eternity he can never tell where his influence stops and that's
+[00:16:24.380 --> 00:16:29.560]   the truth so if it wasn't for the three of you I can't thank you enough so at this time I would
+[00:16:29.560 --> 00:16:36.300]   like to invite Maureen who did first learn about the program she immediately stepped up to spearhead
+[00:16:36.300 --> 00:16:40.760]   it and then she did such a great job promoting it that it was like a couple of hours that
+[00:16:40.760 --> 00:16:42.560]   And Antoinette's like, I'm in.
+[00:16:42.560 --> 00:16:45.520]   And then her enthusiasm was contagious.
+[00:16:45.520 --> 00:16:47.380]   And then we have Mary Applegate,
+[00:16:47.380 --> 00:16:49.240]   which again, no offense ladies, I love your name,
+[00:16:49.240 --> 00:16:52.380]   but Mary Applegate is such a great teacher name, isn't it?
+[00:16:52.380 --> 00:16:55.140]   So these three ladies were really great and influential
+[00:16:55.140 --> 00:16:56.840]   and the reason why we were able to do this.
+[00:16:56.840 --> 00:16:59.140]   So if Antoinette and Mary wants to come up
+[00:16:59.140 --> 00:17:01.660]   and do the presentations to the students.
+[00:17:06.380 --> 00:17:09.160]   - Okay, so I'm gonna announce the student names
+[00:17:09.160 --> 00:17:11.800]   and then Coach Applegate is going to announce
+[00:17:11.800 --> 00:17:13.960]   their Girls on the Run name that we use
+[00:17:13.960 --> 00:17:16.720]   just as like a fun way of remembering everyone's,
+[00:17:16.720 --> 00:17:18.120]   you know, first and last name.
+[00:17:18.120 --> 00:17:19.460]   Some of the girls are here, some are not,
+[00:17:19.460 --> 00:17:21.880]   but I'm still gonna announce them either way.
+[00:17:21.880 --> 00:17:24.160]   So we have Azeel Abouzeed.
+[00:17:24.160 --> 00:17:26.260]   - Astonishing Azeel.
+[00:17:26.260 --> 00:17:27.640]   - Maria Awad.
+[00:17:29.260 --> 00:17:31.040]   - Magical Maria.
+[00:17:31.040 --> 00:17:32.920]   - Analia Barrow.
+[00:17:32.920 --> 00:17:34.080]   - Active Analia.
+[00:17:39.160 --> 00:17:54.160]   Fiona Bore, son Fiona, Nova Amatia, nice Nova,
+[00:17:54.160 --> 00:17:56.660]   - Thank you.
+[00:18:22.140 --> 00:18:23.860]   - Brianna De Palma.
+[00:18:23.860 --> 00:18:25.080]   - Brilliant, Brianna.
+[00:18:28.820 --> 00:18:30.480]   - Carly Fioretti.
+[00:18:30.480 --> 00:18:31.820]   - Cool Carly.
+[00:18:34.960 --> 00:18:36.740]   - Abigail Guads.
+[00:18:36.740 --> 00:18:38.080]   - Adventurous Abigail.
+[00:18:39.680 --> 00:18:41.460]   - Sumeya Haksu.
+[00:18:41.460 --> 00:18:42.620]   - Super Sumeya.
+[00:18:44.780 --> 00:18:46.500]   - Molly Marino.
+[00:18:46.500 --> 00:18:47.700]   - Marvelous Molly.
+[00:18:50.660 --> 00:18:52.380]   - Juliet McCormack.
+[00:18:52.380 --> 00:18:53.620]   - Joyful Juliet.
+[00:18:53.860 --> 00:19:09.020]   Miela Orozco, Mary Miela, Marissa Pagluckia, Magnificent Marissa, and Camilla Pena, Karin
+[00:19:09.020 --> 00:19:10.020]   and Camila.
+[00:19:39.020 --> 00:20:09.000]   Thank you.
+[00:20:09.020 --> 00:20:18.780]   Once again, I want to thank Mrs. Colletti and all the coaches, and I want to see all
+[00:20:18.780 --> 00:20:24.340]   of you at the Mayor's Health and Wellness 5K run next year as runners.
+[00:20:39.020 --> 00:20:42.880]   thank you all for being here and thank you again for all that you did all the
+[00:20:42.880 --> 00:20:48.400]   coaches and the parents for all the support and of course mrs. Coletti thank
+[00:20:48.400 --> 00:20:50.900]   you so much
+[00:21:09.020 --> 00:21:35.660]   Next, we're going on to our Parks and Recreation Month proclamation.
+[00:21:36.780 --> 00:21:43.600]   At this month is celebrating Parks and Rec Department and we happen to have one of the best in the state. Yes
+[00:21:44.940 --> 00:21:47.440]   Well, we'll say it's the best a
+[00:21:48.180 --> 00:21:55.840]   Lot is under their umbrella actually it's an award-winning because our silver linings center has won multiple awards even at the White House state
+[00:21:56.100 --> 00:21:58.100]   it's a program that many
+[00:21:58.500 --> 00:22:03.160]   Towns want to follow and it's a lot of the under their umbrella before and after daycare
+[00:22:03.540 --> 00:22:08.860]   summer camp all of our many parks they have to take care of so it's it's a lot they're very very
+[00:22:08.860 --> 00:22:15.140]   busy so this i would like to present a proclamation to matt he's accepted on behalf of the parks and
+[00:22:15.140 --> 00:22:20.520]   rec parks and recreation is an integral part of communities throughout this country including
+[00:22:20.520 --> 00:22:26.060]   oldbridge township parks and recreation promotes health and wellness improving the physical and
+[00:22:26.060 --> 00:22:31.080]   mental health of people who live near parks and parks and recreation promotes time spent in nature
+[00:22:31.080 --> 00:22:37.040]   which positively impacts mental health by increasing cognitive performance and well-being
+[00:22:37.040 --> 00:22:42.380]   and alleviating illnesses such as depression, attention deficit disorder, and Alzheimer's.
+[00:22:42.740 --> 00:22:47.480]   Parks and Recreation encourages physical activities by providing space for popular sports,
+[00:22:47.780 --> 00:22:52.760]   hiking trails, swimming pools, and many other activities designed to promote active lifestyles.
+[00:22:53.500 --> 00:22:58.100]   Parks and Recreation is a leading provider of healthy meals, nutrition services, and education,
+[00:22:58.100 --> 00:23:05.120]   and parks and recreation programming and education activities such as out-of-school time, programming, youth sports,
+[00:23:05.620 --> 00:23:08.800]   environmental education are critical to childhood development.
+[00:23:09.560 --> 00:23:14.540]   Parks and recreation increases the community's economic prosperity through increased property values,
+[00:23:15.100 --> 00:23:21.380]   expansion of the local tax base, increased tourism, the attraction and retention of businesses, and crime reduction.
+[00:23:22.660 --> 00:23:26.580]   Parks and recreation is fundamental to the environmental well-being of our community.
+[00:23:26.580 --> 00:23:31.480]   is essential and adaptable infrastructure that makes our communities resilient in the face of
+[00:23:31.480 --> 00:23:37.480]   natural disasters and climate change. Our parks and natural recreation areas ensure the ecological
+[00:23:37.480 --> 00:23:41.920]   beauty of our community and provide a place for children and adults to connect with nature
+[00:23:41.920 --> 00:23:49.300]   and recreate outdoors. And the U.S. House of Representatives has designated July as Parks
+[00:23:49.300 --> 00:23:54.360]   and Recreation Month. Olberts Township recognizes the benefits derived from parks and recreation
+[00:23:54.360 --> 00:23:59.780]   resources. Now, therefore, I, Debbie Walker, mayor of the township of Ulrich, the township council,
+[00:24:00.200 --> 00:24:06.240]   county of Middlesex, state of New Jersey, do hereby proclaim July 2025 as Parks and Recreation
+[00:24:06.240 --> 00:24:10.620]   Month and encourage fellow citizens to recognize the benefits derived from parks and recreation
+[00:24:10.620 --> 00:24:17.080]   resources. Thank you. I want to thank Matt for all he does. We have a wonderful park system. We
+[00:24:17.080 --> 00:24:22.120]   have our great splash pad over here that's packed daily. We're having a presently building a new
+[00:24:22.120 --> 00:24:26.900]   picnic pavilion if you haven't been there it's almost complete and we have many wonderful parks
+[00:24:26.900 --> 00:24:31.500]   with many amenities and more coming this year do you want to say some words i just want to say
+[00:24:31.500 --> 00:24:37.680]   recreation is what anybody chooses to do when they're not at work um so we get to plan anything
+[00:24:37.680 --> 00:24:42.420]   that people do when they're not at work it's not our job to tell you what to do it's our job to
+[00:24:42.420 --> 00:24:50.800]   find a place for you to be able to do that safely um my my entire department in every area strives
+[00:24:50.800 --> 00:24:55.020]   to fulfill the needs of every resident in Old Bridge.
+[00:24:55.160 --> 00:24:56.800]   We have a very large umbrella,
+[00:24:57.220 --> 00:24:58.980]   but I'm going to take this and I'm going to hang this
+[00:24:58.980 --> 00:25:02.600]   and I'm going to share this with my entire department.
+[00:25:03.080 --> 00:25:05.420]   I want to thank Mayor Walker, the Township Council,
+[00:25:05.800 --> 00:25:09.400]   and the Business Administrator for recognizing 2025 July
+[00:25:09.400 --> 00:25:10.620]   as Parks and Rec Month.
+[00:25:10.860 --> 00:25:11.500]   Thank you very much.
+[00:25:11.500 --> 00:25:12.440]   Thank you.
+[00:25:18.580 --> 00:25:23.520]   Congratulations. Very, very well deserved. The whole department, we have a phenomenal rec program
+[00:25:23.520 --> 00:25:31.240]   here in Old Bridge. Very proud. Next will be public hearing H-1, resolution approving a person-to-person
+[00:25:31.240 --> 00:25:44.300]   and place-to-place liquor license transfer, plenary retail consumption, liquor license number 1209-33-022,
+[00:25:44.300 --> 00:25:52.900]   from SN Liquors, LLC, to ABC Grills Edison, LLC.
+[00:25:53.220 --> 00:25:54.980]   I just want to pronounce it correctly for the record.
+[00:25:55.660 --> 00:25:55.880]   Okay.
+[00:25:56.240 --> 00:25:57.060]   I'll be here this evening.
+[00:25:57.060 --> 00:25:57.780]   Yes, would you please come in?
+[00:25:58.140 --> 00:25:59.860]   If you could come forward, please.
+[00:26:12.640 --> 00:26:13.200]   Hello.
+[00:26:14.300 --> 00:26:28.480]   okay so for uh your name for the record sir so just for council's uh notification this
+[00:26:28.480 --> 00:26:37.080]   was the liquor license that we had the appeal on at the last council meeting for being uh
+[00:26:37.080 --> 00:26:44.200]   within 2 000 feet of another liquor license establishment in town so this is the old friendlies
+[00:26:44.200 --> 00:26:51.580]   location. They came before council. Council approved the special, the waiver for that
+[00:26:51.580 --> 00:26:57.380]   license, and now they're here to transfer the license fully so that they can go ahead
+[00:26:57.380 --> 00:27:03.980]   and try to open their restaurant at this location. The police department has finished all their
+[00:27:03.980 --> 00:27:10.220]   background investigations, and they see no reason to deny the person-to-person and the
+[00:27:10.220 --> 00:27:13.920]   place-to-place transfer at this time. And the public, as far as the public?
+[00:27:14.200 --> 00:27:20.700]   yeah that's what i'm saying i'm opening to the public if do i have a consensus to open to public
+[00:27:20.700 --> 00:27:29.020]   aye motion and second everyone is in favor okay great so we'll open it to the public now is there
+[00:27:29.020 --> 00:27:37.480]   anyone here this evening who wishes to be heard on this item seeing no hands i'll ask for a motion
+[00:27:37.480 --> 00:27:38.860]   to close the public portion.
+[00:27:38.980 --> 00:27:39.260]   Second.
+[00:27:39.740 --> 00:27:41.100]   Okay, and all ayes?
+[00:27:41.220 --> 00:27:41.460]   Okay.
+[00:27:41.460 --> 00:27:43.680]   All right, now we'll ask here,
+[00:27:43.940 --> 00:27:45.860]   does any council person have?
+[00:27:49.180 --> 00:27:51.500]   Okay, Mr. Attorney, sir, anything?
+[00:27:51.800 --> 00:27:54.160]   No, unless the applicant has any comments to make.
+[00:27:54.240 --> 00:27:54.460]   Right.
+[00:27:55.400 --> 00:27:58.060]   We heard a lot about the location and the transfer.
+[00:27:59.580 --> 00:28:01.960]   Unless the applicant wants to make a comment,
+[00:28:02.080 --> 00:28:03.960]   we heard a lot about the location and the transfer,
+[00:28:04.060 --> 00:28:06.560]   so I think we're good to go.
+[00:28:07.040 --> 00:28:07.400]   Okay.
+[00:28:07.480 --> 00:28:09.680]   I don't know if you want to make any comment or anything.
+[00:28:09.820 --> 00:28:09.920]   No.
+[00:28:10.100 --> 00:28:10.280]   Okay.
+[00:28:13.780 --> 00:28:15.540]   Motion to approve.
+[00:28:16.060 --> 00:28:16.320]   Okay.
+[00:28:16.620 --> 00:28:17.800]   Motion by Dr. Greenberg-Bellet.
+[00:28:17.800 --> 00:28:18.100]   Second.
+[00:28:18.480 --> 00:28:19.980]   Second by Councilman De Palma.
+[00:28:20.380 --> 00:28:20.860]   Roll call.
+[00:28:21.000 --> 00:28:22.060]   Councilman Assetulli.
+[00:28:22.160 --> 00:28:22.420]   Yes.
+[00:28:22.760 --> 00:28:23.720]   Councilwoman De Caro.
+[00:28:24.060 --> 00:28:24.360]   Yes.
+[00:28:24.480 --> 00:28:24.760]   Good luck.
+[00:28:24.900 --> 00:28:25.640]   Councilman De Palma.
+[00:28:25.820 --> 00:28:26.140]   Yes.
+[00:28:26.400 --> 00:28:27.260]   Councilman Desai.
+[00:28:27.660 --> 00:28:27.940]   Yes.
+[00:28:28.140 --> 00:28:28.920]   Councilman Garcia.
+[00:28:29.280 --> 00:28:29.520]   Yes.
+[00:28:29.760 --> 00:28:30.460]   Councilman Murphy.
+[00:28:30.720 --> 00:28:31.040]   Yes.
+[00:28:31.260 --> 00:28:32.200]   Councilman Pascitti.
+[00:28:32.320 --> 00:28:32.580]   Yes.
+[00:28:32.760 --> 00:28:34.580]   Council Vice President Dr. Greenberg-Bellet.
+[00:28:34.740 --> 00:28:35.020]   Yes.
+[00:28:35.020 --> 00:28:36.180]   Council President Sohar.
+[00:28:36.560 --> 00:28:37.220]   Motion carries.
+[00:28:37.480 --> 00:28:38.480]   Congratulations.
+[00:28:38.480 --> 00:28:39.480]   Good luck.
+[00:28:39.480 --> 00:28:43.920]   We look forward to having you in Old Bridge.
+[00:28:43.920 --> 00:28:48.520]   Thank you very much.
+[00:28:48.520 --> 00:28:49.520]   Approval of minutes.
+[00:28:49.520 --> 00:28:56.740]   Resolution approving regular combined council meeting minutes and executive session.
+[00:28:56.740 --> 00:29:05.240]   Meeting minutes of May 13, 2025, June 3, 2025, and June 24, 2025.
+[00:29:05.240 --> 00:29:06.240]   Move it.
+[00:29:06.240 --> 00:29:07.240]   Second.
+[00:29:07.240 --> 00:29:11.760]   Moved by Council Vice President Dr. Greenberg-Belli, second by Councilman Murphy.
+[00:29:11.960 --> 00:29:12.360]   Roll call.
+[00:29:12.500 --> 00:29:13.480]   Councilman Asatouli?
+[00:29:13.540 --> 00:29:13.780]   Yes.
+[00:29:14.120 --> 00:29:15.160]   Councilwoman DeCaro?
+[00:29:15.820 --> 00:29:16.100]   Yes.
+[00:29:16.400 --> 00:29:17.320]   Councilman DePombe?
+[00:29:18.740 --> 00:29:21.720]   Yes, but June 24th, even though I wasn't here, I was.
+[00:29:21.980 --> 00:29:26.480]   I did watch the taping as well as the minutes.
+[00:29:27.140 --> 00:29:28.020]   Councilman Desai?
+[00:29:28.460 --> 00:29:28.700]   Yes.
+[00:29:29.000 --> 00:29:29.780]   Councilman Garcia?
+[00:29:30.160 --> 00:29:30.400]   Yes.
+[00:29:30.760 --> 00:29:31.500]   Councilman Murphy?
+[00:29:31.900 --> 00:29:32.140]   Yes.
+[00:29:32.420 --> 00:29:33.340]   Councilman Pascati?
+[00:29:33.620 --> 00:29:33.840]   Yes.
+[00:29:34.060 --> 00:29:35.800]   Council Vice President Dr. Greenberg-Belli?
+[00:29:36.020 --> 00:29:36.340]   Yes.
+[00:29:36.340 --> 00:30:03.140]   Council President Sohar. Yes. Nine yeses. Motion carries. Bill list. Mr. Garcia. Yes, thank you. Bill list as of July 15, 2025. Accounts payable July 15, 2025, $3,044,829.88. Payroll July 3, 2025, $1,297,777.54.
+[00:30:04.020 --> 00:30:12.260]   Payroll overtime, July 3rd, 2025, $48,900.75, and that completes my report.
+[00:30:12.480 --> 00:30:12.660]   Thank you.
+[00:30:13.240 --> 00:30:16.280]   Can we have a breakdown of the overtime, please, Anna?
+[00:30:16.720 --> 00:30:17.620]   Yes, thank you.
+[00:30:17.960 --> 00:30:21.360]   We didn't have any major upticks in our overtime during this payroll.
+[00:30:21.980 --> 00:30:26.780]   The sworn police officer overtime was $28,733.07.
+[00:30:26.780 --> 00:30:41.940]   cents. Deduct grants $7,156.91. Deduct ETO $3,588.83 for a total of $17,987.33. We have two officers
+[00:30:41.940 --> 00:30:47.180]   on light duty and two officers injured on duty at this time. Thank you very much. Do I have a motion
+[00:30:47.180 --> 00:30:53.960]   to approve the bill list? Moved by Council Vice President Dr. Greenberg-Belli, seconded by Councilman
+[00:30:53.960 --> 00:31:00.280]   Asatouli, roll call. Councilman Asatouli. Yes. Councilman DeCaro. Yes. Councilman DePalma. Yes.
+[00:31:00.500 --> 00:31:06.820]   Councilman Desai. Yes. Councilman Garcia. Yes. Councilman Murphy. Yes. Councilman Paskitti. Yes.
+[00:31:06.820 --> 00:31:11.900]   Council Vice President Dr. Greenberg-Bellay. Yes. Council President Sohar. Yes. Nine yeses. Motion
+[00:31:11.900 --> 00:31:19.980]   carries. Next will be ordinances for second reading H1. Ordinance amending chapter 235 of
+[00:31:19.980 --> 00:31:27.480]   the Code of the Township of Old Bridge, entitled Housing, by rescinding Article 2, entitled
+[00:31:27.480 --> 00:31:35.980]   Affordable Housing, and replacing with a new Article 2, entitled Lead-Based Paint Hazards
+[00:31:35.980 --> 00:31:36.780]   and Abatement.
+[00:31:37.700 --> 00:31:38.940]   Do I have a motion?
+[00:31:39.420 --> 00:31:39.780]   Move it.
+[00:31:41.360 --> 00:31:45.500]   Motion by Dr. Greenberg-Belli, second by Councilman Assetuli.
+[00:31:45.680 --> 00:31:47.260]   All in favor to open to the public?
+[00:31:47.720 --> 00:31:48.140]   Aye.
+[00:31:48.700 --> 00:31:49.220]   Okay.
+[00:31:49.400 --> 00:31:50.920]   Is there anyone here in the public
+[00:31:50.920 --> 00:31:53.620]   who wishes to be heard on H1?
+[00:31:55.780 --> 00:31:58.900]   Seeing no hands, I'll ask for a motion to close public.
+[00:31:58.900 --> 00:31:59.980]   - Move it.
+[00:31:59.980 --> 00:32:00.800]   - Second.
+[00:32:00.800 --> 00:32:03.120]   - Moved by Council Vice President Dr. Greenberg-Belli,
+[00:32:03.120 --> 00:32:05.460]   second by Council Member Kama.
+[00:32:05.460 --> 00:32:06.540]   All in favor?
+[00:32:06.540 --> 00:32:07.800]   - Aye.
+[00:32:07.800 --> 00:32:09.300]   - Any opposed?
+[00:32:09.300 --> 00:32:10.140]   Nope.
+[00:32:10.140 --> 00:32:11.680]   - Okay, anyone, Council on my left,
+[00:32:11.680 --> 00:32:14.020]   have a comment or a question about H1?
+[00:32:15.020 --> 00:32:16.080]   On my right.
+[00:32:16.080 --> 00:32:17.160]   - No.
+[00:32:17.160 --> 00:32:19.400]   - Seeing no hands, then I will ask for a motion
+[00:32:19.400 --> 00:32:28.360]   to approve second second by councilman de palma roll call councilman assad yes councilwoman de
+[00:32:28.360 --> 00:32:36.040]   caro yes councilman de palma yes councilman desai councilman garcia yes councilman murphy yes
+[00:32:36.040 --> 00:32:41.320]   councilman paschetti yes council vice president dr greenberg belly yes council president sohar
+[00:32:41.320 --> 00:32:49.720]   yes nine yeses fr1 ordinance for first reading ordinance amending article 12 chapter 250
+[00:32:50.280 --> 00:33:00.200]   section 107 of the township code entitled off off track i had a improvements okay
+[00:33:00.200 --> 00:33:07.240]   off track improvements i do i have a motion move it second moved by council vice president
+[00:33:07.240 --> 00:33:10.800]   Dr. Greenberg-Belli, second by Councilman Paschetti.
+[00:33:11.500 --> 00:33:13.140]   Roll call, Councilman Assetulli.
+[00:33:13.260 --> 00:33:13.460]   Yes.
+[00:33:13.700 --> 00:33:14.740]   Councilwoman DeCaro.
+[00:33:14.960 --> 00:33:15.200]   Yes.
+[00:33:15.440 --> 00:33:16.420]   Councilman De Palma.
+[00:33:16.540 --> 00:33:16.820]   Yes.
+[00:33:17.080 --> 00:33:18.060]   Councilman Desai.
+[00:33:18.480 --> 00:33:18.700]   Yes.
+[00:33:19.000 --> 00:33:19.860]   Councilman Garcia.
+[00:33:20.220 --> 00:33:20.480]   Yes.
+[00:33:20.760 --> 00:33:21.540]   Councilman Murphy.
+[00:33:21.840 --> 00:33:22.040]   Yes.
+[00:33:22.240 --> 00:33:23.200]   Councilman Paschetti.
+[00:33:23.360 --> 00:33:23.600]   Yes.
+[00:33:23.820 --> 00:33:25.660]   Council Vice President Dr. Greenberg-Belli.
+[00:33:25.880 --> 00:33:26.200]   Yes.
+[00:33:26.320 --> 00:33:27.520]   Council President Sohar.
+[00:33:27.640 --> 00:33:27.920]   Yes.
+[00:33:28.120 --> 00:33:31.340]   Nine yeses, public hearing set for August 12th, 2025.
+[00:33:32.540 --> 00:33:35.780]   Part two, ordinance amending the redevelopment plan
+[00:33:35.780 --> 00:33:40.380]   for the intersection of Jake Brown Road and Highway 9
+[00:33:40.380 --> 00:33:45.460]   and the intersection of White Oak Lane and Jake Brown Road.
+[00:33:45.700 --> 00:33:46.660]   Do I have a motion?
+[00:33:47.900 --> 00:33:48.320]   Move it.
+[00:33:49.020 --> 00:33:49.280]   Second.
+[00:33:49.600 --> 00:33:51.240]   Moved by Councilman De Palma.
+[00:33:51.400 --> 00:33:53.860]   Second by Council Vice President Dr. Greenberg-Belli.
+[00:33:54.500 --> 00:33:55.040]   Roll call.
+[00:33:55.320 --> 00:33:56.260]   Councilman Asatoula.
+[00:33:56.280 --> 00:33:56.500]   Yes.
+[00:33:56.980 --> 00:33:58.000]   Councilwoman De Caro.
+[00:33:58.260 --> 00:33:58.540]   Yes.
+[00:33:58.740 --> 00:33:59.660]   Councilman De Palma.
+[00:33:59.780 --> 00:34:00.100]   Yes.
+[00:34:00.300 --> 00:34:01.240]   Councilman Desai.
+[00:34:01.660 --> 00:34:01.880]   Yes.
+[00:34:02.060 --> 00:34:03.280]   - Councilman Garcia?
+[00:34:03.280 --> 00:34:04.120]   - Yes.
+[00:34:04.120 --> 00:34:05.060]   - Councilman Murphy?
+[00:34:05.060 --> 00:34:05.880]   - Yes.
+[00:34:05.880 --> 00:34:06.780]   - Councilman Paschetti?
+[00:34:06.780 --> 00:34:07.620]   - Yes.
+[00:34:07.620 --> 00:34:09.040]   - Council Vice President Dr. Greenberg-Belli?
+[00:34:09.040 --> 00:34:09.880]   - Yes.
+[00:34:09.880 --> 00:34:10.820]   - Council President Sohar?
+[00:34:10.820 --> 00:34:11.660]   - Yes.
+[00:34:11.660 --> 00:34:15.320]   - Nine yeses, public hearing set for August 12th, 2025.
+[00:34:15.320 --> 00:34:18.500]   - Next consent agenda, I'd ask for a motion and a second,
+[00:34:18.500 --> 00:34:20.300]   and then we'll ask for separations.
+[00:34:20.300 --> 00:34:21.780]   - I move it. - Second.
+[00:34:21.780 --> 00:34:24.300]   - Moved by Council Vice President Dr. Greenberg-Belli,
+[00:34:24.300 --> 00:34:26.580]   seconded by Councilman Asatouli.
+[00:34:26.580 --> 00:34:29.220]   Councilman Asatouli, any items for separation?
+[00:34:29.220 --> 00:34:30.160]   - No.
+[00:34:30.160 --> 00:34:31.820]   - Councilwoman DeCaro?
+[00:34:31.820 --> 00:34:33.540]   - Yes, please.
+[00:34:33.540 --> 00:34:38.320]   I would like C1 and then C4, 5, and 6.
+[00:34:39.280 --> 00:34:41.080]   - C4, 5, and 6.
+[00:34:41.080 --> 00:34:42.660]   - Yes, thank you.
+[00:34:42.660 --> 00:34:43.940]   - Councilman De Palma.
+[00:34:43.940 --> 00:34:44.940]   - None, thank you.
+[00:34:44.940 --> 00:34:46.160]   - Councilman Desai.
+[00:34:47.320 --> 00:34:48.580]   - Councilman Garcia.
+[00:34:48.580 --> 00:34:49.640]   - I have none, thank you.
+[00:34:49.640 --> 00:34:51.020]   - Councilman Murphy.
+[00:34:51.020 --> 00:34:51.940]   - Yes.
+[00:34:51.940 --> 00:34:54.040]   - Do you have any items for separation?
+[00:34:55.740 --> 00:34:57.300]   Councilman Paschetti.
+[00:34:57.300 --> 00:34:58.600]   - No separations, thank you.
+[00:34:58.600 --> 00:35:00.520]   - Council Vice President, Dr. Greenberg-Bellet.
+[00:35:00.520 --> 00:35:02.620]   - No separation at this time, thank you.
+[00:35:02.620 --> 00:35:03.800]   - Council President Sohar?
+[00:35:03.800 --> 00:35:04.880]   - No, thank you.
+[00:35:04.880 --> 00:35:07.340]   - Okay, so a motion, I'm sorry,
+[00:35:08.480 --> 00:35:13.120]   to vote on to approve the balance of the consent agenda.
+[00:35:13.120 --> 00:35:15.000]   Councilman Asatouli?
+[00:35:15.000 --> 00:35:15.840]   - Yes.
+[00:35:15.840 --> 00:35:16.920]   - Councilwoman DeCaro?
+[00:35:16.920 --> 00:35:17.760]   - Yes.
+[00:35:17.760 --> 00:35:18.680]   - Councilman De Palma?
+[00:35:18.680 --> 00:35:19.520]   - Yes.
+[00:35:19.520 --> 00:35:20.400]   - Councilman Desai?
+[00:35:20.400 --> 00:35:21.240]   - Yes.
+[00:35:21.240 --> 00:35:22.080]   - Councilman Garcia?
+[00:35:22.080 --> 00:35:22.920]   - Yes.
+[00:35:22.920 --> 00:35:23.760]   - Councilman Murphy?
+[00:35:23.760 --> 00:35:24.600]   - Yes.
+[00:35:24.600 --> 00:35:25.440]   - Councilman Paschetti?
+[00:35:25.440 --> 00:35:26.220]   - Yes.
+[00:35:26.220 --> 00:35:27.680]   - Council Vice President Dr. Greenberg-Belli?
+[00:35:27.680 --> 00:35:28.520]   - Yes.
+[00:35:28.520 --> 00:35:29.520]   - Council President Sohar?
+[00:35:29.520 --> 00:35:30.360]   - Yes.
+[00:35:30.360 --> 00:35:34.780]   - And that was with the removal of C1, C4, 5, and 6.
+[00:35:34.780 --> 00:35:37.060]   - Okay, so Mrs. DiCaro, C1.
+[00:35:37.920 --> 00:35:38.820]   - Yes, thank you.
+[00:35:38.820 --> 00:35:41.300]   I just, there's a lot going on on this agenda,
+[00:35:41.300 --> 00:35:43.600]   so I just thought for public purposes,
+[00:35:43.600 --> 00:35:48.600]   if we can get a little explanation on what C1,
+[00:35:48.920 --> 00:35:50.960]   what we're voting on for C1,
+[00:35:50.960 --> 00:35:54.060]   if we can maybe just do a little bit of,
+[00:35:54.060 --> 00:35:56.240]   you know, for the public purposes.
+[00:35:59.300 --> 00:36:03.380]   So thank you, Fred, and good evening.
+[00:36:12.880 --> 00:36:16.840]   - CDBG is Community Development Block Grant.
+[00:36:16.840 --> 00:36:20.100]   And basically, we come up with an action plan
+[00:36:21.140 --> 00:36:26.140]   for, I guess, every year to try to get funding
+[00:36:26.700 --> 00:36:36.440]   for different areas of the town that is sort of approved by CDBG.
+[00:36:37.500 --> 00:36:44.000]   I really don't have that much more to say about it, other than that we do it every year.
+[00:36:44.660 --> 00:36:51.500]   Okay, this looked like it was going from 20...
+[00:36:51.500 --> 00:36:53.800]   So if I could, there's two things at play.
+[00:36:53.800 --> 00:37:00.420]   there's two things at play there and this again this is part of Community Development Block Grant
+[00:37:00.420 --> 00:37:06.980]   which those are federal funds that come to the township to municipalities from the federal
+[00:37:06.980 --> 00:37:12.080]   government for different programs that they qualify so as a as part of the requirement to
+[00:37:12.080 --> 00:37:17.680]   receive those funds you have to do both a five-year plan look at five years out as to where you may
+[00:37:17.680 --> 00:37:23.260]   expend those funds and then on an annual basis look at it annually and then have a plan as well
+[00:37:23.260 --> 00:37:35.340]   So what this is is the five-year plan in conjunction with the one-year plan to determine or show the extent that we receive funds as a community, this is how we're going to expend it, these types of programs.
+[00:37:35.720 --> 00:37:44.580]   Right. And I think it said that we were an entitlement community. Is that because of the population? We're over 50,000, I think it said.
+[00:37:44.580 --> 00:37:50.760]   yeah yeah yeah all right I just wanted an explanation just for the public sake you know
+[00:37:50.760 --> 00:37:55.500]   because there's a lot going on and a lot of times people ask you know what was that about what was
+[00:37:55.500 --> 00:38:01.100]   this about and sometimes people don't even know the right questions to ask so I just thought you
+[00:38:01.100 --> 00:38:07.800]   know to give a little explanation that's all all right thanks thanks Fred and just to add to what
+[00:38:07.800 --> 00:38:13.280]   Mark just stated this is the five-year plan and every year we put out our yearly plan the goals
+[00:38:13.280 --> 00:38:18.620]   for the five years remain the same, which are to have public improvements in infrastructure,
+[00:38:19.420 --> 00:38:23.700]   improvements to our public facilities, improvements to our public services and programs,
+[00:38:23.700 --> 00:38:31.020]   and that one is directed towards older adults, youth, and those with disabilities, as well as
+[00:38:31.020 --> 00:38:36.060]   our food bank services, so people that are low income and things like that. So this grant goes
+[00:38:36.060 --> 00:38:41.200]   a long way to help with infrastructure, services, and all the things that go along with it.
+[00:38:41.520 --> 00:38:47.540]   Thank you. That's helpful. So it goes to not only infrastructure, but also services.
+[00:38:48.060 --> 00:38:52.980]   For example, the current grant that we have for this year that just finished on June 30th, 2025,
+[00:38:53.640 --> 00:39:00.040]   went towards food for the food bank. It went towards new refrigerators and freezers that
+[00:39:00.040 --> 00:39:05.120]   were desperately needed at the food bank. It went towards a partial salary of the
+[00:39:05.120 --> 00:39:11.600]   braille and elderly aide at the senior center as well as two substitute bus drivers so these are
+[00:39:11.600 --> 00:39:15.380]   things that we are not we don't have to worry about budgeting because we were able to get this
+[00:39:15.380 --> 00:39:21.160]   year and it subsidizes the cost of those employees as well as improves the programs so for the senior
+[00:39:21.160 --> 00:39:26.020]   center it included improved our art room recently was completely redone for the senior center
+[00:39:26.020 --> 00:39:32.100]   and also as I mentioned for the food bank and then some of these funds can also be used towards
+[00:39:32.100 --> 00:39:36.640]   the improvements of roads and have been used towards improved roads drainage sewage from what
+[00:39:36.640 --> 00:39:42.460]   i understand and other infrastructure needs the camp robin building is getting some much needed
+[00:39:42.460 --> 00:39:48.040]   upgrades in their bathrooms and stuff coming up this year that is partially funded by cdbg as well
+[00:39:48.040 --> 00:39:52.540]   so we have a great team that comes up with creative ways to be able to use this funding
+[00:39:52.540 --> 00:39:59.320]   that can really help a little bit everyone in this case so that's excellent no thank you that's
+[00:39:59.320 --> 00:40:03.940]   exactly what I what I wanted to hear I wanted to just know where all of that was going and it seems
+[00:40:03.940 --> 00:40:11.600]   to be going to a really really good good use thanks thanks everyone do we have a motion I'll
+[00:40:11.600 --> 00:40:11.940]   move it
+[00:40:11.940 --> 00:40:41.060]   Councilman Asatouli. Yes. Councilwoman DeCaro. Yes. Councilman DePalma. Yes. Councilman DeCai. Yes. Councilman Garcia. Yes. Councilman Murphy. Yes. Councilman Paschetti. Yes. Council Vice President Dr. Greenberg-Belli. Yes. Council President Sohar. Yes. Nine yeses. Next will be C4, Mrs. DeCaro.
+[00:40:41.780 --> 00:40:46.780]   Council President, I don't mind if C4, C5, and C6, if we want to vote on them all together.
+[00:40:47.140 --> 00:40:53.100]   Basically, they're all just about their housing, and I was just, I see that Vina's here.
+[00:40:53.180 --> 00:40:55.360]   I was wondering if she could just maybe come up.
+[00:40:55.460 --> 00:41:00.580]   I know we've talked about this a lot, and so we all know kind of what's going on,
+[00:41:00.620 --> 00:41:06.820]   but I was wondering if you can just share with the public exactly what is happening in these three resolutions.
+[00:41:07.240 --> 00:41:14.540]   So if I could, Mr. Cower, there's actually five and six are related, four separate, and
+[00:41:14.540 --> 00:41:15.660]   I'll take five and six first.
+[00:41:15.920 --> 00:41:17.660]   Five and six are actually site-specific.
+[00:41:18.300 --> 00:41:25.200]   That's the Oak Tree Plaza Apartments, and it's being sold, and I would report, and I
+[00:41:25.200 --> 00:41:33.920]   know there had been issues at that site relative to compliance with the approval, and just
+[00:41:33.920 --> 00:41:37.920]   One thing, Nicole, before she went on vacation, sent me an email.
+[00:41:39.360 --> 00:41:42.940]   We've been riding the property owner for the last couple months
+[00:41:42.940 --> 00:41:46.680]   because he's selling the project, which isn't a bad thing.
+[00:41:47.240 --> 00:41:51.600]   So he did complete his punch list as of July 11th, 2025.
+[00:41:52.140 --> 00:41:53.800]   So all the punch list items are completed.
+[00:41:54.460 --> 00:41:57.140]   But he'll, he still remain on the bond.
+[00:41:57.220 --> 00:41:59.240]   We still have money left in his bond.
+[00:41:59.580 --> 00:42:01.260]   He'll have to come for a reduction.
+[00:42:01.540 --> 00:42:06.980]   I think that might be scheduled sometime in August, but that will remain because there's
+[00:42:06.980 --> 00:42:11.260]   some maintenance, and then ultimately there'll be a maintenance bond posted.
+[00:42:11.260 --> 00:42:16.360]   A lot of that has to do with the landscaping, but he did complete the punch list items.
+[00:42:16.360 --> 00:42:24.760]   The new purchaser, as part of the sale, because there are affordable units in that development,
+[00:42:24.760 --> 00:42:29.800]   there is a deed restriction that's filed, which basically says that there's a certain
+[00:42:29.800 --> 00:42:35.320]   number of affordable units in the development and when those units are
+[00:42:35.320 --> 00:42:39.860]   deed restricted, meaning that you have to have income qualifications in order to
+[00:42:39.860 --> 00:42:44.080]   rent and there's certain requirements that our administrative agent oversees
+[00:42:44.080 --> 00:42:49.280]   to get people qualified. So those deed restrictions run with the land and as
+[00:42:49.280 --> 00:42:53.920]   part of the, they're called UHAC, but basically the state regulations
+[00:42:53.920 --> 00:42:59.300]   pertaining to affordable housing in order for a sale to occur when there's a deed
+[00:42:59.300 --> 00:43:03.780]   restriction, the administrative agent in the municipality has to give its approval.
+[00:43:03.780 --> 00:43:07.880]   So the administrative agent, our administrative agent is community grants and planning.
+[00:43:07.880 --> 00:43:10.360]   There was a written request made to them.
+[00:43:10.360 --> 00:43:11.860]   They signed off on it.
+[00:43:11.860 --> 00:43:18.020]   But when you literally look at the requirements of the regulation, it says municipal approval.
+[00:43:18.020 --> 00:43:22.540]   In some towns the attorney does it, but I'm not the municipality, I'm just the attorney.
+[00:43:22.540 --> 00:43:27.180]   So I thought it was more appropriate to have a resolution to authorize to approve the sale.
+[00:43:27.180 --> 00:43:33.880]   Again, the sale's been vetted, new purchaser, you know, I've been talking to the attorneys
+[00:43:33.880 --> 00:43:42.760]   for the new purchaser, so C5 is, C4 rather, is the township approving the sale to the
+[00:43:42.760 --> 00:43:49.280]   new purchaser, and C5, it talks about a standstill agreement, and this is something the lender
+[00:43:49.280 --> 00:43:55.680]   for the purchaser requires, so basically that deed restriction has certain remedies that
+[00:43:55.680 --> 00:44:02.180]   in order to our benefit. Basically, we have to ensure that the people who are in the affordable
+[00:44:02.180 --> 00:44:08.580]   units are properly vetted, are paying the proper rents, that they're not being rented to people
+[00:44:08.580 --> 00:44:14.840]   who aren't income qualified. And when that happens, we, the municipality, have the ability to enforce
+[00:44:14.840 --> 00:44:19.700]   those remedies. However, we're not interested in being the landlord or the property owner.
+[00:44:20.140 --> 00:44:24.960]   So obviously, any lender wants to make sure that their remedies, i.e. foreclosure if need be,
+[00:44:25.420 --> 00:44:29.300]   that we would not step on their right to do that.
+[00:44:29.560 --> 00:44:33.720]   But in the same token, we don't want them to step on our right to enforce our remedies.
+[00:44:33.720 --> 00:44:46.240]   So the standstill agreement basically is just that, that if there is a default, that we would stand still, so to speak, for a period, 180 days, to allow the landlord to cure that default, right?
+[00:44:46.600 --> 00:44:49.600]   And then we would stay, and then hopefully that it would be cured.
+[00:44:49.920 --> 00:44:54.260]   So these two run together, and it has to do with the sale of Oak Tree Plaza.
+[00:44:54.840 --> 00:44:58.720]   And I'll pick up on C4.
+[00:44:58.940 --> 00:44:59.680]   C4, I'm sorry.
+[00:44:59.740 --> 00:45:00.580]   That's five and six.
+[00:45:00.900 --> 00:45:02.780]   So C4, and we've done this.
+[00:45:02.840 --> 00:45:09.020]   This is part of the fourth round affordable housing requirements.
+[00:45:09.520 --> 00:45:11.380]   So we did the same thing in the third round.
+[00:45:11.380 --> 00:45:15.780]   So obviously the planning board adopted a housing plan and fair share plan,
+[00:45:16.240 --> 00:45:18.760]   and it's been discussed.
+[00:45:19.360 --> 00:45:24.700]   And obviously we're in litigation because we did not agree with the number
+[00:45:24.700 --> 00:45:30.780]   that was assigned to our municipality that basically both fair share and the builders
+[00:45:31.900 --> 00:45:36.460]   the builders group indicated our number should be higher than what we believed
+[00:45:37.420 --> 00:45:44.940]   our number was reduced based upon our plan from I don't remember I'm getting old
+[00:45:52.460 --> 00:45:58.220]   So that's in our housing. That is our housing plan. And we have a reason or rationale. One of
+[00:45:58.220 --> 00:46:04.060]   the requirements is a part of the whole process is that since the planning board adopts that housing
+[00:46:04.060 --> 00:46:11.340]   element, the council has to endorse that housing element. And again, just for the public, you know,
+[00:46:11.340 --> 00:46:16.540]   there's been a lot of discussion and I've cautioned council because we are in litigation and we are
+[00:46:16.540 --> 00:46:23.140]   challenging the number says to us. The development and construction of affordable housing is not
+[00:46:23.140 --> 00:46:30.340]   something the town has much, at this point, discretion. It's a requirement. New Jersey has
+[00:46:30.340 --> 00:46:36.040]   found that there's a constitutional requirement or obligation for municipalities to provide
+[00:46:36.040 --> 00:46:41.980]   affordable housing, and it creates an inherent conflict. When I say that, not because you don't
+[00:46:41.980 --> 00:46:47.040]   want to provide affordable housing. But the way the law is developed and the issues that have come
+[00:46:47.040 --> 00:46:54.280]   about is how can communities continue to try to plan and develop in a way that's good for the town
+[00:46:54.280 --> 00:47:03.760]   and community without being overdeveloped. And so there's this inherent conflict. And then you have
+[00:47:03.760 --> 00:47:09.580]   on one side, what's developed is fair share housing, which is basically a not-for-profit
+[00:47:09.580 --> 00:47:15.160]   organization that was created back in the '70s after this all started who pushed for affordable
+[00:47:15.160 --> 00:47:20.080]   housing and then it seems as if the Builders' League or Builders' Association, not the Builders'
+[00:47:20.080 --> 00:47:25.280]   League, group of builders, they sort of work in tandem, if you can figure that out.
+[00:47:25.280 --> 00:47:28.380]   One wants to build housing, one wants to say we want affordable housing.
+[00:47:28.380 --> 00:47:34.060]   We won't judge their motives, but I don't think it's too hard to figure out why they
+[00:47:34.060 --> 00:47:35.060]   work in tandem.
+[00:47:35.060 --> 00:47:40.460]   But that being said, it is a constitutional obligation that communities have to do.
+[00:47:41.000 --> 00:47:44.920]   And if we didn't do it, and if we didn't plan, if we didn't prepare a plan, and again,
+[00:47:45.260 --> 00:47:49.160]   if anyone takes the time to review our plan, which is on our website, you'll see the amount
+[00:47:49.160 --> 00:47:53.600]   of work and effort that Vina put into it primarily.
+[00:47:53.940 --> 00:48:01.900]   I mean, it was an incredible work job to do it, and she received some help, but it was
+[00:48:01.900 --> 00:48:07.760]   primarily Vena, that we say, hey, look, you know, we're going to provide our housing.
+[00:48:08.100 --> 00:48:11.060]   And this town in the third round did an unbelievable job.
+[00:48:11.380 --> 00:48:15.720]   Came up, it basically, we had municipally sponsored projects that we've met.
+[00:48:16.020 --> 00:48:17.360]   We continue to provide for.
+[00:48:17.760 --> 00:48:21.620]   So it's not a situation where, oh, why are all these houses being built?
+[00:48:21.920 --> 00:48:28.180]   Well, if you don't have a plan and if you don't put it in place, what happens is these
+[00:48:28.180 --> 00:48:31.500]   developers can provide, can file what's called a builder's remedy lawsuit.
+[00:48:31.900 --> 00:48:41.180]   And so what ends up happening is that, you know, you may say, hey, we have to, we're planning for 300 affordable housing, affordable houses.
+[00:48:41.180 --> 00:48:52.300]   If you have a builder's remedy lawsuit, you may end up, you know, having many, many more market rate units with many, many more affordable housing units because it gives them the right to do it.
+[00:48:52.640 --> 00:48:59.400]   So, this is a process by which we're following the law, but we're also ensuring that the
+[00:48:59.400 --> 00:49:05.400]   township has control in the way it's going to develop in a way that's beneficial to the
+[00:49:05.400 --> 00:49:13.700]   township, but at the same time providing affordable housing in a deliberate process, and not so
+[00:49:13.700 --> 00:49:18.620]   it's thrust on you, not so it's forced down your throat, but again, as part of that component,
+[00:49:19.120 --> 00:49:24.200]   The endorsement, the resolution is one of the requirements that the town needs in order
+[00:49:24.200 --> 00:49:25.500]   to continue to move forward.
+[00:49:26.260 --> 00:49:31.820]   So if you don't hear from counsel to comment on it, that's because I advise them not to
+[00:49:31.820 --> 00:49:34.920]   necessarily comment on it, because we do have a pending lawsuit.
+[00:49:35.740 --> 00:49:41.680]   It's an issue that's, I don't know if it's sort of unique to New Jersey, but it's statewide.
+[00:49:42.320 --> 00:49:49.140]   Many municipalities struggle with the -- not again, it's not because you don't want to provide
+[00:49:49.140 --> 00:49:54.760]   affordable housing, but the process and being able to, you know, keep the balance of making
+[00:49:54.760 --> 00:49:56.560]   sure you have proper growth.
+[00:49:56.560 --> 00:50:00.680]   You know, there was a term used in New Jersey for many years, smart growth, but then not,
+[00:50:00.680 --> 00:50:03.780]   you know, having to force it to build too many units.
+[00:50:03.780 --> 00:50:10.000]   So that's sort of a long abbreviated version of what that resolution is.
+[00:50:10.000 --> 00:50:11.000]   Okay.
+[00:50:11.000 --> 00:50:12.000]   Okay.
+[00:50:12.000 --> 00:50:13.000]   No.
+[00:50:13.000 --> 00:50:14.000]   That was great.
+[00:50:14.000 --> 00:50:15.000]   Thank you very much.
+[00:50:15.000 --> 00:50:24.440]   One other question about, as far as the bond is concerned, there will be the people who
+[00:50:24.440 --> 00:50:25.440]   live --
+[00:50:25.440 --> 00:50:26.440]   Correct.
+[00:50:26.440 --> 00:50:27.440]   -- especially --
+[00:50:27.440 --> 00:50:28.440]   That process will --
+[00:50:28.440 --> 00:50:29.440]   Right.
+[00:50:29.440 --> 00:50:30.440]   That process --
+[00:50:30.440 --> 00:50:31.440]   Right.
+[00:50:31.440 --> 00:50:32.440]   That'll still follow.
+[00:50:32.440 --> 00:50:33.440]   They'll have to provide the notice.
+[00:50:33.440 --> 00:50:39.760]   As I said, as of July 11th, they had completed the punch list.
+[00:50:39.760 --> 00:50:43.160]   That was compiled by Environment Resolutions,
+[00:50:43.160 --> 00:50:47.460]   our consulting engineer, as well as our Forrester as well.
+[00:50:47.460 --> 00:50:49.340]   He was out there and cheering with respect.
+[00:50:49.340 --> 00:50:52.040]   Oh, no, I'm glad because this project has been going on.
+[00:50:52.040 --> 00:50:53.500]   I don't know, Fred, what would you say?
+[00:50:53.500 --> 00:50:55.780]   How many years was this in progress?
+[00:50:57.780 --> 00:51:01.880]   Right, and there's been a lot that has transpired in between.
+[00:51:01.880 --> 00:51:04.780]   So hopefully now we are on the right path with that as well.
+[00:51:04.780 --> 00:51:07.460]   I just want to make sure those people really went
+[00:51:07.460 --> 00:51:15.480]   threw a lot over there okay are you making a motion or i'll move it we can do all three c four
+[00:51:15.480 --> 00:51:22.440]   five and six yeah sure moved by councilwoman de carrick and we have a second i mean sorry
+[00:51:22.440 --> 00:51:31.400]   councilman murphy roll call councilwoman as a councilman as a tool wow yes sorry councilwoman
+[00:51:31.400 --> 00:51:38.860]   DeCaro. Yes. Councilman De Palma. Yes. Councilman Desai. Yes. Councilman Garcia. Yes. Councilman
+[00:51:38.860 --> 00:51:44.520]   Murphy. Yes. Councilman Pascati. Yes. Council Vice President Dr. Greenberg-Belli. Yes. Council
+[00:51:44.520 --> 00:51:50.860]   President Sohar. Yes. Nine yeses. They reported the township clerk. I have no report. Reported
+[00:51:50.860 --> 00:51:56.600]   the township attorney. Nothing, Madam President. Thank you. Administrative report. Anna. Thank
+[00:51:56.600 --> 00:52:02.080]   you. National Night Out. The Old Bridge Township Police Department will host its third annual
+[00:52:02.080 --> 00:52:07.100]   National Night Out on Tuesday, August 5th from 6 p.m. to 9 p.m. in the Municipal Complex parking
+[00:52:07.100 --> 00:52:11.260]   lot. Come meet and interact with the officers of the Police Department, the Fire Department,
+[00:52:11.480 --> 00:52:16.820]   EMS, and OEM, and learn about the many vehicles they will have on display, participate in various
+[00:52:16.820 --> 00:52:22.080]   activities such as face painting, bounce house, giveaways, and demonstrations. There will be also
+[00:52:22.080 --> 00:52:27.320]   food, ice cream, and music. We hope to see you there. The Old Bridge Food Bank is in need of
+[00:52:27.320 --> 00:52:32.640]   food donations. Please visit oldbridge.com slash food bank for the full list of items currently
+[00:52:32.640 --> 00:52:38.160]   needed. Donations can be dropped off at three locations during the following hours, Monday
+[00:52:38.160 --> 00:52:43.660]   through Friday, 8 a.m. to 4 p.m. at the Silver Lining Senior Center, Tuesday through Thursday
+[00:52:43.660 --> 00:52:49.460]   from 10 a.m. to 12 p.m. at the Old Bridge Food Bank, and Monday through Friday from 10 a.m. to
+[00:52:49.460 --> 00:52:54.500]   9 p.m. and Saturday and Sunday from 10 a.m. to 5 p.m. at the Old Bridge Public
+[00:52:54.500 --> 00:52:59.480]   Library. As a side note, the food donations will also be accepted during
+[00:52:59.480 --> 00:53:03.920]   National Night Out. If you bring a food donation to National Night Out, you'll be
+[00:53:03.920 --> 00:53:07.760]   entered into a raffle for a gift card. We thank you for your continued support of
+[00:53:07.760 --> 00:53:12.420]   the Food Bank. Old Bridge Police Department welcomes three new officers.
+[00:53:12.420 --> 00:53:16.100]   Chief Thomas Montagna and the Old Bridge Police Department would like to welcome
+[00:53:16.100 --> 00:53:23.720]   three new officers, Officer Daniel Asiello, Vance Anthony Polino, and Luke Cox. We congratulate them
+[00:53:23.720 --> 00:53:27.920]   and know they will be a great asset to our department. Just for your information, the three
+[00:53:27.920 --> 00:53:33.600]   officers will be at our August meeting for introduction. Estimated third quarter tax bills.
+[00:53:33.980 --> 00:53:38.540]   Estimated third quarter tax bills were mailed out at the end of June. The estimated bill is the only
+[00:53:38.540 --> 00:53:45.600]   tax bill you will receive for the August 1st, 2025 tax payment. The 2025 final and 2026 preliminary
+[00:53:45.600 --> 00:53:51.500]   tax bill will be sent out in late August, early September. The Township Division of Tax Collection
+[00:53:51.500 --> 00:53:57.280]   will be open Monday through Friday from 8 a.m. to 5 p.m. during the third quarter tax collection
+[00:53:57.280 --> 00:54:04.920]   period. The tax office will also be open from 9 a.m. to 1 p.m. on Saturday, August 9th, and from 8 a.m.
+[00:54:04.920 --> 00:54:12.060]   to 7 p.m. on Monday, August 11th. The last day to pay taxes without interest or penalty is August 11th,
+[00:54:12.060 --> 00:54:19.500]   2025. Payments received after August 11th will include interest back to the statutory date of
+[00:54:19.500 --> 00:54:24.400]   August 1st. For additional information, residents should contact the Division of Tax Collection
+[00:54:24.400 --> 00:54:36.120]   at 732-721-5600 extension 2999. Parks and Recreation. Vendor applications for Saltwater
+[00:54:36.120 --> 00:54:42.680]   Day and Old Bridge Day are now available on our website. Saltwater Day will take place on Saturday,
+[00:54:42.820 --> 00:54:49.400]   August 9th from 2 p.m. to 10 p.m. and a rain date of Sunday, August 10th. And Old Bridge Day is
+[00:54:49.400 --> 00:54:54.880]   scheduled for Saturday, September 20th from 12 p.m. to 5 p.m. with a September 21st rain date.
+[00:54:54.880 --> 00:54:59.380]   For more information and to download an application, please go to oldbridge.com
+[00:54:59.380 --> 00:55:09.920]   slash recreation or call 732-721-5600 extension 4999. Hometown Hero Banner Program. The township
+[00:55:09.920 --> 00:55:13.920]   is proud to announce that the first batch of hometown hero banners were hung in the municipal
+[00:55:13.920 --> 00:55:18.860]   complex before July 4th. Many veteran families have sent in pictures and thank you notes
+[00:55:18.860 --> 00:55:23.960]   expressing their appreciation. We encourage residents to consider purchasing a banner for
+[00:55:23.960 --> 00:55:28.620]   a relative or a loved one. This is a great way to honor our armed forces both past and present.
+[00:55:29.120 --> 00:55:32.520]   More information can be found at oldbridge.com slash hometownheroes.
+[00:55:32.580 --> 00:55:36.500]   I'm sure you've all seen it on the loop over here and also up 516.
+[00:55:37.340 --> 00:55:42.260]   The banners on 516 are for our veterans who were killed in action.
+[00:55:42.460 --> 00:55:45.080]   So those are the ones that are displayed on 516.
+[00:55:46.340 --> 00:55:48.040]   Retirement of two township employees.
+[00:55:48.040 --> 00:55:52.400]   It is with much appreciation that we announce the retirement of two employees from the township.
+[00:55:52.800 --> 00:55:58.000]   Detective Keith Mandriota and police officer James Erickson both retired effective June 1st,
+[00:55:58.060 --> 00:56:03.120]   2025 after 19 years and 26 years of service with the old bridge police department
+[00:56:03.240 --> 00:56:11.580]   We extend our sincerest appreciation for their service and we wish them all the best as they begin this well-deserved new chapter and this concludes my report
+[00:56:16.540 --> 00:56:18.540]   Thank you
+[00:56:25.040 --> 00:56:30.800]   motion motion by councilman decide can i get a second second second by council vice
+[00:56:30.800 --> 00:56:35.600]   president dr greenberg belli uh all in favor aye any opposed
+[00:56:44.480 --> 00:56:49.680]   of three minutes the public comment portion of our meeting is to allow the public to bring to
+[00:56:49.680 --> 00:56:54.240]   the council's attention their concerns or comments this section is open for any topic
+[00:56:54.240 --> 00:57:00.220]   or items in the consent agenda in accordance with NJSA 10:4-12a and the Old Bridge Rules
+[00:57:00.220 --> 00:57:04.800]   of Council, the council asks the public to limit their comments to three minutes or less.
+[00:57:04.800 --> 00:57:08.400]   Only one member of the public shall approach to speak to council at a time.
+[00:57:08.400 --> 00:57:12.080]   The council will respect the public's time by refraining from any comment until the speaker
+[00:57:12.080 --> 00:57:13.740]   is finished with their allotted time.
+[00:57:13.740 --> 00:57:17.560]   It should be further noted that the public comment portion of our meeting is not structured
+[00:57:17.560 --> 00:57:19.240]   as a question and answer session.
+[00:57:19.240 --> 00:57:23.280]   If a member of the public has questions they seek answers to, an appointment can be made
+[00:57:23.280 --> 00:57:26.640]   with the corresponding department's office during regular business hours.
+[00:57:27.100 --> 00:57:30.380]   Township clerk will regulate the time during the comment portion of our meeting.
+[00:57:30.780 --> 00:57:32.860]   As you approach the microphone, please state your name.
+[00:57:32.940 --> 00:57:33.580]   No addresses.
+[00:57:34.540 --> 00:57:35.100]   Good evening.
+[00:57:35.580 --> 00:57:36.020]   Good evening.
+[00:57:36.140 --> 00:57:40.160]   My name is Ruth Queen, and I've been a resident of Old Bridge for 37 years.
+[00:57:40.360 --> 00:57:44.060]   I have raised two sons with my husband, gone through the public schools,
+[00:57:44.340 --> 00:57:47.380]   many recreation activities, and love living here.
+[00:57:47.380 --> 00:57:49.960]   We have such a large, diverse community.
+[00:57:50.880 --> 00:57:56.020]   Last month, I participated in a march supporting our local LGBTQ community.
+[00:57:56.580 --> 00:58:02.020]   I was so proud to see so many people of all ages and races from our town standing together.
+[00:58:02.680 --> 00:58:06.700]   I especially want to thank our Old Bridge Police, who were there to protect us.
+[00:58:07.280 --> 00:58:11.060]   However, I am very disappointed by most of our town's elected officials.
+[00:58:11.380 --> 00:58:16.840]   In June 2022, Mayor Henry proclaimed June 2022 as Pride Month.
+[00:58:17.420 --> 00:58:21.060]   Why wasn't June 2025 proclaimed as a pride month?
+[00:58:21.400 --> 00:58:25.080]   This year, nearly all the council members did not even support us
+[00:58:25.080 --> 00:58:27.760]   by avoiding us while we were outside the municipal center.
+[00:58:28.420 --> 00:58:33.180]   So many residents were united in support of our LGBTQ community.
+[00:58:33.180 --> 00:58:41.040]   I hope in the future our elected officials will return to the recognition of our LGBTQ community
+[00:58:41.040 --> 00:58:48.060]   and, as Mayor Henry said in June of 2022, to actively promote equality, liberty, and justice.
+[00:58:48.280 --> 00:58:48.760]   Thank you.
+[00:58:53.300 --> 00:58:54.200]   Good evening.
+[00:58:59.180 --> 00:58:59.940]   Good evening.
+[00:59:00.120 --> 00:59:04.460]   My name is John Moralia, and I've been an Old Bridge resident for about 40 years now.
+[00:59:04.540 --> 00:59:04.960]   Thank you.
+[00:59:05.340 --> 00:59:05.740]   Okay.
+[00:59:06.460 --> 00:59:19.680]   I'm here tonight to hopefully encourage you to once again bring up the topic of creating a resolution in opposition to the Northeast Supply Enhancement NSEE.
+[00:59:19.960 --> 00:59:32.260]   I realize the council in the past has turned this down, but Transco is coming back again to rebuild this project, so we're back again to object to this project.
+[00:59:32.700 --> 00:59:34.600]   I'm also a member of the Sierra Club, by the way.
+[00:59:35.000 --> 00:59:38.260]   So why should you be interested in this particular project?
+[00:59:40.380 --> 00:59:44.560]   Because it affects Old Bridge directly.
+[00:59:45.400 --> 00:59:50.900]   Transco is not necessarily a great corporate partner.
+[00:59:51.400 --> 01:00:02.100]   They've got a track record of safety violations, of poor maintenance, of not checking up on corrosions on their pipeline.
+[01:00:02.840 --> 01:00:09.520]   This project was cancelled. It was rejected by both New Jersey and New York State in 2020.
+[01:00:11.280 --> 01:00:21.200]   Now, Transco is back in here again with the exact same proposal, not even bothering to address the issues which led to their rejection in the first place.
+[01:00:21.820 --> 01:00:22.740]   What were those issues?
+[01:00:23.980 --> 01:00:26.020]   First, it's not needed.
+[01:00:27.180 --> 01:00:37.240]   Three studies showed that this extra gas line and the gas that it will produce, natural gas, is simply not needed in New York where the gas will wind up.
+[01:00:38.440 --> 01:00:43.240]   Beyond that, it's going to create pollution in the air and in the water.
+[01:00:43.240 --> 01:00:49.080]   I'll go over that in just a moment, as well as endanger environmental habitats as well.
+[01:00:51.780 --> 01:00:57.480]   The portion of the pipeline that directly affects Old Bridge is called the Madison Loop.
+[01:00:58.300 --> 01:01:05.500]   And the Madison Loop is 3.4 miles that will be going through Old Bridge and Sarahville as well.
+[01:01:06.000 --> 01:01:11.880]   And this is not going to be like the gas lines you all put into our homes earlier this year
+[01:01:11.880 --> 01:01:14.760]   where they snaked a new pipe through an old pipe.
+[01:01:15.060 --> 01:01:16.520]   This is a brand new line.
+[01:01:16.920 --> 01:01:20.520]   They're going to have to dig underground to put this line in.
+[01:01:20.780 --> 01:01:21.760]   Where are they going to dig?
+[01:01:21.780 --> 01:01:28.180]   through our open areas, under schools, under businesses, under our roads.
+[01:01:28.860 --> 01:01:35.760]   It's going to create an awful lot of problems in the construction of the project.
+[01:01:38.620 --> 01:01:46.940]   In the bay, for example, it's going to dig up over 14,000 acres of sediment
+[01:01:46.940 --> 01:01:51.320]   in the Raritan Bay and the lower New York Bay as well.
+[01:01:51.780 --> 01:02:00.240]   This is going to re-suspend over a million tons of pollutants.
+[01:02:00.400 --> 01:02:02.600]   I'm sorry, sir. That's your three minutes.
+[01:02:02.880 --> 01:02:04.720]   Okay. Thank you.
+[01:02:11.300 --> 01:02:14.140]   I hate talking in front of people, so just bear with me.
+[01:02:14.360 --> 01:02:15.900]   Don't do it at all.
+[01:02:17.060 --> 01:02:18.520]   My name is Joyce Bursch.
+[01:02:18.520 --> 01:02:25.400]   i'm a resident of old bridge for 56 years going on 57 i was right back to grace drive when i was
+[01:02:25.400 --> 01:02:32.280]   born at st peter's hospital i lived at 349 shoreland circle in lawrence harbor
+[01:02:34.840 --> 01:02:41.880]   after coiling the board of health the housing department and not one person would step up
+[01:02:41.880 --> 01:02:51.880]   and help me when my house was rat infested not one i have pictures i have estimates i have
+[01:02:51.880 --> 01:02:58.680]   everything the only advice that i got from anybody in old bridge was move out that's all i got
+[01:03:00.360 --> 01:03:05.880]   i did move out in an emergency situation i'm living with friends and family still
+[01:03:07.000 --> 01:03:12.980]   have a very good career I couldn't absolutely move wherever I would like to
+[01:03:12.980 --> 01:03:19.900]   go but the housing market now renting buying you can't find it's doubled it's
+[01:03:19.900 --> 01:03:28.540]   tripled when I am here tonight not just because of the Department of Health
+[01:03:28.540 --> 01:03:33.160]   telling me to move out and the Planning Board telling that they come look at the
+[01:03:33.160 --> 01:03:39.800]   structure of the house there was no certificate of occupancy on the house and the landlord was
+[01:03:39.800 --> 01:03:49.600]   fined one time from november 18th 2024 when i called the department of health and i moved out
+[01:03:49.600 --> 01:03:58.640]   march 31st one time the landlord was fined one time i had rats in my house my grandchildren could
+[01:03:58.640 --> 01:04:02.480]   not come over and see me for the holidays because nobody wanted to do
+[01:04:02.480 --> 01:04:13.940]   their job correctly. Now there's a lockbox on the fence at 349 Shoreland
+[01:04:13.940 --> 01:04:19.860]   where the landlord is trying to rent the house out again. He did no repairs. The
+[01:04:19.860 --> 01:04:23.960]   only thing he did was patch the front stairs that the rats were living under
+[01:04:23.960 --> 01:04:25.940]   and digging through the walls of the house.
+[01:04:27.320 --> 01:04:28.900]   It was horrific.
+[01:04:29.780 --> 01:04:31.860]   I left almost all of my stuff there
+[01:04:31.860 --> 01:04:33.300]   because I couldn't take it with me.
+[01:04:34.220 --> 01:04:36.720]   The reason I am here today is to tell you
+[01:04:36.720 --> 01:04:38.660]   somebody's going to get hurt in that house.
+[01:04:39.320 --> 01:04:40.600]   Somebody's going to get sick.
+[01:04:42.100 --> 01:04:45.060]   If you watch the news, the bubonic plague is back out there.
+[01:04:45.760 --> 01:04:46.740]   And where do you get that?
+[01:04:47.000 --> 01:04:47.400]   Rats.
+[01:04:50.600 --> 01:05:02.700]   So Lawrence Harbor, since the streets were ripped up and then the sewers were ripped up on top of that, nothing was done to prevent any of this.
+[01:05:03.500 --> 01:05:07.100]   I rented legally as a renter in the state of New Jersey.
+[01:05:07.380 --> 01:05:08.960]   You cannot get an exterminator.
+[01:05:09.300 --> 01:05:10.560]   It has to be the landowner.
+[01:05:12.100 --> 01:05:13.660]   And he would not do it.
+[01:05:14.060 --> 01:05:15.800]   And nobody made him do it.
+[01:05:16.280 --> 01:05:18.940]   This man has no regard for old bridge rules.
+[01:05:19.400 --> 01:05:21.540]   Middlesex County rules and state rules.
+[01:05:21.540 --> 01:05:23.380]   - I'm sorry ma'am, that's three minutes.
+[01:05:23.380 --> 01:05:24.220]   - You want my pictures?
+[01:05:24.220 --> 01:05:25.060]   I have them.
+[01:05:49.400 --> 01:06:08.500]   All right, good evening, good evening, my name is Sean Brown, I'm a cheese quake volunteer
+[01:06:08.500 --> 01:06:14.340]   fire lieutenant and corresponding secretary, um, excuse me, I'm not a public speaker and
+[01:06:14.340 --> 01:06:15.360]   We're a little sleep-deprived.
+[01:06:15.800 --> 01:06:18.200]   We've been out every night the first two nights this week.
+[01:06:19.220 --> 01:06:24.700]   As the council may be aware, I am working with the other fire companies to improve the township's volunteer incentive program.
+[01:06:25.200 --> 01:06:30.160]   The reason for my appearance tonight is to assist the council with any questions they may have concerning this proposal.
+[01:06:30.920 --> 01:06:34.520]   I gave the business administrator and the council president on 6-23.
+[01:06:34.520 --> 01:06:44.240]   I also wish to implore the council to act expeditiously as possible so that we can add these tools to our recruitment and retention efforts as soon as possible.
+[01:06:44.340 --> 01:06:49.060]   as you may or may not be aware the volunteer fire companies and first aid
+[01:06:49.060 --> 01:06:54.640]   squad based daunting chances challenges recruiting new members to that end if
+[01:06:54.640 --> 01:06:57.780]   the council has any questions for me I'd be more than happy to answer them at
+[01:06:57.780 --> 01:07:02.060]   this specific specific issue which may need further research I will gladly
+[01:07:02.060 --> 01:07:06.580]   answer them for you at the next public meeting on August 12th thank you very
+[01:07:06.580 --> 01:07:18.820]   much thank you for the opportunity to speak my name is Taylor McFarland and
+[01:07:18.820 --> 01:07:22.660]   I'm the conservation program manager for the Sierra Club New Jersey chapter the
+[01:07:22.660 --> 01:07:25.960]   Sierra Club is the oldest and largest environmental nonprofit in the nation
+[01:07:25.960 --> 01:07:31.520]   with almost 4 million members nationwide to kind of piggyback on John's
+[01:07:31.520 --> 01:07:37.200]   testimony Nessie is back we are not receiving any of the gas I looked into
+[01:07:37.200 --> 01:07:41.280]   their application and it's I sent it to your engineering team so they have the
+[01:07:41.280 --> 01:07:45.080]   application but I looked into the Madison loop which is the pipeline the
+[01:07:45.080 --> 01:07:50.780]   three mile 3.4 mile pipeline that will go through Old Bridge and Sarahville just
+[01:07:50.780 --> 01:07:54.000]   to walk you through where this is going to go so it's going to connect to the
+[01:07:54.000 --> 01:07:58.400]   current Old Bridge compressor station travel East cutting through Cheese
+[01:07:58.400 --> 01:08:05.320]   Cheesequake Road, cut under Route 9, then cut under Parkwood Village, travel along Westminster
+[01:08:05.320 --> 01:08:11.540]   Road, cut through Cheesequake Creek, run just north of La Mer Clubhouse Housing Development,
+[01:08:12.100 --> 01:08:19.440]   then cut under the New Jersey Parkway on the Sayreville side, then cut directly under the
+[01:08:19.440 --> 01:08:25.320]   Lockwood Marina, then right under Morgan's Bluff, then it will go under Route 35, just
+[01:08:25.320 --> 01:08:29.400]   north of 1st street then it will cut under the railroad tracks where New Jersey transit runs
+[01:08:29.400 --> 01:08:36.500]   then end at the Raritan Bay and then there's the Raritan loop which is five miles from the Raritan
+[01:08:36.500 --> 01:08:42.400]   to Long Island so obviously these are major roads railways housing developments that will be
+[01:08:42.400 --> 01:08:47.400]   impacted I just came from Manawan's council meeting they unanimously passed resolution
+[01:08:47.400 --> 01:08:53.720]   and opposition a few weeks ago Keyport unanimously passed resolution Monmouth County commissioners
+[01:08:53.720 --> 01:08:59.640]   oppose this project last time this was around over 20 municipalities opposed this project
+[01:09:00.520 --> 01:09:06.680]   and i'm asking you to also oppose this project uh the like i said before i sent the the permit
+[01:09:07.560 --> 01:09:11.000]   application to your engineering firm i'd be happy to send it around as well
+[01:09:11.000 --> 01:09:13.880]   but again asking you to oppose this project thank you
+[01:09:17.800 --> 01:09:20.180]   Anyone else in the public who wishes to be heard?
+[01:09:32.100 --> 01:09:34.660]   Hello, my name is Amanda Caffrey.
+[01:09:35.020 --> 01:09:36.940]   I'm a lifelong resident of Old Bridge.
+[01:09:37.260 --> 01:09:41.600]   I am currently the recording secretary for Cheesequake Volunteer Fire Company,
+[01:09:41.920 --> 01:09:47.260]   and I previously held position of vice president for Lawrence Harbor Auxiliary.
+[01:09:47.800 --> 01:09:50.300]   An auxiliary for teesquake, I should clarify, right?
+[01:09:50.520 --> 01:09:55.440]   So I didn't plan on speaking tonight, but I did want to piggyback on what Sean said.
+[01:09:56.820 --> 01:10:01.840]   There's an issue that communities face right now with volunteerism.
+[01:10:02.160 --> 01:10:07.300]   It's not like it was when my parents were my age or my grandparents were my age.
+[01:10:07.300 --> 01:10:14.340]   And I feel like there's things that can be done to incentivize the current younger community,
+[01:10:14.560 --> 01:10:21.520]   just out of high school to make that step and volunteer things that would be
+[01:10:21.520 --> 01:10:27.580]   kind of sticky offerings to keep a volunteer volunteering right and I know
+[01:10:27.580 --> 01:10:33.460]   I did speak to Mayor Walker about this a couple months ago at a Lawrence Harbor
+[01:10:33.460 --> 01:10:40.660]   event and I think that it benefits our community right if there's a fire and we
+[01:10:40.660 --> 01:10:45.040]   We only have a small number of firefighters available that impacts the community.
+[01:10:45.040 --> 01:10:47.780]   And the same is true with the auxiliary members, right?
+[01:10:48.400 --> 01:10:52.560]   A lot of folks might not be familiar with what a fire department auxiliary does.
+[01:10:53.840 --> 01:10:58.440]   But in the case of an emergency where a neighborhood has to be evacuated, right?
+[01:10:58.600 --> 01:11:03.100]   The auxiliary members, and I've participated in something, I won't give all the details,
+[01:11:03.300 --> 01:11:08.760]   but where it was approximately 13 homes had to be evacuated and cots had to be set up
+[01:11:08.760 --> 01:11:13.640]   and they had to be made comfortable in an emergency where they had to leave their homes, right?
+[01:11:14.000 --> 01:11:18.740]   And the service that an auxiliary member and the fire departments can provide,
+[01:11:19.100 --> 01:11:22.340]   you know, I'm not sure that you could put dollars and cents on that.
+[01:11:23.100 --> 01:11:24.240]   It's critical.
+[01:11:24.780 --> 01:11:29.920]   And the numbers are so low when you look at the active members that are volunteering in these organizations.
+[01:11:29.920 --> 01:11:37.080]   So I propose the township look at things like incentives with summer camp, right?
+[01:11:37.080 --> 01:11:58.760]   If you volunteer for a fire department or for an auxiliary and you're meeting whatever the criteria is for volunteer hours, that maybe there's a discount or maybe there's, you know, something that can be done to help your family offset the cost of a summer camp or offset the cost of a preschool enrollment or, you know, other things that may be.
+[01:11:58.760 --> 01:12:04.860]   I think there's brainstorming sessions that, you know, could be had to think of things that can be done.
+[01:12:05.280 --> 01:12:08.360]   You know, recruitment within the magnet schools, right?
+[01:12:08.680 --> 01:12:11.960]   Folks who are from Old Bridge and plan on staying in Old Bridge.
+[01:12:12.500 --> 01:12:22.880]   I think there's a lot of really good ideas, but I would encourage to further the conversation within our fire departments,
+[01:12:22.880 --> 01:12:25.420]   within our auxiliaries that support the fire department,
+[01:12:25.620 --> 01:12:28.080]   so that, you know, we do have those services
+[01:12:28.080 --> 01:12:30.000]   and people are there to show up when we need them.
+[01:12:31.480 --> 01:12:32.420]   And that's it.
+[01:12:33.260 --> 01:12:33.980]   Thank you.
+[01:12:34.120 --> 01:12:37.540]   Is there anyone else in the public who wishes to be heard?
+[01:12:38.240 --> 01:12:38.760]   Okay.
+[01:12:39.040 --> 01:12:41.640]   Seeing no hands, I'll ask for a motion to close public.
+[01:12:43.520 --> 01:12:46.180]   Moved by Council Vice President Dr. Greenberg-Bell.
+[01:12:46.180 --> 01:12:48.660]   I second by Councilman Asatouli.
+[01:12:49.140 --> 01:12:49.740]   All in favor?
+[01:12:50.080 --> 01:12:50.420]   Aye.
+[01:12:50.640 --> 01:12:51.360]   Any opposed?
+[01:12:52.260 --> 01:12:52.640]   Good.
+[01:12:52.880 --> 01:13:06.100]   All right. And thank you all for coming this evening. It was a pleasure speaking with Mr. Brown, and thank you for all the information. Our business administrator has disseminated the information. Anna, can you tell them?
+[01:13:07.560 --> 01:13:25.480]   Yes, thank you. As Mr. Brown indicated, we did meet on June 23rd. I met your council president and I met with Sean, and I put all the information together, the proposal that was sent, and I sent it to all council last week.
+[01:13:25.480 --> 01:13:29.520]   Unfortunately, I was unexpectedly out right after that meeting for about a week and a half
+[01:13:30.400 --> 01:13:33.800]   So all that information was disseminated to all council early last week
+[01:13:34.640 --> 01:13:39.700]   For their review and then to get back to me with any comments or questions they may have
+[01:13:39.800 --> 01:13:42.800]   So I'm sure we'll be reaching out and I did email mr
+[01:13:42.800 --> 01:13:46.000]   Brown back and let him know that this was done and we'll be following up
+[01:13:46.480 --> 01:13:52.800]   With him once council has given their comments and reviews obviously some of the items that mr. Brown
+[01:13:53.240 --> 01:13:58.460]   Had brought up to have financial components to them. So it's something that needs to be reviewed on various
+[01:13:59.200 --> 01:14:04.880]   Aspects if it's something that could be implemented mid-year or would have to wait until 26 because they would have to be budgeted for so
+[01:14:05.060 --> 01:14:08.520]   different things like that have to be taken in consideration and we
+[01:14:09.000 --> 01:14:15.340]   Provided all that information to counsel everything. I did my research a couple of the towns were brought up during our meeting
+[01:14:15.340 --> 01:14:19.720]   So I researched them as well. I reached out to those business administrators get to get some feedback as well
+[01:14:20.300 --> 01:14:24.200]   So we're doing our due diligence to make sure that we keep our volunteers in Old Bridge
+[01:14:24.200 --> 01:14:26.460]   and that we are able to assist in any way we can.
+[01:14:27.080 --> 01:14:28.360]   And we'll get back to you guys.
+[01:14:28.580 --> 01:14:29.400]   No, absolutely.
+[01:14:29.560 --> 01:14:30.140]   We did not.
+[01:14:30.520 --> 01:14:31.740]   You were not forgotten.
+[01:14:32.040 --> 01:14:33.460]   And we appreciate you.
+[01:14:33.520 --> 01:14:34.120]   We all do.
+[01:14:34.520 --> 01:14:38.420]   And as I said, the information was you gave us a lot to disseminate,
+[01:14:38.420 --> 01:14:44.420]   and we did take it to everyone and let everyone have a chance to look and get back to us.
+[01:14:44.560 --> 01:14:48.280]   And as Anna said, unfortunately, she did have something very serious.
+[01:14:48.480 --> 01:14:52.080]   So that being said, we know that you want to get on the move.
+[01:14:52.200 --> 01:14:57.100]   There are events coming up in the fall and so on that you want to be able to, as you said, speak about.
+[01:14:57.320 --> 01:15:02.340]   So we definitely are on it, and we will get back to you as soon as we can.
+[01:15:02.800 --> 01:15:03.600]   Can I just add something?
+[01:15:03.600 --> 01:15:05.560]   Thank you again, all of you, for what you do.
+[01:15:05.640 --> 01:15:06.980]   Council President, can I add something?
+[01:15:07.280 --> 01:15:07.480]   Yeah.
+[01:15:08.600 --> 01:15:13.080]   I just want to say my husband, as you know, was on Cheesecake for about 35 years,
+[01:15:13.560 --> 01:15:17.080]   and unfortunately the state has mandated so many hours now,
+[01:15:17.140 --> 01:15:18.960]   And I think that's what's really hindering
+[01:15:18.960 --> 01:15:21.520]   a lot of the volunteers because years ago,
+[01:15:21.520 --> 01:15:24.080]   you could join and then you could get your fire one.
+[01:15:24.080 --> 01:15:25.540]   Correct, I might have the hours wrong.
+[01:15:25.540 --> 01:15:28.100]   Is it about 270 hours you need now?
+[01:15:34.380 --> 01:15:36.260]   Yeah, so just think about it.
+[01:15:36.260 --> 01:15:38.560]   That's a lot for a person to take out.
+[01:15:38.560 --> 01:15:41.560]   I think the state is trying to force out volunteers
+[01:15:41.560 --> 01:15:44.120]   by implementing all these mandates.
+[01:15:44.120 --> 01:15:46.980]   And I think that, I think the state,
+[01:15:46.980 --> 01:15:48.780]   I had talked to Senator Henry about this,
+[01:15:48.780 --> 01:15:51.800]   I think that we have to attack this from a state level too.
+[01:15:51.800 --> 01:15:54.140]   I think that we have to ease up a lot of these mandates
+[01:15:54.140 --> 01:15:56.080]   and give the people more time.
+[01:15:56.080 --> 01:15:57.680]   'Cause I think that's one of the major problems
+[01:15:57.680 --> 01:15:59.380]   you're having with retaining volunteers,
+[01:15:59.380 --> 01:16:01.160]   'cause you have a family, you have a job.
+[01:16:01.160 --> 01:16:02.940]   It's very difficult to go to school
+[01:16:02.940 --> 01:16:04.460]   and get all these hours in.
+[01:16:04.460 --> 01:16:05.940]   And they're driving away the volunteers.
+[01:16:05.940 --> 01:16:08.420]   So I think that maybe we could get
+[01:16:08.420 --> 01:16:10.400]   with some of the state representatives as well
+[01:16:10.400 --> 01:16:11.500]   and come up with a plan.
+[01:16:11.500 --> 01:16:12.920]   I've spoken to Amanda too,
+[01:16:12.920 --> 01:16:15.380]   and I think we could come up with something.
+[01:16:16.460 --> 01:16:17.780]   You know, I love volunteers.
+[01:16:21.360 --> 01:16:23.620]   - Thank you again for coming this evening.
+[01:16:28.440 --> 01:16:30.020]   Councilman Assetuli.
+[01:16:30.020 --> 01:16:31.380]   - Yes, first I wanna say thank you
+[01:16:31.380 --> 01:16:32.900]   to all the residents come up.
+[01:16:32.900 --> 01:16:34.800]   It's not easy to speak publicly.
+[01:16:34.800 --> 01:16:36.680]   I know sometimes I see you guys a little nervous,
+[01:16:36.680 --> 01:16:38.600]   but we really appreciate your feedback,
+[01:16:38.600 --> 01:16:40.320]   and I truly mean that.
+[01:16:40.320 --> 01:16:42.900]   We hear you, I promise you that.
+[01:16:42.900 --> 01:16:46.720]   Number two, the Hometown Heroes program, Casey, I absolutely love it.
+[01:16:47.580 --> 01:16:51.060]   I think a lot of times the kids nowadays don't know it because they never experienced it
+[01:16:51.060 --> 01:16:54.600]   and don't know what the great heroes of this country and their families,
+[01:16:54.700 --> 01:16:56.940]   what they did to give us the freedom, because freedom isn't free.
+[01:16:57.380 --> 01:16:58.940]   And how could you be happy if you're not free?
+[01:16:59.260 --> 01:17:00.300]   That was a great idea.
+[01:17:00.420 --> 01:17:02.400]   When I drive by, I talk to my daughters about it.
+[01:17:02.580 --> 01:17:03.100]   I really do.
+[01:17:03.140 --> 01:17:04.300]   And I said, look at this one and that one.
+[01:17:04.320 --> 01:17:06.280]   I hope when people walk down and look at it and read it,
+[01:17:06.580 --> 01:17:09.360]   they can talk to their children about it and see what made this country great.
+[01:17:09.480 --> 01:17:11.180]   So phenomenal idea.
+[01:17:11.180 --> 01:17:12.300]   I really appreciate it.
+[01:17:12.660 --> 01:17:15.980]   And congratulations to Keith and, yes, it's phenomenal, Casey.
+[01:17:16.200 --> 01:17:16.800]   Love you, bro.
+[01:17:16.940 --> 01:17:17.480]   You have no idea.
+[01:17:17.540 --> 01:17:19.220]   It gives me goosebumps that we can teach the kids.
+[01:17:19.320 --> 01:17:21.880]   It's just they need it, you know.
+[01:17:22.120 --> 01:17:24.500]   And congratulations to Keith and James.
+[01:17:24.640 --> 01:17:25.300]   We'll miss you.
+[01:17:25.560 --> 01:17:28.420]   They were here a long time, and they served really, really well.
+[01:17:28.420 --> 01:17:29.900]   So congratulations on your retirement.
+[01:17:30.900 --> 01:17:33.180]   Eric, I saw your daughter with this girls on the run stuff.
+[01:17:33.260 --> 01:17:38.500]   Let me tell you, it gives me goosebumps because there's so much madness in this world.
+[01:17:39.700 --> 01:17:44.380]   There's so much on social media that destroys these kids' confidence, self-esteem.
+[01:17:44.440 --> 01:17:45.120]   I got two girls.
+[01:17:46.300 --> 01:17:47.340]   I know what it's like.
+[01:17:47.740 --> 01:17:53.940]   They need this confidence, this self-esteem, especially with social media, with the comparison, you know, and the bullying online.
+[01:17:53.940 --> 01:17:56.920]   And I'm going to say it because I'll stand by this forever.
+[01:17:57.040 --> 01:17:59.200]   This men and women's sports is absolutely sick.
+[01:17:59.560 --> 01:18:03.980]   And at the end of the day, they fought so hard to become the best version of themselves.
+[01:18:04.300 --> 01:18:08.260]   I really hope that this program spreads all over Oak Ridge.
+[01:18:08.720 --> 01:18:18.920]   Because when you can tell a child that goes from I can to I can, you know, and sacrifice and be competitive and know that, you know what, you'll be okay.
+[01:18:20.160 --> 01:18:21.080]   You'll be okay.
+[01:18:21.380 --> 01:18:26.780]   And it's really exciting to see and give them the confidence that they need and they deserve to live in this world.
+[01:18:26.920 --> 01:18:33.900]   So I really hope that next year when we come here, this whole place is packed with all these young ladies because you know why?
+[01:18:34.300 --> 01:18:37.140]   They are the future of this country and they deserve it.
+[01:18:37.560 --> 01:18:38.000]   Thank you.
+[01:18:38.720 --> 01:19:08.700]   I would like to start just with the the speakers I'd like to adjust the speakers that came up I tried to get everybody's name Ruth thank you for for you know standing up and speaking and you know I have been trying you know I I've been talking about the pride rally pride flag raising for
+[01:19:08.720 --> 01:19:17.340]   a couple years now, I really think that we should do it, recognize the group in some way.
+[01:19:18.060 --> 01:19:25.120]   You guys did a great rally, and, you know, I was there, I walked through. I didn't get there too
+[01:19:25.120 --> 01:19:32.220]   early, but I did walk through. And, you know, I do believe that we should recognize the marginalized
+[01:19:32.220 --> 01:19:40.320]   group. You know, June is Pride Month, and the people in the LGBT community have gone through a
+[01:19:40.320 --> 01:19:47.420]   lot to get to where they are now. So I think it's nice to just recognize them in whatever way. So
+[01:19:47.420 --> 01:19:55.020]   thanks for coming and speaking. Sean and Amanda with the volunteer program, that was addressed
+[01:19:55.020 --> 01:20:00.820]   here. We definitely, we did get the email. I read through it. I'm going to read through it again,
+[01:20:00.820 --> 01:20:07.780]   and I will get back to Anna with you know my comments you guys are great again
+[01:20:07.780 --> 01:20:12.940]   you know the volunteerism is is the best you know I'm a consummate volunteer
+[01:20:12.940 --> 01:20:17.200]   myself so I get it you know I've had people joke that if I get paid for
+[01:20:17.200 --> 01:20:22.580]   something I would say no sorry I can't do it so I just one question I have 198
+[01:20:22.580 --> 01:20:29.560]   fire one 398 hours for fire fire two that's in what capacity is that yearly
+[01:20:29.560 --> 01:20:45.640]   monthly, how many hours? Oh, so that's in six months, okay, six months, okay, okay, thank you.
+[01:20:46.560 --> 01:20:56.560]   Yeah, definitely, we'll get back to you guys. And so, John and Taylor, Taylor with Sierra Club,
+[01:20:56.560 --> 01:21:04.340]   do we have any information about this pipeline what can we yes so I know that Kate received
+[01:21:04.340 --> 01:21:11.940]   yesterday from Taylor the resolution so Kate shared that with me today also probably mid-June
+[01:21:11.940 --> 01:21:16.820]   they had reached out to us Transco had reached out to us for a meeting so that's going to be
+[01:21:16.820 --> 01:21:21.340]   actually it's next week so I'll be meeting with them next week to get more information on the
+[01:21:21.340 --> 01:21:24.800]   project I'm actually a little bit familiar with this project from years ago when they first tried
+[01:21:24.800 --> 01:21:28.160]   to come in I only know this because they use the senior center to do their
+[01:21:28.160 --> 01:21:34.040]   public sessions and I had to be there so I am familiar with the project I'd
+[01:21:34.040 --> 01:21:38.120]   already spoke with mark about it today as well we got the resolution I'll review
+[01:21:38.120 --> 01:21:41.040]   it with mark and I'll make sure that Kate sends it to all council if she
+[01:21:41.040 --> 01:21:44.840]   hasn't done so as well excellent excellent thank you very much I think
+[01:21:44.840 --> 01:21:51.080]   that that's good for for you to hear right Taylor yeah John left but tell
+[01:21:51.080 --> 01:22:00.640]   him. All right, excellent. And oh, I think Joyce left also. She's a rental in Lawrence Harbor.
+[01:22:01.940 --> 01:22:09.300]   Do we, do we, code enforcement, do we have any comment on that? I mean, is there anything we
+[01:22:09.300 --> 01:22:17.020]   can do for rental properties with code enforcement to landlords? Yeah, I'm going to, I was given her
+[01:22:17.020 --> 01:22:20.940]   information. I'll check with the code enforcement team tomorrow and see if they've gone out.
+[01:22:21.080 --> 01:22:23.720]   I'll reach out to the Health Department as well and see what they have on file.
+[01:22:23.980 --> 01:22:24.300]   Excellent.
+[01:22:24.520 --> 01:22:24.780]   All right.
+[01:22:24.900 --> 01:22:25.760]   Thank you very much.
+[01:22:26.540 --> 01:22:32.480]   I always tell people the best thing, if you have any issues, if you have any problems,
+[01:22:32.480 --> 01:22:34.580]   the best thing to do is to come and speak.
+[01:22:34.700 --> 01:22:40.600]   Either send us an email or come and speak at a council meeting because we're all here.
+[01:22:41.020 --> 01:22:41.940]   We all hear you.
+[01:22:42.240 --> 01:22:47.180]   And administration is here, the mayor, our business administrator, and our attorney.
+[01:22:47.680 --> 01:22:55.680]   So, you know, any problems could be answered or at least taken in advisement.
+[01:22:55.680 --> 01:23:01.580]   So anyway, the only other thing is I just want to congratulate the girls on the run.
+[01:23:02.180 --> 01:23:07.680]   I want to thank Rosemarie and Matt for getting that going.
+[01:23:07.800 --> 01:23:10.440]   Ms. Coletti for accepting these guys already left.
+[01:23:11.520 --> 01:23:13.480]   And the teachers for running it.
+[01:23:13.520 --> 01:23:19.060]   And I look forward to it, you know, hopefully spreading to the other schools moving down the road.
+[01:23:19.660 --> 01:23:21.840]   And I think that's it.
+[01:23:22.340 --> 01:23:25.640]   Congratulations to the retirement of our two officers also.
+[01:23:26.040 --> 01:23:26.880]   That's it. Thank you.
+[01:23:27.880 --> 01:23:28.920]   Councilman De Palma.
+[01:23:29.340 --> 01:23:29.840]   Thank you.
+[01:23:30.400 --> 01:23:35.280]   So for the girls on a run, obviously my daughter was one of the young ladies up here.
+[01:23:35.780 --> 01:23:40.740]   She was embarrassed by me again, so I did my job as a father on multiple occasions.
+[01:23:40.740 --> 01:23:44.280]   And, Darren, thank you for assisting me in embarrassing my young lady.
+[01:23:45.660 --> 01:23:46.700]   But it was great.
+[01:23:46.820 --> 01:23:51.800]   So I dropped my daughter off every Wednesday at 7 a.m. to start that.
+[01:23:51.940 --> 01:23:53.400]   It was a great thing.
+[01:23:53.500 --> 01:23:56.660]   The teachers were absolutely phenomenal volunteering their time.
+[01:23:57.300 --> 01:24:00.080]   I ran the 5K with them as well.
+[01:24:01.620 --> 01:24:06.800]   There were hundreds and hundreds of students that were there for that event.
+[01:24:06.800 --> 01:24:11.680]   And it was an absolute phenomenal event, great cause, getting those girls out to run.
+[01:24:12.120 --> 01:24:17.660]   Just wanted to thank the teachers for volunteering their time, Ms. Coletti for allowing it, obviously
+[01:24:17.660 --> 01:24:21.740]   Roe for getting it together, and also the girls for doing it.
+[01:24:21.840 --> 01:24:27.420]   It's not the easiest thing, dragging a third, fourth, or fifth grader out of bed at 6.30
+[01:24:27.420 --> 01:24:29.000]   in the morning to get them to school at 7.
+[01:24:29.000 --> 01:24:31.580]   So thank you guys for participating.
+[01:24:32.340 --> 01:24:36.240]   Also, two congratulations to some of our teams in town.
+[01:24:36.800 --> 01:24:40.220]   The Saywood South 13 and under baseball team
+[01:24:40.220 --> 01:24:43.540]   for winning the Babe Ruth State Championships this Saturday.
+[01:24:48.180 --> 01:24:50.300]   So last year they won the 12 and under.
+[01:24:50.480 --> 01:24:52.960]   They ran the 13 and under this year.
+[01:24:53.720 --> 01:24:56.840]   Mayor Walker, Council Vice President Greenberg, and I were there.
+[01:24:57.300 --> 01:25:00.320]   They were down 3-0, I believe in the third or fourth inning,
+[01:25:00.380 --> 01:25:01.760]   and they came back to win 7-3.
+[01:25:02.000 --> 01:25:03.620]   So it was an absolute phenomenal rally.
+[01:25:04.040 --> 01:25:07.880]   So congratulations to them, and also best of luck to them in regionals.
+[01:25:08.160 --> 01:25:10.700]   So check out their social media.
+[01:25:10.840 --> 01:25:12.260]   They probably are posting it.
+[01:25:12.320 --> 01:25:16.540]   They are hosting it at Menino Park, the regionals for Babe Ruth.
+[01:25:16.640 --> 01:25:18.800]   So if you guys can get down there and support the team.
+[01:25:19.660 --> 01:25:24.760]   And also congratulations to the Old Bridge Soccer Club Thunder 14-and-Under Girls
+[01:25:24.760 --> 01:25:30.140]   on a wonderful postseason run at the National Presidents' Cup in Tampa, Florida.
+[01:25:31.240 --> 01:25:35.060]   Unfortunately, they didn't get the same outcome as the, say, Wood South.
+[01:25:35.060 --> 01:25:38.600]   But for that team from here to make it all the way down there,
+[01:25:38.700 --> 01:25:41.460]   make the run that they did, absolutely phenomenal.
+[01:25:41.640 --> 01:25:43.800]   One of very few New Jersey teams there.
+[01:25:46.500 --> 01:25:51.460]   For them and for all the athletes, obviously myself and probably all of us up here
+[01:25:51.460 --> 01:25:56.120]   are proud of all the hard work and dedication that these young people put in.
+[01:25:56.240 --> 01:25:58.780]   It's a totally different sports game than when I played as a kid.
+[01:26:00.100 --> 01:26:01.800]   These are 24-hour athletes.
+[01:26:02.040 --> 01:26:04.200]   They're not the seasonal athletes like we were.
+[01:26:04.600 --> 01:26:06.460]   So congratulations and keep up the good work.
+[01:26:06.860 --> 01:26:07.340]   Thank you.
+[01:26:08.180 --> 01:26:09.540]   Councilman Desai.
+[01:26:11.300 --> 01:26:18.080]   My congratulations to the Girls on the Run group for their achievement.
+[01:26:19.500 --> 01:26:24.640]   My best wishes to two retired police officers in their future endovers.
+[01:26:27.640 --> 01:26:33.020]   Please enjoy the summer responsibility.
+[01:26:33.480 --> 01:26:35.960]   This weather is very strange.
+[01:26:36.120 --> 01:26:39.860]   One day you have a heavy rain, one day you have a storm.
+[01:26:40.600 --> 01:26:44.800]   So make sure you follow the weather guideline.
+[01:26:47.020 --> 01:26:49.460]   Thank you and enjoy the summer.
+[01:26:50.800 --> 01:26:52.000]   Councilman Garcia.
+[01:26:52.260 --> 01:26:52.880]   Yes, thank you.
+[01:26:52.880 --> 01:26:56.620]   I also want to congratulate the girls on the run and the coaches.
+[01:26:57.640 --> 01:27:02.440]   their achievements i i couldn't imagine running the 5k i don't even know what a 5k is is that
+[01:27:02.440 --> 01:27:10.200]   is that three miles it is three point miles yeah probably take me a week but i could probably do it
+[01:27:10.200 --> 01:27:15.640]   but congratulations on the girls i can i just couldn't imagine those days are over but
+[01:27:15.640 --> 01:27:21.160]   congratulations also matt matt and his team parks recreation congratulations while you do you do a
+[01:27:21.160 --> 01:27:27.440]   great job with the team so congratulations. I also want to acknowledge the three new
+[01:27:27.440 --> 01:27:33.340]   officers. Congratulations to them and let's hopefully keep them safe. And the
+[01:27:33.340 --> 01:27:37.240]   two new retirements, like I said, welcome to that retirement club. It's a good
+[01:27:37.240 --> 01:27:41.860]   club to be a part of, believe me when I tell you. I also have a couple other
+[01:27:41.860 --> 01:27:45.280]   congratulations, not congratulations, thank you is what I want to say. I got a
+[01:27:45.280 --> 01:27:52.500]   a call, uh, 4th of July weekend, a couple issues down in the harbor, one being, believe
+[01:27:52.500 --> 01:27:59.580]   it or not, bushes overgrown, one being about a camper parked in a parking lot, there was
+[01:27:59.580 --> 01:28:06.800]   one more, oh, the lights, the park lights being on, so I waited until Monday, I notified,
+[01:28:06.940 --> 01:28:13.280]   like I always do, in order, the mayor, Anna, Casey, Matt, the police department, and you
+[01:28:13.280 --> 01:28:18.680]   know what? Congratulations. Thank you guys. This thing was all taken care of on Monday. It called
+[01:28:18.680 --> 01:28:24.720]   Monday morning. I sent it out. So it works. When you send me an email, when you send anybody up here
+[01:28:24.720 --> 01:28:30.560]   an email, just give us a chance to help you. And we don't have to be at the harbor. We don't have
+[01:28:30.560 --> 01:28:37.020]   to be in your presence. Send us an email. We have a great team behind us. They always respond. So
+[01:28:37.020 --> 01:28:41.640]   guys, I want to thank you guys for your response and ladies as well. So thank you. And as far as
+[01:28:41.640 --> 01:28:43.880]   349 Shoreline Circle, the woman I spoke
+[01:28:43.880 --> 01:28:44.760]   to us out earlier.
+[01:28:45.740 --> 01:28:47.900]   I will look into that. I will take
+[01:28:47.900 --> 01:28:49.740]   a ride by there tomorrow. I know you said
+[01:28:49.740 --> 01:28:51.840]   we have to call code enforcement and this and that
+[01:28:51.840 --> 01:28:53.780]   because nobody should have to live like that.
+[01:28:53.840 --> 01:28:55.140]   That's just totally disgusting.
+[01:28:55.980 --> 01:28:57.660]   But that's all I have. So thank you.
+[01:28:57.760 --> 01:28:59.940]   Enjoy, I guess, the rest of your summer.
+[01:29:00.320 --> 01:29:01.760]   I'll see you next month. Thank you.
+[01:29:02.800 --> 01:29:03.860]   Council Vice President
+[01:29:03.860 --> 01:29:04.900]   Dr. Greenberg-Belli.
+[01:29:05.760 --> 01:29:07.840]   Yes. There's a lot
+[01:29:07.840 --> 01:29:09.700]   of good things going on in Old Bridge
+[01:29:09.700 --> 01:29:16.100]   all the time and we try to highlight them um to let you know but one of the things i'm very proud of
+[01:29:16.100 --> 01:29:24.400]   um was the youth police academy graduation that i attended it is amazing to see those kids and
+[01:29:24.400 --> 01:29:29.000]   first of all thank you to the police for their dedication and commitment for putting on that
+[01:29:29.000 --> 01:29:35.740]   program but for the kids to achieve you know what they learn in that week and what they achieve what
+[01:29:35.740 --> 01:29:42.860]   they're exposed to and really when I go to it I learn something every time like we're amazed and
+[01:29:42.860 --> 01:29:51.740]   you know what the police really do day to day and their professionalism and really their expertise
+[01:29:51.740 --> 01:29:57.840]   and so on so many levels that we just take for granted because we're not aware of it so there's
+[01:29:57.840 --> 01:30:04.560]   a youth program and those kids were so excited and the police that ran it and and participated in it
+[01:30:04.560 --> 01:30:10.000]   they were just excited as also to teach it and it's really a connection and I think it's very
+[01:30:10.000 --> 01:30:16.160]   important really because it teaches the kids respect for law and respect for the officers
+[01:30:16.160 --> 01:30:23.260]   and I think knowledge is empowering to see really what the policemen do on so many different levels
+[01:30:23.260 --> 01:30:29.660]   and they even have a senior academy and I'm just in awe that there's so much that goes on that
+[01:30:29.660 --> 01:30:37.840]   we're not aware of also as um councilman de palma said it was so fun to go the sarahwood south um
+[01:30:37.840 --> 01:30:43.900]   little league state champions to see them win come from behind and then you know from three nothing
+[01:30:43.900 --> 01:30:49.900]   but the coach was really calmer than i would have ever been with those kids and but it brought back
+[01:30:49.900 --> 01:30:56.020]   so many fond memories um you know to see the team play from when my daughter was young and she played
+[01:30:56.020 --> 01:30:58.160]   on Sarah Wood South and to go to the games.
+[01:30:58.360 --> 01:31:02.700]   They never achieved going to the States, but it was just as much fun.
+[01:31:02.700 --> 01:31:11.360]   But that coach, Coach Burns, and three coaches all together really kept those boys focused
+[01:31:11.360 --> 01:31:17.500]   and really, really let them know that you could still do this and just really get through
+[01:31:17.500 --> 01:31:19.600]   this, and they really poured it on.
+[01:31:19.820 --> 01:31:21.580]   They never gave up, and they came through.
+[01:31:21.660 --> 01:31:22.860]   It was really a lot of fun.
+[01:31:23.300 --> 01:31:32.340]   So it was really nice also to see it at Menino Park, really that the township provides that for them, that ball field.
+[01:31:32.480 --> 01:31:34.660]   There were so many different games going on.
+[01:31:34.960 --> 01:31:36.620]   It was a beautiful day.
+[01:31:37.020 --> 01:31:40.000]   So really look around and see things that's important.
+[01:31:40.000 --> 01:31:48.420]   And, of course, with the girls starting this program, if it spreads, running is not only good for you physically, it's really good for mental.
+[01:31:48.820 --> 01:31:51.920]   And it really gives you a chance where you,
+[01:31:51.920 --> 01:31:54.400]   just like they said, you may not achieve this well,
+[01:31:54.400 --> 01:31:57.580]   but you may realize, be exposed to something that you like,
+[01:31:57.580 --> 01:31:59.740]   that will carry you for a lifetime.
+[01:31:59.740 --> 01:32:02.460]   But all these events, when you're with different kids
+[01:32:02.460 --> 01:32:03.960]   and have this experience,
+[01:32:03.960 --> 01:32:06.120]   you'll remember them for the rest of your life.
+[01:32:06.120 --> 01:32:09.080]   And you'll remember the people that helped you
+[01:32:09.080 --> 01:32:12.000]   during the time, whether it's the police,
+[01:32:12.000 --> 01:32:14.640]   whether it's the teachers, whether it's your coaches.
+[01:32:14.640 --> 01:32:17.580]   And you win through hard work and dedication
+[01:32:17.580 --> 01:32:21.640]   And really realize it's teamwork.
+[01:32:21.640 --> 01:32:24.300]   And it also teaches you how to fail and be OK
+[01:32:24.300 --> 01:32:25.860]   with doing that when you do lose.
+[01:32:25.860 --> 01:32:29.200]   So I think really, in this day and age,
+[01:32:29.200 --> 01:32:31.880]   get your child involved with something.
+[01:32:31.880 --> 01:32:34.720]   And there's so much out there for them to do.
+[01:32:34.720 --> 01:32:38.380]   So with that also, I have to talk about several things.
+[01:32:38.380 --> 01:32:40.300]   Because we talked about it with--
+[01:32:40.300 --> 01:32:43.580]   and it's very sad with the tax bill in this town.
+[01:32:43.580 --> 01:32:46.600]   For people who've gotten estimates on tax bill,
+[01:32:46.600 --> 01:32:51.600]   I am inundated with that, and it is actually sad to me
+[01:32:51.920 --> 01:32:56.920]   that we got to this point based on funding from the state
+[01:32:57.860 --> 01:33:00.460]   to take money away from our school districts,
+[01:33:00.460 --> 01:33:04.840]   and now we're facing $23 million money
+[01:33:04.840 --> 01:33:07.360]   that we have to raise through taxation.
+[01:33:07.360 --> 01:33:12.000]   For a school that has gone down over 2,000 students,
+[01:33:12.000 --> 01:33:16.420]   more than that, from 14, we used to be 14,000 in high school,
+[01:33:16.420 --> 01:33:22.520]   And then from $12,000, $10,000, and now $8,600 in the school districts.
+[01:33:22.760 --> 01:33:25.540]   But to pay that much money, it's absurd.
+[01:33:25.900 --> 01:33:30.920]   It's absurd that the state took this money away and things just snowballed out of control
+[01:33:30.920 --> 01:33:35.880]   since the night, 2019, when this is going, that we're faced with this race.
+[01:33:35.980 --> 01:33:37.160]   We want all the kids.
+[01:33:37.620 --> 01:33:39.460]   Education, as I said, is critical.
+[01:33:39.660 --> 01:33:40.280]   It's important.
+[01:33:40.760 --> 01:33:41.680]   Knowledge is important.
+[01:33:41.680 --> 01:33:47.320]   but to put this on homeowners especially for homeowners that don't have kids in the school
+[01:33:47.320 --> 01:33:52.140]   system people and how some people never had children for the seniors for the veterans for
+[01:33:52.140 --> 01:34:00.000]   people on fixed income it is out of control then at the same time when your electric bills are going
+[01:34:00.000 --> 01:34:07.380]   skyrocket and that's also from from when you think about this administration state in the state what
+[01:34:07.380 --> 01:34:13.940]   they have done it is absurd that now how much you and when you're looking at your electric bill
+[01:34:13.940 --> 01:34:19.780]   um you're going to be shocked if you haven't seen the this last electric bill that went out
+[01:34:19.780 --> 01:34:25.200]   and it's going to escalate with this heat that's going on this summer they have closed
+[01:34:25.200 --> 01:34:32.860]   oyster oyster creek nuclear um station in 2018 it's being demolished now in lacy township
+[01:34:32.860 --> 01:34:54.540]   They've done away with the England Generation Station in Memora, New Jersey, the Logan Generation Station in Logan Township, Chambers Co. Generation Plant in Kearney's Point, Mercer Generating Station in Hamilton, and Hudson Generation Station in Jersey Cities.
+[01:34:54.540 --> 01:34:59.980]   These plants were reliable and generate more energy than New Jersey needed.
+[01:35:00.160 --> 01:35:05.860]   And we were able to sell energy that we don't have the income now coming in from that also.
+[01:35:06.080 --> 01:35:13.640]   So we were able to sell the excess electricity to the northeastern regional grid, keeping our New Jersey rates low.
+[01:35:14.060 --> 01:35:15.260]   This was unnecessary.
+[01:35:16.240 --> 01:35:19.960]   There's no contingency plan, and people are going to be suffering.
+[01:35:19.960 --> 01:35:24.960]   So when you look at your electric bill, I just really want you to know why it's this high.
+[01:35:25.360 --> 01:35:28.080]   And it's just unacceptable to me.
+[01:35:28.520 --> 01:35:29.240]   Thank you.
+[01:35:30.560 --> 01:35:31.540]   My apologies.
+[01:35:31.760 --> 01:35:36.500]   I bypassed Councilman Murphy, so we're going to give him his turn for council comments.
+[01:35:36.520 --> 01:35:36.740]   Thank you.
+[01:35:37.260 --> 01:35:44.500]   Yeah, I just wanted to, I appreciated the girls tonight, girls on the run.
+[01:35:45.820 --> 01:35:47.900]   I just want to tell them to keep going.
+[01:35:49.900 --> 01:35:56.560]   I was the co-founder of the Madison Township Mat Rats. There were three of us. My coach wanted to
+[01:35:56.560 --> 01:36:01.220]   do it because there was no wrestling before high school. He wanted to get in the grammar school.
+[01:36:01.820 --> 01:36:07.320]   So three of us each took our own school. By the time I left the program, or while I was in the
+[01:36:07.320 --> 01:36:13.580]   program, it was statewide. It was East Coast-wide by the time I left, and they became amazing.
+[01:36:14.200 --> 01:36:18.660]   I was shocked to hear about two years ago that they called the Old Bridge Mat Rats,
+[01:36:18.660 --> 01:36:20.220]   and they're the same group of people.
+[01:36:20.760 --> 01:36:25.380]   And two weeks ago, I found out my nephew is actually running the program now.
+[01:36:25.540 --> 01:36:26.860]   So it came full round.
+[01:36:26.940 --> 01:36:30.320]   And I just tell the girls, keep going, because it will spread.
+[01:36:30.980 --> 01:36:31.460]   Thank you.
+[01:36:33.920 --> 01:36:35.420]   Council President Sohar.
+[01:36:35.540 --> 01:36:38.020]   Yes, I'll just wrap this up tonight again.
+[01:36:38.840 --> 01:36:39.080]   Did you?
+[01:36:40.300 --> 01:36:40.760]   Oh.
+[01:36:40.760 --> 01:36:42.280]   I'm having a rough night.
+[01:36:42.480 --> 01:36:43.240]   I really am.
+[01:36:44.640 --> 01:36:46.480]   I'm calling people.
+[01:36:47.580 --> 01:36:48.980]   Councilman Basketti.
+[01:36:51.140 --> 01:36:52.500]   I'll make it quick.
+[01:36:54.460 --> 01:37:02.000]   For the volunteers, especially the firemen, EMTs, I think we should do something as a council.
+[01:37:02.000 --> 01:37:05.160]   And there was some emails that went around.
+[01:37:05.860 --> 01:37:10.760]   And I'm definitely favorable to helping out to try to attract more.
+[01:37:11.280 --> 01:37:13.140]   I mean, our town runs on volunteers.
+[01:37:14.020 --> 01:37:18.720]   you know, the planning board, the zoning board, you know, all those different boards are just,
+[01:37:18.840 --> 01:37:27.660]   they're all volunteers, you know. So without the volunteers, we wouldn't survive. I mean,
+[01:37:27.740 --> 01:37:34.100]   what would we do? We'd have to, you know, pay people to do these things. So we really need
+[01:37:34.100 --> 01:37:43.160]   to look at it hard. So thanks for coming. Now it's counting. Did I miss anybody else? Sorry.
+[01:37:43.880 --> 01:37:46.060]   Council President, Mary.
+[01:37:46.080 --> 01:37:47.940]   It's been a long night for you.
+[01:37:48.160 --> 01:37:48.900]   You look pooped.
+[01:37:48.960 --> 01:37:49.660]   But anyway, no.
+[01:37:49.820 --> 01:37:53.720]   I just wanted to say, reiterate, naturally, congratulations to everyone.
+[01:37:53.720 --> 01:37:58.260]   Our volunteers for all the different things that go on in town
+[01:37:58.260 --> 01:38:03.020]   and how blessed we are in this town to have the people that help
+[01:38:03.020 --> 01:38:05.520]   and really take care of things for us.
+[01:38:05.600 --> 01:38:09.100]   So it's a blessing, and I really thank everyone.
+[01:38:09.540 --> 01:38:12.320]   I hope that the retirees enjoy themselves,
+[01:38:12.820 --> 01:38:17.440]   that's a well-deserved, they have a little thing in the state, goodbye tension, hello pension,
+[01:38:17.760 --> 01:38:23.900]   and I'm very happy to say they both, it's so well-deserved. And, you know, I think we've done,
+[01:38:24.040 --> 01:38:28.880]   you know, good with the police department, the rapport is there, they're having the programs,
+[01:38:29.300 --> 01:38:34.140]   they're sharing with the community, and the community is responding, they just, they just
+[01:38:34.140 --> 01:38:39.940]   are so, so happy to be part of that. So thank you so much for all you do, and the volunteers,
+[01:38:39.940 --> 01:38:45.720]   Of course, as I said, Sean, we have disseminated the information, and I thank you for taking
+[01:38:45.720 --> 01:38:47.360]   the time to come and speak to us.
+[01:38:47.720 --> 01:38:49.000]   It was very appreciated.
+[01:38:49.200 --> 01:38:53.900]   Sometimes, you know, you need to hear and listen, because sometimes, you know, everybody's
+[01:38:53.900 --> 01:38:59.680]   busy and things go by, and you may not realize that there are some needs out there.
+[01:38:59.900 --> 01:39:01.880]   So thank you again for coming and sharing.
+[01:39:02.320 --> 01:39:06.760]   And that great thing, the recreation, the public arts, it's just, and Fred, thank you
+[01:39:06.760 --> 01:39:08.040]   for being here tonight as well.
+[01:39:08.520 --> 01:39:11.720]   and I think we just have a great community.
+[01:39:11.720 --> 01:39:13.700]   So everybody have a great summer.
+[01:39:13.700 --> 01:39:15.580]   We'll see you back in August.
+[01:39:15.580 --> 01:39:17.840]   I'd ask for a motion to go into.
+[01:39:17.840 --> 01:39:18.760]   - Second.
+[01:39:18.760 --> 01:39:19.760]   - Motion to enter.
+[01:39:21.220 --> 01:39:23.600]   Litigation matters versus Testino
+[01:39:23.600 --> 01:39:25.440]   versus Old Bridge Township,
+[01:39:25.440 --> 01:39:28.820]   and then we will not be returning into open session,
+[01:39:28.820 --> 01:39:31.560]   so it will also be a motion and a second to adjourn.
+[01:39:31.560 --> 01:39:32.400]   - Right.
+[01:39:32.400 --> 01:39:33.480]   - So who motioned?
+[01:39:33.480 --> 01:39:34.560]   - Move it.
+[01:39:34.560 --> 01:39:36.040]   - Moved by Councilman Murphy.
+[01:39:36.040 --> 01:39:36.880]   - Second.
+[01:39:36.880 --> 01:39:39.060]   Councilman De Palma?
+[01:39:39.060 --> 01:39:40.520]   Roll call, Councilman Asatouli?
+[01:39:40.520 --> 01:39:41.360]   - Yes.
+[01:39:41.360 --> 01:39:43.020]   - Councilwoman DeCaro?
+[01:39:43.020 --> 01:39:43.860]   - Yes.
+[01:39:43.860 --> 01:39:45.140]   - Councilman De Palma?
+[01:39:45.140 --> 01:39:45.980]   - Yes.
+[01:39:45.980 --> 01:39:47.400]   - Councilman Desai?
+[01:39:47.400 --> 01:39:48.240]   - Yes.
+[01:39:48.240 --> 01:39:49.080]   - Councilman Garcia?
+[01:39:49.080 --> 01:39:49.920]   - Yes.
+[01:39:49.920 --> 01:39:51.080]   - Councilman Murphy?
+[01:39:51.080 --> 01:39:51.920]   - Yes.
+[01:39:51.920 --> 01:39:52.760]   - Councilman Paschetti?
+[01:39:52.760 --> 01:39:53.600]   - Yes.
+[01:39:53.600 --> 01:39:54.600]   - Council Vice President Dr. Greenberg-Delay?
+[01:39:54.600 --> 01:39:55.440]   - Yes.
+[01:39:55.440 --> 01:39:56.680]   - Council President Sohar?
+[01:39:59.680 --> 01:40:00.500]   9:06 p.m.
+[01:40:06.880 --> 01:40:36.860]   Thank you.
+[01:40:36.880 --> 01:41:06.860]   Thank you.
+[01:41:06.880 --> 01:41:36.860]   Thank you.
+[01:41:36.880 --> 01:42:06.860]   Thank you.
+[01:42:06.880 --> 01:42:36.860]   Thank you.
+[01:42:36.880 --> 01:42:59.680]   Thank you.
+output_txt: saving output to 'meetings/Old Bridge Township Council Meeting July 15th, 2025/work/whisper.part.txt'
+output_srt: saving output to 'meetings/Old Bridge Township Council Meeting July 15th, 2025/work/whisper.part.srt'
+
+whisper_print_timings:     load time =  1499.06 ms
+whisper_print_timings:     fallbacks =   1 p /   0 h
+whisper_print_timings:      mel time =  2564.06 ms
+whisper_print_timings:   sample time = 35896.70 ms / 103199 runs (     0.35 ms per run)
+whisper_print_timings:   encode time = 204320.73 ms /   226 runs (   904.07 ms per run)
+whisper_print_timings:   decode time =  1455.36 ms /   322 runs (     4.52 ms per run)
+whisper_print_timings:   batchd time = 103796.13 ms / 102423 runs (     1.01 ms per run)
+whisper_print_timings:   prompt time =     0.00 ms /     1 runs (     0.00 ms per run)
+whisper_print_timings:    total time = 350401.56 ms
+ggml_metal_free: deallocating

@@ -1,0 +1,1460 @@
+load_backend: loaded BLAS backend from /opt/homebrew/Cellar/ggml/1.1.1/libexec/libggml-blas.so
+ggml_metal_device_init: tensor API disabled for pre-M5 and pre-A19 devices
+ggml_metal_library_init: using embedded metal library
+ggml_metal_library_compile_all: compiled 'fa_aux' library in 0.068 sec
+ggml_metal_library_compile_all: compiled 'fa_f16' library in 0.048 sec
+ggml_metal_library_compile_all: compiled 'fa_f32' library in 0.016 sec
+ggml_metal_library_compile_all: compiled 'fa_q4_0' library in 0.049 sec
+ggml_metal_library_compile_all: compiled 'fa_q4_1' library in 0.015 sec
+ggml_metal_library_compile_all: compiled 'fa_q5_0' library in 0.032 sec
+ggml_metal_library_compile_all: compiled 'fa_q5_1' library in 0.066 sec
+ggml_metal_library_compile_all: compiled 'fa_q8_0' library in 0.065 sec
+ggml_metal_library_compile_all: compiled 'fa_tensor' library in 0.008 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_f16' library in 0.040 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_f32' library in 0.031 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q4_0' library in 0.063 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q4_1' library in 0.059 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q5_0' library in 0.013 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q5_1' library in 0.045 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q8_0' library in 0.030 sec
+ggml_metal_library_compile_all: compiled 'mul_mv' library in 0.036 sec
+ggml_metal_library_compile_all: compiled 'mul_mv_mma' library in 0.056 sec
+ggml_metal_library_compile_all: compiled 'mul_mm' library in 0.024 sec
+ggml_metal_library_compile_all: compiled 'mul_mm_tensor' library in 0.016 sec
+ggml_metal_library_compile_all: compiled 'quantize' library in 0.050 sec
+ggml_metal_library_compile_all: compiled 'softmax' library in 0.008 sec
+ggml_metal_library_compile_all: compiled 'norm' library in 0.063 sec
+ggml_metal_library_compile_all: compiled 'unary' library in 0.013 sec
+ggml_metal_library_compile_all: compiled 'binbcast' library in 0.067 sec
+ggml_metal_library_compile_all: compiled 'reduce' library in 0.008 sec
+ggml_metal_library_compile_all: compiled 'tri' library in 0.063 sec
+ggml_metal_library_compile_all: compiled 'ssm' library in 0.063 sec
+ggml_metal_library_compile_all: compiled 'wkv' library in 0.059 sec
+ggml_metal_library_compile_all: compiled 'gated_delta_net' library in 0.017 sec
+ggml_metal_library_compile_all: compiled 'solve_tri' library in 0.018 sec
+ggml_metal_library_compile_all: compiled 'rope' library in 0.017 sec
+ggml_metal_library_compile_all: compiled 'conv' library in 0.019 sec
+ggml_metal_library_compile_all: compiled 'upscale' library in 0.013 sec
+ggml_metal_library_compile_all: compiled 'argsort' library in 0.011 sec
+ggml_metal_library_compile_all: compiled 'pool' library in 0.044 sec
+ggml_metal_library_compile_all: compiled 'misc' library in 0.011 sec
+ggml_metal_library_compile_all: loaded 37 libraries from embedded data in 0.068 sec (max single = 0.068 sec)
+ggml_metal_rsets_init: creating a residency set collection (keep_alive = 180 s)
+ggml_metal_device_init: GPU name:   MTL0 (Apple M2 Pro)
+ggml_metal_device_init: GPU family: MTLGPUFamilyApple8  (1008)
+ggml_metal_device_init: GPU family: MTLGPUFamilyMetal4  (5002)
+ggml_metal_device_init: simdgroup reduction   = true
+ggml_metal_device_init: simdgroup matrix mul. = true
+ggml_metal_device_init: has unified memory    = true
+ggml_metal_device_init: has bfloat            = true
+ggml_metal_device_init: has tensor            = false
+ggml_metal_device_init: use residency sets    = true
+ggml_metal_device_init: use shared buffers    = true
+ggml_metal_device_init: recommendedMaxWorkingSetSize  = 12713.12 MB
+load_backend: loaded MTL backend from /opt/homebrew/Cellar/ggml/1.1.1/libexec/libggml-metal.so
+load_backend: loaded CPU backend from /opt/homebrew/Cellar/ggml/1.1.1/libexec/libggml-cpu-apple_m2_m3.so
+whisper_init_from_file_with_params_no_state: loading model from 'models/ggml-large-v3-turbo.bin'
+whisper_init_with_params_no_state: use gpu    = 1
+whisper_init_with_params_no_state: flash attn = 1
+whisper_init_with_params_no_state: gpu_device = 0
+whisper_init_with_params_no_state: dtw        = 0
+whisper_init_with_params_no_state: devices    = 3
+whisper_init_with_params_no_state: backends   = 3
+whisper_model_load: loading model
+whisper_model_load: n_vocab       = 51866
+whisper_model_load: n_audio_ctx   = 1500
+whisper_model_load: n_audio_state = 1280
+whisper_model_load: n_audio_head  = 20
+whisper_model_load: n_audio_layer = 32
+whisper_model_load: n_text_ctx    = 448
+whisper_model_load: n_text_state  = 1280
+whisper_model_load: n_text_head   = 20
+whisper_model_load: n_text_layer  = 4
+whisper_model_load: n_mels        = 128
+whisper_model_load: ftype         = 1
+whisper_model_load: qntvr         = 0
+whisper_model_load: type          = 5 (large v3)
+whisper_model_load: adding 1609 extra tokens
+whisper_model_load: n_langs       = 100
+whisper_model_load:         MTL0 total size =  1623.92 MB
+whisper_model_load: model size    = 1623.92 MB
+whisper_backend_init_gpu: device 0: BLAS (type: 3)
+whisper_backend_init_gpu: device 1: MTL0 (type: 1)
+whisper_backend_init_gpu: found GPU device 1: MTL0 (type: 1, cnt: 0)
+whisper_backend_init_gpu: using MTL0 backend
+ggml_metal_init: allocating
+ggml_metal_init: found device: Apple M2 Pro
+ggml_metal_init: picking default device: Apple M2 Pro
+ggml_metal_init: use fusion         = true
+ggml_metal_init: use concurrency    = true
+ggml_metal_init: use graph optimize = true
+whisper_backend_init: using BLAS backend
+whisper_init_state: kv self size  =   10.49 MB
+whisper_init_state: kv cross size =   31.46 MB
+whisper_init_state: kv pad  size  =    7.86 MB
+whisper_init_state: compute buffer (conv)   =   37.69 MB
+whisper_init_state: compute buffer (encode) =   67.31 MB
+whisper_init_state: compute buffer (cross)  =   63.03 MB
+whisper_init_state: compute buffer (decode) =  100.04 MB
+read_audio_data: reading audio data from 'meetings/Old Bridge Township Council Meeting June 3rd, 2025/work/audio.wav' ...
+read_audio_data: trying to decode with miniaudio
+
+system_info: n_threads = 8 / 10 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | 
+
+main: processing 'meetings/Old Bridge Township Council Meeting June 3rd, 2025/work/audio.wav' (100520484 samples, 6282.5 sec), 8 threads, 1 processors, 5 beams + best of 5, lang = en, task = transcribe, timestamps = 1 ...
+
+
+[00:00:00.000 --> 00:00:29.980]   Thank you.
+[00:00:30.000 --> 00:00:59.980]   Thank you.
+[00:01:00.000 --> 00:01:29.980]   Thank you.
+[00:01:30.000 --> 00:01:59.980]   Thank you.
+[00:02:00.000 --> 00:02:29.980]   Thank you.
+[00:02:30.000 --> 00:02:59.980]   Thank you.
+[00:03:00.000 --> 00:03:29.980]   Thank you.
+[00:03:30.000 --> 00:03:59.980]   Thank you.
+[00:04:00.000 --> 00:04:29.980]   Thank you.
+[00:04:30.000 --> 00:04:51.060]   Good evening.
+[00:04:51.060 --> 00:04:57.120]   I'd like to call to order the June 3, 2025 Old Bridge Township Council meeting.
+[00:04:57.520 --> 00:05:03.120]   Please rise for a Pledge of Allegiance, and please remain standing for a prayer and a moment of silence.
+[00:05:03.120 --> 00:05:15.620]   I pledge allegiance to the flag of the United States of America, and to the Republic for which we stand, one nation, under God, indivisible, with liberty and justice for all.
+[00:05:16.380 --> 00:05:23.380]   As customary in this chamber, we stand for a moment to remember those who are protecting our freedoms, both here and abroad.
+[00:05:23.380 --> 00:05:30.740]   for our first responders, for those who made the ultimate sacrifice, and for everyone suffering
+[00:05:30.740 --> 00:05:40.460]   around the world. A moment of silence. Mr. Paskitti, our prayer.
+[00:05:42.560 --> 00:05:48.180]   Dear Lord, bless thy servants in the Ministry of Public Affairs who serve you in this chamber.
+[00:05:48.820 --> 00:05:53.360]   Give us quiet minds and hearts that we may hear your voice. Help us to know when,
+[00:05:53.380 --> 00:05:59.660]   to speak, when to be silent, give us strength to oppose the wrong, and uphold the right.
+[00:06:00.360 --> 00:06:05.060]   And grant that we have a good conscience and soul at peace with thee and with one another.
+[00:06:05.340 --> 00:06:05.540]   Amen.
+[00:06:05.960 --> 00:06:06.240]   Amen.
+[00:06:06.660 --> 00:06:07.060]   Thank you.
+[00:06:07.160 --> 00:06:07.980]   Please be seated.
+[00:06:14.380 --> 00:06:15.220]   Roll call.
+[00:06:15.680 --> 00:06:16.780]   Councilman Asatouli?
+[00:06:16.940 --> 00:06:17.280]   Here.
+[00:06:17.760 --> 00:06:18.880]   Councilwoman DeCaro?
+[00:06:19.240 --> 00:06:19.440]   Here.
+[00:06:19.880 --> 00:06:20.860]   Councilman DePalma?
+[00:06:21.080 --> 00:06:21.300]   Here.
+[00:06:21.300 --> 00:06:24.280]   Let the record reflect that Councilman Desai is absent.
+[00:06:24.720 --> 00:06:25.480]   Councilman Garcia?
+[00:06:25.820 --> 00:06:26.040]   Yep.
+[00:06:26.420 --> 00:06:27.200]   Councilman Murphy?
+[00:06:28.220 --> 00:06:28.480]   Yep.
+[00:06:29.120 --> 00:06:30.100]   Councilman Paschetti?
+[00:06:30.280 --> 00:06:30.520]   Present.
+[00:06:30.920 --> 00:06:32.740]   Council Vice President Dr. Greenberg-Belli?
+[00:06:32.940 --> 00:06:33.200]   Present.
+[00:06:33.440 --> 00:06:34.740]   Council President Sohar?
+[00:06:34.980 --> 00:06:35.180]   Here.
+[00:06:35.680 --> 00:06:38.520]   This meeting is being held in conformance with the Open Public Meetings Act.
+[00:06:38.620 --> 00:06:44.380]   Notice has been given to the official newspapers of the township on January 14, 2025, and has
+[00:06:44.380 --> 00:06:45.740]   been posted in public places.
+[00:06:45.740 --> 00:06:52.300]   His next open public meeting of the Township Council will be held on Tuesday, June 24, 2025 at 7.30 p.m.
+[00:06:54.240 --> 00:06:57.560]   Thank you very much, and thank you everyone for being here this evening.
+[00:06:58.020 --> 00:07:02.740]   We're going to start off with something that all of us, council, mayor, administration,
+[00:07:03.120 --> 00:07:07.360]   we're all so happy to do, and that's the introduction of new police officers.
+[00:07:07.360 --> 00:07:12.660]   So I'll send it over to our chief, Tom Montagna, and our mayor, Debbie Walker.
+[00:07:15.740 --> 00:07:37.220]   Tonight, I am honored to introduce to you the Olberts Police Department's three newest
+[00:07:37.220 --> 00:07:42.340]   police officers. First, I'd like to introduce to you Eric Mensah.
+[00:07:51.380 --> 00:07:56.180]   Prior to coming to Old Bridge, Eric served as a detective with the Passaic County Prosecutor's
+[00:07:56.180 --> 00:08:01.460]   Office. He holds a bachelor's of arts degree in criminology and criminal justice film in
+[00:08:01.460 --> 00:08:03.120]   William Patterson, New Jersey.
+[00:08:03.420 --> 00:08:04.900]   Please welcome Eric Mensah.
+[00:08:17.900 --> 00:08:21.840]   Second, I'd like to introduce Matthew Olivo.
+[00:08:28.220 --> 00:08:38.920]   On May 28th, 2025, Matthew Olivo and Griffin Falco were administered their oaths of office with the department.
+[00:08:39.940 --> 00:08:45.900]   Matthew Olivo previously served as a full-time police officer with the Union Beach Police Department.
+[00:08:46.580 --> 00:08:52.720]   He holds a Bachelor's of Arts degree in Criminology and a Criminal Justice degree from William Patterson University.
+[00:08:53.000 --> 00:08:58.780]   Matthew attended the Ocean County Police Academy, where he received his basic police training certificate.
+[00:08:59.660 --> 00:09:01.460]   I introduce to you Matthew Olivo.
+[00:09:18.200 --> 00:09:20.820]   Lastly, I introduce to you Griffin Falco.
+[00:09:21.520 --> 00:09:25.340]   Griffin completed his basic police training at the Ocean County Police Academy
+[00:09:25.340 --> 00:09:29.400]   and prior to coming to Old Bridge, was a special law enforcement officer,
+[00:09:29.860 --> 00:09:31.780]   class two with the CIGERP Police Department.
+[00:09:32.540 --> 00:09:38.260]   Griffin holds a bachelor's of science degree in business administration from Eastern University.
+[00:09:39.180 --> 00:09:44.020]   Each one of these officers is a welcome addition to our department
+[00:09:44.020 --> 00:09:46.700]   and I know they will be an asset to our community and our residents.
+[00:09:47.500 --> 00:09:47.960]   Thank you.
+[00:09:50.820 --> 00:10:02.500]   this is an exciting evening and we have new police officers the town loves to see that
+[00:10:02.500 --> 00:10:08.540]   they're well protected but some sad news too we just have some outgoing officers did retire
+[00:10:08.540 --> 00:10:13.200]   we're happy for them but then we're sad to lose them but we'll have some new wonderful officers
+[00:10:13.200 --> 00:10:18.500]   and welcome to Ulbridge and if you want you can go back and meet our council they're happy to meet
+[00:10:18.500 --> 00:10:20.340]   you. Good luck.
+[00:10:48.500 --> 00:11:18.480]   Thank you.
+[00:11:18.500 --> 00:11:47.240]   Thank you.
+[00:11:47.240 --> 00:11:48.480]   Thank you very much, Chief.
+[00:11:48.500 --> 00:11:56.380]   Thank you very much.
+[00:11:56.380 --> 00:11:57.960]   Good luck to all of you.
+[00:11:57.960 --> 00:12:01.380]   So nice to see all the new police officers and their families.
+[00:12:01.380 --> 00:12:04.060]   Welcome to Old Bridge.
+[00:12:04.060 --> 00:12:08.980]   We're going to get into the body of the meeting now.
+[00:12:08.980 --> 00:12:18.160]   We'll start out with the public hearing, H-1, Performance Guarantee Release, EOM 538,
+[00:12:18.160 --> 00:12:35.000]   34 LLC, block 11252.14, lot 21.11, application number 39-18Z, it was postponed to June 24th,
+[00:12:35.000 --> 00:12:39.500]   2025, notification requirements not met, correct?
+[00:12:39.920 --> 00:12:40.440]   Yes, ma'am.
+[00:12:40.800 --> 00:12:41.200]   Okay.
+[00:12:41.320 --> 00:12:42.960]   Do you want to add anything, Kate, or you're good?
+[00:12:43.220 --> 00:12:48.140]   No, they just had notified me, the applicant had notified me that they were unaware
+[00:12:48.140 --> 00:12:55.100]   of the requirements to notice to the affected property owners, so they ask for a continuance
+[00:12:55.100 --> 00:12:57.360]   to the June 24th meeting.
+[00:12:57.360 --> 00:12:58.360]   Okay, very good.
+[00:12:58.360 --> 00:12:59.360]   Thank you.
+[00:12:59.360 --> 00:13:12.060]   H2, Performance Guarantee Release, Oaks at Glenwood, Phase 1D, Blocks 7111, 7112, 7113,
+[00:13:12.060 --> 00:13:25.580]   Plots 1-20, 1-7, 2-4, aster circle, application number 54-17P.
+[00:13:25.580 --> 00:13:27.580]   Good evening.
+[00:13:27.580 --> 00:13:34.300]   While Nicole sits down, Peter Clauser with the Firm Heilbrunn Pape on behalf of your
+[00:13:34.300 --> 00:13:42.520]   applicant here. And of course, Mrs. Shapiro. Good evening. Good evening. Thank you, Mr.
+[00:13:42.520 --> 00:13:49.360]   Clouser, for buying me some time. We're here tonight because we're looking at a bond reduction
+[00:13:49.360 --> 00:13:56.840]   for Kehavanian Section 1D, if council is familiar. It's really the single-family homes on the
+[00:13:56.840 --> 00:14:04.000]   northern outskirts of Astor Circle. We're here because they have substantially completed their
+[00:14:04.000 --> 00:14:11.220]   construction of their section 1d and they're here asking for a bond reduction our consultants
+[00:14:11.220 --> 00:14:19.120]   environmental resolution through their inspector chuck pots had reviewed the plans and found that
+[00:14:19.120 --> 00:14:24.960]   they are ready for a bond reduction that actually they're significantly ready for a bond reduction
+[00:14:24.960 --> 00:14:31.060]   just so council is aware the performance guarantee that was posted for the project
+[00:14:31.060 --> 00:14:36.900]   or that was calculated for the project was $882,304.19.
+[00:14:37.440 --> 00:14:45.800]   The cash portion required was 10% in the amount of $88,230.42.
+[00:14:46.620 --> 00:14:50.520]   Today, when I was actually reviewing the memorandum,
+[00:14:50.940 --> 00:14:58.220]   I did notice that the applicant did post the entire performance guarantee in the bond
+[00:14:58.220 --> 00:15:01.080]   and in addition had given us the 10% portion.
+[00:15:01.080 --> 00:15:05.160]   So we do have a little bit more on hand in the form of a bond.
+[00:15:05.340 --> 00:15:11.800]   So what we had done was our consultant's environmental resolution made a recommendation
+[00:15:11.800 --> 00:15:16.340]   because they are in excess of the 70% complete on site
+[00:15:16.340 --> 00:15:20.960]   that we do give them the maximum 70% reduction for the bond.
+[00:15:21.740 --> 00:15:24.680]   So applying that to the numbers that they had submitted,
+[00:15:25.400 --> 00:15:34.960]   the surety bond that was submitted was in the amount of $882,304.19, reducing it by 70%
+[00:15:34.960 --> 00:15:48.720]   leaves us with a surety bond to be posted in the amount of $264,691.26, cash portion of $88,230.42
+[00:15:48.720 --> 00:15:55.780]   were as posted, leaving 30% in the amount of $26,469.13.
+[00:15:56.780 --> 00:16:02.700]   With that said, we ask that the applicant pay any outstanding escrow for professional services.
+[00:16:03.320 --> 00:16:09.840]   And with that, we would recommend that the council reduce the performance guarantee for K-Halvani in Section 1D.
+[00:16:11.060 --> 00:16:13.640]   Okay, did you have anything you wanted to add, Mr. Klaus?
+[00:16:13.640 --> 00:16:20.780]   I concur with Nicole's report and her recommendation that any outstanding escrows be brought current before the bonds are swapped out.
+[00:16:21.060 --> 00:16:21.540]   Okay.
+[00:16:21.880 --> 00:16:24.020]   Well, I'd like to open it first to the public.
+[00:16:24.360 --> 00:16:26.920]   So if I could have a motion to open to the public.
+[00:16:27.500 --> 00:16:28.020]   Second.
+[00:16:28.300 --> 00:16:28.500]   Okay.
+[00:16:28.560 --> 00:16:32.500]   Moved by Dr. Greenberg-Belli, second by Mr. De Palma.
+[00:16:32.940 --> 00:16:38.340]   Is there anyone in the public who would like to come up and be heard about this bond release?
+[00:16:40.780 --> 00:16:41.260]   No?
+[00:16:41.480 --> 00:16:41.880]   Okay.
+[00:16:41.880 --> 00:16:45.780]   Seeing no hands, then I will ask for a motion to close the public portion.
+[00:16:45.840 --> 00:16:46.080]   Motion.
+[00:16:46.480 --> 00:16:46.920]   Second.
+[00:16:47.280 --> 00:16:49.240]   Okay, motion by Dr. Greenberg.
+[00:16:49.960 --> 00:16:52.060]   Councilman Asatouli?
+[00:16:52.120 --> 00:16:52.320]   Yes.
+[00:16:52.560 --> 00:16:53.640]   Councilwoman DeCaro?
+[00:16:53.860 --> 00:16:54.160]   Yes.
+[00:16:54.480 --> 00:16:55.380]   Councilman DePalma?
+[00:16:55.500 --> 00:16:55.820]   Yes.
+[00:16:56.140 --> 00:16:56.980]   Councilman Garcia?
+[00:16:57.300 --> 00:16:57.520]   Yes.
+[00:16:57.680 --> 00:16:58.480]   Councilman Murphy?
+[00:16:58.680 --> 00:16:58.940]   Yes.
+[00:16:59.180 --> 00:17:00.200]   Councilman Paschetti?
+[00:17:00.340 --> 00:17:00.560]   Yes.
+[00:17:00.860 --> 00:17:02.600]   Council Vice President Dr. Greenberg-Belli?
+[00:17:02.800 --> 00:17:03.120]   Yes.
+[00:17:03.220 --> 00:17:04.440]   Council President Sohar?
+[00:17:04.620 --> 00:17:06.900]   Okay, public portion is now closed.
+[00:17:06.980 --> 00:17:08.620]   I'll go to Council on my left.
+[00:17:08.620 --> 00:17:18.300]   anyone have a question for mr shapiro or mr clauser anyone on my right okay seeing no hands
+[00:17:18.300 --> 00:17:27.660]   then i will ask for a motion to approve second motion by dr green president president and councilman
+[00:17:27.660 --> 00:17:34.060]   paschetti roll call councilman acetulli yes councilwoman de caro yes councilman de palma
+[00:17:34.060 --> 00:17:41.340]   yes councilman desai is absent councilman garcia yes councilman murphy yes councilman paschetti
+[00:17:41.340 --> 00:17:47.100]   yes council vice president dr greenberg belli yes and council president sohar yes seven yes
+[00:17:47.980 --> 00:17:54.140]   thank you very much thank you and thank you mr shapiro have a nice evening mr clauser okay next
+[00:17:54.140 --> 00:18:08.020]   Next will be H3, which is a hearing for appeal for liquor license number 1209-33-022-007,
+[00:18:08.020 --> 00:18:20.040]   SN Liquors, LLC, to ABC Grill Edison, LLC, 180 Ferry Road.
+[00:18:20.040 --> 00:18:22.040]   Good evening.
+[00:18:22.040 --> 00:18:26.720]   Madam President, it might be easier if I do a background.
+[00:18:26.720 --> 00:18:27.720]   Sure.
+[00:18:27.720 --> 00:18:28.720]   Absolutely.
+[00:18:28.720 --> 00:18:29.720]   Thank you.
+[00:18:29.720 --> 00:18:30.720]   Thank you very much.
+[00:18:30.720 --> 00:18:34.940]   Like a lot of things in Old Bridge, this is new, that I've experienced in my 38 years
+[00:18:34.940 --> 00:18:38.020]   career practicing law.
+[00:18:38.020 --> 00:18:43.280]   So Old Bridge, and I apologize for the lateness of the memo, but there were some items that
+[00:18:43.280 --> 00:18:48.840]   had to be confirmed regarding the notice, and I wasn't able to get that confirmed based
+[00:18:48.840 --> 00:18:53.740]   upon information provided by the applicant's attorney until today, primarily the mailing
+[00:18:53.740 --> 00:18:57.780]   of the notice and the date that it was mailed.
+[00:18:57.780 --> 00:19:07.080]   However, what council has before them is that there was a ABC Grill Edison LLC, as I'm referring
+[00:19:07.080 --> 00:19:08.840]   to as the applicant.
+[00:19:08.840 --> 00:19:14.440]   They were in the process of transferring, doing a person-to-person and a place-to-place transfer
+[00:19:14.440 --> 00:19:20.520]   of a pocket license that liquor license that's a retail uh plenary retail consumption license
+[00:19:20.520 --> 00:19:26.360]   that's been a pocket license with since 2016. Basically pocket license means it's been inactive
+[00:19:26.360 --> 00:19:35.320]   since that time. Um the applicant sought to uh transfer uh that license to uh 180 Ferry Road in
+[00:19:35.320 --> 00:19:41.000]   Old Bridge. Um some of you or most of you may know that's where the old uh Friendly's restaurant was
+[00:19:41.000 --> 00:19:46.940]   located the township has an ordinance dealing with liquor license and over the
+[00:19:46.940 --> 00:19:52.740]   last couple of months after being here for a number of years it was never even
+[00:19:52.740 --> 00:19:58.980]   looked at or considered but more recently we've had other locations with
+[00:19:58.980 --> 00:20:05.540]   licenses coming into place and we have a distance limitation in the ordinance
+[00:20:05.540 --> 00:20:17.780]   Basically, that if you, one, retail consumption or the different types of retail liquor licenses cannot be within 2,000 feet of another establishment.
+[00:20:19.080 --> 00:20:23.680]   And in this instance, that's the ordinance or the code provision is Chapter 30.
+[00:20:24.340 --> 00:20:26.040]   There are certain exceptions.
+[00:20:26.500 --> 00:20:32.940]   And one of the exceptions under the -- in the code is that if the location to which it's
+[00:20:32.940 --> 00:20:40.860]   being transferred is located on one of the state highways, 9, 18, 34, and 35.
+[00:20:40.860 --> 00:20:48.160]   And there's -- and then in the event that the location has at least 100-foot of frontage.
+[00:20:48.160 --> 00:20:52.500]   Situation here is that when the applicant was going through the transfer process, they
+[00:20:52.500 --> 00:20:58.440]   were notified of our ordinance requirements, and after I reviewed it and then consulted
+[00:20:58.440 --> 00:21:04.380]   with Nicole and Vena, you'll see -- we'll have a presentation -- that the location on
+[00:21:04.380 --> 00:21:14.260]   one ferry road, the old Friendly's, while it's located in a lot that seems to front
+[00:21:14.260 --> 00:21:19.740]   on Route 9, we'll see that it actually doesn't front on Route 9.
+[00:21:19.740 --> 00:21:23.300]   You'll see that that particular lot was subdivided back in 1997.
+[00:21:23.300 --> 00:21:34.080]   It was created a separate lot where the friendly is located, which is lot 113, block 16002.
+[00:21:34.080 --> 00:21:40.140]   So the ordinance then has a provision that to the extent that the applicant obviously
+[00:21:40.140 --> 00:21:45.440]   can't meet that requirement, they have the right to appeal to counsel to seek a variance
+[00:21:45.440 --> 00:21:48.520]   from the requirement.
+[00:21:48.520 --> 00:21:54.760]   So the applicant's attorney, and I'll have them placed on record, filed the requisite
+[00:21:54.760 --> 00:22:02.360]   appeal, submitted the -- actually both published the notice of the appeal and the ordinance
+[00:22:02.360 --> 00:22:12.360]   also requires that the 2,000-foot list be generated and that the applicant provide certified
+[00:22:12.360 --> 00:22:17.320]   mail return receipt requested notice to the individuals on the 2,000-foot list.
+[00:22:17.320 --> 00:22:23.900]   In fact, the applicant confirmed through counsel that that was done, that the notices were
+[00:22:23.900 --> 00:22:28.160]   actually initially sent back on May 19th, right?
+[00:22:28.160 --> 00:22:31.260]   Most of the green cards had come back, but there's no requirement that the green cards
+[00:22:31.260 --> 00:22:36.440]   come back, but that sent certified mail return receipt requested.
+[00:22:36.440 --> 00:22:46.080]   Why this became an issue is because there's an existing liquor store, Vingo Wines & Spirit,
+[00:22:46.080 --> 00:22:51.520]   which is actually located in the Acme Shopping Center, that's a separate lot.
+[00:22:51.520 --> 00:22:52.500]   That's lot 1.11.
+[00:22:52.500 --> 00:22:58.380]   Now, that lot does front on Route 9, and it does have the 100-foot frontage.
+[00:22:58.380 --> 00:23:04.020]   So going through the process, we discovered all that, and that's how we're here now.
+[00:23:04.020 --> 00:23:11.660]   So it's their appeal to seek council's determination to see if special reasons, that's the language
+[00:23:11.660 --> 00:23:14.620]   that's used in the ordinance, special reasons.
+[00:23:14.620 --> 00:23:19.020]   I would just harken back to sort of when we did the appeal from the Zoning Board, right?
+[00:23:19.020 --> 00:23:24.720]   It's not as in-depth as that, and then the applicant will be here to put their -- I'll
+[00:23:24.720 --> 00:23:29.780]   call it their case and explain the special reasons, and then you need two-thirds vote
+[00:23:29.780 --> 00:23:34.280]   of the council, meaning six out of nine votes to approve the variance.
+[00:23:34.280 --> 00:23:35.960]   So that's where we are today.
+[00:23:35.960 --> 00:23:37.780]   That's what we're having now.
+[00:23:37.780 --> 00:23:41.820]   So at this point, I would ask if council for the applicant, if she could -- if you would
+[00:23:41.820 --> 00:23:45.300]   and your appearance on the record.
+[00:23:45.300 --> 00:23:47.020]   Good evening, my name is Anita Galvin.
+[00:23:47.020 --> 00:23:49.000]   I'm an attorney at Roger Legal, PC.
+[00:23:49.000 --> 00:23:51.260]   I represent the applicant ABC Girl--
+[00:23:51.260 --> 00:23:54.060]   Closer, bring it to you.
+[00:23:54.060 --> 00:23:57.460]   I'm Anita Galvin, attorney at Roger Legal, PC.
+[00:23:57.460 --> 00:24:01.680]   I represent the applicant ABC Girl, Edison, LLC.
+[00:24:01.680 --> 00:24:04.600]   And then Mr. Klauser is here again.
+[00:24:04.600 --> 00:24:06.940]   Peter, I certainly don't have to speak for Peter.
+[00:24:06.940 --> 00:24:09.440]   He can speak for all of us.
+[00:24:09.440 --> 00:24:19.760]   I represent the landlord, the property owner, JV Management,
+[00:24:19.900 --> 00:24:23.800]   who owns both of the lots in question in identical ownership.
+[00:24:24.360 --> 00:24:27.660]   So I'm just here to sort of, we're here in favor of the request,
+[00:24:27.660 --> 00:24:31.740]   and I'm here to support Anita, and I can just tell you a little bit about our,
+[00:24:31.980 --> 00:24:35.040]   when it's time, I can tell you a little bit about Vingo and a letter that you received,
+[00:24:35.160 --> 00:24:36.460]   and that we have no objections.
+[00:24:37.500 --> 00:24:57.240]   So the packet that I just passed out to everybody, that came from Council, the last page is the letter received from the existing liquor store, who is also seems to be in favor of allowing the restaurant in Friendly's, the old Friendly's.
+[00:24:57.240 --> 00:25:02.260]   So, I think at this time, just let Anita, if she can just proceed with her request, and
+[00:25:02.260 --> 00:25:07.560]   then we'll go to Nicole and Vina, and then they'll explain the setup, because visually
+[00:25:07.560 --> 00:25:14.320]   it helps, and Nicole did a nice little presentation for us to review, so.
+[00:25:15.640 --> 00:25:19.180]   Thank you so much to the Township Council for the opportunity to present tonight.
+[00:25:19.700 --> 00:25:26.120]   We respectfully request the Council to grant a variance to this Section 30-8, which prohibits
+[00:25:26.120 --> 00:25:30.080]   the issuance and transfer of a liquor license within 2,000 feet of an existing premises.
+[00:25:30.780 --> 00:25:32.180]   My client is a small business owner.
+[00:25:32.400 --> 00:25:34.840]   He is trying to create a new dining experience in Old Bridge.
+[00:25:35.300 --> 00:25:39.620]   He's currently under contract to purchase a retail consumption license to be sited at
+[00:25:39.620 --> 00:25:40.840]   this Old Friendly's location.
+[00:25:41.480 --> 00:25:46.640]   We shared with council members a copy of his business plan, which he intends to open a
+[00:25:46.640 --> 00:25:51.680]   Indian fusion American restaurant by the end of this year.
+[00:25:51.880 --> 00:25:56.920]   To support his vision, he would like to utilize a liquor license at this location to elevate
+[00:25:56.920 --> 00:25:59.400]   and create a better dining experience.
+[00:25:59.940 --> 00:26:04.960]   My client is creating an immersive contemporary dining experience, blending culinary traditions
+[00:26:04.960 --> 00:26:08.400]   of India with a bold innovation of modern American cuisine.
+[00:26:08.920 --> 00:26:12.700]   That liquor license will be utilized at that restaurant in a bar that he's building within
+[00:26:12.700 --> 00:26:14.100]   the existing Friendly space.
+[00:26:14.660 --> 00:26:20.340]   He's looking to redesign, revamp that existing Friendly's location to create this high-end
+[00:26:20.340 --> 00:26:21.260]   dining experience.
+[00:26:21.800 --> 00:26:26.260]   The goal is to attract patrons from all over the tri-state and to bring more business to
+[00:26:26.260 --> 00:26:26.700]   Ulbridge.
+[00:26:27.400 --> 00:26:31.620]   If you review through that business plan, you'll note some interesting cocktails there
+[00:26:31.620 --> 00:26:38.200]   that embody that American Indian fusion, such as a masala Manhattan or a turmeric mule.
+[00:26:38.200 --> 00:26:44.120]   These cocktails, along with a curated list of beers and wines from India, are to be enjoyed
+[00:26:44.120 --> 00:26:45.860]   with an on-site dining experience.
+[00:26:46.900 --> 00:26:51.440]   My client's intention is to not allow for any off-site consumption of alcohol.
+[00:26:51.800 --> 00:26:57.020]   His business model is to create a dining experience and a bar experience to be enjoyed on-site.
+[00:26:57.680 --> 00:27:03.680]   At this time, he's currently under a lease with J.B. Old Bridge Limited Partnership with Mr. Peter Clouser here,
+[00:27:03.740 --> 00:27:09.600]   who can also speak to the landlord's request to also seek this variance.
+[00:27:10.220 --> 00:27:14.120]   In addition, everyone has seen that letter from Vingo Wine and Spirits,
+[00:27:14.120 --> 00:27:17.500]   who is the existing liquor license within the 2,000 feet.
+[00:27:19.360 --> 00:27:24.100]   There's no objection to the sale of on-site liquor consumption within the same shopping
+[00:27:24.100 --> 00:27:25.100]   center.
+[00:27:25.100 --> 00:27:28.540]   So based on this information, we're hoping that the township will grant that variance
+[00:27:28.540 --> 00:27:29.540]   on my client's behalf.
+[00:27:29.540 --> 00:27:31.540]   If you have any questions, please let us know.
+[00:27:31.540 --> 00:27:37.340]   I just would note too that while the ordinance requires that the property owners be on a
+[00:27:37.340 --> 00:27:42.340]   2,000-foot list of notice, the applicant did provide direct notice to the tenant, which
+[00:27:42.340 --> 00:27:46.860]   is not the property owner, so they received notice of the hearing as well.
+[00:27:46.860 --> 00:27:55.720]   And the other thing is I would say is that, as it was alluded to, you're right, both properties,
+[00:27:55.720 --> 00:28:01.280]   lot 111 and lot 113 are owned by the same entity.
+[00:28:01.280 --> 00:28:06.900]   And so from that perspective, they're able to, you know, have contact with both tenants
+[00:28:06.900 --> 00:28:11.040]   and typically, you know, there's probably restrictions in their leases.
+[00:28:11.040 --> 00:28:14.980]   I don't know if we need to get into that, but to the extent that you have the letter
+[00:28:14.980 --> 00:28:20.640]   from the one tenant who had the, you know, who exists, and they have a different business.
+[00:28:20.640 --> 00:28:22.900]   I think that's at least helpful.
+[00:28:22.900 --> 00:28:28.160]   But I think at this point now, if Nicole can do her presentation, give you an idea, help
+[00:28:28.160 --> 00:28:34.600]   you see the relevant provisions of the ordinance that are in place, how we came to the determination
+[00:28:34.600 --> 00:28:42.140]   that the lot in question, lot 113, does not have frontage on Route 9.
+[00:28:42.140 --> 00:28:46.320]   And then with the pictures as well, it'll help for the record.
+[00:28:48.740 --> 00:28:49.800]   Thank you, counsel.
+[00:28:50.480 --> 00:28:57.720]   So I had an opportunity, Veena and I, to read Mark, Mr. Roselli's memo today.
+[00:28:58.280 --> 00:28:59.600]   He said it quite clearly.
+[00:28:59.840 --> 00:29:05.520]   We just wanted to point out exactly what was in his memo prior to us reading it.
+[00:29:06.020 --> 00:29:18.680]   So, Mr. Roselli had asked that the engineering department prepare a map just to, you know, give council an idea of what the distance is between the Vingo establishment and the former friendlies.
+[00:29:19.140 --> 00:29:25.360]   As per ordinance in Section 8A, it talks about the walking distance between the two establishments.
+[00:29:25.360 --> 00:29:26.420]   We're going to talk about that.
+[00:29:26.420 --> 00:29:33.720]   And then we're also going to talk about lot frontage, corner lot, and that's why Vina is sitting next to me because of that definition.
+[00:29:34.360 --> 00:29:41.340]   That's also spelled out as far as talking about is it located on a state highway, right?
+[00:29:41.420 --> 00:29:48.300]   So, you know, from our view, right, it does look like it's part of the lot for the Acme
+[00:29:48.300 --> 00:29:48.980]   parking lot.
+[00:29:49.180 --> 00:29:55.980]   It actually does have an ingress and egress shared easement with the Acme facility, and
+[00:29:55.980 --> 00:30:02.480]   you'll notice that when I show you the map, it does not have a driveway entrance to that
+[00:30:02.480 --> 00:30:09.540]   lot other than the driveway entrances for the acme establishment so you'll see top right corner
+[00:30:09.540 --> 00:30:14.200]   of the page i i point to you where the former friendlies restaurant is their address their
+[00:30:14.200 --> 00:30:23.720]   physical address is 180 ferry road block 16 000 to lot third 1.13 and then you you see that the
+[00:30:23.720 --> 00:30:30.800]   yellow boundary line is is actually the property that is um known as the acme shopping plaza and
+[00:30:30.800 --> 00:30:36.820]   then I point on the left upper corner of the page to Vingo Wine and Spirits and then you
+[00:30:36.820 --> 00:30:41.440]   might not be able to see it from your vantage points and that's why I had given you a printout
+[00:30:41.440 --> 00:30:47.880]   but the total distance and the walking path between the Vingo and the front doors of the
+[00:30:47.880 --> 00:30:52.460]   friendly establishment whether it's going to change or not is probably relevant at this time
+[00:30:52.460 --> 00:31:01.880]   but that's 280 linear feet where the ordinance says if you're within 2,000 feet then you have
+[00:31:01.880 --> 00:31:09.120]   to come up here for a variance condition. I did also point out that Vingo, Wine, and Spirits
+[00:31:09.120 --> 00:31:16.820]   property frontage along New Jersey Star Highway Route 9 has 793 linear feet. There is something
+[00:31:16.820 --> 00:31:20.640]   in the ordinance if you go back to that first slide that talks about the frontage of the
+[00:31:20.640 --> 00:31:27.300]   property um that's why vena's here i know when uh mr roselli and i and vena had you know caucused
+[00:31:27.300 --> 00:31:32.840]   about this we were talking about well you know is is the friendly establishment part of the acme
+[00:31:32.840 --> 00:31:37.700]   shopping plaza but it's its own block and lot and that's why they're here um it's interesting when
+[00:31:37.700 --> 00:31:45.120]   mr roselli was talking about this had the friendlies had the the license and vingo was the one that
+[00:31:45.120 --> 00:31:49.620]   was trying to get the liquor license,
+[00:31:49.760 --> 00:31:50.560]   we wouldn't be here.
+[00:31:50.660 --> 00:31:51.420]   There would be no appeal
+[00:31:51.420 --> 00:31:53.640]   because they're fronting a state highway.
+[00:31:53.780 --> 00:31:54.880]   So that's how close we are.
+[00:31:55.700 --> 00:31:58.440]   The next slide is the definitions
+[00:31:58.440 --> 00:32:00.740]   as part of chapter 250-6
+[00:32:00.740 --> 00:32:03.680]   for lot frontage and lot line frontage.
+[00:32:04.640 --> 00:32:06.560]   You know, Vena and I were talking before
+[00:32:06.560 --> 00:32:08.120]   and she was mentioning to me,
+[00:32:08.220 --> 00:32:09.740]   well, it is a corner lot
+[00:32:09.740 --> 00:32:11.880]   and the lot line frontage
+[00:32:11.880 --> 00:32:13.580]   does talk about corner lots.
+[00:32:13.660 --> 00:32:20.380]   going to turn it over to her for a minute. So in interpreting the ordinance, right, the township's
+[00:32:20.380 --> 00:32:27.500]   ordinance is very clear in terms of definition. The lot frontage is defined as the horizontal
+[00:32:27.500 --> 00:32:34.100]   distance between the side lot lines along the street right-of-way. In this case, the street
+[00:32:34.100 --> 00:32:41.880]   right-of-way is Ferry Road because the lot is subdivided. And that lot becomes actually a corner
+[00:32:41.880 --> 00:32:51.640]   lot with Old Amboy Road and Ferry Road having two frontages. However, in our ordinance, if you go to
+[00:32:51.640 --> 00:32:59.940]   the next definition of lot line frontage, it talks about corner lots. So when a corner lot has frontage
+[00:32:59.940 --> 00:33:11.020]   along two street right-of-ways, we consider the narrower of the, what's the word, the lot line as
+[00:33:11.020 --> 00:33:17.900]   your frontage so regardless of whether the restaurant has real frontage on that lot or not
+[00:33:17.900 --> 00:33:24.880]   numerous applications have been in front of zoning board just for that reason and it's quite typical
+[00:33:24.880 --> 00:33:30.340]   of a corner lot definition if you look at most of the municipalities in new jersey that's how
+[00:33:30.340 --> 00:33:38.200]   frontages are calculated uh when it's a corner lot so it is a technical variance in my opinion
+[00:33:38.200 --> 00:33:42.100]   the lot does not have frontage on Route 9.
+[00:33:42.380 --> 00:33:46.020]   The Acme lot definitely has frontage, but not this lot.
+[00:33:46.100 --> 00:33:48.900]   So if it was one single lot, it was a different story.
+[00:33:49.000 --> 00:33:53.580]   But because it's subdivided, this lot has frontage on Ferry Road.
+[00:33:56.200 --> 00:33:59.260]   And just the last slide, and this is in your packet too,
+[00:33:59.320 --> 00:34:02.140]   was the minor subdivision that was perfected in 1997.
+[00:34:02.140 --> 00:34:08.040]   I wanted to put this up here because the former Friendly's was parceled out.
+[00:34:08.200 --> 00:34:12.760]   And I think, you know, Mr. Klauser had said early on it's common ownership.
+[00:34:12.760 --> 00:34:17.820]   Had it not been subdivided back in 1997, again, they wouldn't be in front of us, right?
+[00:34:18.320 --> 00:34:23.120]   So, you know, goes back to Vena's statement on a technical variance as well.
+[00:34:23.560 --> 00:34:27.960]   So that's all that I had to show you today, you know, for just a couple of slides.
+[00:34:28.260 --> 00:34:34.040]   And then everything was really just to support Mr. Roselli's memo that was distributed today to Council.
+[00:34:34.500 --> 00:34:38.920]   So just to be clear, and just for the record, the relevant provision in the code is section
+[00:34:38.920 --> 00:34:44.300]   30-8, which is entitled Limitations on Transfers and Issuance of New Licenses, and specifically
+[00:34:44.300 --> 00:34:49.360]   paragraph A under that section, which states that no new, in this instance, transfers of
+[00:34:49.360 --> 00:34:56.360]   existing plenary retail distribution license, plenary retail consumption licenses, shall
+[00:34:56.360 --> 00:35:02.820]   be issued for or transferred to premises within 2,000 feet of premises for which a plenary
+[00:35:02.820 --> 00:35:09.420]   tell in this instance distribution license is outstanding so obviously
+[00:35:09.420 --> 00:35:13.260]   Vingo has the outstanding plenary distribution license and that's in lot
+[00:35:13.260 --> 00:35:21.120]   111 when the applicant wants to locate on the ferry road with a consumption
+[00:35:21.120 --> 00:35:25.140]   license and then the exception talks about the the issuance of the transfer
+[00:35:25.140 --> 00:35:28.860]   restriction should not apply to premises located in non residential zoning
+[00:35:28.860 --> 00:35:34.620]   districts with frontage of 100 feet or more along State Highways 9, 18, 35, and 35, as
+[00:35:34.620 --> 00:35:37.060]   we discussed.
+[00:35:37.060 --> 00:35:42.420]   Then that same section later in paragraph E is a provision that allows for the appeal
+[00:35:42.420 --> 00:35:47.300]   and says, "For special reasons, the Council of Council may grant a variance to allow
+[00:35:47.300 --> 00:35:52.620]   departure from the above regulations, but only upon an affirmative vote of at least two-thirds
+[00:35:52.620 --> 00:35:58.420]   of the full authorized membership of the Council," and that would be six members.
+[00:35:58.420 --> 00:36:02.460]   Most of the hearing concerning the issuance or transfer shall be given by certified mail
+[00:36:02.460 --> 00:36:06.020]   return receipt requested to all owners of licenses.
+[00:36:06.020 --> 00:36:09.540]   Licensed premises within 2,000 feet in all directions of the premises, which is the subject
+[00:36:09.540 --> 00:36:10.540]   of such hearing.
+[00:36:10.540 --> 00:36:14.800]   As they indicated, we confirmed that that was done.
+[00:36:14.800 --> 00:36:21.340]   And the two definitions that were referred to, lot frontage and lot line front, are included
+[00:36:21.340 --> 00:36:25.680]   in our Land Development Code at Section 250-6.
+[00:36:25.680 --> 00:36:29.440]   So for the record, that's where all this information came from.
+[00:36:29.440 --> 00:36:32.440]   Thank you very much.
+[00:36:32.440 --> 00:36:37.840]   Members of Council have any questions?
+[00:36:37.840 --> 00:36:42.460]   Anyone on my right, Mr. Paschetti.
+[00:36:42.460 --> 00:36:52.440]   So Vingo is packaged goods and there's no consumption on the property, right?
+[00:36:52.440 --> 00:36:54.620]   And this new restaurant will have consumption.
+[00:36:54.620 --> 00:36:57.220]   So they're kind of different.
+[00:36:57.220 --> 00:37:03.620]   And the Vingo owner doesn't have a problem with the restaurant having liquor sales, right?
+[00:37:03.620 --> 00:37:11.500]   Just again, for the record, the proprietor of Vingo Wines and Spirit did submit a letter.
+[00:37:11.500 --> 00:37:12.500]   Yeah.
+[00:37:12.500 --> 00:37:14.440]   He says he has no problem.
+[00:37:14.440 --> 00:37:21.020]   I read it.
+[00:37:21.020 --> 00:37:23.300]   That's dated June 2nd, 2025.
+[00:37:23.300 --> 00:37:29.240]   that was submitted to the municipal clerk, Ms. Hutchinson, and in the letter he states,
+[00:37:29.340 --> 00:37:33.160]   and I'll just read it for the record, please be advised that the undersigned operates a Vingo Wine
+[00:37:33.160 --> 00:37:38.100]   and Spirits liquor store located in the shopping center located at Route 9 and Ferry Road in Oldbridge.
+[00:37:38.520 --> 00:37:42.980]   I operate the liquor store pursuant to lease agreement with the owner of the property, J.B. Oldbridge,
+[00:37:43.400 --> 00:37:45.760]   limited partnership. Peter, you can confirm that?
+[00:37:45.760 --> 00:37:46.000]   Yeah.
+[00:37:46.680 --> 00:37:51.420]   I understand that my landlord has entered to a lease for a restaurant to occupy the Old Friendly's building.
+[00:37:51.820 --> 00:37:52.760]   Peter can confirm that?
+[00:37:52.860 --> 00:37:53.040]   Yeah.
+[00:37:53.160 --> 00:37:57.940]   Anita can confirm that, yes, I further understand that the proposed tenant for
+[00:37:57.940 --> 00:38:01.040]   the new restaurant has applied to the township to locate a liquor license at
+[00:38:01.040 --> 00:38:04.740]   the premises. I understand that the liquor license is an on-site consumption
+[00:38:04.740 --> 00:38:09.340]   only license to allow for the sale of liquor for on-premises consumption. As
+[00:38:09.340 --> 00:38:12.060]   the operator of a liquor store in the same plaza, I have no objection to the
+[00:38:12.060 --> 00:38:15.420]   location of the on-site consumption license in the old friendlies building.
+[00:38:15.420 --> 00:38:19.200]   I understand the landlord has granted permission the prospective tenant to
+[00:38:19.200 --> 00:38:23.140]   serve alcohol beverages on-site only. I understand there's a hearing with
+[00:38:23.140 --> 00:38:28.000]   regard to the same on June 3, 2025, before the Old Bridge Council. I only share
+[00:38:28.000 --> 00:38:31.060]   my letter with Council that I have no objection to the new restaurant, the
+[00:38:31.060 --> 00:38:35.080]   former Friendly's building selling liquor for on-premise consumption only, and
+[00:38:35.080 --> 00:38:40.300]   signed by the proprietor of Vingo Wine and Spirits. And Kate, if you could confirm
+[00:38:40.300 --> 00:38:44.020]   that, in fact, the license being transferred to the Old Friendly's is a
+[00:38:44.020 --> 00:38:52.600]   plenary retail consumption license only. Yes. Okay, so with those facts, I
+[00:38:52.600 --> 00:38:54.320]   I would like to support.
+[00:38:54.320 --> 00:38:59.120]   I would think, based upon the situation and the facts presented, that that would justify
+[00:38:59.120 --> 00:39:00.120]   special reasons.
+[00:39:00.120 --> 00:39:04.780]   If you feel it's that special reasons enough to allow for the transfer, then if that's
+[00:39:04.780 --> 00:39:07.040]   the case, I would make the motion.
+[00:39:07.040 --> 00:39:10.540]   We can have a motion, and then at the next meeting, I'll formalize it in a resolution
+[00:39:10.540 --> 00:39:13.720]   so there's a complete record of the resolution.
+[00:39:13.720 --> 00:39:18.620]   Well, you might as well, since it's a hearing, so yeah, that's always good.
+[00:39:18.620 --> 00:39:20.120]   Thanks, Council President.
+[00:39:20.120 --> 00:39:24.140]   So, let's take a motion to open to the public.
+[00:39:24.140 --> 00:39:25.140]   Second.
+[00:39:25.140 --> 00:39:26.140]   Okay.
+[00:39:26.140 --> 00:39:27.140]   Okay.
+[00:39:27.140 --> 00:39:28.140]   Roll call.
+[00:39:28.140 --> 00:39:30.140]   Councilman Asatouli?
+[00:39:30.140 --> 00:39:31.140]   Yes.
+[00:39:31.140 --> 00:39:32.140]   Councilwoman DeCaro?
+[00:39:32.140 --> 00:39:33.140]   Yes.
+[00:39:33.140 --> 00:39:34.140]   Councilman DePalma?
+[00:39:34.140 --> 00:39:35.140]   Yes.
+[00:39:35.140 --> 00:39:36.140]   Councilman Garcia?
+[00:39:36.140 --> 00:39:37.140]   Yes.
+[00:39:37.140 --> 00:39:38.140]   Councilman Murphy?
+[00:39:38.140 --> 00:39:39.140]   Yes.
+[00:39:39.140 --> 00:39:40.140]   Councilman Paschetti?
+[00:39:40.140 --> 00:39:41.140]   Yes.
+[00:39:41.140 --> 00:39:42.140]   Council Vice President Dr. Greenberg-Villa?
+[00:39:42.140 --> 00:39:43.140]   Yes.
+[00:39:43.140 --> 00:39:44.140]   And Council President Sohar?
+[00:39:44.140 --> 00:39:45.140]   Yes.
+[00:39:45.140 --> 00:39:49.140]   Is there anyone in the public who wishes to be heard on this particular topic this evening?
+[00:39:49.140 --> 00:39:54.960]   Okay, seeing no hands, I'll ask for a motion to close public.
+[00:39:54.960 --> 00:39:55.960]   Move it.
+[00:39:55.960 --> 00:39:56.960]   Okay.
+[00:39:56.960 --> 00:39:58.960]   Moved by Councilman Paschetti.
+[00:39:58.960 --> 00:39:59.960]   Mm-hmm.
+[00:39:59.960 --> 00:40:00.960]   Who was the second?
+[00:40:00.960 --> 00:40:01.960]   And Councilman Asatouli.
+[00:40:01.960 --> 00:40:02.960]   Mm-hmm.
+[00:40:02.960 --> 00:40:03.960]   Roll call.
+[00:40:03.960 --> 00:40:04.960]   Councilman Asatouli.
+[00:40:04.960 --> 00:40:05.960]   Yes.
+[00:40:05.960 --> 00:40:06.960]   Councilwoman DeCaro.
+[00:40:06.960 --> 00:40:07.960]   Yes.
+[00:40:07.960 --> 00:40:08.960]   Councilman DePalma.
+[00:40:08.960 --> 00:40:09.960]   Yes.
+[00:40:09.960 --> 00:40:10.960]   Councilman Garcia.
+[00:40:10.960 --> 00:40:11.960]   Yes.
+[00:40:11.960 --> 00:40:12.960]   Councilman Murphy.
+[00:40:12.960 --> 00:40:13.960]   Yes.
+[00:40:13.960 --> 00:40:14.960]   Councilman Paschetti.
+[00:40:14.960 --> 00:40:15.960]   Yes.
+[00:40:15.960 --> 00:40:16.960]   Council Vice President Dr. Greenberg-Belli.
+[00:40:16.960 --> 00:40:17.960]   Yes.
+[00:40:17.960 --> 00:40:18.960]   Council President Sohar.
+[00:40:18.960 --> 00:40:27.580]   Sorry, the motion would be in the form of finding that special reasons exist.
+[00:40:27.580 --> 00:40:35.460]   Council is granting a variance to allow ABC Grill Edison LLC to transfer the pocket license
+[00:40:35.460 --> 00:40:49.620]   of Essendon Liquors, LLC to the 180 Ferry Road, which is Block 1602, Lot 113.
+[00:40:49.620 --> 00:40:51.660]   And with that, I ask for a motion, Madam President.
+[00:40:51.660 --> 00:40:52.660]   I'll make a motion.
+[00:40:52.660 --> 00:40:53.660]   Okay.
+[00:40:53.660 --> 00:40:54.660]   Mr. Pescetti.
+[00:40:54.660 --> 00:40:55.660]   Second.
+[00:40:55.660 --> 00:40:56.660]   Second.
+[00:40:56.660 --> 00:40:57.660]   Okay.
+[00:40:57.660 --> 00:40:58.660]   Second, Mr. Roll call.
+[00:40:58.660 --> 00:40:59.660]   Councilman Asaduli.
+[00:40:59.660 --> 00:41:00.660]   Yes.
+[00:41:00.660 --> 00:41:01.660]   Councilwoman DeCaro.
+[00:41:01.660 --> 00:41:02.660]   Yes.
+[00:41:02.660 --> 00:41:03.660]   Councilman DeCama.
+[00:41:03.660 --> 00:41:04.660]   Yes.
+[00:41:04.660 --> 00:41:05.660]   Yes.
+[00:41:05.660 --> 00:41:06.660]   Councilman Murphy?
+[00:41:06.660 --> 00:41:07.660]   Yes.
+[00:41:07.660 --> 00:41:08.660]   Councilman Paschetti?
+[00:41:08.660 --> 00:41:09.660]   Yes.
+[00:41:09.660 --> 00:41:10.660]   Council Vice President Dr. Greenberg-Bella?
+[00:41:10.660 --> 00:41:11.660]   Yes.
+[00:41:11.660 --> 00:41:12.660]   Council President Sohar?
+[00:41:12.660 --> 00:41:13.660]   Yes.
+[00:41:13.660 --> 00:41:14.660]   Eight yeses, motion carries.
+[00:41:14.660 --> 00:41:15.660]   Thank you everybody.
+[00:41:15.660 --> 00:41:16.660]   Congratulations.
+[00:41:16.660 --> 00:41:17.660]   Thank you.
+[00:41:17.660 --> 00:41:18.660]   Thank you very much.
+[00:41:18.660 --> 00:41:19.660]   Thank you.
+[00:41:19.660 --> 00:41:20.660]   Thanks Nicole, thanks Vina.
+[00:41:20.660 --> 00:41:30.660]   Have a good evening and thank you Nicole and Vina for your presentation and help.
+[00:41:30.660 --> 00:41:33.760]   Next will be our bill list, Mr. Garcia.
+[00:41:36.360 --> 00:41:38.100]   Yes, thank you.
+[00:41:38.440 --> 00:41:41.000]   Bill list as of June 3rd, 2025.
+[00:41:42.020 --> 00:41:51.000]   Accounts payable June 3rd, 2025, $23,161,325.64.
+[00:41:51.800 --> 00:42:00.260]   Payroll May 23rd, 2025, $1,271,326.97.
+[00:42:00.660 --> 00:42:12.980]   payroll overtime May 23rd 2025 $32,909.93 and that completes my report thank you thank you very
+[00:42:12.980 --> 00:42:20.680]   much can we have a description breakdown of the overtime please Mr. Lenning absolutely so police
+[00:42:20.680 --> 00:42:29.220]   sworn overtime for the May 23rd 2025 payroll sworn police officer overtime totaled $21,103.79
+[00:42:29.220 --> 00:42:45.660]   cents. Deduct grants totaling $3,166.16. Deduct ETO, $1,497.92. The new total is $16,439.71.
+[00:42:45.660 --> 00:42:50.980]   This represents 222 sworn officer hours. There were no other upticks.
+[00:42:50.980 --> 00:42:53.640]   Thank you very much. Do I have a motion to approve the bill?
+[00:42:53.640 --> 00:42:54.640]   Move it.
+[00:42:54.640 --> 00:42:55.640]   Second.
+[00:42:55.640 --> 00:42:59.480]   Moved by Councilman Murphy.
+[00:42:59.480 --> 00:43:02.120]   Second by Councilman Paschetti.
+[00:43:02.120 --> 00:43:03.120]   Roll call.
+[00:43:03.120 --> 00:43:04.120]   Councilman Asatouli.
+[00:43:04.120 --> 00:43:05.120]   Yes.
+[00:43:05.120 --> 00:43:06.120]   Councilwoman DeCaro.
+[00:43:06.120 --> 00:43:07.120]   Yes.
+[00:43:07.120 --> 00:43:08.120]   Councilman DePalma.
+[00:43:08.120 --> 00:43:09.120]   Yes.
+[00:43:09.120 --> 00:43:10.120]   Councilman Garcia.
+[00:43:10.120 --> 00:43:11.120]   Yes.
+[00:43:11.120 --> 00:43:12.120]   Councilman Murphy.
+[00:43:12.120 --> 00:43:13.120]   Yes.
+[00:43:13.120 --> 00:43:14.120]   Councilman Paschetti.
+[00:43:14.120 --> 00:43:15.120]   Yes.
+[00:43:15.120 --> 00:43:16.120]   Council President Zohar.
+[00:43:16.120 --> 00:43:17.120]   Yes.
+[00:43:17.120 --> 00:43:18.120]   Eight yeses.
+[00:43:18.120 --> 00:43:22.080]   Public hearing and our adoption amendment.
+[00:43:22.080 --> 00:43:27.120]   ordinances for second reading a ordinance fixing the salaries of certain
+[00:43:27.120 --> 00:43:35.480]   officers and employees of the township of old bridge for the calendar year 2025
+[00:43:37.140 --> 00:43:47.080]   do I have a motion roll call councilman yes councilwoman to care this is to open
+[00:43:47.080 --> 00:43:48.700]   Right, to the public, exactly.
+[00:43:48.720 --> 00:43:49.380]   Councilman DeCaro?
+[00:43:50.340 --> 00:43:50.860]   Yes.
+[00:43:51.160 --> 00:43:52.120]   Councilman De Palma?
+[00:43:52.260 --> 00:43:52.580]   Yes.
+[00:43:52.900 --> 00:43:53.720]   Councilman Garcia?
+[00:43:54.100 --> 00:43:54.360]   Yes.
+[00:43:54.580 --> 00:43:55.340]   Councilman Murphy?
+[00:43:55.680 --> 00:43:55.980]   Yes.
+[00:43:56.160 --> 00:43:57.100]   Councilman Paschetti?
+[00:43:57.240 --> 00:43:57.500]   Yes.
+[00:43:57.680 --> 00:43:59.460]   Council Vice President Dr. Greenberg-Belli?
+[00:43:59.660 --> 00:43:59.980]   Yes.
+[00:44:00.100 --> 00:44:01.220]   Council President Sohar?
+[00:44:01.280 --> 00:44:01.560]   Yes.
+[00:44:01.600 --> 00:44:06.120]   Is there anyone in the public who wishes to be heard on this second reading ordinance?
+[00:44:07.780 --> 00:44:10.900]   Seeing no hands, I'll ask for a motion to close the public.
+[00:44:12.460 --> 00:44:17.060]   Moved by Council Vice President Dr. Greenberg-Belli, second by Councilman Asatoula.
+[00:44:17.080 --> 00:44:45.380]   roll call. Councilman Asetulli. Yes. Councilwoman DeCaro. Yes. Councilman DePalma. Yes. Councilman Garcia. Yes. Councilman Murphy. Yes. Councilman Paschetti. Yes. Council Vice President Dr. Greenberg-Belli. Yes. And Council President Sohar. Yes. So I'll ask for a motion. Move it. Second. Okay. Moved by Council Vice President Dr. Greenberg-Belli. Second by Councilman Paschetti. Does anyone have any question from Council?
+[00:44:47.080 --> 00:45:06.100]   Okay, roll call Councilman Asatouli. Yes. Councilwoman Decaro. Yes. Councilman De Palma. Yes. Councilman Garcia. Yes. Councilman Murphy. Yes. Councilman Paskitti. Yes. Council Vice President Dr. Greenberg-Belli. Yes. Council President Sohar. Yes. Eight yeses. Motion carries.
+[00:45:06.100 --> 00:45:11.980]   Okay, H-1, Ordinance Amending Chapter 250 of the Code of the Township of Old Bridge,
+[00:45:12.460 --> 00:45:16.280]   entitled Old Bridge Township Land Development Ordinance.
+[00:45:17.220 --> 00:45:17.820]   Oh, no?
+[00:45:18.180 --> 00:45:19.100]   Oh, where am I?
+[00:45:19.280 --> 00:45:19.720]   I'm sorry.
+[00:45:20.060 --> 00:45:21.180]   This is the title here.
+[00:45:21.280 --> 00:45:21.820]   Oh, okay.
+[00:45:21.840 --> 00:45:22.560]   That was my mistake.
+[00:45:22.820 --> 00:45:23.640]   All right, no worries.
+[00:45:23.720 --> 00:45:25.060]   Well, you know, you're going to hear it.
+[00:45:26.000 --> 00:45:30.860]   Ordinance Amending the Code of the Township of Old Bridge, specifically Article 8,
+[00:45:31.100 --> 00:45:39.060]   daycare program section 160-30 fees for before and after school daycare program.
+[00:45:39.780 --> 00:45:40.880]   Do I have a motion?
+[00:45:41.080 --> 00:45:41.440]   Move it.
+[00:45:41.900 --> 00:45:42.340]   Okay.
+[00:45:42.920 --> 00:45:46.140]   Moved by Council Vice President Dr. Greenwood-Belleyes.
+[00:45:46.340 --> 00:45:47.000]   Mr. Murphy.
+[00:45:47.180 --> 00:45:48.100]   Mr. Murphy, second.
+[00:45:48.600 --> 00:45:49.300]   Roll call.
+[00:45:49.680 --> 00:45:51.240]   Councilman Asatoules.
+[00:45:51.280 --> 00:45:51.540]   Yes.
+[00:45:51.880 --> 00:45:52.940]   Councilwoman DeCaro.
+[00:45:53.300 --> 00:45:53.620]   Yes.
+[00:45:53.780 --> 00:45:54.780]   Councilman DePalma.
+[00:45:54.900 --> 00:45:55.220]   Yes.
+[00:45:55.400 --> 00:45:56.180]   Councilman Garcia.
+[00:45:56.520 --> 00:45:56.760]   Yes.
+[00:45:56.980 --> 00:45:57.780]   Councilman Murphy.
+[00:45:58.160 --> 00:45:58.420]   Yes.
+[00:45:58.580 --> 00:45:59.620]   Councilman Paschetti.
+[00:45:59.620 --> 00:45:59.960]   Yes.
+[00:46:00.240 --> 00:46:02.320]   - Council Vice President, Dr. Greenberg-Belli.
+[00:46:02.320 --> 00:46:03.160]   - Yes.
+[00:46:03.160 --> 00:46:04.160]   - And Council President, Sohar.
+[00:46:04.160 --> 00:46:05.240]   - Yes.
+[00:46:05.240 --> 00:46:09.100]   - Eight yeses, public hearing set for June 24th, 2024.
+[00:46:09.100 --> 00:46:13.180]   - Okay, and this, good, okay.
+[00:46:13.180 --> 00:46:14.640]   All right, consent agenda.
+[00:46:14.640 --> 00:46:17.300]   I'll last, please, for a motion and a second,
+[00:46:17.300 --> 00:46:19.840]   and then we'll bring it back for separations.
+[00:46:19.840 --> 00:46:20.680]   - Move it.
+[00:46:21.760 --> 00:46:23.820]   - Moved by Councilman Paskitti,
+[00:46:23.820 --> 00:46:26.400]   second by Councilman Asatouli.
+[00:46:26.400 --> 00:46:29.260]   Councilman Asatouli, any items for separation?
+[00:46:29.260 --> 00:46:30.600]   - No, thank you.
+[00:46:30.600 --> 00:46:33.000]   - Councilwoman DeCaro, any items for separation?
+[00:46:33.000 --> 00:46:33.960]   - No, thank you.
+[00:46:33.960 --> 00:46:35.580]   - Councilman De Palma?
+[00:46:35.580 --> 00:46:36.580]   - None, thank you.
+[00:46:36.580 --> 00:46:37.700]   - Councilman Garcia?
+[00:46:37.700 --> 00:46:38.760]   - I have none, thank you.
+[00:46:38.760 --> 00:46:40.140]   - Councilman Murphy?
+[00:46:40.140 --> 00:46:41.140]   - No, thank you.
+[00:46:41.140 --> 00:46:42.300]   - Councilman Paschetti?
+[00:46:42.300 --> 00:46:43.540]   - No separations, thank you.
+[00:46:43.540 --> 00:46:45.640]   - Council Vice President, Dr. Greenberg-Belli?
+[00:46:45.640 --> 00:46:47.180]   - Yes, C4, please.
+[00:46:47.180 --> 00:46:48.580]   - C4.
+[00:46:48.580 --> 00:46:50.300]   Council President Sohar?
+[00:46:50.300 --> 00:46:51.580]   - No, thank you.
+[00:46:51.580 --> 00:46:54.700]   - Okay, so a motion will be to roll call
+[00:46:54.700 --> 00:46:56.860]   for the balance of the consent agenda
+[00:46:56.860 --> 00:46:59.380]   with item number C-4 removed.
+[00:46:59.380 --> 00:47:01.000]   Councilman Asatouli.
+[00:47:01.000 --> 00:47:02.240]   - Yes.
+[00:47:02.240 --> 00:47:03.620]   - Councilman DeCaro.
+[00:47:04.600 --> 00:47:06.040]   Councilman DeCaro.
+[00:47:06.040 --> 00:47:07.220]   Councilman DeCaro.
+[00:47:07.220 --> 00:47:08.440]   Councilman DePalma.
+[00:47:08.440 --> 00:47:09.280]   - Yes.
+[00:47:09.280 --> 00:47:10.740]   - Councilman Desai.
+[00:47:10.740 --> 00:47:12.160]   Councilman Garcia.
+[00:47:12.160 --> 00:47:13.000]   - Yes.
+[00:47:13.000 --> 00:47:13.840]   - Councilman Murphy.
+[00:47:13.840 --> 00:47:14.680]   - Yes.
+[00:47:14.680 --> 00:47:15.520]   - Councilman Pascati.
+[00:47:15.520 --> 00:47:16.360]   - Yes.
+[00:47:16.360 --> 00:47:17.800]   - Council Vice President Dr. Greenberg-Bellai.
+[00:47:17.800 --> 00:47:18.640]   - Yes.
+[00:47:18.640 --> 00:47:19.700]   - Council President Sohar.
+[00:47:19.700 --> 00:47:20.540]   - Yes.
+[00:47:21.500 --> 00:47:22.520]   - C-4.
+[00:47:22.520 --> 00:47:25.540]   - Okay, C-4, Dr. Greenberg.
+[00:47:25.540 --> 00:47:27.880]   - Yes, I would like an explanation on this,
+[00:47:27.880 --> 00:47:32.060]   if we could have a, so everyone understands it.
+[00:47:33.320 --> 00:47:34.160]   Thank you.
+[00:47:41.300 --> 00:47:42.900]   - Good evening, everybody.
+[00:47:42.900 --> 00:47:44.780]   - Good evening, Joanne.
+[00:47:44.780 --> 00:47:47.460]   - I place this resolution on here,
+[00:47:47.460 --> 00:47:51.440]   asking your permission to do estimated tax bills this year.
+[00:47:51.440 --> 00:47:54.900]   Every year, it's a difficult time in July
+[00:47:54.900 --> 00:47:56.620]   to get the tax bills out.
+[00:47:57.500 --> 00:47:59.860]   Statutorily, we're supposed to mail the tax bills
+[00:47:59.860 --> 00:48:02.980]   by June 14th, which never happens.
+[00:48:04.620 --> 00:48:07.340]   The state will not certify our tax levies
+[00:48:07.340 --> 00:48:09.660]   until the state budget passes,
+[00:48:09.660 --> 00:48:13.660]   because any levy that's dependent on state aid,
+[00:48:13.660 --> 00:48:15.660]   they require the state budget to be passed
+[00:48:15.660 --> 00:48:17.340]   before they'll certify the levies,
+[00:48:17.340 --> 00:48:20.800]   and the county will certify the tax rates to us.
+[00:48:20.800 --> 00:48:24.040]   Now, and I mean, that includes not just us,
+[00:48:24.040 --> 00:48:27.740]   but the library, the county, the county open space,
+[00:48:27.740 --> 00:48:29.960]   and the school district.
+[00:48:31.260 --> 00:48:36.260]   This year, especially with what is going on with the school
+[00:48:37.280 --> 00:48:42.040]   and the uncertainty of them waiting to hear back
+[00:48:42.040 --> 00:48:47.080]   from the state, I decided to put this resolution on tonight
+[00:48:47.080 --> 00:48:50.480]   because as it is, we always have a cash flow problem
+[00:48:50.480 --> 00:48:53.280]   come July, especially July 15th,
+[00:48:53.280 --> 00:48:56.000]   when we have to make the payment to the school.
+[00:48:56.900 --> 00:48:59.260]   Last year we did, I spoke to the school,
+[00:48:59.260 --> 00:49:01.280]   we did kind of split it in half,
+[00:49:01.280 --> 00:49:04.840]   'cause obviously the school does not have as much bills
+[00:49:04.840 --> 00:49:06.900]   in July as it does during the school year.
+[00:49:06.900 --> 00:49:09.460]   Their payroll is, you know,
+[00:49:09.460 --> 00:49:13.040]   a fourth probably of what it is the rest of the year.
+[00:49:13.040 --> 00:49:16.440]   And I've already approached the school about,
+[00:49:16.440 --> 00:49:18.280]   you know, setting something up for July
+[00:49:18.280 --> 00:49:19.860]   and we will still have to do that,
+[00:49:19.860 --> 00:49:22.500]   even with this estimated tax bill.
+[00:49:22.500 --> 00:49:25.300]   A lot of homeowners, they're calling us.
+[00:49:25.380 --> 00:49:26.300]   They're calling us now.
+[00:49:26.400 --> 00:49:27.720]   They're calling us July 1st.
+[00:49:28.040 --> 00:49:28.960]   Where's our tax bill?
+[00:49:29.020 --> 00:49:30.040]   We haven't gotten it yet.
+[00:49:30.380 --> 00:49:32.520]   Because some people, when they have it, they pay it.
+[00:49:33.160 --> 00:49:36.380]   So my main reason is for cash flow.
+[00:49:37.580 --> 00:49:39.880]   And every year, like I said, it's difficult.
+[00:49:39.880 --> 00:49:44.660]   Because once we get that rate, now I'm getting it July 2nd, July 3rd.
+[00:49:45.480 --> 00:49:46.920]   What's on July 4th?
+[00:49:47.340 --> 00:49:48.300]   Everybody's closed.
+[00:49:48.860 --> 00:49:50.400]   Especially now it falls on a Friday.
+[00:49:50.580 --> 00:49:52.420]   So now it's delayed.
+[00:49:52.500 --> 00:50:03.480]   And then in order for us to have our tax bills due on time, August 10th or whatever, you know, the next business day is, we have to mail by July 15th.
+[00:50:04.000 --> 00:50:16.340]   And even once we get the certified rate and I get it to the printer, it's at least a week of them formatting and getting all the data in the right places.
+[00:50:16.880 --> 00:50:22.060]   You know, they do as much prep ahead of time, but they can't until I get those rates and get it to them.
+[00:50:22.500 --> 00:50:27.200]   And every year, it's just a hectic, crazy time.
+[00:50:27.200 --> 00:50:31.340]   And if we have to delay it, like I said, it delays the cash flow.
+[00:50:31.980 --> 00:50:35.360]   We have a lot of bills coming due on August 1st.
+[00:50:35.400 --> 00:50:36.340]   We have debt service.
+[00:50:36.520 --> 00:50:39.900]   We have our liability insurance payment to the JIF.
+[00:50:40.180 --> 00:50:43.280]   We have, you know, the township has obligations.
+[00:50:44.080 --> 00:50:47.340]   So while there is a cost with mailing the estimated tax bills,
+[00:50:47.500 --> 00:50:50.240]   I mean, postage alone will probably be $10,000 to $12,000.
+[00:50:51.520 --> 00:50:59.800]   I think as far as in the long haul, it's, and many municipalities do it for that reason.
+[00:51:09.360 --> 00:51:18.900]   Well, they're supposed to pass their budget by June 30th, which it usually goes down to June 30th.
+[00:51:21.520 --> 00:51:28.040]   Now, the budget, the proposal that the Board of Ed made with increasing taxes, over $20 million.
+[00:51:30.360 --> 00:51:36.460]   Wasn't that supposed to be presented to the state, and the state was supposed to get back to them in a certain amount of time?
+[00:51:36.940 --> 00:51:43.920]   Here, they had the meeting, they were supposed to have it the next day, and now we're, how many weeks past that meeting?
+[00:51:44.620 --> 00:51:50.460]   From my conversation with David, the B.A. at the school, I believe May 14th,
+[00:51:50.460 --> 00:51:53.080]   they were supposed to hear from the state.
+[00:51:53.080 --> 00:51:56.300]   Now he told me early June.
+[00:51:58.000 --> 00:51:59.720]   So again, I--
+[00:51:59.720 --> 00:52:02.820]   - So why does the state put these parameters on us,
+[00:52:03.820 --> 00:52:05.860]   have that meeting, have the vote,
+[00:52:05.860 --> 00:52:09.780]   and they're not even substantially giving us
+[00:52:09.780 --> 00:52:12.760]   the information that we need to pursue this?
+[00:52:12.760 --> 00:52:15.600]   So everything's a boondoggle, really.
+[00:52:15.600 --> 00:52:18.100]   We have no idea what's going on.
+[00:52:18.100 --> 00:52:21.840]   and the repercussions that's going to happen to the taxpayer in this town.
+[00:52:22.980 --> 00:52:28.140]   So I understand your quagmire and the difficulty that you're put in,
+[00:52:28.460 --> 00:52:30.560]   especially the township, because we collect the money.
+[00:52:30.860 --> 00:52:35.140]   And actually, it's very unfortunate for every resident in this town
+[00:52:35.140 --> 00:52:36.140]   what's going to happen.
+[00:52:36.460 --> 00:52:38.740]   And to me, it's totally unnecessary.
+[00:52:39.300 --> 00:52:42.980]   It's coming from the state government, meaning the governor.
+[00:52:43.700 --> 00:52:47.720]   And how do they put this forward when they don't even follow through?
+[00:52:47.720 --> 00:52:53.860]   if they told us we had to have something done by a certain date because another thing was going to
+[00:52:53.860 --> 00:53:03.040]   follow it, and we did not do that in a timely fashion, it would not stand. And so this is when
+[00:53:03.040 --> 00:53:10.040]   you understand that it puts a burden on the Board of Ed, it puts a burden on us, and really the
+[00:53:10.040 --> 00:53:16.200]   uncertainty for every resident in this town. Where are we going further having a $20 million
+[00:53:16.200 --> 00:53:23.900]   dollar tax increase without even them considering anything at that meeting that i heard to adjust
+[00:53:23.900 --> 00:53:30.200]   their budget it's unfathomable if we did it this room would be filled and everyone would be screaming
+[00:53:30.200 --> 00:53:36.880]   out here even the people that are applauding that so i i commend you for for being able to deal with
+[00:53:36.880 --> 00:53:42.660]   this and certainly we'll give you the assistance that you need in any way to conduct this
+[00:53:42.660 --> 00:53:50.640]   but during budget time, but it really leaves open a lot of questions for what's going on
+[00:53:50.640 --> 00:53:57.120]   and how we proceed. So I feel bad for the residents of Old Bridge for no fault of anyone
+[00:53:57.120 --> 00:54:07.320]   up here. It lies strictly on this governor. So like I said, everyone would be here if we did,
+[00:54:07.420 --> 00:54:12.640]   we're saying we're going to increase our budget by $20 million, but no outrage for any other
+[00:54:12.640 --> 00:54:18.820]   it's it's mind-boggling thank you for that explanation and hopefully things
+[00:54:18.820 --> 00:54:22.780]   work out thank you does anyone else have a
+[00:54:22.780 --> 00:54:31.900]   question or a comment for dawn okay then yes just as far as the range in what we
+[00:54:31.900 --> 00:54:38.560]   can do for estimated tax bills it's a range between 95% and 105% of last
+[00:54:38.560 --> 00:54:44.820]   year's tax levy the amount that's in here is about a hundred and four percent
+[00:54:44.820 --> 00:54:51.940]   point seven hundred and four point seven nine percent as it stands right now with
+[00:54:51.940 --> 00:55:00.040]   the levies that I do know the school did sign their a4f both David and Kate but
+[00:55:00.040 --> 00:55:05.920]   it could you know essentially change from my conversation with him but based
+[00:55:05.920 --> 00:55:11.320]   on that right now and not knowing what the county taxes are it's about an 11
+[00:55:11.320 --> 00:55:17.620]   percent overall increase Wow we're potentially looking at so that's why I
+[00:55:17.620 --> 00:55:23.160]   kind of yeah no we for the maximum hope you've been doing this a long time we
+[00:55:23.160 --> 00:55:29.200]   get it so this is a tough one and you're just trying to protect the town and I
+[00:55:29.200 --> 00:55:34.120]   mean also the residents are gonna get the tax bill they'll get for third
+[00:55:34.120 --> 00:55:39.960]   quarter is going to look a little different i kind of have we were ready to send out estimated bills
+[00:55:39.960 --> 00:55:47.160]   in 2020 with covid the state strongly suggested that we did due to them extending the state budget
+[00:55:47.160 --> 00:55:52.600]   you know adoption by three months but then at last minute they did come through and certify our rates
+[00:55:52.600 --> 00:55:59.080]   so we ended up kind of canning that and going with a final bill but it'll look a little different um
+[00:55:59.080 --> 00:56:05.400]   it'll have their own tax information on the top a little expo you know explanatory paragraph in
+[00:56:05.400 --> 00:56:11.720]   the middle and then the stub at the bottom just so you know and once they do go out we'll kind
+[00:56:11.720 --> 00:56:19.080]   of push social media and you know everything well thank you for all the information
+[00:56:20.760 --> 00:56:26.600]   no one likes a text i know is anyone yes john if everything anita said is true
+[00:56:27.240 --> 00:56:34.440]   and i've never known her not to mention stuff like that it's ridiculous i definitely agree
+[00:56:34.440 --> 00:56:40.600]   with her there i mean i mean they're going to put the blame on us and it's definitely not us
+[00:56:41.720 --> 00:56:48.120]   okay thank you is it anyone else before we make a motion all right does someone want to make a
+[00:56:48.120 --> 00:56:58.360]   motion. Move it. Second. So moved by Councilman De Palma, second by Councilman Murphy. Roll
+[00:56:58.360 --> 00:57:04.940]   call. Councilman Assetulli. Yes. Councilwoman De Caro. Yes. Councilman De Palma. Yes. Councilman
+[00:57:04.940 --> 00:57:11.760]   Garcia. Yes. Councilman Murphy. Yes. Councilman Paschetti. Yes. Council Vice President Dr.
+[00:57:11.760 --> 00:57:17.660]   Greenberg-Belli. Yes. And Council President Soho. Yes. Eight yeses. Okay. Administrative
+[00:57:17.660 --> 00:57:20.400]   You've reported the township clerk.
+[00:57:20.400 --> 00:57:25.640]   So I did want to make mention that today, if you haven't noticed, early voting has begun
+[00:57:25.640 --> 00:57:28.560]   right in our Civic Center, which is our new location.
+[00:57:28.560 --> 00:57:32.840]   We had moved from the library now into the Civic Center.
+[00:57:32.840 --> 00:57:36.980]   Early voting will run Tuesday through Sunday.
+[00:57:36.980 --> 00:57:42.600]   The hours of operation are 10:00 a.m. through 8:00 p.m., Monday through Saturday, and then
+[00:57:42.600 --> 00:57:45.680]   Sunday, 10:00 a.m. to 6:00 p.m.
+[00:57:45.680 --> 00:57:53.280]   And also a reminder that the primary election day is Tuesday, June 10.
+[00:57:53.280 --> 00:57:54.280]   Thank you.
+[00:57:54.280 --> 00:57:55.280]   Does anyone have any questions?
+[00:57:55.280 --> 00:57:56.280]   John?
+[00:57:56.280 --> 00:57:57.280]   I have a question.
+[00:57:57.280 --> 00:58:01.200]   I'm not running this year, but I was thinking of running as an independent.
+[00:58:01.200 --> 00:58:03.980]   I had to have all my papers in by June 7.
+[00:58:03.980 --> 00:58:06.520]   I wouldn't have been on a ballot for primary day.
+[00:58:06.520 --> 00:58:08.700]   So why do they do that?
+[00:58:08.700 --> 00:58:11.920]   The independent ballot, that's...
+[00:58:11.920 --> 00:58:26.960]   No, no, if I ran as a, you know, if I ran on my own, I'd have to have my votes in after, or I could bring them at any time, but I have to have my papers in by June 7th or 8th.
+[00:58:27.340 --> 00:58:36.580]   I would have missed the prime, the, because you don't run, you don't run on the primary ballot because you're, you're an independent, so you would only have to be on the ballot for the general.
+[00:58:36.780 --> 00:58:42.060]   okay but uh you're right i had i have a i had to have in june 10th if i wanted to run by uh
+[00:58:42.060 --> 00:59:06.620]   right do i have a motion to accept her report yes yes yes yes yes yes yes
+[00:59:06.780 --> 00:59:14.020]   Yes. Township attorney, do we have a report?
+[00:59:14.260 --> 00:59:15.360]   You heard enough from me, Kat.
+[00:59:17.060 --> 00:59:19.760]   Administrative report. Mr. Lenning.
+[00:59:20.760 --> 00:59:26.340]   I have four items tonight. Item number one, OBMUA Disbrow Road Utility Connection.
+[00:59:27.000 --> 00:59:34.620]   OBMUA contractor J.F. Kiley Construction Company will begin utility tie-in connections for the recently constructed Disbrow Road water tank
+[00:59:34.620 --> 00:59:40.080]   on or about Monday, June 2nd, 2025, for a period of five working days, weather permitting.
+[00:59:40.600 --> 00:59:44.740]   The northbound travel lane of Disbrow Road, in the proximity of its intersection with
+[00:59:44.740 --> 00:59:48.420]   New Jersey State Highway Route 34, will be closed to through traffic.
+[00:59:49.060 --> 00:59:53.100]   Access to the residential homes along Disbrow Road will be through Amboy Road,
+[00:59:53.100 --> 00:59:59.520]   known as Middlesex County Road Route 689, in both north and southbound directions,
+[01:00:00.020 --> 01:00:04.320]   and from New Jersey State Highway Route 34 in the southerly direction only.
+[01:00:04.620 --> 01:00:06.400]   If possible, please avoid the area.
+[01:00:06.800 --> 01:00:08.580]   You should have any questions.
+[01:00:08.740 --> 01:00:16.640]   Please do not hesitate to contact Old Bridge Municipal Utilities Authority at 732-679-8440.
+[01:00:17.660 --> 01:00:20.360]   Item number two, Cottrell Road final restoration.
+[01:00:21.060 --> 01:00:25.820]   Middlesex County contractor, Your Way Construction Incorporated, will begin final road resurfacing
+[01:00:25.820 --> 01:00:30.740]   for Cottrell Road between Spring Hill Road and Phillips Drive on or about Thursday, June
+[01:00:30.740 --> 01:00:37.860]   5th 2025 from 7 p.m to 6 a.m for two night periods weather permitting the trail road will be closed
+[01:00:37.860 --> 01:00:44.980]   to through traffic please visit www.olbridge.com to view the detour plan and if possible plan an
+[01:00:44.980 --> 01:00:50.100]   alternate route to avoid delays should you have any questions please do not hesitate to contact
+[01:00:50.100 --> 01:01:00.020]   middlesex county at 732-745-3283 item number three 2025 household hazardous waste day
+[01:01:00.020 --> 01:01:06.820]   Old Bridge Township will host the annual Municipal County Hazardous Waste Day event on Sunday, June 22nd, 2025.
+[01:01:07.540 --> 01:01:12.340]   The event runs from 8 a.m. to 2 p.m. at the Municipal Complex and is held rain or shine.
+[01:01:12.900 --> 01:01:22.460]   Residents can bring harmful chemicals, gasoline, fire extinguishers, antifreeze, pesticides, pool chemicals, and more to Old Bridge Municipal Complex.
+[01:01:22.880 --> 01:01:28.440]   For more information, please visit www.oldbridge.com slash recycling.
+[01:01:29.280 --> 01:01:32.320]   Final item, summer programs at the library.
+[01:01:32.900 --> 01:01:36.960]   The summer reading program will start at the Uldridge Library on June 23rd.
+[01:01:37.280 --> 01:01:40.920]   Adults can obtain a bingo card with different reading and activity challenges
+[01:01:40.920 --> 01:01:44.120]   and earn prizes and grand prize raffle entries.
+[01:01:44.560 --> 01:01:51.360]   Three grand prize winners will win a themed gift basket with either art, cooking, or reading supplies.
+[01:01:51.920 --> 01:01:57.540]   Kids and teens can complete fun activities on game boards to win prizes
+[01:01:57.540 --> 01:01:59.520]   and earn tickets to end-of-summer raffles.
+[01:01:59.820 --> 01:02:01.560]   If they finish the entire game board,
+[01:02:01.800 --> 01:02:03.100]   they will receive a special bonus.
+[01:02:03.380 --> 01:02:05.000]   For more information about this program
+[01:02:05.000 --> 01:02:07.020]   and upcoming programs at the library,
+[01:02:07.300 --> 01:02:11.040]   please visit www.oldbridgelibrary.com.
+[01:02:11.560 --> 01:02:12.460]   That completes my report.
+[01:02:13.840 --> 01:02:17.120]   I have any questions for Mr. Lenning?
+[01:02:17.300 --> 01:02:17.820]   Comments?
+[01:02:18.560 --> 01:02:20.660]   Okay, I'll take a motion to approve.
+[01:02:22.940 --> 01:02:25.860]   Moved by Council Vice President Dr. Greenberg-Belli,
+[01:02:26.120 --> 01:02:28.260]   Second by Councilman Asatouli.
+[01:02:28.260 --> 01:02:29.880]   Roll call, Councilman Asatouli.
+[01:02:29.880 --> 01:02:30.720]   - Yes.
+[01:02:30.720 --> 01:02:31.840]   - Councilman Bloom and DeCaro.
+[01:02:31.840 --> 01:02:32.680]   - Yes.
+[01:02:32.680 --> 01:02:33.520]   - Councilman De Palma.
+[01:02:33.520 --> 01:02:34.360]   - Yes.
+[01:02:34.360 --> 01:02:35.200]   - Councilman Garcia.
+[01:02:35.200 --> 01:02:36.020]   - Yes.
+[01:02:36.020 --> 01:02:36.860]   - Councilman Murphy.
+[01:02:36.860 --> 01:02:37.700]   - Yes.
+[01:02:37.700 --> 01:02:38.540]   - Councilman Paschetti.
+[01:02:38.540 --> 01:02:39.380]   - Yes.
+[01:02:39.380 --> 01:02:40.560]   - Council Vice President Dr. Greenberg-Belli.
+[01:02:40.560 --> 01:02:41.400]   - Yes.
+[01:02:41.400 --> 01:02:42.320]   - And Council President Sohar.
+[01:02:42.320 --> 01:02:43.160]   - Yes.
+[01:02:44.360 --> 01:02:45.200]   - Madam President.
+[01:02:45.200 --> 01:02:46.040]   - Yes.
+[01:02:46.040 --> 01:02:47.860]   - I'd like to reclaim some of my time back.
+[01:02:47.860 --> 01:02:49.300]   Not so much for a report,
+[01:02:49.300 --> 01:02:51.820]   but while Anna is not replaceable,
+[01:02:51.820 --> 01:02:54.240]   I do want to recognize the work that Casey did
+[01:02:54.240 --> 01:03:00.880]   past week you know aside from doing his job as public works director you know
+[01:03:00.880 --> 01:03:06.700]   he under it was undertaking to send him for for a little bit of the time so I
+[01:03:06.700 --> 01:03:09.720]   just want to work with him a lot on that stuff so I just want to recognize the
+[01:03:09.720 --> 01:03:21.240]   job that he did this past week very very good keep apart like that you can't get
+[01:03:21.240 --> 01:03:41.480]   rid of them okay now we'll do public comments second second by councilman
+[01:03:41.480 --> 01:04:08.560]   Paschetti. Roll call. Councilman Assetulli. Yes. Councilwoman DeCaro. Yes. Councilman DePalma. Yes. Councilman Garcia. Yes. Councilman Murphy. Yes. Councilman Paschetti. Yes. Council Vice President Dr. Greenberg-Bella. Yes. Council President Sohar. Yes. The public comment portion of our meeting is to allow the public to bring to the council's attention their concerns or comments. This section is open for any topic or items in the consent agenda. In accordance with NJSA 10
+[01:04:08.560 --> 01:04:13.120]   and the old bridge rules of council the council asks the public to limit their
+[01:04:13.120 --> 01:04:17.020]   comments to three minutes or less only one member of the public shall approach
+[01:04:17.020 --> 01:04:21.340]   to speak to council at a time the council will respect the public's time by
+[01:04:21.340 --> 01:04:24.700]   refraining from any comment until the speaker is finished with their allotted
+[01:04:24.700 --> 01:04:28.420]   time should be further noted that the public comment portion of our meeting is
+[01:04:28.420 --> 01:04:32.300]   not structured as a question and answer session if a member of the public has
+[01:04:32.300 --> 01:04:35.180]   questions they seek answers to an appointment can be made with the
+[01:04:35.180 --> 01:04:39.680]   corresponding department's office during regular business hours. Township clerk will regulate the
+[01:04:39.680 --> 01:04:44.620]   time during the comment portion of the meeting. As you approach the microphone, please only state
+[01:04:44.620 --> 01:04:50.380]   your name, no address. Okay, is there anyone in the public who wishes to be heard this evening?
+[01:04:57.380 --> 01:05:04.280]   Nina Joknewitz. Hi, good evening. I wanted to give a shout out to the election workers who've
+[01:05:04.280 --> 01:05:09.080]   been doing it were amazing we all know this and are wonderful people and i promise to the election
+[01:05:09.080 --> 01:05:13.600]   workers that i will get them out of lunch because i've been giving them lunches every year for the
+[01:05:13.600 --> 01:05:19.220]   least the last four years and by the way i promise it won't be pasta little inside old bridge joke
+[01:05:19.220 --> 01:05:24.160]   by the way also a second shout out to all the officers including the ones who are in this room
+[01:05:24.160 --> 01:05:29.860]   tonight it seems like it's awfully high number but that's cool because they protected us at the pride
+[01:05:29.860 --> 01:05:34.940]   rally that we had, the second Pride rally here in Old Bridge, right outside the municipal
+[01:05:34.940 --> 01:05:41.060]   complex. It's a shame none of you guys attended, but maybe next year you'll be coming to the
+[01:05:41.060 --> 01:05:48.340]   Pride rally. I want to remind you guys that one of the council persons made this statement
+[01:05:48.340 --> 01:05:53.660]   last year. He said, we ought not be forcing other people to fly something they don't want
+[01:05:53.660 --> 01:05:58.840]   to fly. By the way, it was an exact quote. However, meantime, we're forced to listen
+[01:05:58.840 --> 01:06:02.280]   to his Christian prayer at the beginning of every council meeting.
+[01:06:02.700 --> 01:06:05.860]   And by the way, not everybody in Old Bridge is Christian.
+[01:06:06.660 --> 01:06:08.560]   Today is the second day of Shavuot.
+[01:06:08.700 --> 01:06:10.380]   Do you guys know what the Shavuot is?
+[01:06:12.140 --> 01:06:16.840]   It is the Jewish receiving of the Ten Commandments.
+[01:06:17.320 --> 01:06:21.600]   There have been several attacks on the Jewish community here in this country,
+[01:06:21.600 --> 01:06:27.980]   and they've been attacked by horrible people who want to use the justification
+[01:06:27.980 --> 01:06:30.000]   of whatever to attack
+[01:06:30.000 --> 01:06:32.180]   people. That is not acceptable.
+[01:06:32.800 --> 01:06:34.160]   By the way, pride proud.
+[01:06:34.520 --> 01:06:36.200]   Every one of you guys should be pride
+[01:06:36.200 --> 01:06:38.060]   proud because here in Old Bridge we
+[01:06:38.060 --> 01:06:39.440]   accept everybody.
+[01:06:39.980 --> 01:06:42.140]   Don't we? By the way, I was expecting
+[01:06:42.140 --> 01:06:43.840]   a response back from you
+[01:06:43.840 --> 01:06:45.180]   Mr. Rizzoli.
+[01:06:45.840 --> 01:06:47.680]   I was very disappointed.
+[01:06:48.520 --> 01:06:49.800]   Didn't get the response back.
+[01:06:50.360 --> 01:06:52.300]   Anyway, thank you again to the officers
+[01:06:52.300 --> 01:06:54.200]   here in Old Bridge protecting us
+[01:06:54.200 --> 01:06:56.280]   again for the pride rally that we had.
+[01:06:56.380 --> 01:06:57.020]   It was super.
+[01:06:57.180 --> 01:06:59.180]   I think we had well over 100 people.
+[01:06:59.900 --> 01:07:03.420]   And next year, we expect to do it in 500 or more.
+[01:07:04.120 --> 01:07:05.660]   Mayor, you're certainly invited.
+[01:07:05.820 --> 01:07:08.940]   Of course, anybody on the council, it is a public event.
+[01:07:08.940 --> 01:07:14.020]   And maybe next year, you guys will allow the raising of that flag, the pride flag.
+[01:07:14.520 --> 01:07:16.700]   Thank you very much, and have a beautiful night.
+[01:07:17.060 --> 01:07:17.660]   Pride Proud.
+[01:07:26.380 --> 01:07:36.960]   sorry let me just not fly this right now so all right so my name is Sheila Powell
+[01:07:36.960 --> 01:07:45.700]   and I am a graduate of Old Bridge High School 1998 proudly and I also am the
+[01:07:45.700 --> 01:07:56.720]   proud parents of a child who is a trans boy they exist in old bridge school
+[01:07:56.720 --> 01:08:03.880]   district they're at sock they were the student of the month for May all right
+[01:08:03.880 --> 01:08:18.260]   So last night I was so honored to meet with, okay, former Mayor Henry, who's now a state
+[01:08:18.260 --> 01:08:19.840]   senator, okay, Republican.
+[01:08:20.440 --> 01:08:27.840]   And he was talking and he was congratulating my trans boy child who's in eighth grade at
+[01:08:27.840 --> 01:08:31.000]   Salk Middle School, and is the most amazing child
+[01:08:31.000 --> 01:08:33.460]   you will ever meet.
+[01:08:33.460 --> 01:08:37.220]   And Councilman Pisciti, I'm sorry if I'm pronouncing
+[01:08:37.220 --> 01:08:39.420]   your name wrong, but I'm in Ward 5,
+[01:08:39.420 --> 01:08:42.240]   and I am the person you represent.
+[01:08:42.240 --> 01:08:43.980]   You don't represent me.
+[01:08:43.980 --> 01:08:46.160]   You don't represent me, okay?
+[01:08:46.160 --> 01:08:49.460]   - So if I could, comments get directed
+[01:08:49.460 --> 01:08:51.640]   to the council president, not the individuals.
+[01:08:51.640 --> 01:08:55.660]   - Okay, council president, Councilman Pisciti
+[01:08:55.660 --> 01:08:59.900]   does not represent me, or my child,
+[01:08:59.900 --> 01:09:03.620]   who's a 14-year-old trans boy, okay?
+[01:09:03.620 --> 01:09:07.920]   Who's also been student of the month numerous times
+[01:09:07.920 --> 01:09:09.900]   and is the most amazing child you ever meet.
+[01:09:09.900 --> 01:09:12.540]   And there's so many people like my child
+[01:09:12.540 --> 01:09:14.800]   in Old Bridge School District
+[01:09:14.800 --> 01:09:18.680]   who you refuse to fly a flag for.
+[01:09:18.680 --> 01:09:20.840]   Like, seriously?
+[01:09:20.840 --> 01:09:23.220]   Like, what is the deal?
+[01:09:23.220 --> 01:09:28.220]   I see you all, your facial expressions,
+[01:09:28.560 --> 01:09:31.940]   your responses to these progressive sort of movements
+[01:09:31.940 --> 01:09:33.000]   that aren't progressive at all,
+[01:09:33.000 --> 01:09:37.820]   they're just humanist movements, and it's embarrassing.
+[01:09:37.820 --> 01:09:38.940]   And I wanna tell you that,
+[01:09:38.940 --> 01:09:40.940]   because maybe people don't tell you that,
+[01:09:40.940 --> 01:09:42.340]   but it's fricking embarrassing.
+[01:09:42.340 --> 01:09:44.980]   You didn't know how primaries work.
+[01:09:44.980 --> 01:09:47.820]   I'm sorry, President, Councilman Murphy
+[01:09:47.820 --> 01:09:49.640]   did not know how primaries work.
+[01:09:49.640 --> 01:09:51.840]   That's embarrassing, okay?
+[01:09:51.840 --> 01:09:55.280]   So I will say this, that we're not going anywhere.
+[01:09:56.040 --> 01:09:57.380]   Trans people aren't going anywhere.
+[01:09:58.000 --> 01:10:01.260]   LGBTQ people are not going anywhere, okay?
+[01:10:02.460 --> 01:10:06.480]   And it's time for Old Bridge to, like, wake up.
+[01:10:07.300 --> 01:10:08.940]   Seriously, it's an embarrassment.
+[01:10:09.800 --> 01:10:13.380]   Like, it's embarrassing to say I live in Old Bridge, New Jersey.
+[01:10:14.300 --> 01:10:17.040]   Because two of my three children are LGBTQ.
+[01:10:18.080 --> 01:10:22.780]   And the fact that the people that represent this town will not raise a flag
+[01:10:22.780 --> 01:10:27.040]   to identify their identity is disgusting.
+[01:10:28.700 --> 01:10:29.500]   You know, why?
+[01:10:29.860 --> 01:10:33.300]   There's amazing, like, law enforcement officials here.
+[01:10:34.240 --> 01:10:34.960]   Why is there?
+[01:10:35.460 --> 01:10:35.800]   Thank you.
+[01:10:36.120 --> 01:10:37.060]   That's three minutes?
+[01:10:37.120 --> 01:10:37.300]   Okay.
+[01:10:37.560 --> 01:10:40.440]   Well, thank you, but there's no need for this police presence.
+[01:10:40.440 --> 01:10:44.320]   But, yes, my child's name is Cece Boyle.
+[01:10:44.500 --> 01:10:46.500]   They're a trans boy, and they're amazing.
+[01:10:47.200 --> 01:10:50.660]   There's so many people like my child out there.
+[01:10:51.200 --> 01:10:52.260]   Represent them better.
+[01:11:03.820 --> 01:11:04.540]   Good evening.
+[01:11:04.620 --> 01:11:05.800]   My name is Diego Alessandro.
+[01:11:06.760 --> 01:11:08.580]   I'm going to try to keep this brief.
+[01:11:09.720 --> 01:11:12.620]   Liberty and justice for all means everybody.
+[01:11:13.480 --> 01:11:16.020]   and you may be wondering why me,
+[01:11:16.020 --> 01:11:18.800]   a cisgendered straight man, cares so much.
+[01:11:18.800 --> 01:11:22.040]   These people are my friends, they're my family,
+[01:11:22.040 --> 01:11:24.240]   they're my coworkers, my compatriots.
+[01:11:25.180 --> 01:11:28.080]   So I'm always gonna be standing next to them.
+[01:11:28.080 --> 01:11:30.940]   Both of my grandfathers fought a war
+[01:11:30.940 --> 01:11:34.340]   against the politics of exclusion in the 1940s.
+[01:11:34.340 --> 01:11:38.420]   One at D-Day, the other at the Battle of the Bulge,
+[01:11:38.420 --> 01:11:42.560]   delivering the final decisive battle
+[01:11:42.560 --> 01:11:45.520]   against the Nazi war machine on the Western Front.
+[01:11:45.520 --> 01:11:48.140]   They fought for that flag.
+[01:11:48.140 --> 01:11:51.600]   So the fact you would exclude anyone from their nation,
+[01:11:51.600 --> 01:11:53.220]   from their government, from their town,
+[01:11:53.220 --> 01:11:57.600]   from being honored in their home, that offends me.
+[01:11:58.500 --> 01:12:00.500]   And I'll always be speaking out about that.
+[01:12:00.500 --> 01:12:03.080]   I'll always be on their side.
+[01:12:03.080 --> 01:12:05.740]   I will always fight like both of my grandfathers did
+[01:12:05.740 --> 01:12:07.600]   against the politics of exclusion.
+[01:12:09.080 --> 01:12:09.920]   Thank you.
+[01:12:12.560 --> 01:12:18.920]   Hello, Kyla Dineen, Old Bridge.
+[01:12:19.160 --> 01:12:20.800]   I could talk about the pride flag stuff,
+[01:12:20.940 --> 01:12:24.720]   but I think other people have spoken on it.
+[01:12:25.400 --> 01:12:29.100]   But what I do want to talk about is I came a while ago
+[01:12:29.100 --> 01:12:32.780]   to the council meeting to talk about Maple Street,
+[01:12:33.060 --> 01:12:36.080]   and I think there probably needs to be a sidewalk on Maple Street,
+[01:12:36.080 --> 01:12:38.400]   and I think that even more now with the new development
+[01:12:38.400 --> 01:12:40.160]   that's going to be on Route 18.
+[01:12:40.900 --> 01:12:46.140]   So that's by the, but down from Phillips Park, like down on that road there.
+[01:12:47.020 --> 01:12:52.580]   Yeah, so there's a sidewalk that connects through the strip mall, and then it ends.
+[01:12:53.100 --> 01:12:58.540]   And then it's just sort of greenway through there, woodland on the other side.
+[01:12:59.140 --> 01:13:04.100]   And I think there should probably be a sidewalk where that woodland is, because people walk
+[01:13:04.100 --> 01:13:08.460]   in from the apartment buildings, and they go to Wawa, they go to the Dunkin' Donuts.
+[01:13:09.140 --> 01:13:28.080]   And now if there's going to be more retail space there, I think that, you know, because I had said a while ago, and this happens because I drive past there, but people, it'll be nighttime, they're wearing all black, and one time I almost hit somebody, and then since then, it's like, again, people just walk that way.
+[01:13:28.080 --> 01:13:38.000]   So I think that that should be examined and looked at again now, especially that there's additional development going on there that will mean more foot traffic in that spot.
+[01:13:38.200 --> 01:13:38.620]   Thank you.
+[01:13:39.140 --> 01:13:56.640]   All right, my name is John DeCruz.
+[01:13:57.380 --> 01:13:59.780]   I'm not going to blindside anybody today.
+[01:13:59.780 --> 01:14:07.100]   I'm going to see about maybe I can get you guys for like five, ten minutes, even a police
+[01:14:07.100 --> 01:14:15.480]   captain for some issues i have with this town so instead of going going crazy i'd like
+[01:14:15.480 --> 01:14:23.420]   to explain it to you in front of you know just uh more or less a private meeting so i want to
+[01:14:23.420 --> 01:14:27.500]   see about getting a private meeting with you guys for five ten minutes
+[01:14:27.500 --> 01:14:38.980]   mail and you know we'll call and set up an appointment all right we can i'll come down
+[01:14:38.980 --> 01:14:46.260]   tomorrow we'll set it up at room 101 yeah but you have to call first so that they can be prepared i
+[01:14:46.260 --> 01:14:51.660]   don't know what entity you want to speak with and well that topic is it's going to be uh
+[01:14:51.660 --> 01:15:02.460]   Board of Ed, see about with the mayor, and then police captain or tenant or chief, because
+[01:15:02.460 --> 01:15:07.660]   of the stuff that's been going on, shouldn't have gone on.
+[01:15:07.660 --> 01:15:11.280]   I'm just looking to get things cleared up so I can go on.
+[01:15:11.280 --> 01:15:17.540]   Maybe if, Madam President, maybe if you could, do you have access to email?
+[01:15:17.540 --> 01:15:20.460]   Yeah, I can get it.
+[01:15:20.460 --> 01:15:27.760]   Just, again, because sort of vague, if you could send an email to the business administrator
+[01:15:27.760 --> 01:15:33.840]   and, you know, indicate that you're at the meeting, exactly what it is, the issues that
+[01:15:33.840 --> 01:15:41.700]   you have, and then based upon your email, then the business administrator can determine
+[01:15:41.700 --> 01:15:45.060]   who the appropriate personnel would be in order to have the discussion.
+[01:15:45.060 --> 01:15:51.700]   That's just like all used to because, I mean, with one of them, it would be, you know,
+[01:15:51.700 --> 01:15:52.700]   majority rule.
+[01:15:52.700 --> 01:15:53.700]   All right.
+[01:15:53.700 --> 01:16:00.080]   Well, Council's not allowed to meet in a group more than, so there's a quorum because
+[01:16:00.080 --> 01:16:05.060]   then there's issues, deals with that public meeting, but I think just so there's an idea
+[01:16:05.060 --> 01:16:06.380]   of what the issue is.
+[01:16:06.380 --> 01:16:07.380]   All right.
+[01:16:07.380 --> 01:16:08.380]   Yeah.
+[01:16:08.380 --> 01:16:13.380]   This way you could explain to him what your needs are and what your concerns are.
+[01:16:13.380 --> 01:16:35.000]   All right thank you all right thank you good evening I don't want to talk about the flags
+[01:16:35.000 --> 01:16:40.940]   or anything everyone has the right to fly whatever flag they want that's right and my
+[01:16:40.940 --> 01:16:43.160]   My father fought in the Second World War.
+[01:16:43.740 --> 01:16:45.740]   He was very alive in the Battle of the Bulge.
+[01:16:46.300 --> 01:16:47.280]   Got a purple heart.
+[01:16:47.580 --> 01:16:48.260]   He's passed.
+[01:16:48.880 --> 01:16:52.980]   But I don't think he would ever say that he fought for the politics of exclusion.
+[01:16:53.440 --> 01:16:56.360]   He fought for the rights and to keep America free.
+[01:16:56.540 --> 01:16:58.720]   And I think if he was alive, he would tell everybody that.
+[01:16:59.240 --> 01:17:01.340]   And I think the veterans would say the same thing.
+[01:17:01.720 --> 01:17:02.780]   That's what they fought for.
+[01:17:02.860 --> 01:17:04.180]   And I just wanted to say that.
+[01:17:04.380 --> 01:17:04.820]   Thank you.
+[01:17:04.820 --> 01:17:05.380]   Thank you.
+[01:17:08.480 --> 01:17:10.520]   Is there anyone else in the public?
+[01:17:10.940 --> 01:17:20.640]   okay seeing no oh I'm sorry good evening evening you hear me okay my name is Brooke Richards
+[01:17:20.640 --> 01:17:28.520]   Patterson I just wanted to touch on I know you guys you know talked before about the school
+[01:17:28.520 --> 01:17:39.220]   budget so yeah so it is the state that's putting it off as far as the dates you know as everybody
+[01:17:39.220 --> 01:17:45.700]   knows and really i think at this point we're looking they already voted the budget yes so uh
+[01:17:45.700 --> 01:17:57.140]   it's just a matter of i want to say 22 million and versus 23 million um and the last interaction was
+[01:17:57.140 --> 01:18:04.900]   that the answer was going to be after primary election june 10th so it went from early may
+[01:18:04.900 --> 01:18:11.600]   to may 14th to june 10th so i don't know what the rhyme or reason is probably because we don't have
+[01:18:11.600 --> 01:18:16.860]   300 million dollars to donate to every single school in the state budget i would imagine
+[01:18:16.860 --> 01:18:24.880]   and i'm sure everybody's applying for it so but uh so that's where that goes and so i just wanted
+[01:18:24.880 --> 01:18:32.660]   to mention um that i'm really interested in chairing some kind of like just like township
+[01:18:32.660 --> 01:18:41.300]   wide fundraiser that would help donate to the schools so if it's possible I could email
+[01:18:41.300 --> 01:18:55.320]   thank you anyone else in the public wish to be heard okay seeing no hands I'll ask for a motion
+[01:18:55.320 --> 01:18:56.960]   to close the public portion.
+[01:18:57.880 --> 01:18:58.800]   Motion. Second.
+[01:18:59.380 --> 01:19:01.400]   Motion by Councilman Asatouli.
+[01:19:01.600 --> 01:19:03.260]   Second by Councilman De Palma.
+[01:19:03.800 --> 01:19:05.440]   Roll call. Councilman Asatouli.
+[01:19:05.480 --> 01:19:07.120]   Yes. Councilwoman De Caro.
+[01:19:07.440 --> 01:19:09.020]   Yes. Councilman De Palma.
+[01:19:09.140 --> 01:19:11.140]   Yes. Councilman Garcia. Yes.
+[01:19:11.260 --> 01:19:13.040]   Councilman Murphy. Yes.
+[01:19:13.280 --> 01:19:14.760]   Councilman Paschetti. Yes.
+[01:19:14.760 --> 01:19:16.940]   Council Vice President Dr. Greenberg-Bellay.
+[01:19:17.080 --> 01:19:18.840]   Yes. And Council President Sohar.
+[01:19:19.380 --> 01:19:19.720]   Yes.
+[01:19:20.400 --> 01:19:23.060]   Eight yeses. Now we'll go to Council Comments.
+[01:19:23.700 --> 01:19:24.800]   Councilman Asatouli.
+[01:19:25.020 --> 01:19:30.780]   Yes. Thank you. Good evening. So you go around, you hear a lot of things. I go around. I usually
+[01:19:30.780 --> 01:19:35.960]   ask the voters and the residents kind of what's important. So pretty much you go around, you get
+[01:19:35.960 --> 01:19:40.340]   a sense of what the majority of, you know, the town is looking for. So pretty much we're here
+[01:19:40.340 --> 01:19:46.500]   for you. The hardworking families, the small business owners, the neighbors who make this town
+[01:19:46.500 --> 01:19:52.840]   really special. The agenda is very simple. What's really important to the residents and the voters,
+[01:19:53.040 --> 01:19:58.200]   a safe community, smart spending, and a government that listens when you reach out.
+[01:19:59.120 --> 01:20:00.060]   Safety comes first.
+[01:20:01.060 --> 01:20:04.980]   You want to feel secure walking your kids to school or grabbing a coffee at the deli.
+[01:20:05.740 --> 01:20:11.520]   I'm all in for supporting our police, our firefighters, and our first responders who keep us safe every day.
+[01:20:12.000 --> 01:20:18.960]   I'll push for practical steps, better streetlights, safer crosswalks, and programs that keep our neighborhood strong.
+[01:20:20.100 --> 01:20:21.460]   Your money matters.
+[01:20:22.180 --> 01:20:25.360]   As a council member, I know every tax dollar comes from your paycheck.
+[01:20:25.800 --> 01:20:31.300]   We're committed to a budget that supports fixing our roads and keeps taxes in check.
+[01:20:31.520 --> 01:20:38.280]   No wasteful projects, no backroom deals, just clear, honest spending without question that you can trust.
+[01:20:39.180 --> 01:20:43.080]   Transparency means you'll always know what's happening with your money and why.
+[01:20:43.640 --> 01:20:48.740]   Most importantly, I'm here and we all are here when you need us.
+[01:20:48.740 --> 01:20:54.840]   You call or email about a pothole, a park that needs fixing, or an idea to make Old Bridge better.
+[01:20:55.460 --> 01:20:57.000]   We're here to listen, and we get to work.
+[01:20:57.820 --> 01:20:59.220]   Your voice drives this town.
+[01:21:00.140 --> 01:21:07.920]   Together, we'll make Old Bridge a place where it currently is, where families thrive, businesses grow, and neighbors look out for each other.
+[01:21:09.040 --> 01:21:11.940]   That's what we do every day, and we appreciate you.
+[01:21:12.440 --> 01:21:12.880]   Thank you.
+[01:21:14.540 --> 01:21:15.540]   Councilwoman DeCaro.
+[01:21:16.320 --> 01:21:16.840]   Thanks, Kate.
+[01:21:18.740 --> 01:21:25.480]   In the vein of making Old Bridge better, you know, I came in, I got, I saw you guys today out there.
+[01:21:25.640 --> 01:21:27.580]   I got my little, got my little sticker.
+[01:21:28.920 --> 01:21:37.800]   I have been, last year I advocated for the flag raising or just doing something for, to recognize,
+[01:21:38.080 --> 01:21:46.380]   especially after so much that's going on and it's a marginalized group and, you know, the members need to be seen.
+[01:21:46.380 --> 01:21:56.220]   So I saw a quote, so this is not mine, but I saw it and I just want to read it, and this
+[01:21:56.220 --> 01:21:58.620]   pretty much embodies how I feel.
+[01:21:59.220 --> 01:22:04.260]   So with June being Pride Month, I wanted to take the occasion to clearly say this.
+[01:22:04.740 --> 01:22:11.960]   I unhesitatingly and wholeheartedly support my lesbian, gay, bisexual, transgender, and
+[01:22:11.960 --> 01:22:15.660]   queer friends, their rights, their marriages,
+[01:22:15.660 --> 01:22:18.120]   and their pursuits of happiness.
+[01:22:18.120 --> 01:22:21.680]   This is also true July through May.
+[01:22:21.680 --> 01:22:26.800]   So definitely support our LGBT community.
+[01:22:26.800 --> 01:22:28.080]   You guys are worth it.
+[01:22:28.080 --> 01:22:30.300]   You're worth being seen.
+[01:22:30.300 --> 01:22:32.160]   Your child is absolutely worth it.
+[01:22:32.160 --> 01:22:34.040]   Thank you very much.
+[01:22:34.040 --> 01:22:35.620]   - Thank you.
+[01:22:35.620 --> 01:22:36.640]   - Thank you, Jill.
+[01:22:36.640 --> 01:22:38.120]   - Councilman De Palma.
+[01:22:40.160 --> 01:22:41.260]   - Thank you.
+[01:22:41.260 --> 01:22:43.960]   - I hope everyone had a wonderful Memorial Day.
+[01:22:45.020 --> 01:22:47.120]   And for those celebrating this week,
+[01:22:47.120 --> 01:22:50.120]   there's a number of different holidays.
+[01:22:52.980 --> 01:22:55.320]   So it's Pentecost, Happy Shabbat,
+[01:22:55.320 --> 01:22:58.560]   as well as Idal-Pittor.
+[01:22:58.560 --> 01:23:00.220]   And really, no matter what you are celebrating,
+[01:23:00.220 --> 01:23:04.400]   please enjoy your friends and family during this time.
+[01:23:04.400 --> 01:23:05.920]   As for our police department,
+[01:23:07.100 --> 01:23:09.540]   I would like to congratulate all the officers
+[01:23:09.540 --> 01:23:11.900]   over the last couple of weeks, couple of months
+[01:23:11.900 --> 01:23:16.500]   that have decided to take that big step into retirement.
+[01:23:16.500 --> 01:23:18.980]   Thank you all for your years of service,
+[01:23:18.980 --> 01:23:20.600]   decades of service, some of you.
+[01:23:21.540 --> 01:23:23.000]   And then for our new officers,
+[01:23:23.000 --> 01:23:25.520]   three of them whom were introduced tonight,
+[01:23:25.520 --> 01:23:27.940]   good luck and just know that you have the support
+[01:23:27.940 --> 01:23:31.140]   of not only myself, but everybody up here on the council
+[01:23:31.140 --> 01:23:32.520]   as well as the town.
+[01:23:32.520 --> 01:23:35.320]   And you all have very, very big shoes to fill
+[01:23:35.320 --> 01:23:38.260]   and the folks that just did their final call
+[01:23:38.260 --> 01:23:44.140]   the last couple weeks. And finally, just congratulations to everyone with the
+[01:23:44.140 --> 01:23:48.780]   proms. We had a whether it was the Catholic schools, the junior prom, the
+[01:23:48.780 --> 01:23:55.540]   senior prom. I went to a few of the pre-prom parties, whether it was my niece
+[01:23:55.540 --> 01:24:01.060]   for St. John Vianney's senior prom, a couple for Olbridge. Brought me back in
+[01:24:01.060 --> 01:24:04.960]   time to my younger years when I didn't have all this gray and snow on my chin.
+[01:24:04.960 --> 01:24:11.960]   but congratulations i'm so happy that everyone had a wonderful time and for all of the graduates
+[01:24:11.960 --> 01:24:20.420]   whether it's elementary middle school high school college congratulations enjoy your summers and
+[01:24:20.420 --> 01:24:29.320]   have a wonderful wonderful um time thank you councilman garcia yes thank you i just want to
+[01:24:29.320 --> 01:24:31.440]   Congratulate the officers that are retiring.
+[01:24:32.520 --> 01:24:34.340]   Welcome to the pension club.
+[01:24:34.640 --> 01:24:37.420]   It's a great thing, so congratulations to you.
+[01:24:38.220 --> 01:24:40.780]   And also to the, yep.
+[01:24:42.020 --> 01:24:43.040]   I know you're getting there.
+[01:24:43.080 --> 01:24:43.760]   I know you're getting there.
+[01:24:44.820 --> 01:24:47.540]   And to the new officers, congratulations as well.
+[01:24:47.760 --> 01:24:48.780]   And just be safe.
+[01:24:49.000 --> 01:24:50.100]   That's all I have, so thank you.
+[01:24:52.040 --> 01:24:52.840]   Councilman Murphy.
+[01:24:53.580 --> 01:24:53.900]   Yes.
+[01:24:54.420 --> 01:24:58.640]   First of all, I want to congratulate the new officers and the ones that are retired.
+[01:24:59.320 --> 01:25:04.840]   Now, I said this last time, and I'm hoping they watch it on Google or whatever they watch it on.
+[01:25:06.340 --> 01:25:14.060]   I have no problem with the LGBT, whatever it is, GIA, but if you look at them, they mean the same thing, most of them.
+[01:25:14.060 --> 01:25:16.020]   He's queer, lesbian, bisexual.
+[01:25:16.960 --> 01:25:20.520]   They're close enough, but what about the American Indians?
+[01:25:21.300 --> 01:25:23.140]   There's nothing in there about the American Indians.
+[01:25:23.440 --> 01:25:24.500]   They were here first.
+[01:25:25.280 --> 01:25:28.160]   A gay, sexual Indian is called a two-spirit.
+[01:25:28.480 --> 01:25:30.520]   Why don't they bring that up?
+[01:25:30.520 --> 01:25:33.580]   And I'm sure we have some here.
+[01:25:33.580 --> 01:25:36.040]   The other thing, by doing that, you're
+[01:25:36.040 --> 01:25:37.960]   making yourselves different.
+[01:25:37.960 --> 01:25:40.660]   It's like, you know, you're human beings.
+[01:25:40.660 --> 01:25:42.660]   I have no problem with any of them.
+[01:25:42.660 --> 01:25:46.120]   But it's like you're trying to separate from the rest of us.
+[01:25:46.120 --> 01:25:50.720]   And we had voted on the flag that we'd fly--
+[01:25:50.720 --> 01:25:53.080]   I think it was three-- the American flag, the POW,
+[01:25:53.080 --> 01:25:54.300]   and New Jersey.
+[01:25:54.300 --> 01:25:56.260]   Because if we didn't do that, you would
+[01:25:56.260 --> 01:26:06.620]   have Mr. one of the councilmen Kieran Desai he said he said that he wanted they were having a
+[01:26:06.620 --> 01:26:11.940]   celebration in India he wanted to put a flag in the gym they wouldn't even let me do that this is
+[01:26:11.940 --> 01:26:19.860]   public property you know if we did let you fly your flag what about the Italians the Irish you
+[01:26:19.860 --> 01:26:26.080]   know we'd have flags all over the place so it's America and that's the flag that should be flying
+[01:26:26.080 --> 01:26:27.080]   I'm sorry.
+[01:26:27.080 --> 01:26:32.760]   Speaker 1: Councilman Paschetti.
+[01:26:32.760 --> 01:26:37.660]   Speaker 4: Yes.
+[01:26:37.660 --> 01:26:44.840]   I'd like to go on the record of saying that I totally 100% support the First Amendment.
+[01:26:44.840 --> 01:26:50.700]   And people are free to speak in this council chambers during these meetings.
+[01:26:50.700 --> 01:26:56.000]   They get your three minutes and you can get to say whatever you like within the parameters.
+[01:26:56.080 --> 01:27:03.080]   Now, I don't know, you know, why they felt the need to attack me, but they did.
+[01:27:03.080 --> 01:27:12.720]   So I just wanted to make the record clear that even though I may not support their agenda,
+[01:27:12.720 --> 01:27:17.180]   I will support their right to speak.
+[01:27:17.180 --> 01:27:19.180]   Thank you.
+[01:27:19.180 --> 01:27:21.680]   Council Vice President, Dr. Greenberg-Beller.
+[01:27:21.680 --> 01:27:38.200]   Yes, it's a very busy time of year, and I want to say that, once again, the Memorial Day parade was very nice to see everyone there, see everyone in the parade, people coming to the grandstand, listening as we presented a proclamation to the Grand Marshal.
+[01:27:38.740 --> 01:27:44.440]   And I think that day is a day truly of reflection, and I hope everyone did that on that day.
+[01:27:45.080 --> 01:27:48.000]   Also, as we know, in Old Bridge, it's very busy.
+[01:27:48.500 --> 01:27:49.980]   There's always things going on.
+[01:27:50.340 --> 01:27:55.980]   And SEPTA had to raise money for SEPTA at Camp Bromwell.
+[01:27:56.060 --> 01:27:56.680]   It was great.
+[01:27:56.820 --> 01:28:05.940]   They had this year at the Rose Golf Course a miniature golf tournament that was really nice to go and see and support them very much.
+[01:28:06.300 --> 01:28:13.080]   And also, as everyone knows, this town wouldn't be where it was if we didn't have a strong police force.
+[01:28:13.080 --> 01:28:18.860]   and that is so critical to make everything work and keep things in control and the professionalism
+[01:28:18.860 --> 01:28:24.700]   that I see with every member throughout the town all the time and always stepping up and being
+[01:28:24.700 --> 01:28:30.740]   available is wonderful so when we do see people retire we know they gave a lot of themselves
+[01:28:30.740 --> 01:28:36.980]   it's nice to see things change and I think it's reminder to us all we all have our time
+[01:28:36.980 --> 01:28:42.220]   we all move on and you have to make a difference a positive difference when you're here
+[01:28:42.220 --> 01:28:44.940]   And I thank them all for doing that each and every day.
+[01:28:45.360 --> 01:28:46.200]   Thank you very much.
+[01:28:46.300 --> 01:28:51.500]   Enjoy all the graduations to the kids as they set out on their new ventures in life.
+[01:28:52.040 --> 01:28:53.460]   Wishing them all the best.
+[01:28:54.060 --> 01:28:55.560]   And enjoy your family.
+[01:28:56.180 --> 01:28:58.340]   And Happy Father's Day.
+[01:28:58.500 --> 01:29:01.280]   I think we'll have that before we're here again.
+[01:29:01.620 --> 01:29:02.060]   Thank you.
+[01:29:02.860 --> 01:29:04.360]   Council President Sohar.
+[01:29:04.620 --> 01:29:07.640]   Just congratulations, naturally, to the new officers
+[01:29:07.640 --> 01:29:11.580]   and to those who have earned that right to relax a little bit.
+[01:29:11.580 --> 01:29:14.140]   I think it's great, and again,
+[01:29:14.140 --> 01:29:17.000]   congratulations to all the dads and all the grads,
+[01:29:17.000 --> 01:29:18.600]   and hopefully it would start
+[01:29:18.600 --> 01:29:21.020]   of a very, very nice summer for everyone.
+[01:29:21.020 --> 01:29:22.140]   Have a great evening.
+[01:29:24.020 --> 01:29:26.640]   Motion to go into session?
+[01:29:26.640 --> 01:29:29.380]   - Yes, motion to go into executive session, please.
+[01:29:30.900 --> 01:29:33.500]   Motion by Councilman Assetulli,
+[01:29:33.500 --> 01:29:36.400]   second by Councilman Paschetti.
+[01:29:36.400 --> 01:29:38.020]   Roll call, Councilman Assetulli.
+[01:29:38.020 --> 01:29:38.900]   - Yes. - Are we returning?
+[01:29:38.900 --> 01:29:40.940]   - Yes, Councilwoman DeCaro.
+[01:29:40.940 --> 01:29:41.780]   - Yes.
+[01:29:41.780 --> 01:29:42.600]   - Councilman De Palma?
+[01:29:42.600 --> 01:29:43.440]   - Yes.
+[01:29:43.440 --> 01:29:44.380]   - Councilman Garcia?
+[01:29:44.380 --> 01:29:45.220]   - Yes.
+[01:29:45.220 --> 01:29:46.060]   - Councilman Murphy?
+[01:29:46.060 --> 01:29:46.880]   - Yes.
+[01:29:46.880 --> 01:29:47.720]   - Councilman Pat Skiddy?
+[01:29:47.720 --> 01:29:48.560]   - Yes.
+[01:29:48.560 --> 01:29:49.760]   - Council Vice President Dr. Greenberg-Belli?
+[01:29:49.760 --> 01:29:50.600]   - Yes.
+[01:29:50.600 --> 01:29:51.760]   - Council President Sohar?
+[01:29:51.760 --> 01:29:52.600]   - Yes.
+[01:29:52.600 --> 01:29:53.980]   - We'll be entering into executive session
+[01:29:53.980 --> 01:29:56.900]   to discuss matters regarding collective bargaining
+[01:29:56.900 --> 01:30:00.540]   agreements, we will be reconvening in open session
+[01:30:00.540 --> 01:30:02.600]   when our discussion is finished.
+[01:30:10.940 --> 01:30:40.920]   Thank you.
+[01:30:40.940 --> 01:31:10.920]   Thank you.
+[01:31:10.940 --> 01:31:40.920]   Thank you.
+[01:31:40.940 --> 01:32:10.920]   Thank you.
+[01:32:10.940 --> 01:32:40.920]   Thank you.
+[01:32:40.940 --> 01:33:10.920]   Thank you.
+[01:33:10.940 --> 01:33:40.920]   Thank you.
+[01:33:40.940 --> 01:34:10.920]   Thank you.
+[01:34:10.940 --> 01:34:40.920]   Thank you.
+[01:34:40.940 --> 01:35:10.920]   Thank you.
+[01:35:10.940 --> 01:35:40.920]   Thank you.
+[01:35:40.940 --> 01:36:10.920]   Thank you.
+[01:36:10.940 --> 01:36:40.920]   Thank you.
+[01:36:40.940 --> 01:37:10.920]   Thank you.
+[01:37:10.940 --> 01:37:40.920]   Thank you.
+[01:37:40.940 --> 01:38:10.920]   Thank you.
+[01:38:10.940 --> 01:38:40.920]   Thank you.
+[01:38:40.940 --> 01:39:10.920]   Thank you.
+[01:39:10.940 --> 01:39:40.920]   Thank you.
+[01:39:40.940 --> 01:40:10.920]   Thank you.
+[01:40:10.940 --> 01:40:40.920]   Thank you.
+[01:40:40.940 --> 01:41:10.920]   Thank you.
+[01:41:10.940 --> 01:41:40.920]   Thank you.
+[01:41:40.940 --> 01:41:50.760]   Motion to reconvene, motion was by Councilman De Palma, can I have a second please?
+[01:41:50.760 --> 01:41:51.760]   Second.
+[01:41:51.760 --> 01:41:53.760]   Second by Councilman Asatouli.
+[01:41:53.760 --> 01:41:54.760]   Roll call.
+[01:41:54.760 --> 01:41:55.760]   Councilman Asatouli.
+[01:41:55.760 --> 01:41:56.760]   Yes.
+[01:41:56.760 --> 01:41:57.760]   Councilwoman DeCaro.
+[01:41:57.760 --> 01:41:58.760]   Yes.
+[01:41:58.760 --> 01:41:59.760]   Councilman De Palma.
+[01:41:59.760 --> 01:42:00.760]   Yes.
+[01:42:00.760 --> 01:42:01.760]   Councilman Garcia.
+[01:42:01.760 --> 01:42:02.760]   Yes.
+[01:42:02.760 --> 01:42:03.760]   Councilman Murphy.
+[01:42:03.760 --> 01:42:04.760]   Yes.
+[01:42:04.760 --> 01:42:05.760]   Councilman Paschetti.
+[01:42:05.760 --> 01:42:06.760]   Yes.
+[01:42:06.760 --> 01:42:07.760]   Council Vice President Dr. Greenberg-Belli.
+[01:42:07.760 --> 01:42:08.760]   Yes.
+[01:42:08.760 --> 01:42:09.760]   Council President Sohar.
+[01:42:09.760 --> 01:42:10.760]   Yes.
+[01:42:10.760 --> 01:42:16.780]   Can we do that if we told the public we're not coming back?
+[01:42:16.780 --> 01:42:18.740]   We told them we were coming back.
+[01:42:18.740 --> 01:42:19.740]   Yes.
+[01:42:19.740 --> 01:42:25.520]   You want to run out there and get them?
+[01:42:25.520 --> 01:42:29.000]   Resolution approving and ratifying memorandum of agreement by and between the township of
+[01:42:29.000 --> 01:42:35.860]   Old Bridge and Teepster's local union 469 non-professionals for years 2025 through 2028.
+[01:42:35.860 --> 01:42:36.860]   May we have a motion, please?
+[01:42:36.860 --> 01:42:37.860]   Second.
+[01:42:37.860 --> 01:42:44.440]   Moved by Council Vice President Dr. Greenberg-Belli. Second by Councilman De Palma. Roll call. Councilman Assetulli. Yes.
+[01:42:44.900 --> 01:42:57.460]   Councilwoman DeCaro. Yes. Councilman De Palma. Yes. Councilman Garcia. Yes. Councilman Murphy. Yes. Councilman Paskitti. Yes. Council Vice President Dr. Greenberg-Belli. Yes. Council President Sohar. Yes. Eight yeses.
+[01:42:58.260 --> 01:43:02.400]   Resolution approving and ratifying memorandum of agreement by and between the Township of
+[01:43:02.400 --> 01:43:08.520]   Ulbridge and Teamsters Local Union 469 professionals for years 2025 through 2028.
+[01:43:08.640 --> 01:43:09.320]   Can we have a motion?
+[01:43:10.320 --> 01:43:10.920]   Second.
+[01:43:11.520 --> 01:43:15.540]   Moved by Council Vice President Dr. Greenberg-Belli, second by Councilman De Palma.
+[01:43:15.680 --> 01:43:16.120]   Roll call.
+[01:43:16.260 --> 01:43:17.180]   Councilman Asatoula.
+[01:43:17.220 --> 01:43:17.420]   Yes.
+[01:43:17.780 --> 01:43:18.740]   Councilwoman DeCaro.
+[01:43:19.100 --> 01:43:19.400]   Yes.
+[01:43:19.600 --> 01:43:20.480]   Councilman De Palma.
+[01:43:20.660 --> 01:43:20.960]   Yes.
+[01:43:21.120 --> 01:43:21.860]   Councilman Garcia.
+[01:43:22.160 --> 01:43:22.400]   Yes.
+[01:43:22.600 --> 01:43:23.320]   Councilman Murphy.
+[01:43:23.620 --> 01:43:23.860]   Yes.
+[01:43:24.040 --> 01:43:24.920]   Councilman Paskitti.
+[01:43:25.060 --> 01:43:25.300]   Yes.
+[01:43:25.300 --> 01:43:27.100]   Council Vice President Dr. Greenberg-Belli.
+[01:43:27.300 --> 01:43:27.600]   Yes.
+[01:43:27.700 --> 01:43:28.900]   And Council President Sohar?
+[01:43:28.980 --> 01:43:29.240]   Yes.
+[01:43:29.440 --> 01:43:30.080]   Eight yeses.
+[01:43:30.140 --> 01:43:31.640]   Now we need a motion to adjourn.
+[01:43:32.360 --> 01:43:33.180]   I make it.
+[01:43:33.420 --> 01:43:33.720]   Motion.
+[01:43:34.160 --> 01:43:35.960]   Everybody wants to adjourn.
+[01:43:36.040 --> 01:43:40.600]   Okay, so Council Vice President Dr. Greenberg-Belli, second by Councilman Murphy.
+[01:43:41.560 --> 01:43:42.000]   Roll call.
+[01:43:42.120 --> 01:43:43.080]   Councilman Asatuli?
+[01:43:43.320 --> 01:43:43.600]   Yes.
+[01:43:43.820 --> 01:43:44.820]   Councilwoman DeCaro?
+[01:43:45.100 --> 01:43:45.280]   Yes.
+[01:43:45.540 --> 01:43:46.480]   Councilman DePalma?
+[01:43:46.640 --> 01:43:46.820]   Yes.
+[01:43:47.000 --> 01:43:47.820]   Councilman Garcia?
+[01:43:48.120 --> 01:43:48.360]   Yes.
+[01:43:48.560 --> 01:43:49.320]   Councilman Murphy?
+[01:43:49.700 --> 01:43:49.960]   Yes.
+[01:43:50.100 --> 01:43:51.040]   Councilman Paskitti?
+[01:43:51.240 --> 01:43:51.760]   Yes.
+[01:43:51.760 --> 01:43:53.880]   Council Vice President Dr. Greenberg-Belli?
+[01:43:54.060 --> 01:43:54.400]   Yes.
+[01:43:54.500 --> 01:43:55.760]   And Council President Sohar?
+[01:43:55.900 --> 01:43:56.200]   Yes.
+[01:43:56.400 --> 01:43:59.760]   Motion adjourned, meeting adjourned at 9:10 PM.
+[01:44:26.400 --> 01:44:42.530]   Thank you.
+output_txt: saving output to 'meetings/Old Bridge Township Council Meeting June 3rd, 2025/work/whisper.part.txt'
+output_srt: saving output to 'meetings/Old Bridge Township Council Meeting June 3rd, 2025/work/whisper.part.srt'
+
+whisper_print_timings:     load time =   679.82 ms
+whisper_print_timings:     fallbacks =   0 p /   4 h
+whisper_print_timings:      mel time =  2112.93 ms
+whisper_print_timings:   sample time = 22299.99 ms / 95132 runs (     0.23 ms per run)
+whisper_print_timings:   encode time = 151358.58 ms /   227 runs (   666.78 ms per run)
+whisper_print_timings:   decode time =  1500.58 ms /   415 runs (     3.62 ms per run)
+whisper_print_timings:   batchd time = 76465.22 ms / 94263 runs (     0.81 ms per run)
+whisper_print_timings:   prompt time =     0.00 ms /     1 runs (     0.00 ms per run)
+whisper_print_timings:    total time = 255073.47 ms
+ggml_metal_free: deallocating

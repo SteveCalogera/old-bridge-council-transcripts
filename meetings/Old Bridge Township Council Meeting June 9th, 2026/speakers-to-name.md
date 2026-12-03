@@ -121,7 +121,7 @@ Then run `./transcribe.sh --rename "meetings/Old Bridge Township Council Meeting
 - just before, Speaker 4: "…Okay. Anyone else have a comment?"
   - **[00:50:26]** "Mr. Peskitty. Yeah well I I'm in support of this because I I think that we should allow the people of Old Bridge to vote whether they want it or not I don't want to sit up here and be pompous and say no I'm not going to allow the people to vote I say let them vote you know I mean you know if there's"
 
-## Speaker 14: Joan Havanowski (public comment)
+## Speaker 14: Joan Habenowski (public comment)
 4.2 min of speech, 5 paragraphs, first at 00:26:34. Name source: names.json.
 
 - just before, Speaker 122: "…o know things, and we're putting the word out there, and people showed up, and that's what's going to happen. Thank you."
@@ -211,7 +211,7 @@ Then run `./transcribe.sh --rename "meetings/Old Bridge Township Council Meeting
 - just before, Speaker 4: "…Anyone else wish to be heard on this particular item?"
   - **[00:34:39]** "Good evening. Hi, Bridgette Lava. My concern is why is this considered an emergency fund? My understanding is this is something that has to happen periodically and is this something that should be built in? again you know you can't nail down an exact cost but we we've known this has been coming for "
 
-## Speaker 59: Maray Kamau-Wicks (public comment)
+## Speaker 59: Mariah Kamau-Wicks (public comment)
 2.4 min of speech, 2 paragraphs, first at 02:51:13. Name source: names.json.
 
 - just before, Speaker 108: "…mes, does not belong near families. Let's keep Old Bridge the way we want it. We love it. We love Old Bridge. Thank you."

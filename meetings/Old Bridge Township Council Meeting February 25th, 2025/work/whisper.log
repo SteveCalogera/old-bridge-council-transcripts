@@ -1,0 +1,1081 @@
+load_backend: loaded BLAS backend from /opt/homebrew/Cellar/ggml/1.1.1/libexec/libggml-blas.so
+ggml_metal_device_init: tensor API disabled for pre-M5 and pre-A19 devices
+ggml_metal_library_init: using embedded metal library
+ggml_metal_library_compile_all: compiled 'fa_aux' library in 0.035 sec
+ggml_metal_library_compile_all: compiled 'fa_f16' library in 0.054 sec
+ggml_metal_library_compile_all: compiled 'fa_f32' library in 0.085 sec
+ggml_metal_library_compile_all: compiled 'fa_q4_0' library in 0.071 sec
+ggml_metal_library_compile_all: compiled 'fa_q4_1' library in 0.073 sec
+ggml_metal_library_compile_all: compiled 'fa_q5_0' library in 0.051 sec
+ggml_metal_library_compile_all: compiled 'fa_q5_1' library in 0.036 sec
+ggml_metal_library_compile_all: compiled 'fa_q8_0' library in 0.052 sec
+ggml_metal_library_compile_all: compiled 'fa_tensor' library in 0.033 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_f16' library in 0.084 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_f32' library in 0.049 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q4_0' library in 0.089 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q4_1' library in 0.070 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q5_0' library in 0.045 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q5_1' library in 0.093 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q8_0' library in 0.065 sec
+ggml_metal_library_compile_all: compiled 'mul_mv' library in 0.048 sec
+ggml_metal_library_compile_all: compiled 'mul_mv_mma' library in 0.061 sec
+ggml_metal_library_compile_all: compiled 'mul_mm' library in 0.079 sec
+ggml_metal_library_compile_all: compiled 'mul_mm_tensor' library in 0.061 sec
+ggml_metal_library_compile_all: compiled 'quantize' library in 0.056 sec
+ggml_metal_library_compile_all: compiled 'softmax' library in 0.051 sec
+ggml_metal_library_compile_all: compiled 'norm' library in 0.035 sec
+ggml_metal_library_compile_all: compiled 'unary' library in 0.037 sec
+ggml_metal_library_compile_all: compiled 'binbcast' library in 0.033 sec
+ggml_metal_library_compile_all: compiled 'reduce' library in 0.051 sec
+ggml_metal_library_compile_all: compiled 'tri' library in 0.033 sec
+ggml_metal_library_compile_all: compiled 'ssm' library in 0.045 sec
+ggml_metal_library_compile_all: compiled 'wkv' library in 0.033 sec
+ggml_metal_library_compile_all: compiled 'gated_delta_net' library in 0.065 sec
+ggml_metal_library_compile_all: compiled 'solve_tri' library in 0.007 sec
+ggml_metal_library_compile_all: compiled 'rope' library in 0.005 sec
+ggml_metal_library_compile_all: compiled 'conv' library in 0.005 sec
+ggml_metal_library_compile_all: compiled 'upscale' library in 0.003 sec
+ggml_metal_library_compile_all: compiled 'argsort' library in 0.010 sec
+ggml_metal_library_compile_all: compiled 'pool' library in 0.003 sec
+ggml_metal_library_compile_all: compiled 'misc' library in 0.002 sec
+ggml_metal_library_compile_all: loaded 37 libraries from embedded data in 0.093 sec (max single = 0.093 sec)
+ggml_metal_rsets_init: creating a residency set collection (keep_alive = 180 s)
+ggml_metal_device_init: GPU name:   MTL0 (Apple M2 Pro)
+ggml_metal_device_init: GPU family: MTLGPUFamilyApple8  (1008)
+ggml_metal_device_init: GPU family: MTLGPUFamilyMetal4  (5002)
+ggml_metal_device_init: simdgroup reduction   = true
+ggml_metal_device_init: simdgroup matrix mul. = true
+ggml_metal_device_init: has unified memory    = true
+ggml_metal_device_init: has bfloat            = true
+ggml_metal_device_init: has tensor            = false
+ggml_metal_device_init: use residency sets    = true
+ggml_metal_device_init: use shared buffers    = true
+ggml_metal_device_init: recommendedMaxWorkingSetSize  = 12713.12 MB
+load_backend: loaded MTL backend from /opt/homebrew/Cellar/ggml/1.1.1/libexec/libggml-metal.so
+load_backend: loaded CPU backend from /opt/homebrew/Cellar/ggml/1.1.1/libexec/libggml-cpu-apple_m2_m3.so
+whisper_init_from_file_with_params_no_state: loading model from 'models/ggml-large-v3-turbo.bin'
+whisper_init_with_params_no_state: use gpu    = 1
+whisper_init_with_params_no_state: flash attn = 1
+whisper_init_with_params_no_state: gpu_device = 0
+whisper_init_with_params_no_state: dtw        = 0
+whisper_init_with_params_no_state: devices    = 3
+whisper_init_with_params_no_state: backends   = 3
+whisper_model_load: loading model
+whisper_model_load: n_vocab       = 51866
+whisper_model_load: n_audio_ctx   = 1500
+whisper_model_load: n_audio_state = 1280
+whisper_model_load: n_audio_head  = 20
+whisper_model_load: n_audio_layer = 32
+whisper_model_load: n_text_ctx    = 448
+whisper_model_load: n_text_state  = 1280
+whisper_model_load: n_text_head   = 20
+whisper_model_load: n_text_layer  = 4
+whisper_model_load: n_mels        = 128
+whisper_model_load: ftype         = 1
+whisper_model_load: qntvr         = 0
+whisper_model_load: type          = 5 (large v3)
+whisper_model_load: adding 1609 extra tokens
+whisper_model_load: n_langs       = 100
+whisper_model_load:         MTL0 total size =  1623.92 MB
+whisper_model_load: model size    = 1623.92 MB
+whisper_backend_init_gpu: device 0: BLAS (type: 3)
+whisper_backend_init_gpu: device 1: MTL0 (type: 1)
+whisper_backend_init_gpu: found GPU device 1: MTL0 (type: 1, cnt: 0)
+whisper_backend_init_gpu: using MTL0 backend
+ggml_metal_init: allocating
+ggml_metal_init: found device: Apple M2 Pro
+ggml_metal_init: picking default device: Apple M2 Pro
+ggml_metal_init: use fusion         = true
+ggml_metal_init: use concurrency    = true
+ggml_metal_init: use graph optimize = true
+whisper_backend_init: using BLAS backend
+whisper_init_state: kv self size  =   10.49 MB
+whisper_init_state: kv cross size =   31.46 MB
+whisper_init_state: kv pad  size  =    7.86 MB
+whisper_init_state: compute buffer (conv)   =   37.69 MB
+whisper_init_state: compute buffer (encode) =   67.31 MB
+whisper_init_state: compute buffer (cross)  =   63.03 MB
+whisper_init_state: compute buffer (decode) =  100.04 MB
+read_audio_data: reading audio data from 'meetings/Old Bridge Township Council Meeting February 25th, 2025/work/audio.wav' ...
+read_audio_data: trying to decode with miniaudio
+
+system_info: n_threads = 8 / 10 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | 
+
+main: processing 'meetings/Old Bridge Township Council Meeting February 25th, 2025/work/audio.wav' (91437209 samples, 5714.8 sec), 8 threads, 1 processors, 5 beams + best of 5, lang = en, task = transcribe, timestamps = 1 ...
+
+
+[00:00:00.000 --> 00:00:29.980]   Thank you.
+[00:00:30.000 --> 00:00:59.980]   Thank you.
+[00:01:00.000 --> 00:01:29.980]   Thank you.
+[00:01:30.000 --> 00:01:59.980]   Thank you.
+[00:02:00.000 --> 00:02:29.980]   Thank you.
+[00:02:30.000 --> 00:02:59.980]   Thank you.
+[00:03:00.000 --> 00:03:29.980]   Thank you.
+[00:03:30.000 --> 00:03:59.980]   Thank you.
+[00:04:00.000 --> 00:04:29.980]   Thank you.
+[00:04:30.000 --> 00:04:59.980]   Good evening.
+[00:05:00.000 --> 00:05:06.160]   I'd like to call to order the Old Bridge Township February 25th, 2025 council meeting.
+[00:05:06.360 --> 00:05:11.140]   Please rise for a pledge of allegiance. Please remain standing for a moment of silence
+[00:05:11.140 --> 00:05:16.580]   and for our prayer. I pledge allegiance to the flag of the United States of America
+[00:05:16.580 --> 00:05:23.080]   and to the republic for which it stands, one nation, under God, individual, with liberty
+[00:05:23.080 --> 00:05:29.540]   and justice for all. As customary in this chamber, we stand for a moment to remember those who are
+[00:05:29.540 --> 00:05:35.200]   protecting our freedoms both here and abroad. For our first responders and for those who have made
+[00:05:35.200 --> 00:05:40.480]   the ultimate sacrifice for everyone suffering around the world, a moment of silence, please.
+[00:05:46.720 --> 00:05:48.780]   Mr. Pisciti, our prayer.
+[00:05:50.640 --> 00:05:56.540]   Dear Lord, bless thy servants in the Ministry of Public Affairs who serve you in this chamber.
+[00:05:57.140 --> 00:06:04.680]   give us quiet minds and hearts that we may hear your voice help us to know when to speak when to
+[00:06:04.680 --> 00:06:10.500]   be silent give us strength to oppose the wrong and uphold the right and grant that we have a
+[00:06:10.500 --> 00:06:16.840]   good conscience and soul at peace with thee and with one another amen amen please be seated
+[00:06:16.840 --> 00:06:30.960]   roll call councilman acetulli present councilwoman de caro here councilman de palma here
+[00:06:30.960 --> 00:06:41.000]   councilman desai councilman garcia present let the record reflect that councilman murphy is absent
+[00:06:41.000 --> 00:06:46.220]   Councilman Paschetti. Present. Council Vice President Dr. Greenberg-Belli. Present.
+[00:06:46.220 --> 00:06:50.360]   And Council President Sohar. Present. This meeting is being held in
+[00:06:50.360 --> 00:06:53.480]   conformance with the Open Public Meetings Act. Notice has been given to the
+[00:06:53.480 --> 00:06:58.500]   official newspapers of the Township on January 14, 2025 and has been posted in
+[00:06:58.500 --> 00:07:02.000]   public places. Next open public meeting for Township Council will be held on
+[00:07:02.000 --> 00:07:08.900]   Tuesday, March 11, 2025 at 7:30 p.m. Okay good evening everyone and welcome to
+[00:07:08.900 --> 00:07:14.720]   to our meeting, and we'll begin with the introduction of new police officers and promotions.
+[00:07:14.720 --> 00:07:17.780]   Very excited about this one.
+[00:07:17.780 --> 00:07:27.780]   Mayor and Chief.
+[00:07:27.780 --> 00:07:45.860]   good evening everyone it's truly a proud moment for me to stand before all of you today as chief
+[00:07:45.860 --> 00:07:52.500]   of police i'm honored to introduce our newly promoted officers as well as our newly hired
+[00:07:52.500 --> 00:07:58.740]   officers this is a significant milestone for both the department and the community and i'm thrilled
+[00:07:58.740 --> 00:08:04.740]   to share it with all of you before we begin i would like to provide the residents of old bridge
+[00:08:04.740 --> 00:08:07.860]   with an update on the current status of the old bridge police department
+[00:08:08.980 --> 00:08:14.740]   as many of you know already know public safety is always my top priority and i am and i am
+[00:08:14.740 --> 00:08:20.420]   incredibly passionate about ensuring the safety and well-being of our community every day we are
+[00:08:20.420 --> 00:08:26.780]   working tirelessly to uphold that commitment. In addition to maintaining
+[00:08:26.780 --> 00:08:32.000]   public safety, keeping our highways and roadways safe is also crucial. To further
+[00:08:32.000 --> 00:08:37.280]   this mission, we expanded our traffic safety unit and implemented an
+[00:08:37.280 --> 00:08:41.840]   aggressive driving detail. Our officers have been focused on identifying and
+[00:08:41.840 --> 00:08:49.020]   addressing aggressive drivers on our roadways. I personally have seen a
+[00:08:49.020 --> 00:08:53.160]   noticeable a noticeable improvement especially on Route 9 and I'm confident
+[00:08:53.160 --> 00:08:58.620]   that these efforts efforts are making a difference. Community policing is
+[00:08:58.620 --> 00:09:04.440]   equally important to us. Last year we were proud to re-institute our Youth
+[00:09:04.440 --> 00:09:09.300]   Police Academy and launch a brand new Senior Citizen Police Academy. Both
+[00:09:09.300 --> 00:09:14.320]   programs were a huge success and a lot of fun, fostering stronger connections
+[00:09:14.320 --> 00:09:18.600]   within our community. This year we plan to bring back both those academies along
+[00:09:18.600 --> 00:09:23.880]   with many other community-focused events to continue building those bonds.
+[00:09:23.880 --> 00:09:28.880]   Finally, I want to take a moment to express my deep gratitude to the men and women of
+[00:09:28.880 --> 00:09:31.000]   the Old Bridge Police Department.
+[00:09:31.000 --> 00:09:34.240]   They are out there every day working hard to keep us all safe.
+[00:09:34.240 --> 00:09:38.380]   Their dedication and commitment does not go unnoticed.
+[00:09:38.380 --> 00:09:43.080]   And I want to let them know how much we all appreciate their efforts.
+[00:09:43.080 --> 00:09:44.080]   Thank you all.
+[00:09:44.080 --> 00:09:49.380]   God bless the Old Bridge Police Department.
+[00:09:49.380 --> 00:09:59.000]   I'd just like to take a quick moment and thank Mayor Walker, our business administrator,
+[00:09:59.000 --> 00:10:06.640]   and our council for all their continued support and without that, you know, we couldn't be
+[00:10:06.640 --> 00:10:11.780]   moving forward and thriving and doing what we're doing, so thank you very much.
+[00:10:11.780 --> 00:10:27.660]   We'll bring our captains down.
+[00:10:27.660 --> 00:10:30.640]   James McCauley Jr., badge number 167.
+[00:10:30.640 --> 00:10:35.300]   Throughout his 28-year career with the Old Bridge Township Police Department, James McCauley
+[00:10:35.300 --> 00:10:39.060]   Jr. has been assigned to several areas of law enforcement.
+[00:10:39.060 --> 00:10:44.080]   He previously served the department as a patrol officer, school resource officer, and a detective
+[00:10:44.080 --> 00:10:45.820]   assigned to the identification unit.
+[00:10:46.320 --> 00:10:51.540]   In 2014, James was promoted to the rank of sergeant, and in 2021, to lieutenant.
+[00:10:52.180 --> 00:10:57.060]   He is currently assigned as the bureau commander for police administration.
+[00:10:57.920 --> 00:11:02.280]   It is a privilege tonight to recognize his dedication to the department with the promotion
+[00:11:02.280 --> 00:11:03.100]   to rank a captain.
+[00:11:03.100 --> 00:11:06.820]   I introduce you to Captain James McCauvin.
+[00:11:09.060 --> 00:11:24.540]   His twin, Michael Plohota, badge 190.
+[00:11:25.420 --> 00:11:29.980]   In January 2000, Michael Plohota was sworn in with the Old Bridge Police Department.
+[00:11:30.520 --> 00:11:36.180]   He began his career as a police officer and in 2003 was assigned to the Detective Bureau.
+[00:11:36.880 --> 00:11:39.840]   Michael was promoted to sergeant in 2014
+[00:11:39.840 --> 00:11:43.660]   and to the rank of lieutenant in August of 2022.
+[00:11:43.660 --> 00:11:45.800]   At that time, he served as bureau commander
+[00:11:45.800 --> 00:11:47.000]   of the Detective Bureau.
+[00:11:47.000 --> 00:11:50.520]   He is currently the bureau commander for patrol
+[00:11:50.520 --> 00:11:52.780]   and records divisions, as well as dispatch.
+[00:11:52.780 --> 00:11:54.700]   It is my honor to recognize his commitment
+[00:11:54.700 --> 00:11:56.480]   to the department and introduce you
+[00:11:56.480 --> 00:11:58.040]   to Captain Michael Blahut.
+[00:12:06.880 --> 00:12:08.680]   It's going to go down.
+[00:12:09.680 --> 00:12:11.080]   Don't go down, all right?
+[00:12:17.780 --> 00:12:19.160]   Bring up our lieutenants.
+[00:12:30.100 --> 00:12:32.940]   Joseph Gujan, badge number 196.
+[00:12:33.780 --> 00:12:39.280]   On July 21st, 2000, Joseph Gujan began his law enforcement career with the Old Bridge Police Department.
+[00:12:39.800 --> 00:12:43.820]   He served as a patrol officer prior to being assigned to the Detective Bureau in 2007.
+[00:12:44.700 --> 00:12:50.640]   Joseph was promoted to the rank of sergeant in 2018, and on Monday, February 24th, 2025,
+[00:12:51.260 --> 00:12:53.800]   he took the oath of office and was promoted to lieutenant.
+[00:12:53.800 --> 00:12:55.900]   He is currently assigned to the Detective Bureau.
+[00:12:56.380 --> 00:13:01.820]   Tonight, I am proud to introduce to you the department's newly promoted lieutenant, Joseph Gujan.
+[00:13:03.780 --> 00:13:14.640]   Herbert Doctors, badge 221.
+[00:13:15.320 --> 00:13:19.400]   Herb Doctors was sworn in with the police department in December of 2005.
+[00:13:19.900 --> 00:13:23.360]   He was assigned as a patrol officer until December 2016,
+[00:13:23.660 --> 00:13:26.980]   when he was reassigned to the police administration, where he's currently assigned.
+[00:13:27.420 --> 00:13:29.460]   In 2018, he was promoted to sergeant.
+[00:13:29.460 --> 00:13:32.880]   On February 24th, 2025, he was sworn in as lieutenant.
+[00:13:33.320 --> 00:13:36.160]   It is my honor to introduce to you, Lieutenant Herbert Dodgers.
+[00:14:03.320 --> 00:14:15.680]   Patrick Montagna badge 216 my brother on January 26 2004 Patrick Montagna was
+[00:14:15.680 --> 00:14:19.320]   sworn in as an officer with the old bridge police department he was assigned
+[00:14:19.320 --> 00:14:24.380]   as a patrol officer in 2013 Patrick was reassigned as a school resource officer
+[00:14:24.380 --> 00:14:28.560]   and is and the liaison between the board of education and the police department
+[00:14:28.560 --> 00:14:32.780]   in 2017 he was appointed as a detective with the juvenile division and
+[00:14:32.780 --> 00:14:37.660]   and continue continues to work closely with the board of education and oversees the school
+[00:14:37.660 --> 00:14:42.940]   resource program it is my honor to introduce to you my brother newly promoted sergeant patrick
+[00:14:53.500 --> 00:15:00.700]   phil belgio badge 20 217. phil belgio began his law enforcement career when he took his off
+[00:15:00.700 --> 00:15:07.660]   his oath of office on january 26 2004 philip served as a patrol officer within the patrol
+[00:15:07.660 --> 00:15:13.660]   bureau until his reassignment and appointment to the detective bureau in 2024 his assignment within
+[00:15:13.660 --> 00:15:19.260]   the detective bureau included six years within the narcotics division with his promotion to sergeant
+[00:15:19.260 --> 00:15:23.340]   philip philip continues his assignment with the detective bureau i am proud to introduce
+[00:15:23.340 --> 00:15:29.260]   to you tonight sergeant philip belgio
+[00:15:30.700 --> 00:15:36.880]   Gregory Gouy, badge 225.
+[00:15:36.880 --> 00:15:42.580]   On January 26, 2006, Gregory Gouy took his office with the Old Bridge Police Department.
+[00:15:42.580 --> 00:15:47.680]   He began his law enforcement career with the patrol bureau, and with his recent promotion
+[00:15:47.680 --> 00:15:51.200]   to sergeant, serves as a supervisor within the patrol bureau.
+[00:15:51.200 --> 00:15:54.700]   Gregory's promotion to sergeant was administered on February 24, 2025.
+[00:15:54.700 --> 00:15:58.580]   It is my privilege tonight to introduce to you, Sergeant Gregory Gouy.
+[00:16:00.700 --> 00:16:12.660]   I'm going to introduce our new officers.
+[00:16:13.040 --> 00:16:14.260]   We have three here tonight.
+[00:16:14.640 --> 00:16:19.640]   We have currently five that we hired, but two are ready to go probably next week.
+[00:16:29.580 --> 00:16:37.920]   Jagpreet Carr, badge 306. On January 31st, 2025, Jagpreet Carr took her oath of office within
+[00:16:37.920 --> 00:16:42.620]   the department. Prior to coming to Old Bridge, Jag was employed as a full-time police officer
+[00:16:42.620 --> 00:16:47.180]   with the Plainsboro Police Department. She previously served as a sheriff officer with
+[00:16:47.180 --> 00:16:52.160]   the Somerset County Sheriff's Department. Jag attended Montclair State University and holds a
+[00:16:52.160 --> 00:16:57.080]   bachelor's degree in justice studies. She's currently in training with the department's
+[00:16:57.080 --> 00:17:02.100]   Field Training Program, I am pleased to welcome to the department and introduce Jack Pree-Kar.
+[00:17:12.320 --> 00:17:20.780]   Brandon Grover, badge 307. Brandon was sworn in on February 18th, 2025. Prior to joining the
+[00:17:20.780 --> 00:17:24.900]   Old Bridge Police Department, Brandon served with the Spotswood Police Department. He holds an
+[00:17:24.900 --> 00:17:29.100]   associate's degree in mechanical engineering from Middlesex County College.
+[00:17:29.100 --> 00:17:33.180]   Brandon also served as a special law enforcement officer class 2 for the
+[00:17:33.180 --> 00:17:36.820]   Janesburg Police Department and the Spotswood Police Department prior to
+[00:17:36.820 --> 00:17:41.940]   becoming a full-time officer. I'm pleased to introduce to you Brandon Grover and
+[00:17:41.940 --> 00:17:45.180]   welcome him to our department.
+[00:17:53.180 --> 00:17:58.180]   Michael Sansone, badge number 308. Michael Sansone was also sworn in on
+[00:17:58.180 --> 00:18:03.440]   February 18th, 2025. Michael previously served as a full-time police officer with
+[00:18:03.440 --> 00:18:08.060]   the Janesburg Police Department. He holds an associate's degree in science from
+[00:18:08.060 --> 00:18:11.700]   Brookdale Community College. Prior to his employment with the Janesburg Police
+[00:18:11.700 --> 00:18:15.740]   Department, Michael served as a special law enforcement officer, class two and
+[00:18:15.740 --> 00:18:19.400]   class one with the Seaside Heights Police Department. I am pleased to welcome to
+[00:18:19.400 --> 00:18:36.720]   the department, introduce to you Michael Sensel. Good evening. We were out without a police chief
+[00:18:36.720 --> 00:18:42.740]   for a few years, and in March of last year, Chief Montaga took over, and we are so committed,
+[00:18:42.880 --> 00:18:47.260]   our council, myself, our administration, and Chief Montaga, to build our police department.
+[00:18:47.260 --> 00:18:49.980]   We're going to continue to build it, make it stronger.
+[00:18:50.120 --> 00:18:52.840]   And our number one priority is to keep Old Bridge safe.
+[00:18:53.000 --> 00:18:54.580]   So that's what we're here to do.
+[00:18:55.000 --> 00:18:55.400]   Yes.
+[00:18:55.480 --> 00:19:02.380]   And I just want to say congratulations to our new officers, our newly elevated officers,
+[00:19:02.580 --> 00:19:03.040]   promotions.
+[00:19:03.520 --> 00:19:07.820]   And thank you, council, for all your support for our police department.
+[00:19:08.040 --> 00:19:10.100]   I just want to have a big round of applause for our police.
+[00:19:17.260 --> 00:19:23.440]   And thank you, Chief Montaga, for all your hard work.
+[00:19:23.440 --> 00:19:26.440]   Thank you.
+[00:19:26.440 --> 00:19:44.820]   Congratulations to everyone.
+[00:19:44.820 --> 00:19:48.900]   I think the council all feels the same, and everyone knows where our heart is.
+[00:19:49.000 --> 00:19:53.520]   It's here with the Ulbridge PD, and we're so happy that we have the new officers,
+[00:19:53.880 --> 00:19:56.880]   and we're so pleased that the officers were promoted.
+[00:19:57.140 --> 00:20:00.340]   This is a really, really good time in Ulbridge,
+[00:20:00.340 --> 00:20:05.060]   and I think Chief Montagna has set a really, really good path for us,
+[00:20:05.200 --> 00:20:08.880]   and I'm hoping that this is just the start of many more promotions
+[00:20:08.880 --> 00:20:11.600]   and many more new police officers.
+[00:20:11.800 --> 00:20:13.600]   We really are dedicated to you guys.
+[00:20:13.700 --> 00:20:16.380]   It's the residents that are very important to us.
+[00:20:16.480 --> 00:20:17.860]   Thank you all so much.
+[00:20:27.500 --> 00:20:28.460]   Yeah, yeah.
+[00:20:28.680 --> 00:20:31.780]   At this point, we're going to now go into the body of the meeting.
+[00:20:32.140 --> 00:20:34.520]   So if anyone would like to stay, you're welcome.
+[00:20:34.520 --> 00:20:41.160]   But if anyone decides that they'd like to, you know, take their leave for the evening,
+[00:20:41.640 --> 00:20:42.520]   go right ahead.
+[00:20:43.700 --> 00:20:52.460]   you're lucky have a good night enjoy have a good one guys thank you very much
+[00:21:13.700 --> 00:21:35.980]   you'll remember it and be a little more day dreaming right yep yeah I do it by shop right
+[00:21:35.980 --> 00:21:39.000]   the old shop right yeah by that forest right
+[00:21:39.000 --> 00:21:41.120]   That is right there, right there.
+[00:21:41.120 --> 00:21:42.540]   You know, when you know what's going to happen,
+[00:21:42.540 --> 00:21:44.320]   it's really, I don't know.
+[00:22:09.000 --> 00:22:38.980]   Thank you.
+[00:22:39.000 --> 00:23:08.980]   Thank you.
+[00:23:09.000 --> 00:23:38.860]   All right well, we're going to now get back to the body of the
+[00:23:38.860 --> 00:23:43.420]   meeting once again congratulations to everyone in the police department we're
+[00:23:43.420 --> 00:23:49.300]   all very old bridge proud okay just as an announcement the public hearing h1 the
+[00:23:49.300 --> 00:23:56.720]   performance bond release wah-wah trash enclosure 177 route 34 Matawan store
+[00:23:56.720 --> 00:24:07.460]   number 934 - block 4230 lot 3 application number 32 - 15 Z carried to
+[00:24:07.460 --> 00:24:14.140]   March 11th, 2025, council meeting without further notice.
+[00:24:14.860 --> 00:24:22.320]   Yes, we, Council President, we had an issue where both our engineer and our assistant
+[00:24:22.320 --> 00:24:24.900]   engineer could not be available for tonight's meeting.
+[00:24:24.980 --> 00:24:25.200]   Right.
+[00:24:25.200 --> 00:24:31.880]   So we asked if we could please carry this to the March 11th meeting so that they could
+[00:24:31.880 --> 00:24:39.380]   be present, and Wawa was in agreement, so they will not be required, though, to republish
+[00:24:39.380 --> 00:24:40.180]   any of this.
+[00:24:40.500 --> 00:24:40.820]   Okay.
+[00:24:41.200 --> 00:24:41.540]   All right.
+[00:24:41.600 --> 00:24:46.520]   So, for anyone out there that was interested in that, it is being postponed and moved to
+[00:24:46.520 --> 00:24:47.380]   March 11th.
+[00:24:47.380 --> 00:24:47.700]   Okay?
+[00:24:48.120 --> 00:24:48.520]   All right.
+[00:24:48.580 --> 00:24:49.080]   Very good.
+[00:24:49.580 --> 00:24:49.900]   Okay.
+[00:24:49.960 --> 00:24:51.840]   Now, we'll go on to the bill list.
+[00:24:52.060 --> 00:24:52.840]   Mr. Garcia.
+[00:24:56.740 --> 00:24:57.180]   Okay.
+[00:24:57.580 --> 00:24:59.460]   Well, you knew we had bills, right?
+[00:24:59.620 --> 00:24:59.840]   Okay.
+[00:24:59.920 --> 00:25:00.320]   I got it.
+[00:25:00.320 --> 00:25:01.740]   I knew we'd find it somewhere.
+[00:25:01.780 --> 00:25:11.620]   all righty then well thank you uh bill list as of february 25 2025 accounts payable february 25
+[00:25:11.620 --> 00:25:25.060]   2025 23 million 473 thousand 652 dollars and 31 cents payroll february 14 20 25 1 million 232
+[00:25:25.060 --> 00:25:37.680]   $22,655.54. Payroll overtime, February 14, 2025, $37,018.79, and that completes my report.
+[00:25:37.900 --> 00:25:43.820]   Thank you. Great. Thank you, Mr. Garcia. Anna, can we have a breakdown, please, of the overtime? Yes.
+[00:25:44.420 --> 00:25:52.820]   We did not have any major upticks in our overtime for this payroll. The police overtime was $21,144.31.
+[00:25:52.820 --> 00:26:14.140]   cents, deduct grants $7,993.73, deduct ETO $8,110.91, for a total of $5,039.67.
+[00:26:14.680 --> 00:26:20.120]   We have two officers on light duty, and as you can see today, we have a pretty good force
+[00:26:20.120 --> 00:26:21.680]   out there, so thank you.
+[00:26:22.680 --> 00:26:24.020]   All right, thank you very much.
+[00:26:24.300 --> 00:26:25.320]   Do I have a motion?
+[00:26:25.820 --> 00:26:26.180]   Moved.
+[00:26:26.500 --> 00:26:30.380]   Okay, moved by Mr. De Palma, seconded by Dr. Greenberg-Belli.
+[00:26:31.520 --> 00:26:32.280]   Roll call.
+[00:26:32.420 --> 00:26:33.420]   Councilman Asatouli?
+[00:26:33.440 --> 00:26:33.720]   Yes.
+[00:26:34.320 --> 00:26:35.380]   Councilwoman DeCaro?
+[00:26:35.940 --> 00:26:36.320]   Yes.
+[00:26:36.660 --> 00:26:37.640]   Councilman De Palma?
+[00:26:37.840 --> 00:26:38.160]   Yes.
+[00:26:38.380 --> 00:26:39.360]   Councilman Desai?
+[00:26:39.520 --> 00:26:39.860]   Yes.
+[00:26:40.140 --> 00:26:41.000]   Councilman Garcia?
+[00:26:41.400 --> 00:26:41.680]   Yes.
+[00:26:41.920 --> 00:26:42.940]   Councilman Pascati?
+[00:26:44.440 --> 00:26:45.600]   Off the dais.
+[00:26:46.600 --> 00:26:48.840]   Council Vice President, Dr. Greenberg-Belli?
+[00:26:49.220 --> 00:26:49.540]   Yes.
+[00:26:50.080 --> 00:26:51.620]   - And Council Vice President, I'm sorry,
+[00:26:51.620 --> 00:26:52.840]   Council President Sohar.
+[00:26:52.840 --> 00:26:53.680]   - Yes.
+[00:26:53.680 --> 00:26:54.520]   - Seven yeses.
+[00:26:54.520 --> 00:26:56.740]   - Okay, next will be budget items,
+[00:26:56.740 --> 00:27:00.260]   calendar year 2025 budget introduction.
+[00:27:00.260 --> 00:27:03.800]   - So this is resolution approving introduction
+[00:27:03.800 --> 00:27:06.560]   of calendar year 2025 budget
+[00:27:06.560 --> 00:27:11.560]   under total general appropriations of $73,368,537
+[00:27:15.900 --> 00:27:18.160]   and to set the public hearing for the budget
+[00:27:18.160 --> 00:27:20.480]   for April 8th, 2025.
+[00:27:21.680 --> 00:27:22.520]   - Thank you.
+[00:27:33.740 --> 00:27:35.000]   - Okay, good evening.
+[00:27:37.120 --> 00:27:38.360]   - Good evening.
+[00:27:38.360 --> 00:27:40.840]   I will get this started.
+[00:27:40.840 --> 00:27:43.100]   I am pleased to introduce this year's Township Budget,
+[00:27:43.100 --> 00:27:46.080]   a financial plan that reflects both the challenges we faced
+[00:27:46.080 --> 00:27:48.640]   and our continued commitment to fiscal responsibility
+[00:27:48.640 --> 00:27:50.580]   and essential services.
+[00:27:50.580 --> 00:27:52.580]   This year, like many municipalities,
+[00:27:52.580 --> 00:27:54.560]   we have navigated economic pressures
+[00:27:54.560 --> 00:27:56.940]   that have tested our ability to maintain a balanced budget
+[00:27:56.940 --> 00:28:00.400]   while still providing the services our residents rely on.
+[00:28:00.400 --> 00:28:02.100]   We have seen a significant increase
+[00:28:02.100 --> 00:28:05.940]   in the cost of non-discretionary items,
+[00:28:05.940 --> 00:28:09.340]   including health benefits and pension obligations,
+[00:28:09.340 --> 00:28:11.320]   both of which are essential
+[00:28:11.320 --> 00:28:13.100]   to supporting our dedicated employees,
+[00:28:13.100 --> 00:28:15.460]   but come at a higher financial burden.
+[00:28:15.460 --> 00:28:18.420]   Furthermore, our new recycling contract with the county,
+[00:28:18.420 --> 00:28:20.480]   which was roughly a $4,000 increase
+[00:28:20.480 --> 00:28:22.460]   over our previous contract,
+[00:28:22.460 --> 00:28:25.280]   though still significantly less than if it were to go private,
+[00:28:25.280 --> 00:28:28.420]   has added additional costs that we must absorb.
+[00:28:28.420 --> 00:28:31.320]   Despite these challenges, we have worked diligently
+[00:28:31.320 --> 00:28:33.160]   to control expenditures where possible,
+[00:28:33.160 --> 00:28:34.960]   explore cost-saving measures,
+[00:28:34.960 --> 00:28:38.620]   and seek alternative revenue sources
+[00:28:38.620 --> 00:28:41.620]   to lessen the impact on taxpayers.
+[00:28:41.620 --> 00:28:44.260]   Our goal is, and continues to be,
+[00:28:44.260 --> 00:28:47.000]   to ensure that we continue providing quality services
+[00:28:47.000 --> 00:28:50.300]   while maintaining long-term financial stability.
+[00:28:50.300 --> 00:28:52.780]   We welcome your input and look forward to working together
+[00:28:52.780 --> 00:28:54.900]   to make the best financial decisions
+[00:28:54.900 --> 00:28:57.040]   for our township and its future.
+[00:28:57.040 --> 00:28:58.980]   At this time, I will pass it over to Dawn,
+[00:28:58.980 --> 00:29:01.560]   our CFO and Director of Finance.
+[00:29:01.560 --> 00:29:03.360]   - Welcome Dawn.
+[00:29:03.360 --> 00:29:04.660]   - Thank you, Anna.
+[00:29:04.660 --> 00:29:06.200]   Good evening.
+[00:29:06.200 --> 00:29:09.140]   Tonight we're asking council to introduce the budget.
+[00:29:09.140 --> 00:29:10.580]   As you know, we say every year,
+[00:29:10.580 --> 00:29:13.020]   it's really an all-year process,
+[00:29:13.020 --> 00:29:16.080]   but it began with the departments back in August,
+[00:29:16.080 --> 00:29:18.700]   submitting their request to administration.
+[00:29:18.700 --> 00:29:20.860]   We held meetings in October,
+[00:29:20.860 --> 00:29:25.000]   and then a second round in January to finalize everything.
+[00:29:26.200 --> 00:29:30.680]   I'd really like to thank Vicki, who's here tonight,
+[00:29:30.680 --> 00:29:32.960]   and really our entire finance staff,
+[00:29:32.960 --> 00:29:35.580]   because without them, without the department heads
+[00:29:35.580 --> 00:29:36.860]   and the managers, you know,
+[00:29:36.860 --> 00:29:39.060]   we would not be able to put this together.
+[00:29:40.920 --> 00:29:41.920]   Thank you.
+[00:29:41.920 --> 00:29:43.340]   It's important that we take care
+[00:29:43.340 --> 00:29:44.980]   of our financial planning early
+[00:29:44.980 --> 00:29:46.640]   so the departments can operate
+[00:29:46.640 --> 00:29:50.040]   and make decisions in a timely fashion.
+[00:29:50.040 --> 00:29:52.140]   Many years ago when I first started,
+[00:29:52.140 --> 00:29:53.540]   we weren't adopting the budget
+[00:29:53.540 --> 00:29:56.620]   until six, seven, eight months into the year.
+[00:29:56.620 --> 00:30:00.160]   And you can't go on temporary for that long.
+[00:30:01.280 --> 00:30:05.780]   So without further ado, the 2025 municipal budget
+[00:30:05.780 --> 00:30:07.980]   as total general appropriations,
+[00:30:07.980 --> 00:30:24.080]   excluding the municipal library of $69,309,994 compared to $68,885,255 in the 2024 budget as
+[00:30:24.080 --> 00:30:30.960]   modified. That does not include that $7 million emergency appropriation that, you know, that would
+[00:30:30.960 --> 00:30:39.380]   skew things greatly. The proposed tax rate for municipal purposes for 2025 is estimated to be
+[00:30:39.380 --> 00:30:50.020]   1.030, which reflects a 1.67% increase over 2024. So for an average home in Old Bridge assessed at
+[00:30:50.020 --> 00:30:57.440]   $157,373, there is a proposed municipal tax increase of $27.
+[00:30:59.280 --> 00:31:14.300]   It's important to note that we are a service industry, and our budget, employee-related costs, salaries, benefits, payroll taxes, comprise just under 64% of the budget.
+[00:31:15.220 --> 00:31:24.920]   Our 2025 budget does include funding for two new full-time positions, a patrol officer in the police department, and a laborer in public works.
+[00:31:25.700 --> 00:31:39.580]   It also takes into account some of the proposed contract changes that we're looking to really help recruit and retain qualified police officers, such as you saw here tonight.
+[00:31:43.900 --> 00:31:51.300]   As Anna had mentioned, we have seen significant increases in some of our costs that we really can't control.
+[00:31:51.800 --> 00:31:56.380]   Obviously, there's always insurance, including health and liability insurance.
+[00:31:57.760 --> 00:32:00.800]   Pension costs, which come down from the state.
+[00:32:01.480 --> 00:32:12.600]   PERS, the employer contribution, increased by 8.34%, and PFRS by 18.25%, which equates
+[00:32:12.600 --> 00:32:14.160]   to just over $800,000.
+[00:32:15.840 --> 00:32:25.300]   Also, the recycling contract, we contract with MCIA, their five-year contract is up at the end of March.
+[00:32:25.620 --> 00:32:31.340]   We were just notified, what, less than two weeks ago what the actual amounts would be,
+[00:32:31.480 --> 00:32:37.540]   and it's about a 39% increase that goes into effect starting April of 2025.
+[00:32:39.440 --> 00:32:45.180]   The Township Administration will schedule three budget subcommittee workshops in March.
+[00:32:45.180 --> 00:32:51.740]   we're still working on finalizing the dates they'll be held at 6 p.m. in room 201 on the
+[00:32:51.740 --> 00:32:58.700]   second floor at these meetings the budget is discussed in great detail we go line by line
+[00:32:58.700 --> 00:33:05.080]   through the budget the meetings will be advertised in the home news tribune posted on the township
+[00:33:05.080 --> 00:33:12.640]   website and they are open to the public a formal presentation and public hearing will occur at the
+[00:33:12.640 --> 00:33:19.400]   april 8th council meeting and by the end of the week the budget documents will be available for
+[00:33:19.400 --> 00:33:25.600]   review at the library township clerk's office and finance department and also on our website
+[00:33:25.600 --> 00:33:32.360]   next i do just want to touch on because i did talk about those significant increases
+[00:33:32.360 --> 00:33:38.580]   as you know we've talked about in the past we are subject to two caps by the state
+[00:33:38.580 --> 00:33:46.720]   one is the tax levy cap which requires each municipality to limit the local government
+[00:33:46.720 --> 00:33:52.260]   units amount to be raised by taxation by no more than two percent of the prior year levy
+[00:33:52.260 --> 00:33:59.620]   with specific exceptions they allow for health benefits pensions low sap capital improvements
+[00:33:59.620 --> 00:34:12.120]   and debt service. So for 2025, we are under the tax levy cap by $625,667. The appropriation cap,
+[00:34:12.960 --> 00:34:20.100]   the state sets an automatic increase every year, and it can be up to 2.5%, obviously,
+[00:34:20.100 --> 00:34:28.760]   with that cost of everything. They set it at 2.5% for 2025. There is on tonight's agenda a cap
+[00:34:28.760 --> 00:34:34.060]   index ordinance that we do every year. This allows the township to increase their final
+[00:34:34.060 --> 00:34:43.720]   appropriations subject to the cap to the statutory permitted 3.5%. Now, when we're talking 39%
+[00:34:43.720 --> 00:34:51.480]   recycling, 18.25 pension, but yet we have to stick to this too in this three and a half,
+[00:34:52.180 --> 00:34:58.340]   which is very difficult. The second thing that the ordinance does allow, it allows the township
+[00:34:58.340 --> 00:35:04.260]   to bank the difference between the final budget appropriation subject to the cap and the colo when
+[00:35:04.260 --> 00:35:11.700]   the difference is not appropriated as part of the final budget for 2025 we are under the appropriation
+[00:35:11.700 --> 00:35:17.940]   cap by the skin of our teeth um sixteen thousand seven hundred thirty six dollars and eighty four
+[00:35:17.940 --> 00:35:24.420]   cents um and speaking to the auditor last week this is a problem with many of his clients trying
+[00:35:24.420 --> 00:35:31.640]   to stay under because the cost of everything is going up and you know so this is a problem
+[00:35:31.640 --> 00:35:38.000]   you know going forward and will be a statewide problem finally on tonight's agenda we have two
+[00:35:38.000 --> 00:35:44.680]   bond ordinances one for general improvements and one for arena detail of the projects was provided
+[00:35:44.680 --> 00:35:51.140]   tonight a presentation on capital will also be on the april 8th meeting with public hearing and
+[00:35:51.140 --> 00:35:57.760]   hopefully adoption of the ordinances uh doing this early it allows um the departments to go
+[00:35:57.760 --> 00:36:03.120]   out to bid earlier than other municipalities and get better pricing on our capital projects
+[00:36:03.120 --> 00:36:09.180]   so tonight we're asking the township council to introduce the budget so we could keep the process
+[00:36:09.180 --> 00:36:15.760]   moving i know tonight's your first time seeing it but as in the past you know you have a couple
+[00:36:15.760 --> 00:36:21.680]   weeks to you know mull it over we have our subcommittee meetings and if you have any questions
+[00:36:21.680 --> 00:36:27.760]   i know myself and anna are available to answer thank you
+[00:36:35.280 --> 00:36:42.480]   this process as dawn says takes a long time it began in august many many meetings uh to get this
+[00:36:42.480 --> 00:36:47.200]   budget, and I think it's a pretty good budget considering all the obstacles we
+[00:36:47.200 --> 00:36:50.760]   faced with the many increases that are totally out of our control. The health
+[00:36:50.760 --> 00:36:55.440]   care went up substantially, the pensions. We have a lot of state mandates. Like, as
+[00:36:55.440 --> 00:37:00.780]   you know, OPRA is a big problem. It forces a lot of employees to work full-time
+[00:37:00.780 --> 00:37:05.760]   with the OPRA requests, and I want to thank all the department heads for all
+[00:37:05.760 --> 00:37:11.720]   their hard work. Dawn, Vicki, and Anna for all their work that they put into this
+[00:37:11.720 --> 00:37:14.960]   budget because it takes many many hours and now we're handing the budget over to
+[00:37:14.960 --> 00:37:18.740]   you and we have like till April 8th we have the subcommittees you can go over
+[00:37:18.740 --> 00:37:26.240]   at line item by line if you have any questions what is in your hands now okay
+[00:37:26.240 --> 00:37:32.300]   well I'd like to ask for a motion to introduce the budget move it okay move
+[00:37:32.300 --> 00:37:38.780]   by mr. De Palma second by mr. Asatouli roll call councilman Asatouli yes
+[00:37:38.780 --> 00:37:39.780]   Yes.
+[00:37:39.780 --> 00:37:40.780]   Councilwoman DeCaro?
+[00:37:40.780 --> 00:37:41.780]   Yes.
+[00:37:41.780 --> 00:37:42.780]   Councilman DePalma?
+[00:37:42.780 --> 00:37:43.780]   Yes.
+[00:37:43.780 --> 00:37:44.780]   Councilman Desai?
+[00:37:44.780 --> 00:37:45.780]   Yes.
+[00:37:45.780 --> 00:37:46.780]   Councilman Garcia?
+[00:37:46.780 --> 00:37:47.780]   Yes.
+[00:37:47.780 --> 00:37:48.780]   Councilman Pasquette?
+[00:37:48.780 --> 00:37:49.780]   Yes.
+[00:37:49.780 --> 00:37:50.780]   Council Vice President Dr. Greenberg-Belle?
+[00:37:50.780 --> 00:37:51.780]   Yes.
+[00:37:51.780 --> 00:37:52.780]   Council President Sohar?
+[00:37:52.780 --> 00:37:53.780]   Yes.
+[00:37:53.780 --> 00:37:54.780]   Eight yeses.
+[00:37:54.780 --> 00:37:59.780]   Public hearing is set for April 8th, 2025.
+[00:37:59.780 --> 00:38:05.780]   Next will be calendar year 2025, budget to be read by title only at public hearing.
+[00:38:05.780 --> 00:38:08.780]   Can we have a motion, please?
+[00:38:08.780 --> 00:38:09.780]   Move it.
+[00:38:09.780 --> 00:38:11.780]   Moved by Councilman De Palma.
+[00:38:11.780 --> 00:38:12.780]   Moved.
+[00:38:12.780 --> 00:38:13.780]   Second.
+[00:38:13.780 --> 00:38:16.780]   By Council Vice President Dr. Greenberg-Belli.
+[00:38:16.780 --> 00:38:17.780]   Roll call.
+[00:38:17.780 --> 00:38:18.780]   Councilman Asatouli.
+[00:38:18.780 --> 00:38:19.780]   Yes.
+[00:38:19.780 --> 00:38:20.780]   Councilwoman DeCaro.
+[00:38:20.780 --> 00:38:21.780]   Yes.
+[00:38:21.780 --> 00:38:22.780]   Councilman De Palma.
+[00:38:22.780 --> 00:38:23.780]   Yes.
+[00:38:23.780 --> 00:38:24.780]   Councilman Desai.
+[00:38:24.780 --> 00:38:25.780]   Yes.
+[00:38:25.780 --> 00:38:26.780]   Councilman Garcia.
+[00:38:26.780 --> 00:38:27.780]   Yes.
+[00:38:27.780 --> 00:38:28.780]   Councilman Paschetti.
+[00:38:28.780 --> 00:38:29.780]   Yes.
+[00:38:29.780 --> 00:38:30.780]   Council Vice President Dr. Greenberg-Belli.
+[00:38:30.780 --> 00:38:31.780]   Yes.
+[00:38:31.780 --> 00:38:32.780]   And Council President Sohar.
+[00:38:32.780 --> 00:38:33.780]   Yes.
+[00:38:35.780 --> 00:38:43.580]   Next is Resolution Approving the Governing Body Certification of Compliance with the
+[00:38:43.580 --> 00:38:50.020]   United States Equal Employment Opportunity Commission's Enforcement Guidance on the
+[00:38:50.020 --> 00:38:57.460]   Consideration of Arrest and Conviction Records in Employment Decisions under Title VII of
+[00:38:57.460 --> 00:39:08.160]   Civil Rights Act of 1964. Do we have a motion? Okay, moved by Mr. De Palma, seconded by Mr.
+[00:39:08.160 --> 00:39:14.940]   Assetulli. Roll call. Councilman Assetulli. Yes. Councilwoman DeCaro. Yes. Councilman De Palma. Yes.
+[00:39:14.940 --> 00:39:21.180]   Councilman Desai. Yes. Councilman Garcia. Yes. Councilman Pasquetti. Yes. Council Vice President
+[00:39:21.180 --> 00:39:22.180]   Dr. Greenberg-Belli.
+[00:39:22.180 --> 00:39:23.180]   Yes.
+[00:39:23.180 --> 00:39:24.180]   Council President Sohar.
+[00:39:24.180 --> 00:39:25.180]   Yes.
+[00:39:25.180 --> 00:39:37.180]   Ordinance establishing the Municipal Budget Appropriation Limits and a Cap Bank NJSA 40A:4-45.14
+[00:39:37.180 --> 00:39:40.180]   for calendar year 2025.
+[00:39:40.180 --> 00:39:42.180]   Do I have a motion?
+[00:39:42.180 --> 00:39:43.180]   Second.
+[00:39:43.180 --> 00:39:44.180]   Okay.
+[00:39:44.180 --> 00:39:46.180]   Motion by Mr. Asatouli.
+[00:39:46.180 --> 00:39:48.180]   Second by Dr. Greenberg-Belli.
+[00:39:48.180 --> 00:39:49.180]   Roll call.
+[00:39:49.180 --> 00:39:50.180]   Councilman Asatouli.
+[00:39:50.180 --> 00:39:51.180]   Yes.
+[00:39:51.180 --> 00:40:06.660]   Councilwoman Decaro. Yes. Councilman De Palma. Yes. Councilman Desai. Yes. Councilman Garcia. Yes. Councilman Paschetti. Yes. Council Vice President Dr. Greenberg-Belli. Yes. Council President Sohar. Yes. Public hearing set for March 11, 2025.
+[00:40:07.440 --> 00:40:28.900]   Bond ordinance providing an appropriation of $75,000 for various arena improvements in and by the Township of Old Bridge in the County of Middlesex, New Jersey, and authorizing the issuance of $71,200 in bonds or notes for the Township for financing part of this appropriation.
+[00:40:30.400 --> 00:40:31.080]   Second.
+[00:40:31.540 --> 00:40:34.100]   Moved by, was it Mr. Desai?
+[00:40:34.340 --> 00:40:34.620]   Okay.
+[00:40:34.900 --> 00:40:36.600]   Second by Mr. De Palma.
+[00:40:36.720 --> 00:40:36.940]   Yep.
+[00:40:37.440 --> 00:40:55.160]   Roll call. Councilman Asatouli? Yes. Councilwoman DeCaro? Yes. Councilman DePalma? Yes. Councilman Desai? Yes. Councilman Garcia? Yes. Councilman Paschetti? Yes. Council Vice President Dr. Greenberg-Belli? Yes. Council President Sohar? Yes. Public hearing set for April 8th, 2025.
+[00:40:55.680 --> 00:41:18.640]   Bond ordinance providing an appropriation of $6,105,000 for various improvements in and by the Township of Old Bridge in the County of Middlesex, New Jersey, and authorizing the issuance of $5,086,600 in bonds or notes for the Township for financing part of the appropriation.
+[00:41:19.040 --> 00:41:19.800]   Do I have a motion?
+[00:41:19.960 --> 00:41:20.320]   Move it.
+[00:41:20.740 --> 00:41:24.860]   Moved by Dr. Greenberg-Belli, second by Mr. Asatuli.
+[00:41:24.860 --> 00:41:49.060]   Roll call. Councilman Asatullo. Yes. Councilwoman DeCaro. Yes. Councilman DePalma. Yes. Councilman Desai. Yes. Councilman Garcia. Yes. Councilman Paschetti. Yes. Council Vice President Dr. Greenberg-Belli. Yes. Council President Sohar. Yes. Public hearing set for April 8th, 2025. Okay. Thank you very much. Thank you. Thank you. Thank you, girls.
+[00:41:50.920 --> 00:41:57.080]   Ordinance for first reading, FR1, Ordinance of the Township of Old Bridge, County of Middlesex,
+[00:41:57.200 --> 00:42:04.860]   State of New Jersey, amending Chapter 5, Article 13, Department of Police of the Code of the
+[00:42:04.860 --> 00:42:12.980]   Township of Old Bridge by amending 5-109D-1B, Extra Duty Assignments.
+[00:42:13.540 --> 00:42:14.580]   Do I have a move?
+[00:42:15.420 --> 00:42:19.320]   Moved by Dr. Greenberg-Belli, second by Mr. Asatouli.
+[00:42:19.320 --> 00:42:20.320]   Okay.
+[00:42:20.320 --> 00:42:21.320]   Roll call.
+[00:42:21.320 --> 00:42:22.320]   Councilman Asatuli?
+[00:42:22.320 --> 00:42:23.320]   Yes.
+[00:42:23.320 --> 00:42:24.320]   Councilwoman DeCaro?
+[00:42:24.320 --> 00:42:25.320]   Yes.
+[00:42:25.320 --> 00:42:26.320]   Councilman DePalma?
+[00:42:26.320 --> 00:42:27.320]   Yes.
+[00:42:27.320 --> 00:42:28.320]   Councilman Desai?
+[00:42:28.320 --> 00:42:29.320]   Yes.
+[00:42:29.320 --> 00:42:30.320]   Councilman Garcia?
+[00:42:30.320 --> 00:42:31.320]   Yes.
+[00:42:31.320 --> 00:42:32.320]   Councilman Paschetti?
+[00:42:32.320 --> 00:42:33.320]   Yes.
+[00:42:33.320 --> 00:42:34.320]   Council Vice President Dr. Greenberg-Belli?
+[00:42:34.320 --> 00:42:35.320]   Yes.
+[00:42:35.320 --> 00:42:36.320]   Council President Sohar?
+[00:42:36.320 --> 00:42:37.320]   Yes.
+[00:42:37.320 --> 00:42:39.320]   Public hearing set for March 11, 2025.
+[00:42:39.320 --> 00:42:40.320]   Okay.
+[00:42:40.320 --> 00:42:41.320]   Next consent agenda.
+[00:42:41.320 --> 00:42:44.320]   I'd like a motion and a second, and then I'll bring it back with separation.
+[00:42:44.320 --> 00:42:45.320]   Move it.
+[00:42:45.320 --> 00:42:48.980]   Moved by Dr. Greenberg-Belli, seconded by Mr. Asatouli.
+[00:42:50.080 --> 00:42:52.380]   Councilman Asatouli, any items for separation?
+[00:42:52.800 --> 00:42:53.360]   No, thank you.
+[00:42:54.060 --> 00:42:55.020]   Councilwoman DeCaro?
+[00:42:55.800 --> 00:42:56.300]   No, thank you.
+[00:42:56.660 --> 00:42:57.640]   Councilman DePalma?
+[00:42:57.880 --> 00:42:58.580]   None, thank you.
+[00:42:58.940 --> 00:42:59.940]   Councilman Desai?
+[00:43:01.040 --> 00:43:01.980]   Councilman Garcia?
+[00:43:02.420 --> 00:43:03.220]   I have none, thank you.
+[00:43:03.640 --> 00:43:04.620]   Councilman Pascati?
+[00:43:04.840 --> 00:43:05.880]   No separations, thank you.
+[00:43:06.120 --> 00:43:07.980]   Council Vice President Dr. Greenberg-Belli?
+[00:43:08.200 --> 00:43:09.580]   No separations, thank you.
+[00:43:09.720 --> 00:43:10.880]   Council President Sohar?
+[00:43:11.280 --> 00:43:11.540]   No.
+[00:43:12.160 --> 00:43:15.680]   Roll call on the whole entire consent agenda.
+[00:43:16.180 --> 00:43:17.380]   Councilman Asatouli.
+[00:43:17.540 --> 00:43:17.840]   Yes.
+[00:43:18.200 --> 00:43:19.280]   Councilwoman DeCaro.
+[00:43:19.960 --> 00:43:20.260]   Yes.
+[00:43:20.680 --> 00:43:21.640]   Councilman DePalma.
+[00:43:21.840 --> 00:43:22.100]   Yes.
+[00:43:22.300 --> 00:43:23.280]   Councilman Desai.
+[00:43:25.260 --> 00:43:26.220]   Councilman Garcia.
+[00:43:26.680 --> 00:43:26.940]   Yes.
+[00:43:27.400 --> 00:43:28.380]   Councilman Paskitti.
+[00:43:28.560 --> 00:43:28.820]   Yes.
+[00:43:29.100 --> 00:43:31.120]   Council Vice President Dr. Greenberg-Bellai.
+[00:43:31.400 --> 00:43:31.640]   Yes.
+[00:43:31.840 --> 00:43:33.040]   Council President Sohar.
+[00:43:33.120 --> 00:43:33.420]   Yes.
+[00:43:33.660 --> 00:43:34.120]   Yes.
+[00:43:34.520 --> 00:43:36.080]   Report of the Township Clerk.
+[00:43:37.840 --> 00:43:39.880]   I have, did we skip?
+[00:43:40.100 --> 00:43:40.780]   Oh, what did I skip?
+[00:43:40.780 --> 00:43:41.280]   Oh, no, you didn't.
+[00:43:41.400 --> 00:43:41.700]   You're good.
+[00:43:41.800 --> 00:43:42.080]   You're good.
+[00:43:42.160 --> 00:43:45.160]   No, I have no report.
+[00:43:45.220 --> 00:43:45.640]   Okay.
+[00:43:46.140 --> 00:43:46.500]   All right.
+[00:43:46.500 --> 00:43:48.200]   I've never had things pulled off.
+[00:43:49.420 --> 00:43:50.020]   Okay.
+[00:43:50.240 --> 00:43:50.940]   I'm like, where?
+[00:43:51.120 --> 00:43:51.300]   Okay.
+[00:43:52.020 --> 00:43:52.340]   All right.
+[00:43:52.480 --> 00:43:54.000]   A township attorney, a report?
+[00:43:55.040 --> 00:43:59.800]   Actually, Madam President, real quickly, I know it's a difficult issue,
+[00:43:59.940 --> 00:44:04.160]   but the consent decree settlement of the federal government was going to report
+[00:44:04.160 --> 00:44:09.020]   that all the settlement amounts were paid last week,
+[00:44:09.020 --> 00:44:16.280]   which included the $15-plus million that was initially due 30 days after the consent decree was entered,
+[00:44:16.720 --> 00:44:21.780]   and then I proceeded to have the second payment that was scheduled.
+[00:44:21.960 --> 00:44:27.220]   We had up to 120 days after the consent decree was entered, which was entered beginning in February,
+[00:44:27.860 --> 00:44:31.140]   and rather than have interest accrue on that amount
+[00:44:31.140 --> 00:44:37.820]   and being able to, based upon the amount of interest that we earned on the monies,
+[00:44:37.820 --> 00:44:40.340]   we proceeded to make the payment.
+[00:44:40.340 --> 00:44:46.520]   So that part, the consent decree in the amount that the town was required to pay, have been paid.
+[00:44:46.940 --> 00:44:55.120]   One thing I would say is on the positive side is that the town was able to earn almost $200,000 in interest in the amounts.
+[00:44:55.300 --> 00:45:02.040]   I had asked the finance department to look into open as a cash management account with the state of New Jersey.
+[00:45:02.580 --> 00:45:08.060]   interest rate was higher than the interest rate being charged by the federal government
+[00:45:08.060 --> 00:45:10.500]   on the Superfund account.
+[00:45:10.500 --> 00:45:17.300]   So we were able to make $200,000 in additional interest, and also we're going to recover
+[00:45:17.300 --> 00:45:24.340]   an additional $177,000 from an insurance company who was in liquidation, didn't contribute
+[00:45:24.340 --> 00:45:30.800]   as of yet, so that's almost an additional $400,000 that will recoup, which will mean
+[00:45:30.800 --> 00:45:36.980]   that the amount that the town will pay net is about $6.6 million, which was always around
+[00:45:36.980 --> 00:45:38.980]   the number I thought the town would have to pay anyway.
+[00:45:38.980 --> 00:45:44.620]   So even though the amount borrowed was $7 million, we were able to recoup $400,000 back
+[00:45:44.620 --> 00:45:46.540]   to pay against that $7 million.
+[00:45:46.540 --> 00:45:47.540]   Okay.
+[00:45:47.540 --> 00:45:49.540]   Thank you very much.
+[00:45:49.540 --> 00:45:50.540]   That's it.
+[00:45:50.540 --> 00:45:51.540]   Yep.
+[00:45:51.540 --> 00:45:53.540]   Do I have a motion to accept his report?
+[00:45:53.540 --> 00:45:54.540]   Move it.
+[00:45:54.540 --> 00:45:58.540]   Moved by Mr. DePalma, second by Mr. Asatouli.
+[00:45:58.540 --> 00:45:59.540]   All in favor?
+[00:45:59.540 --> 00:46:00.540]   Aye.
+[00:46:00.540 --> 00:46:05.740]   Okay, thank you very much.
+[00:46:05.740 --> 00:46:06.740]   Administrative report, Anna.
+[00:46:06.740 --> 00:46:07.740]   Yes.
+[00:46:07.740 --> 00:46:12.780]   Full-day summer camp registration, full-day summer camp registration, online registration
+[00:46:12.780 --> 00:46:13.780]   will begin in March.
+[00:46:13.780 --> 00:46:18.040]   Tiny Turtles registration will be on March 11th for children entering first and second
+[00:46:18.040 --> 00:46:20.260]   grade next school year.
+[00:46:20.260 --> 00:46:25.380]   Great White Sharks registration will be on March 12th for children entering third to fifth
+[00:46:25.380 --> 00:46:27.100]   grade next school year.
+[00:46:27.100 --> 00:46:31.220]   school registration will be on March 13th for children entering sixth through eighth grade
+[00:46:31.220 --> 00:46:36.680]   next school year. Registration starts at 6 p.m. on each of those days. For more information,
+[00:46:36.860 --> 00:46:43.680]   please visit oldbridge.com slash daycare and click on the link for full day summer camp.
+[00:46:44.900 --> 00:46:50.220]   We have another retirement to announce. Police officer Louis Rapporty, after 21 years of
+[00:46:50.220 --> 00:46:54.620]   dedication to the Old Bridge community, has announced that he will be retiring on March 1st.
+[00:46:54.620 --> 00:46:57.940]   His presence will be missed, and we wish him all the best during his retirement.
+[00:47:03.360 --> 00:47:07.700]   And then just an additional item, and he happens to be here, so he's going to be mad.
+[00:47:08.240 --> 00:47:14.380]   We would like to congratulate Sergeant James Ford on being recognized as the Old Bridge Elk Citizen of the Year.
+[00:47:14.560 --> 00:47:20.000]   Sergeant Ford has dedicated his life to serving and protecting our community through his work with the Old Bridge Department.
+[00:47:20.200 --> 00:47:26.440]   As the president of the PBA Local 127A, he has consistently demonstrated a deep dedication
+[00:47:26.440 --> 00:47:28.800]   to supporting local causes and organizations.
+[00:47:29.240 --> 00:47:33.780]   We extend our thanks and appreciation to Sergeant Ford for his commitment and service to the
+[00:47:33.780 --> 00:47:34.360]   Overse community.
+[00:47:34.820 --> 00:47:39.120]   And I just would like to add that I've personally had the opportunity to work with Sergeant
+[00:47:39.120 --> 00:47:45.320]   Ford over the last, I think, almost eight years now with the Cubs for Kids holiday party.
+[00:47:45.920 --> 00:47:49.960]   And we've grown it into this massive thing that even during COVID, we had it.
+[00:47:49.960 --> 00:47:54.080]   It was drive-through in the rain outside in freezing weather, but we did it.
+[00:47:54.200 --> 00:47:58.260]   And it's really a great event that we just continue to top every year.
+[00:47:58.680 --> 00:48:07.140]   On top of their dedication to that event, you know, Sergeant Ford oversees a lot of the donations to the food bank for Thanksgiving distribution and other items.
+[00:48:07.140 --> 00:48:12.420]   So between the 127A and PBA 127, we're very fortunate to have these individuals.
+[00:48:13.500 --> 00:48:14.960]   Thank you, buddy.
+[00:48:19.960 --> 00:48:34.660]   I didn't know you would be here tonight I apologize okay well congratulations
+[00:48:34.660 --> 00:48:42.940]   really that's a wonderful honor okay next will be public comment the public
+[00:48:42.940 --> 00:48:45.700]   comment portion of our meeting is to allow the public to bring to the
+[00:48:45.700 --> 00:48:49.400]   council's attention their concerns or comments this section is open for any
+[00:48:49.400 --> 00:48:51.880]   topic or item in the consent agenda.
+[00:48:51.880 --> 00:48:57.320]   In accordance with NJSA 10:4-12a and the Old Bridge Rules of Council, the council asks
+[00:48:57.320 --> 00:49:00.560]   the public to limit their comments to three minutes or less.
+[00:49:00.560 --> 00:49:04.240]   Only one member of the public shall approach to speak to council at a time.
+[00:49:04.240 --> 00:49:07.860]   The council respects the public's time by refraining from any comment until the speaker
+[00:49:07.860 --> 00:49:11.260]   has finished with their allotted time.
+[00:49:11.260 --> 00:49:14.760]   It should be further noted that the public comment portion of our meeting is not structured
+[00:49:14.760 --> 00:49:16.400]   as a question and answer session.
+[00:49:16.400 --> 00:49:20.460]   If a member of the public has questions they seek answers to, an appointment can be made
+[00:49:20.460 --> 00:49:23.640]   with the corresponding department's office during regular business hours.
+[00:49:23.640 --> 00:49:27.720]   The township clerk will regulate the time during the comment portion of our meeting.
+[00:49:27.720 --> 00:49:31.400]   As you approach the microphone, please state your name.
+[00:49:31.400 --> 00:49:33.340]   Okay, thank you.
+[00:49:33.340 --> 00:49:34.340]   Anyone tonight?
+[00:49:34.340 --> 00:49:35.340]   Good evening.
+[00:49:35.340 --> 00:49:36.340]   Good evening.
+[00:49:36.340 --> 00:49:41.300]   Sergeant Frank Contrera from the Orange Police Department, on behalf of PBA 127A, Superior
+[00:49:41.300 --> 00:49:46.720]   Office of Association. I'd like to thank Mayor Walker, the Town Council, Adam Dawn, for your
+[00:49:46.720 --> 00:49:52.540]   support in negotiating our new four-year contract. From the Negotiating Committee, Lieutenant Ron
+[00:49:52.540 --> 00:49:58.220]   Nitto, Sergeant Michael Krasinski, Sergeant James Ford, and myself, we'd like to thank you for making
+[00:49:58.220 --> 00:50:07.440]   this a smooth, fair, successful contract, the best reached in decades. I talked to the old-timers,
+[00:50:07.440 --> 00:50:10.360]   and they all said it would take a year, two years.
+[00:50:11.060 --> 00:50:13.120]   We did this in six meetings.
+[00:50:13.440 --> 00:50:14.180]   Six meetings.
+[00:50:15.000 --> 00:50:16.520]   Anna was spectacular.
+[00:50:17.420 --> 00:50:18.220]   We're proud of her.
+[00:50:18.260 --> 00:50:19.100]   I hope you are too.
+[00:50:20.840 --> 00:50:24.380]   The outcome is a true testament for your support of Old Bridge 127A
+[00:50:24.380 --> 00:50:28.020]   and our support for you, the town council, Mayor Walker,
+[00:50:28.440 --> 00:50:29.340]   and the township of residents.
+[00:50:29.620 --> 00:50:32.680]   We thank you from the bottom of our hearts and stay safe tonight.
+[00:50:32.940 --> 00:50:33.760]   Take care, guys.
+[00:50:34.240 --> 00:50:34.600]   Thank you.
+[00:50:37.440 --> 00:50:48.560]   very very nice okay now all this what a nice positive night good evening nice
+[00:50:48.560 --> 00:50:53.400]   positive I'm trying to by the way congratulations and mayor Walker thank
+[00:50:53.400 --> 00:50:56.620]   you because they didn't have to go without a contract the last time but it
+[00:50:56.620 --> 00:51:03.560]   is almost two and a half or three years right so brilliant work thank you I tried
+[00:51:03.560 --> 00:51:08.300]   to keep it positive but it's really hard sometimes I do want to say good evening
+[00:51:08.300 --> 00:51:12.680]   thank you council members and mayor and of course all the residents of Ulbridge
+[00:51:12.680 --> 00:51:16.040]   my name is Nina I wanted to take this moment to address something that's
+[00:51:16.040 --> 00:51:20.240]   really concerned me about the leadership in this town by some people at the last
+[00:51:20.240 --> 00:51:24.080]   council meeting council vice president Greenberg Bell I spoke of kindness how
+[00:51:24.080 --> 00:51:28.880]   she's a kind person and judges people by their hearts but unfortunately actions
+[00:51:28.880 --> 00:51:32.900]   speak louder than words during the last election she encountered an opposing
+[00:51:32.900 --> 00:51:38.300]   candidate one of the kindest people i know she's a woman who actually does a lot of work in this
+[00:51:38.300 --> 00:51:43.960]   town adopting out dogs which which of course everybody here you know everybody in the council
+[00:51:43.960 --> 00:51:51.260]   loves that said what happened was she was mocked for her struggling to cover her hoa fees this was
+[00:51:51.260 --> 00:51:58.060]   after her young son had just endured umpteen number of surgeries at chops hospital he's only
+[00:51:58.060 --> 00:52:02.120]   five years old imagine the weight of that situation and then being put an
+[00:52:02.120 --> 00:52:07.780]   image on a pub as ridicule there have been of course multiple occurrences of
+[00:52:07.780 --> 00:52:13.780]   concerning behavior by her she's used this position on the dais and off to
+[00:52:13.780 --> 00:52:18.940]   make remarks about so many including myself and other council members in my
+[00:52:18.940 --> 00:52:22.960]   personal opinion these actions don't align with the responsibilities expected
+[00:52:22.960 --> 00:52:27.340]   of a civic leader and a council member so here it is vice chair if you want to
+[00:52:27.340 --> 00:52:32.260]   be known for your count your kindness and i know you do please change your behavior and start today
+[00:52:32.260 --> 00:52:38.200]   be kind if you want to be respected then be respectful to others leadership isn't about
+[00:52:38.200 --> 00:52:43.640]   empty words it's about integrity and the way you treat others especially when you think nobody's
+[00:52:43.640 --> 00:52:48.360]   watching so thank you by the way there was one other thing i hate to i don't think my three
+[00:52:48.360 --> 00:52:53.140]   minutes are up old bridge has 68 000 residents and by the way i'm still waiting on what we're
+[00:52:53.140 --> 00:52:58.700]   going to do with the deal for the electricity, but I'll ask you privately. 68,000 residents, 12,000 of
+[00:52:58.700 --> 00:53:05.220]   them are over 65 years old, 2,000 are veterans, 6,000 live in poverty, 5,600 have disabilities who
+[00:53:05.220 --> 00:53:12.360]   are over the age of 65, 4,100, this is the Census Bureau, under 65 with disabilities. Most of these
+[00:53:12.360 --> 00:53:17.220]   individuals benefit from at least one of the federal programs like Medicare, Medicaid, SNAP
+[00:53:17.220 --> 00:53:22.720]   benefits, and it appears that the most recent federal proposed tax cuts may primarily benefit
+[00:53:22.720 --> 00:53:28.580]   one or more council members, while the rest, including the mayor, all of us, pretty much
+[00:53:28.580 --> 00:53:31.900]   everyone in this room, is going to be negatively impacted.
+[00:53:32.540 --> 00:53:38.360]   With those things in mind, councilmen and women, do you still support these proposed
+[00:53:38.360 --> 00:53:44.200]   policies and changes in tax code, or do you believe they may disproportionately favor the
+[00:53:44.200 --> 00:53:48.500]   wealthier individuals at the expense of the broader community and the majority of members
+[00:53:48.500 --> 00:53:49.400]   in this town?
+[00:53:49.780 --> 00:53:50.200]   Thank you.
+[00:53:50.580 --> 00:53:51.400]   Have a lovely day.
+[00:53:51.400 --> 00:53:53.700]   And by the way, happy Black History Month.
+[00:53:53.820 --> 00:53:54.260]   Thank you.
+[00:53:56.540 --> 00:53:57.060]   Okay.
+[00:53:59.740 --> 00:54:03.560]   Is there anyone else in the audience who wishes to be heard this evening?
+[00:54:05.480 --> 00:54:11.420]   Okay, seeing no hands, then I'll close the public portion and we'll go on to council comments.
+[00:54:13.660 --> 00:54:16.980]   Council President, before you go, can I just add one, just one thing?
+[00:54:17.240 --> 00:54:17.720]   Absolutely.
+[00:54:17.720 --> 00:54:23.980]   I wanted to thank the PBA 127A for really working with our administration.
+[00:54:25.000 --> 00:54:26.240]   It was really a pleasure.
+[00:54:26.640 --> 00:54:32.520]   You know, it was like Sergeant Cotrera said, it was six meetings, but they were very, very productive meetings.
+[00:54:33.380 --> 00:54:40.420]   It was a lot of back and forth, but I think it really shows the dedication that they had to work with our administration and vice versa.
+[00:54:40.780 --> 00:54:45.540]   So I just wanted to thank them as well as our regular PBA 127.
+[00:54:46.920 --> 00:54:51.980]   really really a great pleasure and it's a great step forward okay very good yes you're right thank
+[00:54:51.980 --> 00:54:59.100]   you very much Anna it was a very good collaborative effort Councilman Assetuli yes I just want to
+[00:54:59.100 --> 00:55:04.440]   congratulate the officers from tonight on their promotions and the new officers of Old Bridge
+[00:55:04.440 --> 00:55:11.100]   God bless you and be safe and all the department heads Dawn all of you I know it's challenging
+[00:55:11.100 --> 00:55:14.300]   especially in this climate I know it's very difficult for you but thank you very much
+[00:55:14.300 --> 00:55:20.540]   And Anna, you know, hearing this and from him, I know we started the first year, right,
+[00:55:20.540 --> 00:55:21.540]   together.
+[00:55:21.540 --> 00:55:26.360]   It was a rough ride, but it's really exciting to hear what you put together and everybody.
+[00:55:26.360 --> 00:55:30.060]   I'm really excited, and I mean this, Anna.
+[00:55:30.060 --> 00:55:33.840]   It really is a pleasure working with you, because I know you have just one thing in
+[00:55:33.840 --> 00:55:36.340]   mind, the best interests of these taxpayers.
+[00:55:36.340 --> 00:55:37.340]   I really appreciate you.
+[00:55:37.340 --> 00:55:38.620]   I want you to know that.
+[00:55:38.620 --> 00:55:39.620]   Thank you.
+[00:55:39.620 --> 00:55:40.620]   Well, thank you.
+[00:55:40.620 --> 00:55:42.100]   Councilwoman DeCaro.
+[00:55:43.160 --> 00:55:44.340]   Yes, thank you.
+[00:55:45.400 --> 00:55:54.280]   So, yeah, I just wanted to congratulate Sergeant Ford on his Citizen of the Year.
+[00:55:55.220 --> 00:55:58.840]   I bust his chops a lot, but it is very well-deserved.
+[00:55:59.940 --> 00:56:03.400]   You know, he's a really great guy in and out of the force
+[00:56:03.400 --> 00:56:08.920]   and couldn't have no more well-deserved person to get that award.
+[00:56:09.040 --> 00:56:10.340]   So congratulations to you.
+[00:56:10.620 --> 00:56:17.220]   and also the special needs ambassador who received an award that night was
+[00:56:17.220 --> 00:56:24.740]   Aubrey Abraham and what an amazing young woman she came and she spoke and
+[00:56:24.740 --> 00:56:30.320]   through all her challenges and is doing so well I happen to sit next to her uncle
+[00:56:30.320 --> 00:56:34.900]   that night and he was telling me all the amazing things that she's able to do
+[00:56:34.900 --> 00:56:39.940]   she's like super smart at math like she's a math whiz does and obviously she
+[00:56:39.940 --> 00:56:45.000]   can't write anything down but she just is an amazing math list so just
+[00:56:45.000 --> 00:56:49.960]   congratulations to her and and to all the support that she gets through the
+[00:56:49.960 --> 00:56:55.780]   schools through the township through you know through everything and you know
+[00:56:55.780 --> 00:57:01.900]   this is a great night for our our police force I counted I couldn't get
+[00:57:01.900 --> 00:57:07.780]   everybody's names but I counted two captains two lieutenants three sergeants
+[00:57:07.780 --> 00:57:14.000]   five new officers three of whom were here tonight so that's an amazing thing
+[00:57:14.000 --> 00:57:22.540]   and then with you guys having a really great experience with your negotiations
+[00:57:22.540 --> 00:57:28.840]   I think that's fantastic thank you Anna for for working with our police officers
+[00:57:28.840 --> 00:57:34.540]   and because really it is true we that's you guys are one of the most important
+[00:57:34.540 --> 00:57:38.780]   things in Old Bridge and we really appreciate you guys and I'm glad that
+[00:57:38.780 --> 00:57:48.420]   everyone is happy so um and with that I will I will keep it keep it short and
+[00:57:48.420 --> 00:57:54.240]   sweet thank you councilman De Palma I'm sure I'll echo and everyone else will
+[00:57:54.240 --> 00:57:58.220]   congratulations for all the officers on their promotions our three new officers
+[00:57:58.220 --> 00:58:02.480]   good luck and welcome to town congratulations sergeant Ford apologies
+[00:58:02.480 --> 00:58:06.280]   for not being able to be there on Saturday. I had a few family obligations I had to be at.
+[00:58:07.280 --> 00:58:12.340]   And also, thank you to Anna, the mayor, and the rest of the administration on all the wonderful
+[00:58:12.340 --> 00:58:16.980]   work you guys have been doing, especially with the police contracts. This is like lightning speed
+[00:58:16.980 --> 00:58:23.740]   as compared to the past, so excellent work. And finally, just for all those who celebrate,
+[00:58:24.120 --> 00:58:27.880]   happy Ramadan. May this month bring you peace and joy. Thank you.
+[00:58:29.300 --> 00:58:37.460]   i want to offer my conversation to all those police officers who were promoted today
+[00:58:38.340 --> 00:58:44.660]   at the same time i want to congratulate and welcome to the old bridge police department
+[00:58:44.660 --> 00:58:54.900]   those new hiring three police officers again we just came out looks like from the cold weather
+[00:58:56.820 --> 00:59:01.680]   Last two days, it was a great weather, and I hope that continues.
+[00:59:02.840 --> 00:59:07.640]   So we can save not only on energy, but we can go out and enjoy.
+[00:59:08.420 --> 00:59:13.700]   Because last few weeks, it looks like I was not able to go out.
+[00:59:13.760 --> 00:59:14.680]   It was so cold.
+[00:59:16.260 --> 00:59:22.260]   So stay safe and enjoy the upcoming good weather.
+[00:59:22.600 --> 00:59:23.120]   Thank you.
+[00:59:26.820 --> 00:59:36.500]   yeah councilman Garcia it's only getting warmer spring will be here soon before you know it
+[00:59:36.500 --> 00:59:42.960]   uh congratulations to all the promotions guys well deserved sergeant Ford I know you like the
+[00:59:42.960 --> 00:59:48.160]   limelight but congratulations to you has been a man of the year for the Elks Club congratulations
+[00:59:48.160 --> 00:59:53.820]   to you as well and the three new officers let's let's pray stay safe and all the cops stay safe
+[00:59:53.820 --> 00:59:59.180]   It's nice to start new, but it's still a crazy world out there.
+[00:59:59.240 --> 01:00:00.620]   So let's hope everybody stays safe.
+[01:00:01.340 --> 01:00:03.060]   Dawn, Anna, who am I missing?
+[01:00:06.320 --> 01:00:07.280]   Vicky left today.
+[01:00:07.360 --> 01:00:07.760]   Where's Vicky?
+[01:00:08.620 --> 01:00:09.280]   Vicky left.
+[01:00:09.440 --> 01:00:15.020]   May, everybody involved with this budget, good job with the police contract.
+[01:00:15.420 --> 01:00:19.740]   I mean, I had a few cops come up to me and tell me what a great job it was,
+[01:00:19.800 --> 01:00:20.380]   what a great deal.
+[01:00:20.440 --> 01:00:21.000]   It was so quick.
+[01:00:21.020 --> 01:00:21.560]   It was amazing.
+[01:00:21.720 --> 01:00:24.200]   So, good job to everybody involved in that as well.
+[01:00:26.080 --> 01:00:27.400]   I think that's all I have.
+[01:00:27.600 --> 01:00:27.920]   Thank you.
+[01:00:27.980 --> 01:00:28.560]   Have a good night, guys.
+[01:00:29.820 --> 01:00:30.900]   Councilman Paschetti.
+[01:00:31.960 --> 01:00:39.000]   I, too, would like to congratulate all the police officers off the board and a good job.
+[01:00:39.220 --> 01:00:45.160]   Yeah, I've been on the council for coming up on eight years, and it's never been this smooth.
+[01:00:45.540 --> 01:00:51.680]   And to have the officer come up and say something like that, that's pretty remarkable.
+[01:00:51.720 --> 01:00:56.580]   So, good job, good job to everybody, I'm glad.
+[01:00:56.580 --> 01:00:59.580]   Thank you.
+[01:00:59.580 --> 01:01:02.320]   Council Vice President, Dr. Greenberg-Villai.
+[01:01:02.320 --> 01:01:07.880]   First of all, I'd like to thank the ELKS for always having the charity ball that really
+[01:01:07.880 --> 01:01:13.720]   raises money for special needs children in our community.
+[01:01:13.720 --> 01:01:19.200]   Meeting Aubrey was such an inspiration, her family was totally amazing, and the challenges
+[01:01:19.200 --> 01:01:26.640]   that she faces but the things that she accomplished is is is just astounding it's amazing and
+[01:01:26.640 --> 01:01:33.840]   congratulations to um jimmy ford for all he does in the community and it was very very refreshing
+[01:01:33.840 --> 01:01:40.480]   tonight to see the police department here not only with the new officers the people that have
+[01:01:41.040 --> 01:01:47.840]   their promotions but then the finale was to see how things do you know you can work together and
+[01:01:47.840 --> 01:01:51.580]   and get things accomplished in a short of time,
+[01:01:51.580 --> 01:01:54.000]   and it's productive for everybody.
+[01:01:54.000 --> 01:01:56.180]   And it's unfortunately that I do have to end
+[01:01:56.180 --> 01:01:58.280]   with something that's unfortunate.
+[01:01:58.280 --> 01:02:02.100]   You know, statistically, nothing goes 100%.
+[01:02:02.100 --> 01:02:04.640]   But one thing you can say that's 100%,
+[01:02:04.640 --> 01:02:06.920]   NJ will always be negative.
+[01:02:06.920 --> 01:02:09.380]   She always has something wonderful to say
+[01:02:09.380 --> 01:02:12.360]   that is so inspiring to us all.
+[01:02:12.360 --> 01:02:15.240]   She's spreading falsehoods constantly.
+[01:02:15.240 --> 01:02:20.220]   She's nasty comments, negative, and she's always inciting people.
+[01:02:20.680 --> 01:02:25.940]   So, once again, I prefer to stay positive, but I do have to point it out.
+[01:02:26.520 --> 01:02:27.240]   Thank you.
+[01:02:28.160 --> 01:02:29.600]   Council President Sohar.
+[01:02:29.600 --> 01:02:34.000]   Yes, I just, one thing, and I'm thinking of this as I'm sitting here and looking in the audience,
+[01:02:34.800 --> 01:02:38.680]   and you have to look back to see how far you've come.
+[01:02:39.520 --> 01:02:43.580]   And when I first started on this council, and this hair was not this color,
+[01:02:44.640 --> 01:02:51.080]   This room was lined wall-to-wall with police officers, and it wasn't for anything positive.
+[01:02:51.800 --> 01:02:54.800]   It was a contentious time.
+[01:02:55.320 --> 01:02:57.040]   There was restraints financially.
+[01:02:57.940 --> 01:03:04.300]   Unfortunately, there were even layoffs of police officers, and it was a very scary time,
+[01:03:04.660 --> 01:03:06.680]   and I remember it very, very well.
+[01:03:06.680 --> 01:03:13.900]   And to see how far we made that commitment together to work together to build the police force
+[01:03:13.900 --> 01:03:16.460]   and to make it to what it is today
+[01:03:16.460 --> 01:03:19.700]   and the relationships of what they are today.
+[01:03:20.260 --> 01:03:22.460]   It really is amazing to me.
+[01:03:22.940 --> 01:03:26.740]   And I think it's due basically to the officers here,
+[01:03:27.280 --> 01:03:29.320]   to Anna and her openness with them
+[01:03:29.320 --> 01:03:31.180]   and how they have come together.
+[01:03:31.180 --> 01:03:34.960]   And little by little, we really have built a relationship.
+[01:03:35.560 --> 01:03:36.920]   Our new chief of police,
+[01:03:37.240 --> 01:03:39.920]   he really has brought everyone together.
+[01:03:40.460 --> 01:03:46.300]   And I just am amazed at how much things have changed in such a positive way.
+[01:03:46.300 --> 01:03:49.540]   I am just so happy that this is coming about.
+[01:03:50.080 --> 01:03:55.420]   And I think we can really, together, all of us, can really do very, very, very great things.
+[01:03:55.520 --> 01:03:56.860]   So really, thank you all.
+[01:03:56.960 --> 01:03:59.640]   Anna, that was astounding, the amount of time.
+[01:04:00.020 --> 01:04:05.740]   And Jim, Frank, all of you, it was a really, it was a fast, quick, and I think that was the best thing.
+[01:04:05.980 --> 01:04:08.720]   And, of course, the Elks, naturally, we congratulate you.
+[01:04:08.820 --> 01:04:13.320]   They always have well-deserved people, and you are very well-deserving of that honor.
+[01:04:13.800 --> 01:04:19.600]   So, again, thank you all, and I really just am so happy that tonight was such a proud
+[01:04:19.600 --> 01:04:22.860]   night for Old Bridge and such a positive night.
+[01:04:23.280 --> 01:04:23.680]   Thank you.
+[01:04:26.180 --> 01:04:32.420]   Okay, we're going to have, we need a motion and a second to enter executive session for
+[01:04:32.420 --> 01:04:36.940]   contract negotiations for PBA 127 and SOA 127 A.
+[01:04:36.940 --> 01:04:38.840]   and Mr. Asatouli made a motion.
+[01:04:38.840 --> 01:04:40.600]   - Second.
+[01:04:40.600 --> 01:04:43.900]   - Second by Councilman Paschetti.
+[01:04:43.900 --> 01:04:45.540]   Roll call, Councilman Asatouli.
+[01:04:45.540 --> 01:04:46.360]   - Yes.
+[01:04:46.360 --> 01:04:49.060]   - Councilman DeCaro, Councilwoman DeCaro.
+[01:04:49.060 --> 01:04:49.900]   - Yes.
+[01:04:49.900 --> 01:04:50.900]   - Councilman DePalma.
+[01:04:50.900 --> 01:04:51.740]   - Yes.
+[01:04:51.740 --> 01:04:52.580]   - Councilman Desai.
+[01:04:52.580 --> 01:04:53.420]   - Yes.
+[01:04:53.420 --> 01:04:54.260]   - Councilman Garcia.
+[01:04:54.260 --> 01:04:55.100]   - Yes.
+[01:04:55.100 --> 01:04:55.940]   - Councilman Paschetti.
+[01:04:55.940 --> 01:04:56.780]   - Yes.
+[01:04:56.780 --> 01:04:58.200]   - Council Vice President Dr. Greenberg-Belli.
+[01:04:58.200 --> 01:04:59.040]   - Yes.
+[01:04:59.040 --> 01:05:00.120]   - Council President Sohar.
+[01:05:01.260 --> 01:05:03.640]   - And we will reconvene.
+[01:05:03.640 --> 01:05:06.180]   We have to come back in to vote on some items,
+[01:05:06.180 --> 01:05:09.140]   so we will be back after Executive Session.
+[01:05:36.180 --> 01:06:06.160]   Thank you.
+[01:06:06.180 --> 01:06:36.160]   Thank you.
+[01:06:36.180 --> 01:07:06.160]   Thank you.
+[01:07:06.180 --> 01:07:36.160]   Thank you.
+[01:07:36.180 --> 01:08:06.160]   Thank you.
+[01:08:06.180 --> 01:08:36.160]   Thank you.
+[01:08:36.180 --> 01:09:06.160]   Thank you.
+[01:09:06.180 --> 01:09:36.160]   Thank you.
+[01:09:36.180 --> 01:10:06.160]   Thank you.
+[01:10:06.180 --> 01:10:36.160]   Thank you.
+[01:10:36.180 --> 01:11:06.160]   Thank you.
+[01:11:06.180 --> 01:11:36.160]   Thank you.
+[01:11:36.180 --> 01:12:06.160]   Thank you.
+[01:12:06.180 --> 01:12:36.160]   Thank you.
+[01:12:36.180 --> 01:13:06.160]   Thank you.
+[01:13:06.180 --> 01:13:36.160]   Thank you.
+[01:13:36.180 --> 01:14:06.160]   Thank you.
+[01:14:06.180 --> 01:14:36.160]   Thank you.
+[01:14:36.180 --> 01:15:06.160]   Thank you.
+[01:15:06.180 --> 01:15:36.160]   Thank you.
+[01:15:36.180 --> 01:16:06.160]   Thank you.
+[01:16:06.180 --> 01:16:36.160]   Thank you.
+[01:16:36.180 --> 01:17:06.160]   Thank you.
+[01:17:06.180 --> 01:17:36.160]   Thank you.
+[01:17:36.180 --> 01:18:06.160]   Thank you.
+[01:18:06.180 --> 01:18:36.160]   Thank you.
+[01:18:36.180 --> 01:19:06.160]   Thank you.
+[01:19:06.180 --> 01:19:36.160]   Thank you.
+[01:19:36.180 --> 01:20:06.160]   Thank you.
+[01:20:06.180 --> 01:20:36.160]   Thank you.
+[01:20:36.180 --> 01:21:06.160]   Thank you.
+[01:21:06.180 --> 01:21:36.160]   Thank you.
+[01:21:36.180 --> 01:22:06.160]   Thank you.
+[01:22:06.180 --> 01:22:36.160]   Thank you.
+[01:22:36.180 --> 01:23:06.160]   Thank you.
+[01:23:06.180 --> 01:23:36.160]   Thank you.
+[01:23:36.180 --> 01:24:06.160]   Thank you.
+[01:24:06.180 --> 01:24:36.160]   Thank you.
+[01:24:36.180 --> 01:25:06.160]   Thank you.
+[01:25:06.180 --> 01:25:36.160]   Thank you.
+[01:25:36.180 --> 01:26:06.160]   Thank you.
+[01:26:06.180 --> 01:26:36.160]   Thank you.
+[01:26:36.180 --> 01:27:06.160]   Thank you.
+[01:27:06.180 --> 01:27:36.160]   Thank you.
+[01:27:36.180 --> 01:28:06.160]   Thank you.
+[01:28:06.180 --> 01:28:36.160]   Thank you.
+[01:28:36.180 --> 01:29:06.160]   Thank you.
+[01:29:06.180 --> 01:29:36.160]   Thank you.
+[01:29:36.180 --> 01:30:06.160]   Thank you.
+[01:30:06.180 --> 01:30:36.160]   Thank you.
+[01:30:36.180 --> 01:31:06.160]   Thank you.
+[01:31:06.180 --> 01:31:36.160]   Thank you.
+[01:31:36.180 --> 01:32:03.840]   We enter into a public portion, please.
+[01:32:03.840 --> 01:32:04.840]   Second.
+[01:32:04.840 --> 01:32:08.360]   Moved by Dr. Greenberg-Bellay, second by Mr. Asatouli.
+[01:32:09.620 --> 01:32:11.520]   Roll call, Councilman Asatouli?
+[01:32:11.600 --> 01:32:11.840]   Yes.
+[01:32:12.100 --> 01:32:13.060]   Councilwoman DeCaro?
+[01:32:13.300 --> 01:32:13.580]   Yes.
+[01:32:13.740 --> 01:32:14.660]   Councilman DePalma?
+[01:32:14.760 --> 01:32:15.040]   Yes.
+[01:32:15.240 --> 01:32:16.100]   Councilman Desai?
+[01:32:16.360 --> 01:32:16.680]   Yes.
+[01:32:16.820 --> 01:32:17.560]   Councilman Garcia?
+[01:32:17.960 --> 01:32:18.220]   Yes.
+[01:32:18.440 --> 01:32:19.300]   Councilman Paskitti?
+[01:32:19.480 --> 01:32:19.740]   Yes.
+[01:32:19.920 --> 01:32:21.780]   Council Vice President Dr. Greenberg-Bellay?
+[01:32:21.840 --> 01:32:22.200]   Yes.
+[01:32:22.320 --> 01:32:23.480]   Council President Sohar?
+[01:32:23.740 --> 01:32:24.080]   Yes.
+[01:32:24.440 --> 01:32:29.900]   Re-enter public session at 8.50.57?
+[01:32:31.040 --> 01:32:32.860]   Okay, we're back.
+[01:32:33.860 --> 01:32:45.920]   Resolution ratifying and approving memorandum of agreement between the Township of Old Bridge and PBA Local 127-2025-2028.
+[01:32:46.240 --> 01:32:47.000]   Do I have a motion?
+[01:32:47.160 --> 01:32:47.520]   Move it.
+[01:32:47.720 --> 01:32:48.040]   Second.
+[01:32:48.340 --> 01:32:51.580]   Okay, moved by Dr. Greenberg-Belli, second by Mr. De Palma.
+[01:32:51.940 --> 01:32:52.780]   Roll call.
+[01:32:52.920 --> 01:32:54.020]   Councilman Asatouli?
+[01:32:54.100 --> 01:32:54.380]   Yes.
+[01:32:55.180 --> 01:32:56.280]   Councilwoman DeCaro?
+[01:32:56.540 --> 01:32:56.800]   Yes.
+[01:32:57.140 --> 01:32:58.200]   Councilman De Palma?
+[01:32:58.380 --> 01:32:58.680]   Yes.
+[01:32:59.120 --> 01:33:00.140]   Councilman Desai?
+[01:33:00.440 --> 01:33:00.680]   Yes.
+[01:33:01.180 --> 01:33:02.040]   Councilman Garcia?
+[01:33:02.520 --> 01:33:02.800]   Yes.
+[01:33:03.160 --> 01:33:04.660]   Councilman Paschetti? Yes.
+[01:33:04.960 --> 01:33:07.380]   Council Vice President Dr. Greenberg-Belli? Yes.
+[01:33:07.560 --> 01:33:09.140]   Council President Sohar? Yes.
+[01:33:10.140 --> 01:33:13.600]   Resolution ratifying and approving memorandum of agreement
+[01:33:13.600 --> 01:33:23.100]   between the Township of Old Bridge and PBA Local SOA 127A, 2025 through 2028.
+[01:33:23.340 --> 01:33:24.160]   Move it. Second.
+[01:33:24.760 --> 01:33:28.520]   Okay, moved by Dr. Greenberg-Belli, seconded by Mr. Paschetti.
+[01:33:29.300 --> 01:33:31.200]   Roll call. Councilman Asatoula? Yes.
+[01:33:31.840 --> 01:33:32.860]   Councilwoman DeCaro?
+[01:33:33.180 --> 01:33:33.480]   Yes.
+[01:33:33.680 --> 01:33:34.660]   Councilman DePalma?
+[01:33:34.880 --> 01:33:35.180]   Yes.
+[01:33:35.360 --> 01:33:36.340]   Councilman Desai?
+[01:33:37.100 --> 01:33:37.300]   Yes.
+[01:33:37.520 --> 01:33:38.360]   Councilman Garcia?
+[01:33:38.740 --> 01:33:38.980]   Yes.
+[01:33:39.260 --> 01:33:40.240]   Councilman Paschetti?
+[01:33:40.400 --> 01:33:40.620]   Yes.
+[01:33:40.860 --> 01:33:42.940]   Council Vice President Dr. Greenberg-Bellay?
+[01:33:43.100 --> 01:33:43.440]   Yes.
+[01:33:43.640 --> 01:33:44.860]   Council President Sohor?
+[01:33:44.960 --> 01:33:45.300]   Yes.
+[01:33:46.500 --> 01:33:46.860]   Okay.
+[01:33:46.960 --> 01:33:47.840]   Now we just need a motion.
+[01:33:47.840 --> 01:33:49.640]   I need a motion to adjourn.
+[01:33:49.800 --> 01:33:50.320]   Move it.
+[01:33:50.460 --> 01:33:50.620]   Second.
+[01:33:50.740 --> 01:33:51.000]   Move it.
+[01:33:51.100 --> 01:33:51.240]   Okay.
+[01:33:52.240 --> 01:33:55.300]   Okay, so we got a motion by Councilman DePalma.
+[01:33:55.720 --> 01:33:56.660]   Who seconded?
+[01:33:57.120 --> 01:33:58.120]   Councilman Paschetti?
+[01:33:58.920 --> 01:34:00.600]   Roll call, Councilman Asatouli?
+[01:34:00.800 --> 01:34:01.120]   Yes.
+[01:34:01.320 --> 01:34:02.480]   - Councilwoman DeCaro.
+[01:34:02.480 --> 01:34:03.320]   - Yes.
+[01:34:03.320 --> 01:34:04.320]   - Councilman De Palma.
+[01:34:04.320 --> 01:34:05.140]   - Yes.
+[01:34:05.140 --> 01:34:05.960]   - Councilman Desai.
+[01:34:05.960 --> 01:34:06.800]   - Yes.
+[01:34:06.800 --> 01:34:07.640]   - Councilman Garcia.
+[01:34:07.640 --> 01:34:08.460]   - Yes.
+[01:34:08.460 --> 01:34:09.300]   - Councilman Paschetti.
+[01:34:09.300 --> 01:34:10.080]   - Aye.
+[01:34:10.080 --> 01:34:11.500]   - Council Vice President Dr. Greenberg-Bellet.
+[01:34:11.500 --> 01:34:12.340]   - Yes.
+[01:34:12.340 --> 01:34:13.180]   - Council President Sohar.
+[01:34:13.180 --> 01:34:14.020]   - Yes, yes.
+[01:34:14.020 --> 01:34:14.860]   Good night.
+[01:34:14.860 --> 01:34:16.660]   - Turn at 9:00 p.m.
+[01:34:16.660 --> 01:34:17.500]   - Good job.
+[01:34:31.320 --> 01:35:01.300]   Thank you.
+[01:35:01.320 --> 01:35:14.820]   Thank you.
+output_txt: saving output to 'meetings/Old Bridge Township Council Meeting February 25th, 2025/work/whisper.part.txt'
+output_srt: saving output to 'meetings/Old Bridge Township Council Meeting February 25th, 2025/work/whisper.part.srt'
+
+whisper_print_timings:     load time =   965.48 ms
+whisper_print_timings:     fallbacks =   0 p /   0 h
+whisper_print_timings:      mel time =  1899.70 ms
+whisper_print_timings:   sample time = 15500.15 ms / 64751 runs (     0.24 ms per run)
+whisper_print_timings:   encode time = 134548.50 ms /   202 runs (   666.08 ms per run)
+whisper_print_timings:   decode time =  1321.18 ms /   361 runs (     3.66 ms per run)
+whisper_print_timings:   batchd time = 52074.86 ms / 63986 runs (     0.81 ms per run)
+whisper_print_timings:   prompt time =     0.00 ms /     1 runs (     0.00 ms per run)
+whisper_print_timings:    total time = 206867.84 ms
+ggml_metal_free: deallocating

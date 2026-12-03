@@ -75,7 +75,7 @@ Then run `./transcribe.sh --rename "meetings/Old Bridge Township Council Meeting
 - just before, Speaker 20: "…I mean, they wouldn't take it as a kind of circumvented way."
   - **[00:21:15]** "No, I mean, I think there's, look, there's always competing interests, right? And obviously, you know, it's a legitimate concern. You have your, you know, we're in the process of going through a fourth round plan. So, you know, you're looking beyond that. And it's not like it's not something that th"
 
-## Speaker 32: Freshta Tayyip (public comment)
+## Speaker 32: Freshta Tayyib (public comment)
 3.2 min of speech, 1 paragraphs, first at 00:55:36. Name source: names.json.
 
 - just before, Speaker 31: "… but you know do what you guys want with it take it for just take it copy it what good evening good evening good evening"

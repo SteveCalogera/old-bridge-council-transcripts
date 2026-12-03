@@ -127,7 +127,7 @@ Then run `./transcribe.sh --rename "meetings/Old Bridge Township Council Meeting
 - just before, Speaker 27: "…ith our administrative agent with respect to it, so it's not limited to combat veterans with any U.S. military veterans."
   - **[00:49:28]** "That's what the resolution states."
 
-## Speaker 49: John De (public comment)
+## Speaker 49: John DeCruz (public comment)
 1.8 min of speech, 2 paragraphs, first at 02:37:09. Name source: names.json.
 
 - just before, Speaker 6: "…Is there anyone else in the public who wishes to be heard this evening?"
