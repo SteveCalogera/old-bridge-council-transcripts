@@ -21,6 +21,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 BOARDS = ROOT / "config" / "boards.json"
 PLAYLIST_TSV = ROOT / "config" / "youtube-playlist.tsv"
+CHANNEL = "https://www.youtube.com/channel/UCW9229bJpOSZ6Fl6yWZSQbA"
 MONTHS = {m: i for i, m in enumerate(
     "January February March April May June July August September October November December".split(), 1)}
 DATE_RE = re.compile(r"(" + "|".join(MONTHS) + r") (\d{1,2})(?:st|nd|rd|th)?,? (\d{4})")
@@ -70,6 +71,25 @@ def main():
     if not rows:
         sys.exit(f"could not list the playlist (no internet?): {out.stderr.strip()[-300:]}")
 
+    # The township sometimes forgets to add a meeting to the board's playlist, so also look at
+    # every upload and live stream on the channel. A title already in the playlist is skipped:
+    # the channel can hold extra pieces of a stream that the playlist has as one video.
+    in_playlist = {base_title(t) for _, t, _ in rows}
+    extra = {}
+    for tab in ("videos", "streams"):
+        ch = subprocess.run(
+            ["yt-dlp", "--flat-playlist", "--print", "%(id)s\t%(title)s\t%(duration)s", f"{CHANNEL}/{tab}"],
+            capture_output=True, text=True)
+        for l in ch.stdout.splitlines():
+            if l.count("\t") != 2:
+                continue
+            vid, title, dur = l.split("\t")
+            if base_title(title) in in_playlist or not re.search(board["title_match"], title, re.I):
+                continue
+            extra[vid] = [vid, title, dur]
+    not_in_playlist = [t for _, t, _ in extra.values()]
+    rows += list(extra.values())
+
     # remember every video's id so publish.py can link to it
     known = {}
     if PLAYLIST_TSV.exists():
@@ -107,10 +127,13 @@ def main():
         print(f"{board['name']}, {lo} to {hi}: {len(chosen)} meetings, {hours:.0f} hours of video.")
         for d, vid, title, _ in chosen:
             print(f"  {d}  {title}")
+        missed = [t for t in not_in_playlist if any(t == c[2] for c in chosen)]
+        if missed:
+            print("Found on the township channel but missing from the board's playlist: " + "; ".join(missed))
         if live:
             print("Not ready yet on YouTube (still live or processing): " + "; ".join(live))
         if undated:
-            print(f"{len(undated)} videos in the playlist have no date in the title and were skipped.")
+            print(f"{len(undated)} videos (playlist or channel) have no date in the title and were skipped.")
     else:
         for d, vid, title, _ in chosen:
             print(f"{vid}|{title}")
