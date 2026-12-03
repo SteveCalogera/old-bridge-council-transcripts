@@ -49,15 +49,53 @@ What the labels mean:
 
 ## 5. Ask an AI about the meetings
 
-### A few meetings, with ChatGPT or Claude (free accounts work)
+Whichever tool you use, ask it to **quote and give timestamps**, so you can check each answer against the video. This question works well:
+
+> Using only these Old Bridge meeting transcripts, tell me everything said about [topic]. For each point, give the meeting date, the speaker, the timestamp, and a short exact quote. If something isn't in the transcripts, say so; don't guess.
+
+**How much an AI can read at once:** two years of one board's meetings is several hundred thousand words, more than any chat can hold at one time. For questions across many meetings, either narrow them ("in 2026", "at the Planning Board"), or use NotebookLM, which is built for large collections.
+
+Menus in these apps change often. If a button is named slightly differently from what's written here, look for the closest match.
+
+### Claude, free or paid: connect it straight to this library
+
+Claude can read this library directly from GitHub, so there's nothing to download. You need a free GitHub account (**Sign up** at the top right of GitHub).
+
+**One-time setup**
+1. In Claude, open the GitHub connector page, [claude.ai/customize/connectors/integration-github](https://claude.ai/customize/connectors/integration-github), or go to **Settings → Connectors → GitHub**. Then click **Connect**.
+2. Sign in to GitHub when asked, and approve.
+
+**In any chat (all plans, including Free)**
+1. Click **+** at the lower left of the message box → **Add from GitHub**.
+2. Paste the library's address, `https://github.com/SteveCalogera/old-bridge-council-transcripts`, and click **Add repository**.
+3. Ask your question. Claude opens the transcripts it needs.
+
+**In a Project (paid plans: Pro, Max, Team), for a lasting research workspace.** A Project keeps the transcripts loaded for every chat inside it.
+1. Click **Projects → New project** and give it a name, for example "Old Bridge Planning Board".
+2. In **Project knowledge**, click **+** → **GitHub**, and paste the library's address.
+3. Open the `transcripts` folder and tick the board, the year or the meetings you want. Then click **Add files**.
+4. Watch the capacity meter in Project knowledge. If it's full, choose fewer meetings, such as one year of one board.
+5. **To pick up new meetings later,** click the library in Project knowledge → **Sync now**.
+
+### ChatGPT, paid (Plus or Pro)
+
+**Easiest: a Project with uploaded files**
+1. Download the meetings you want, as in step 4.
+2. In ChatGPT, click **Projects → New project**.
+3. Add the meeting files to the project. Plus allows about 20 files per project and Pro about 40, so choose a year of one board or the meetings on your topic.
+4. Ask your questions in chats inside that project. The files stay loaded.
+
+**Advanced: let ChatGPT read the library on GitHub.** ChatGPT only connects to libraries in *your own* GitHub account, so make your own copy first.
+1. Sign in to GitHub, open the library, and click **Fork** (top right) → **Create fork**. You now have your own copy.
+2. In ChatGPT, open **Settings → Plugins** (called **Apps** or **Connectors** in some versions) → **GitHub**, and connect. When GitHub asks which repositories ChatGPT may use, pick your copy.
+3. Ask your question and name the library, for example "In my old-bridge-council-transcripts repository, …". On some plans, GitHub works only in **Deep research** or **Agent mode**, not in ordinary chat.
+4. **To pick up new meetings later,** open your copy on GitHub and click **Sync fork → Update branch**.
+
+### ChatGPT or Claude, free accounts: attach a few meetings
 
 1. Download one to three meeting files, as in step 4.
-2. Open a new chat in ChatGPT or Claude and attach the files with the paperclip or **+** button.
-3. Paste a question like this one:
-
-   > Using only the attached transcripts, tell me everything said about [topic]. For each point, give the speaker, the timestamp, and a short exact quote. If something isn't in the transcripts, say so; don't guess.
-
-Free accounts limit how much you can attach. A whole year of meetings is far too much text, so keep it to a few meetings at a time.
+2. Open a new chat and attach them with the paperclip or **+** button.
+3. Ask your question, using the example at the top of this section.
 
 ### Many meetings at once, with Google NotebookLM (free)
 

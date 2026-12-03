@@ -4,7 +4,7 @@ Full transcripts of Old Bridge Township (NJ) public meetings, with each paragrap
 the Township Council, the Planning Board and the Zoning Board of Adjustment, filed by board in `transcripts/`.
 **Click any timestamp in a transcript to open the YouTube video at that exact moment**, so you can check any quote against the recording.
 
-> **New here? Read [START HERE: a beginner's guide](START-HERE.md).** It covers finding a meeting, reading and searching transcripts, downloading them, and asking ChatGPT, Claude or Google NotebookLM about them on a free account.
+> **New here? Read [START HERE: a beginner's guide](START-HERE.md).** It covers finding a meeting, reading and searching transcripts, downloading them, and asking Claude, ChatGPT or Google NotebookLM about them, on free or paid accounts.
 
 ## How to research
 
