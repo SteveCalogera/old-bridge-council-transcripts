@@ -61,7 +61,7 @@ Steve says a board and a time frame ("do the Zoning Board for 2025", "add the Li
    - rebuilds the meeting tables;
    - rebuilds the application index for Planning and Zoning.
 2. Commit only this run's files: the meeting folders, `transcripts/`, `README.md`, `config/` and `docs/`. Never commit unrelated work in progress.
-3. Write a plain message, then `git push`. The repository is private and must stay private.
+3. Write a plain message, then `git push`. The repository is public: commit with the repo's configured no-reply email, and never commit logs, local Mac paths or anything outside this run's files.
 
 ## 6. Report to Steve
 

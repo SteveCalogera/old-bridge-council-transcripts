@@ -33,4 +33,4 @@ Steve (an Old Bridge resident, not technical) uses this folder to research Old B
 - `config/aliases.md`: known misspellings to search for.
 - `docs/naming-guide.md`: how speakers are named.
 - `docs/how-the-tool-works.md`: the pipeline.
-- The repository is private on purpose: residents' names and home addresses come up in public comment and hearings. Never publish it or paste large parts of it elsewhere without Steve asking.
+- The GitHub repository is public (Steve's choice, December 2026), so community researchers can use it. Everything in it comes from public meeting videos. Don't commit logs, local Mac paths or personal files.
