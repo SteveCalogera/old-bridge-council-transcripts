@@ -1,6 +1,6 @@
 # How the transcription tool works
 
-Turns a council meeting video into a transcript with a timestamp and a speaker name on every paragraph.
+Turns a public meeting video (Council, Planning Board, Zoning Board, ...) into a transcript with a timestamp and a speaker name on every paragraph.
 Everything runs on this Mac: no uploads and no per-minute cost.
 
 ## One-time setup
@@ -67,11 +67,14 @@ The more meetings you add with `--learn`, the more reliably regular speakers are
 ## Many meetings at once
 
 ```bash
-./batch.sh "https://www.youtube.com/playlist?list=PL3cAujRNr3XCQGqq77RjPdEtwBGgC_Ho5" "202[56]"
+./batch.sh zoning-board 2025 2026        # board key from config/boards.json, then from/to dates
+./batch.sh council 2026-11 now
 ```
 
-Downloads only the audio of each matching playlist video, transcribes it, then deletes the audio.
-Meetings that already have a transcript are skipped. Progress goes to `batch.log`.
+`scripts/select_meetings.py` lists the board's YouTube playlist (from `config/boards.json`) and picks the meetings whose title date falls in the range; add `--plan` to see the list and hours first.
+The batch downloads only the audio, transcribes it with that board's speech hints (`config/prompts/<board>.txt`), then deletes the audio.
+Meetings that already have a transcript are skipped, and dropped downloads are retried. Progress goes to `batch.log`.
+The whole process, including naming and publishing, is in [process.md](process.md).
 
 ## Updating the research library
 
@@ -79,5 +82,6 @@ Meetings that already have a transcript are skipped. Progress goes to `batch.log
 .venv/bin/python scripts/publish.py
 ```
 
-Rebuilds `transcripts/` (one dated file per meeting, timestamps linked to YouTube) and the meeting table in `README.md`.
+Rebuilds `transcripts/<board>/` (one dated file per meeting, timestamps linked to YouTube), each board's meeting list,
+the Planning and Zoning application indexes (`applications.md`, built from application numbers mentioned in the transcripts), and the board overview in `README.md`.
 Run it after any new meeting or name change, then commit and push.

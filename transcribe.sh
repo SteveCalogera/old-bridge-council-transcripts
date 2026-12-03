@@ -1,8 +1,9 @@
 #!/bin/bash
 # Transcribe a council meeting video with speaker names.
 #
-#   ./transcribe.sh "/path/to/meeting.mp4" [--title "Old Bridge Council, Jan 5 2027"]
-#       Full run. Output goes to meetings/<video name>/.
+#   ./transcribe.sh "/path/to/meeting.mp4" [--title "Old Bridge Council, Jan 5 2027"] [--board council]
+#       Full run. Output goes to meetings/<video name>/. --board (a key in config/boards.json)
+#       picks that board's speech-recognition hints and files the meeting under that board.
 #   ./transcribe.sh --rename "meetings/<video name>"
 #       Rebuild the transcript after you edit that folder's names.json.
 #   ./transcribe.sh --learn "meetings/<video name>"
@@ -23,7 +24,7 @@ step() { printf "\n==> %s\n" "$*"; }
   || die "setup is incomplete. Run ./install.sh first."
 
 case "${1:-}" in
-  ""|-h|--help) sed -n '2,11p' "$0" | sed 's/^# \{0,1\}//'; exit 0 ;;
+  ""|-h|--help) sed -n '2,12p' "$0" | sed 's/^# \{0,1\}//'; exit 0 ;;
   --rename)
     [ -d "${2:-}" ] || die "give the meeting folder, e.g. --rename \"meetings/My Meeting\""
     "${MEET[@]}" name "$2" >/dev/null
@@ -37,10 +38,11 @@ esac
 
 VIDEO="$1"; shift
 [ -f "$VIDEO" ] || die "video not found: $VIDEO"
-TITLE=""
+TITLE=""; BOARD=""
 while [ $# -gt 0 ]; do
   case "$1" in
     --title) TITLE="${2:-}"; shift 2 ;;
+    --board) BOARD="${2:-}"; shift 2 ;;
     *) die "unknown option: $1" ;;
   esac
 done
@@ -49,8 +51,8 @@ NAME=$(basename "${VIDEO%.*}")
 OUT="meetings/$NAME"
 W="$OUT/work"
 mkdir -p "$W"
-"${PY[@]}" -c 'import json,sys; json.dump({"title": sys.argv[1] or sys.argv[2], "source": sys.argv[3]}, open(sys.argv[4], "w"), indent=1)' \
-  "$TITLE" "$NAME" "$(basename "$VIDEO")" "$W/meta.json"
+"${PY[@]}" -c 'import json,sys; json.dump({"title": sys.argv[1] or sys.argv[2], "source": sys.argv[3], "board": sys.argv[5]}, open(sys.argv[4], "w"), indent=1)' \
+  "$TITLE" "$NAME" "$(basename "$VIDEO")" "$W/meta.json" "$BOARD"
 START=$(date +%s)
 
 step "Extracting audio"
@@ -62,7 +64,9 @@ DUR=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$W/audio.wav" 
 printf "%d h %02d min of audio\n" $((DUR / 3600)) $((DUR % 3600 / 60))
 
 step "Transcribing and detecting speakers (in parallel; roughly 10-15 min per hour of video)"
-PROMPT=$(cat config/whisper-prompt.txt 2>/dev/null || echo "Township council meeting.")
+PROMPT_FILE="config/prompts/${BOARD:-council}.txt"
+[ -s "$PROMPT_FILE" ] || PROMPT_FILE=config/whisper-prompt.txt
+PROMPT=$(cat "$PROMPT_FILE" 2>/dev/null || echo "Township public meeting.")
 WPID=""; DPID=""
 if [ -s "$W/whisper.srt" ]; then echo "transcript already done"; else
   whisper-cli -m models/ggml-large-v3-turbo.bin -f "$W/audio.wav" -l en -t 8 -mc 0 \

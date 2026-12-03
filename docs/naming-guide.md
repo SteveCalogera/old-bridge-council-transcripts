@@ -1,0 +1,71 @@
+# Naming speakers: guide for Claude and helper agents
+
+Read this before filling in `meetings/<meeting>/names.json`. It applies to every board. The board's member list is in `config/boards.json`. Known voices are in `config/voices.json`; its keys are the exact name strings already in use.
+
+## What's in a meeting folder
+
+- `names.json`: speaker number → name. `""` means NEEDS A NAME. Voice memory has already filled in the people it recognized.
+- `speakers-to-name.md`: each unnamed speaker's longest paragraphs, plus the line spoken just before each one.
+- `<title> - Transcript.md`: the full transcript, grouped by speaker, with timestamps.
+
+## Steps
+
+1. Fill every `""`. Edit the JSON and keep it valid.
+   Evidence, from strongest to weakest:
+   - a name spelled out for the record ("Smith, S-M-I-T-H"): use that spelling;
+   - a self-introduction ("my name is", "John Smith on behalf of the applicant");
+   - the roll call (the secretary or clerk reads a name, then that person answers);
+   - the chair calling on someone;
+   - a vote ("Mr. Izzo?" then "Yes.");
+   - what the person talks about.
+
+   Read the transcript around a speaker's timestamps when the helper file isn't enough.
+2. Correct an existing entry only when it is clearly wrong. Example: a name cut off by the automatic "my name is" rule.
+3. Rebuild with `./transcribe.sh --rename "meetings/<title>"`. Run `--learn` only after all names in the meeting are checked; when several helpers work in parallel, the coordinating session runs it once at the end.
+
+## Name formats
+
+**Keep the exact strings that already exist** in `config/voices.json` for known people, even when their title differs in another meeting or board. Mayor Debbie Walker, Councilman Erik DePalma (both on the Planning Board) and Township Planner (Veena) are examples. That keeps their voices linked.
+
+| Who | Format | Example |
+|---|---|---|
+| Board member | `<Board> <Role> First Last` | `Zoning Board Chairman James Sullivan`, `Planning Board Member Tina Masella` |
+| Board attorney, secretary, professional | `<Board> Attorney First Last` / `Role First Last` | `Planning Board Attorney Joseph Sordillo`, `Zoning Officer Daniel Holihan` |
+| Township staff | `Role First Last`, or `Role (FirstName)` if only one name is said | `Township Planner (Veena)` |
+| Applicant's lawyer or expert | `First Last, applicant's <role>` | `John Smith, applicant's attorney`, `Mary Jones, applicant's traffic engineer` |
+| The applicant (person or company representative) | `First Last (applicant)` | `Juan Figueroa (applicant)` |
+| Objector's lawyer or expert | `First Last, objector's <role>` | |
+| Resident speaking or testifying from the public | `First Last (public comment)` | |
+| Resident with no name given | `Public speaker N (name not stated)`, numbered in order of appearance within the meeting | |
+| Honoree or outside presenter | `Name (honoree)` / `Name (guest)` | |
+| A few words with no evidence | `Unidentified` | |
+
+A short fragment of a known person that the tool split off (a "Yes." at their voting turn) gets that person's name.
+
+Spell names the way they are said or spelled for the record. Where the transcript's spelling is a guess, keep it and mention it in your report. Never invent a surname.
+
+## Planning and Zoning hearings
+
+- The chair or secretary calls each application by its number and name, for example `#27-2023Z Vision Old Bridge LLC` or `#11-2025P 403 Ticetown, LLC`. The P/Z suffix marks the board.
+- The board attorney swears in witnesses ("raise your right hand… state your name and spell your last name"). The spelled name is the authoritative spelling.
+- The same professionals (applicants' attorneys, engineers, planners, traffic experts) appear across many hearings. Name them consistently every time.
+- Board members vote by roll call at the end of each application.
+
+## Council
+
+- Jill DeCaro was on the council in 2025. In 2026 she speaks as a resident, so use `Former Councilwoman Jill DeCaro (public comment)` there.
+- `Township Attorney (Mark)` (likely Mark Roselli) is the regular attorney. `Assistant Township Attorney (Ken)` is a stand-in.
+
+## Recurring residents: use these spellings
+
+Steve Calogera · Joe Milo Russo · Nina Joknowitz · Lisa Pascarello · Theresa Burns · Paul Moravec · Catherine Whitley · Ruth · Enrique Mercado
+
+Some residents also sit on a board. Rosanne Andrews, Dolores Gomez and Carmela Spinelli are Zoning Board members. Label them by the role they're speaking in at that meeting.
+
+## Report back (short)
+
+For each meeting:
+- how many speakers you named;
+- new officials, board members or professionals, with their exact string and the evidence;
+- spellings you're unsure of;
+- speakers that seem to be two people merged together.

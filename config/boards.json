@@ -1,0 +1,55 @@
+{
+ "_about": "One entry per board. To add a board: find its YouTube playlist on the township channel (https://www.youtube.com/channel/UCW9229bJpOSZ6Fl6yWZSQbA/playlists), its members on oldbridge.com, and write a prompt file in config/prompts/. 'title_match' is a regex the YouTube title must match (keeps other uploads out). Rosters are as published on oldbridge.com on 2026-12-03; earlier years may differ.",
+ "council": {
+  "name": "Township Council",
+  "folder": "council",
+  "playlist": "PL3cAujRNr3XCQGqq77RjPdEtwBGgC_Ho5",
+  "title_match": "Council",
+  "prompt": "config/prompts/council.txt",
+  "roster_url": "https://www.oldbridge.com/page/council",
+  "extras": []
+ },
+ "planning-board": {
+  "name": "Planning Board",
+  "folder": "planning-board",
+  "playlist": "PL3cAujRNr3XAVi-hZFrd7WAZ-8Thncw1L",
+  "title_match": "Planning",
+  "prompt": "config/prompts/planning-board.txt",
+  "roster_url": "https://www.oldbridge.com/page/planning-board/",
+  "roster": {
+   "members": ["Chairperson Edward Lauer", "Vice Chairperson Barbara Cannon", "Secretary Kasey Lenning",
+               "Mayor Debbie Walker", "Louis Talamo (Mayor's designee)", "Councilman Erik DePalma",
+               "Daniel Joseph Renna", "Joseph Pedi", "Tina Masella", "Keith McIsaac"],
+   "alternates": ["James Brennan", "Edward Ferrara"],
+   "staff": ["Vice Secretary Daniel Holihan (also the township Zoning Officer)", "Board Attorney Joseph Sordillo"]
+  },
+  "application_suffix": "P",
+  "extras": ["applications"]
+ },
+ "zoning-board": {
+  "name": "Zoning Board of Adjustment",
+  "folder": "zoning-board",
+  "playlist": "PL3cAujRNr3XB8O8iBXeINJPQy7nqIVXhb",
+  "title_match": "Zoning",
+  "prompt": "config/prompts/zoning-board.txt",
+  "roster_url": "https://www.oldbridge.com/page/zoningboard/",
+  "roster": {
+   "members": ["Chairperson James Sullivan", "Vice Chairperson Louis Izzo", "Rosanne Andrews", "Dolores Gomez",
+               "Charles Mannino", "Leon Scogno", "Carmela Spinelli"],
+   "alternates": ["Devinder Singh", "Catherine Furnbach"],
+   "earlier": ["Patricia Testaverde", "Chevalier"],
+   "staff": ["Board Secretary Maureen Porcelli", "Board attorney from Dasti McGuckin McNichols Connors Anthony & Buckley"]
+  },
+  "application_suffix": "Z",
+  "extras": ["applications"]
+ },
+ "library-board": {
+  "name": "Library Board",
+  "folder": "library-board",
+  "playlist": "PL3cAujRNr3XB0xZBNQ9MNRziFQjuGO_4L",
+  "title_match": "Library",
+  "prompt": "config/prompts/library-board.txt",
+  "roster_url": "",
+  "extras": []
+ }
+}

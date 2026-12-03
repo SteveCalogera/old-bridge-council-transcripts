@@ -1,25 +1,27 @@
 #!/bin/bash
-# Transcribe every meeting in a YouTube playlist whose title matches a pattern.
+# Transcribe one board's meetings for a time frame, straight from the township's YouTube playlist.
 #
-#   ./batch.sh PLAYLIST_URL [TITLE_PATTERN]
-#   e.g. ./batch.sh "https://www.youtube.com/playlist?list=PL3cAujRNr3XCQGqq77RjPdEtwBGgC_Ho5" "202[56]"
+#   ./batch.sh BOARD FROM TO
+#   e.g. ./batch.sh zoning-board 2025 2026      ./batch.sh council 2026-11 now
 #
-# Goes through the playlist in order (newest first for the township's channel),
-# downloads only the audio, runs transcribe.sh, then deletes the audio.
+# BOARD is a key in config/boards.json (council, planning-board, zoning-board, library-board).
+# FROM/TO: 2025, 2025-03, 2025-03-15 or now. The meeting date is the date in its YouTube title.
+# Downloads only the audio, runs transcribe.sh, then deletes the audio.
 # Meetings that already have a transcript are skipped, so it can be re-run safely.
 # Progress: batch.log. Per-meeting output: logs/<title>.log.
 set -uo pipefail
 cd "$(dirname "$0")"
 
-URL="${1:?give a playlist URL}"
-PATTERN="${2:-.}"
+BOARD="${1:?give a board, e.g. zoning-board (see config/boards.json)}"
+FROM="${2:?give a start date, e.g. 2025}"
+TO="${3:-now}"
 command -v yt-dlp >/dev/null || { echo "yt-dlp is not installed (brew install yt-dlp)"; exit 1; }
 mkdir -p downloads logs
 log() { echo "$(date '+%Y-%m-%d %H:%M')  $*" | tee -a batch.log; }
 
-LIST=$(yt-dlp --flat-playlist --print "%(id)s|%(title)s" "$URL" 2>/dev/null | grep -E "\|.*($PATTERN)")
+LIST=$(.venv/bin/python -I scripts/select_meetings.py "$BOARD" "$FROM" "$TO") || { log "could not list $BOARD meetings"; exit 1; }
 TOTAL=$(printf "%s\n" "$LIST" | grep -c .)
-log "batch start: $TOTAL matching meetings"
+log "batch start: $BOARD $FROM to $TO, $TOTAL meetings"
 
 N=0; DONE=0; SKIPPED=0; FAILED=0
 while IFS='|' read -r ID TITLE; do
@@ -46,7 +48,7 @@ while IFS='|' read -r ID TITLE; do
   fi
   FILE=$(ls downloads/"$SAFE".* 2>/dev/null | head -1)
   log "[$N/$TOTAL] transcribing: $TITLE"
-  if ./transcribe.sh "$FILE" --title "$TITLE" >> "logs/$SAFE.log" 2>&1 < /dev/null; then
+  if ./transcribe.sh "$FILE" --title "$TITLE" --board "$BOARD" >> "logs/$SAFE.log" 2>&1 < /dev/null; then
     DONE=$((DONE + 1))
     UNNAMED=$(grep -o "still unnamed: .*" "logs/$SAFE.log" | tail -1)
     log "[$N/$TOTAL] done: $TITLE ${UNNAMED:+($UNNAMED)}"
@@ -56,5 +58,5 @@ while IFS='|' read -r ID TITLE; do
   fi
 done <<< "$LIST"
 
-log "batch finished: $DONE transcribed, $SKIPPED already done, $FAILED failed"
+log "batch finished ($BOARD): $DONE transcribed, $SKIPPED already done, $FAILED failed"
 [ "$FAILED" -eq 0 ]
