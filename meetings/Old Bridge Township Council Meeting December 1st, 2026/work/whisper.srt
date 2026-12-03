@@ -1,0 +1,6552 @@
+1
+00:00:00,000 --> 00:00:29,980
+ Thank you.
+
+2
+00:00:30,000 --> 00:00:59,980
+ Thank you.
+
+3
+00:01:00,000 --> 00:01:29,980
+ Thank you.
+
+4
+00:01:30,000 --> 00:01:59,980
+ Thank you.
+
+5
+00:02:00,000 --> 00:02:29,980
+ Thank you.
+
+6
+00:02:30,000 --> 00:02:59,980
+ Thank you.
+
+7
+00:03:00,000 --> 00:03:29,980
+ Thank you.
+
+8
+00:03:30,000 --> 00:03:59,980
+ Thank you.
+
+9
+00:04:00,000 --> 00:04:29,980
+ Thank you.
+
+10
+00:04:30,000 --> 00:04:56,540
+ Good evening, welcome to the December 1st, 2026 Old Bridge Township Council meeting.
+
+11
+00:04:56,540 --> 00:05:02,960
+ Please rise for the Pledge of Allegiance and please remain standing for our moment of silence and our prayer.
+
+12
+00:05:02,960 --> 00:05:15,740
+ I pledge allegiance to the flag of the United States of America and to the republic for which it stands, one nation, under God, indivisible, with liberty and justice for all.
+
+13
+00:05:16,380 --> 00:05:23,260
+ As customary in this chamber, we stand for a moment to remember those who are protecting our freedoms, both here and abroad.
+
+14
+00:05:23,940 --> 00:05:29,320
+ For our first responders, for those who have made the ultimate sacrifice, and for all of
+
+15
+00:05:29,320 --> 00:05:32,200
+ those suffering around the world, a moment of silence.
+
+16
+00:05:37,700 --> 00:05:39,980
+ Our prayer, Mr. Paschetti.
+
+17
+00:05:41,520 --> 00:05:47,440
+ Dear Lord, bless thy servants in the Ministry of Public Affairs, who serve you in this chamber.
+
+18
+00:05:47,960 --> 00:05:50,720
+ Give us quiet minds and hearts that we may hear your voice.
+
+19
+00:05:51,240 --> 00:05:53,540
+ Help us to know when to speak, when to be silent.
+
+20
+00:05:54,140 --> 00:05:57,100
+ Give us strength to oppose the wrong and uphold the right.
+
+21
+00:05:57,600 --> 00:06:02,120
+ And grant that we have a good conscience and a soul at peace with thee and with one another.
+
+22
+00:06:02,540 --> 00:06:02,800
+ Amen.
+
+23
+00:06:03,840 --> 00:06:04,480
+ Thank you.
+
+24
+00:06:04,640 --> 00:06:05,420
+ Please be seated.
+
+25
+00:06:10,420 --> 00:06:11,780
+ Roll call, Council President.
+
+26
+00:06:12,020 --> 00:06:12,340
+ Please.
+
+27
+00:06:13,560 --> 00:06:14,800
+ Councilman Asatouli.
+
+28
+00:06:15,060 --> 00:06:15,300
+ Here.
+
+29
+00:06:15,700 --> 00:06:16,780
+ Councilman De Palma.
+
+30
+00:06:16,960 --> 00:06:17,200
+ Here.
+
+31
+00:06:18,140 --> 00:06:21,120
+ Councilman Desai is on vacation in India.
+
+32
+00:06:21,340 --> 00:06:23,720
+ He will be out the next two council meetings.
+
+33
+00:06:24,400 --> 00:06:25,340
+ Councilman Merwin.
+
+34
+00:06:25,760 --> 00:06:26,120
+ Present.
+
+35
+00:06:26,640 --> 00:06:27,780
+ Councilman Paschetti.
+
+36
+00:06:27,980 --> 00:06:28,100
+ Here.
+
+37
+00:06:28,720 --> 00:06:29,760
+ Councilman Rizzoli.
+
+38
+00:06:30,020 --> 00:06:30,200
+ Here.
+
+39
+00:06:30,640 --> 00:06:31,760
+ Councilman Von Stetten.
+
+40
+00:06:31,940 --> 00:06:32,120
+ Here.
+
+41
+00:06:32,560 --> 00:06:34,680
+ Council Vice President Dr. Greenberg-Bellai.
+
+42
+00:06:34,800 --> 00:06:35,040
+ Here.
+
+43
+00:06:35,320 --> 00:06:37,000
+ And Council President Sohar.
+
+44
+00:06:37,160 --> 00:06:37,360
+ Here.
+
+45
+00:06:37,900 --> 00:06:41,020
+ This meeting's being held in conformance with the Open Public Meetings Act.
+
+46
+00:06:41,020 --> 00:06:46,020
+ Notice has been given to the official newspapers of the township on January 8, 2026,
+
+47
+00:06:46,200 --> 00:06:48,860
+ and has been posted in public places.
+
+48
+00:06:48,860 --> 00:06:51,120
+ Next open public meeting of the Township Council
+
+49
+00:06:51,120 --> 00:06:55,820
+ will be held on Tuesday, December 15th, 2026 at 7:30 p.m.
+
+50
+00:06:58,780 --> 00:06:59,740
+ - Good evening, everyone.
+
+51
+00:06:59,740 --> 00:07:00,900
+ Welcome to the meeting.
+
+52
+00:07:00,900 --> 00:07:03,740
+ And we're going to begin with our presentations
+
+53
+00:07:03,740 --> 00:07:04,980
+ and proclamations.
+
+54
+00:07:04,980 --> 00:07:09,300
+ The first one will be hometown recognition for Ava Costa.
+
+55
+00:07:11,860 --> 00:07:13,080
+ Good evening, Mayor.
+
+56
+00:07:16,200 --> 00:07:20,440
+ no okay one second
+
+57
+00:07:20,440 --> 00:07:30,760
+ thank you good evening everyone tonight we're going to recognize an old bridge resident she's
+
+58
+00:07:30,760 --> 00:07:34,920
+ amazing i'm going to read a little biography and then she's going to come up and say a few words
+
+59
+00:07:34,920 --> 00:07:37,540
+ well eva you can come actually stand next to me then you can talk
+
+60
+00:07:37,540 --> 00:07:44,060
+ ava silva costa is a 16 year old violinist student leader and lifelong old bridge resident
+
+61
+00:07:44,060 --> 00:07:51,000
+ who founded Arturo Healing Hearts in July 2025 at just 15 years old. Her youth-led initiative
+
+62
+00:07:51,000 --> 00:07:56,720
+ brings live music into hospitals, cancer centers, rehabilitation facilities, veterans' homes,
+
+63
+00:07:56,720 --> 00:08:02,580
+ and senior care communities throughout New Jersey. In just over a year, Arturo has engaged
+
+64
+00:08:02,580 --> 00:08:08,120
+ many young musicians and volunteers and reached over 5,000 individuals in a little over a year.
+
+65
+00:08:08,820 --> 00:08:11,520
+ Ava's dedication to service has earned her recognition
+
+66
+00:08:11,520 --> 00:08:16,180
+ as a 2026 New Jersey Governor's Volunteerism Awards Honoree.
+
+67
+00:08:16,840 --> 00:08:18,680
+ Russ Berry, Making a Difference Award,
+
+68
+00:08:19,120 --> 00:08:21,820
+ Gen Z Honoree, Junior League of Monmouth County,
+
+69
+00:08:21,960 --> 00:08:23,500
+ Women's Making a Difference Honoree,
+
+70
+00:08:23,500 --> 00:08:26,800
+ a recipient of New Jersey Legislature Joint Resolution.
+
+71
+00:08:27,300 --> 00:08:28,760
+ She has also received recognition
+
+72
+00:08:28,760 --> 00:08:31,320
+ from the Middlesex County Board of County Commissioners
+
+73
+00:08:31,320 --> 00:08:34,060
+ and the United Nations Association of the USA.
+
+74
+00:08:34,820 --> 00:08:36,480
+ On November 12th, she was honored
+
+75
+00:08:36,480 --> 00:08:42,800
+ as a 2026 Outstanding Emerging Philanthropist by the Association of Fundraising Professionals,
+
+76
+00:08:43,220 --> 00:08:53,440
+ New Jersey Southern Chapter. In celebration of National Philanthropy Day on November 15th,
+
+77
+00:08:53,440 --> 00:08:58,800
+ Ava brought her mission home to Old Bridge through a special musical performance for
+
+78
+00:08:58,800 --> 00:09:05,200
+ residents of Reformed Church Home. A junior at Ramsey School, Ava is an accomplished violinist
+
+79
+00:09:05,200 --> 00:09:11,160
+ an active student leader, and the host of A Turl Amplified, a podcast exploring the relationship
+
+80
+00:09:11,160 --> 00:09:17,120
+ between music, healing, and humanity. She hopes to combine her interests in music, neuroscience,
+
+81
+00:09:17,580 --> 00:09:22,540
+ and biomedical engineering to continue improving lives through both science and service.
+
+82
+00:09:23,380 --> 00:09:24,720
+ Eva's going to say some more.
+
+83
+00:09:24,720 --> 00:09:34,260
+ Good evening, everyone.
+
+84
+00:09:34,860 --> 00:09:37,140
+ First, I would like to say sorry for my appearance.
+
+85
+00:09:37,220 --> 00:09:38,200
+ I just came from school.
+
+86
+00:09:38,920 --> 00:09:45,860
+ But I would like to sincerely thank Mayor Walker and the members of the Township Council for this very special recognition.
+
+87
+00:09:46,580 --> 00:09:52,620
+ Having grown up in Old Bridge, receiving this honor from my hometown means so much more than I can express.
+
+88
+00:09:53,400 --> 00:09:57,500
+ I think it's particularly meaningful that this recognition falls on Giving Tuesday,
+
+89
+00:09:57,840 --> 00:10:00,880
+ a day that reminds us all of the extraordinary power of giving.
+
+90
+00:10:01,480 --> 00:10:04,800
+ One of the greatest lessons I've learned through our Turo Healing Hearts
+
+91
+00:10:04,800 --> 00:10:07,380
+ is that you don't need money to be a philanthropist.
+
+92
+00:10:07,840 --> 00:10:09,860
+ You don't need to be an adult to make a difference.
+
+93
+00:10:10,500 --> 00:10:13,400
+ Sometimes the most meaningful gifts are the ones we already possess.
+
+94
+00:10:14,100 --> 00:10:16,720
+ Our time, our talents, and our compassion.
+
+95
+00:10:17,780 --> 00:10:19,440
+ For me, that gift was my violin.
+
+96
+00:10:20,140 --> 00:10:27,280
+ What began with one young musician has grown into a community of young people using music
+
+97
+00:10:27,280 --> 00:10:30,500
+ to bring comfort, joy, and human connection to others.
+
+98
+00:10:31,080 --> 00:10:35,500
+ I hope my story encourages more young people, especially here in Old Bridge, to discover
+
+99
+00:10:35,500 --> 00:10:36,340
+ what they can give.
+
+100
+00:10:36,780 --> 00:10:41,040
+ I would love to welcome more musicians from my hometown into the Arturo Healing Hearts
+
+101
+00:10:41,040 --> 00:10:46,780
+ family, because the true power of giving isn't measured by how much we have, but by what
+
+102
+00:10:46,780 --> 00:10:48,280
+ we choose to do with what we have.
+
+103
+00:10:49,040 --> 00:10:52,780
+ Thank you for this beautiful honor and celebrating the power of young people to make a difference.
+
+104
+00:10:54,280 --> 00:10:55,880
+ Oh, thank you so much.
+
+105
+00:10:59,240 --> 00:11:04,960
+ I would like to present Ava with this certificate for her extraordinary leadership, compassion,
+
+106
+00:11:05,040 --> 00:11:07,680
+ and commitment to making a difference in the lives of others.
+
+107
+00:11:07,940 --> 00:11:09,420
+ Isn't she an amazing young woman?
+
+108
+00:11:11,300 --> 00:11:12,480
+ Thank you so much.
+
+109
+00:11:19,040 --> 00:11:27,180
+ very very nice congratulations and thank you again what a wonderful that's just such a great
+
+110
+00:11:27,180 --> 00:11:33,120
+ thing that you're doing for the community thank you again Ava okay next is going to be a recognition
+
+111
+00:11:33,120 --> 00:11:39,060
+ of EMS police department and medics for heroic efforts before we begin that I would like to call
+
+112
+00:11:39,060 --> 00:11:45,020
+ up chief Montagna because he has an added of thing he wants to talk about absolutely good evening chief
+
+113
+00:11:45,020 --> 00:11:46,820
+ good evening
+
+114
+00:11:46,820 --> 00:11:57,300
+ good evening
+
+115
+00:11:57,300 --> 00:11:59,360
+ I just wanted to take a few moments
+
+116
+00:11:59,360 --> 00:12:01,200
+ and talk about the nor'easter that
+
+117
+00:12:01,200 --> 00:12:03,040
+ impacted Old Bridge Township
+
+118
+00:12:03,040 --> 00:12:04,560
+ on Thanksgiving Day
+
+119
+00:12:04,560 --> 00:12:06,980
+ and recognize some of the individuals
+
+120
+00:12:06,980 --> 00:12:08,820
+ who stepped up during that storm
+
+121
+00:12:08,820 --> 00:12:11,160
+ first I want to recognize the men
+
+122
+00:12:11,160 --> 00:12:12,920
+ and women of the Old Bridge Police Department
+
+123
+00:12:12,920 --> 00:12:15,000
+ who spent Thanksgiving away from their family
+
+124
+00:12:15,000 --> 00:12:18,620
+ families protecting and serving the residents of our township.
+
+125
+00:12:18,620 --> 00:12:22,620
+ Our officers and dispatchers make sacrifices that often go unnoticed and I want to thank
+
+126
+00:12:22,620 --> 00:12:24,840
+ them for their dedication.
+
+127
+00:12:24,840 --> 00:12:28,680
+ As many of you know, the township experienced significant storm damage and flooding during
+
+128
+00:12:28,680 --> 00:12:29,680
+ the northeaster.
+
+129
+00:12:29,680 --> 00:12:35,700
+ I also want to recognize our OEM coordinator, Michael Petschauer, for his hard work and dedication
+
+130
+00:12:35,700 --> 00:12:39,760
+ in preparing for and responding to these storms.
+
+131
+00:12:39,760 --> 00:12:43,120
+ During this particular storm, we experienced severe flooding throughout the township, including
+
+132
+00:12:43,120 --> 00:12:48,960
+ round 35. At one point, a pickup truck became trapped in rapidly rising floodwaters with
+
+133
+00:12:48,960 --> 00:12:54,680
+ occupants still inside. Officer Simeon responded and immediately put himself in harm's way by
+
+134
+00:12:54,680 --> 00:12:59,280
+ entering the cold floodwaters to reach the vehicle. The waters were moving rapidly and
+
+135
+00:12:59,280 --> 00:13:03,820
+ eventually rose up to his chest. The waters were also quickly rising inside the truck,
+
+136
+00:13:04,300 --> 00:13:08,040
+ but the occupants were frightened and refused to get out despite Officer Simeon's repeated
+
+137
+00:13:08,040 --> 00:13:13,380
+ attempts to get them off to safety. Coordinator Petschauer also entered the waters to assist
+
+138
+00:13:13,380 --> 00:13:19,260
+ Officer Simeon. Together, they did everything they could to keep the occupants calm until members of
+
+139
+00:13:19,260 --> 00:13:24,280
+ the fire department arrived and safely removed them from the vehicle. Officer Simeon was later
+
+140
+00:13:24,280 --> 00:13:29,560
+ treated for hypothermia. I want to personally thank Officer Simeon, Coordinator Petschauer,
+
+141
+00:13:29,560 --> 00:13:34,840
+ and our fire department personnel for their dedication that day. They put their own safety
+
+142
+00:13:34,840 --> 00:13:40,520
+ at risk to help others, and that's something we should all be proud of. We will officially
+
+143
+00:13:40,520 --> 00:13:47,840
+ recognize these individuals during our award ceremony in May 2027. I'm extremely proud of
+
+144
+00:13:47,840 --> 00:13:52,080
+ the men and women who served this township. That dedication and sacrifice should never
+
+145
+00:13:52,080 --> 00:14:01,600
+ go unnoticed. Thank you. Thank you, Chief. Thank you, Chief.
+
+146
+00:14:04,840 --> 00:14:10,500
+ Thank you.
+
+147
+00:14:10,580 --> 00:14:12,000
+ At this time, I'd like to call up
+
+148
+00:14:12,000 --> 00:14:13,980
+ Obridge Township EMS Director,
+
+149
+00:14:14,100 --> 00:14:15,340
+ Lisa O'Brien, please.
+
+150
+00:14:26,880 --> 00:14:27,800
+ Thank you, Lisa.
+
+151
+00:14:28,340 --> 00:14:30,020
+ So a couple of months ago,
+
+152
+00:14:30,100 --> 00:14:31,520
+ Lisa had reached out to me
+
+153
+00:14:31,520 --> 00:14:33,240
+ and had told me about an incident
+
+154
+00:14:33,240 --> 00:14:34,000
+ that had occurred
+
+155
+00:14:34,000 --> 00:14:38,500
+ and how her team went into action and did their jobs
+
+156
+00:14:38,500 --> 00:14:41,840
+ along with several other people and saved one of our residents' lives.
+
+157
+00:14:41,840 --> 00:14:45,740
+ It was also brought to me by Councilman Merwin also about a month ago,
+
+158
+00:14:45,840 --> 00:14:49,240
+ and I thought it was only appropriate that we honor these people,
+
+159
+00:14:49,760 --> 00:14:53,660
+ these heroes, I should say, publicly today.
+
+160
+00:14:53,960 --> 00:14:57,440
+ To give you a little bit of background, and I'm going to allow Lisa to speak as well,
+
+161
+00:14:57,920 --> 00:15:01,800
+ on Friday, August 28th, at approximately 3 p.m.,
+
+162
+00:15:01,800 --> 00:15:05,480
+ Mr. Gerard Heron went for what he thought would be a routine massage.
+
+163
+00:15:05,900 --> 00:15:07,860
+ Little did he know that his life was about to change
+
+164
+00:15:07,860 --> 00:15:10,360
+ and that the actions of several individuals that afternoon
+
+165
+00:15:10,360 --> 00:15:12,340
+ would give him a second chance at life.
+
+166
+00:15:13,020 --> 00:15:14,860
+ When Gerard went into cardiac arrest,
+
+167
+00:15:14,980 --> 00:15:17,100
+ a store employee immediately called 911
+
+168
+00:15:17,100 --> 00:15:21,760
+ and began receiving CPR instructions from the 911 dispatchers.
+
+169
+00:15:22,280 --> 00:15:25,240
+ Old Bridge Township PMS and the Old Bridge Police Department
+
+170
+00:15:25,240 --> 00:15:28,860
+ arrived simultaneously and immediately began life-saving measures.
+
+171
+00:15:29,560 --> 00:15:33,920
+ After multiple shocks from an AED and continued resuscitation efforts,
+
+172
+00:15:34,400 --> 00:15:36,880
+ Gerard regained a pulse and began breathing on his own.
+
+173
+00:15:37,420 --> 00:15:40,660
+ Transport began, and the paramedics from Hackersack Meridian Health
+
+174
+00:15:40,660 --> 00:15:42,780
+ were met line of sight to the hospital.
+
+175
+00:15:43,340 --> 00:15:45,920
+ They continued his care, and together with OB temps,
+
+176
+00:15:46,060 --> 00:15:48,000
+ transported him to Bayshore Medical Center.
+
+177
+00:15:48,680 --> 00:15:52,540
+ What makes this story remarkable is why outcomes like this
+
+178
+00:15:52,540 --> 00:15:54,720
+ do not happen nearly as often as we would hope.
+
+179
+00:15:55,220 --> 00:15:59,320
+ Today, Gerard is alive and well, and he is here today with his family as well.
+
+180
+00:15:59,560 --> 00:16:11,180
+ walking talking and spending time with the people he loves that in itself is nothing short of a
+
+181
+00:16:11,180 --> 00:16:16,420
+ miracle this is a profound example of what can happen when our emergency services work together
+
+182
+00:16:16,420 --> 00:16:21,620
+ it is also it also serves as a powerful reminder of how essential these services are to our town
+
+183
+00:16:21,620 --> 00:16:27,620
+ to our township we have to often take for granted that when we dial 9-1-1 someone will be there but
+
+184
+00:16:27,620 --> 00:16:32,820
+ behind that call are dedicated individuals whose training, compassion, quick thinking,
+
+185
+00:16:32,940 --> 00:16:38,740
+ and commitment can mean the difference between life and death. Tonight, we recognize the EMS crew,
+
+186
+00:16:38,740 --> 00:16:44,600
+ police officers, paramedics, dispatchers, and the store employee who all played a vital role
+
+187
+00:16:44,600 --> 00:16:50,380
+ in saving Gerard's life. As we enter this holiday season, Gerard's family has been given a gift that
+
+188
+00:16:50,380 --> 00:16:55,060
+ no amount of money could ever buy, the gift of more time. There will be another seat filled at
+
+189
+00:16:55,060 --> 00:17:00,460
+ the holiday table, another hug, another laugh, and more memories to be made. To everyone involved in
+
+190
+00:17:00,460 --> 00:17:04,720
+ this call, please know that your efforts have not gone unnoticed. You went above and beyond,
+
+191
+00:17:04,860 --> 00:17:08,200
+ and because of you, a family gets to spend another holiday season together.
+
+192
+00:17:08,860 --> 00:17:11,620
+ There is no greater testament to the importance of what you do.
+
+193
+00:17:11,620 --> 00:17:33,380
+ at this time I like if Mr. Horan would like to come out Gerard would like to come up to present
+
+194
+00:17:33,380 --> 00:17:43,620
+ And the certificates?
+
+195
+00:17:43,620 --> 00:17:56,400
+ The first certificate goes to Erin Cassay, the OBTEM supervisor that was on this call.
+
+196
+00:17:56,400 --> 00:18:05,340
+ and her partner that day, Dominic Savath.
+
+197
+00:18:16,060 --> 00:18:22,080
+ The two Hackensack paramedics, Kate Bergen and Peter DiNicola.
+
+198
+00:18:26,400 --> 00:18:55,300
+ The person that started it all, Mr. Reich-Rapisi from the Massage Center.
+
+199
+00:18:56,400 --> 00:19:08,660
+ there you go
+
+200
+00:19:08,660 --> 00:19:15,420
+ and the last two people who really worked very hard that day to help my crew
+
+201
+00:19:15,420 --> 00:19:17,840
+ police officer Jeffrey Karabin
+
+202
+00:19:26,400 --> 00:19:29,580
+ And police officer Eric Mensah.
+
+203
+00:19:56,400 --> 00:20:26,380
+ Thank you.
+
+204
+00:20:26,400 --> 00:20:56,160
+ Thank you, everyone, for coming this evening.
+
+205
+00:20:56,160 --> 00:21:02,160
+ and we really are very very pleased that everything worked out so well for one of our residents and
+
+206
+00:21:02,160 --> 00:21:08,720
+ to all the first responders police thank you all you guys are just the best you're all bridge proud
+
+207
+00:21:08,720 --> 00:21:09,560
+ Thank you.
+
+208
+00:21:14,560 --> 00:21:16,340
+ - Did you hear from that?
+
+209
+00:21:16,340 --> 00:21:17,340
+ - He's here.
+
+210
+00:21:21,920 --> 00:21:24,240
+ Everyone have a nice holiday, enjoy.
+
+211
+00:21:38,720 --> 00:22:08,700
+ Thank you.
+
+212
+00:22:08,720 --> 00:22:31,980
+ Okay, we're going to get ready to get into the body of the meeting now.
+
+213
+00:22:31,980 --> 00:22:40,000
+ The first thing will be approval of minutes, a resolution approving regular combined council
+
+214
+00:22:40,000 --> 00:22:43,500
+ meeting minutes of October 6th, 2026.
+
+215
+00:22:43,840 --> 00:22:44,760
+ Do I have a motion?
+
+216
+00:22:44,980 --> 00:22:45,340
+ Move it.
+
+217
+00:22:45,460 --> 00:22:45,740
+ Second.
+
+218
+00:22:46,240 --> 00:22:50,660
+ Moved by Council Vice President Dr. Greenberg-Belli, second by Councilman Von Stetten.
+
+219
+00:22:50,840 --> 00:22:51,340
+ Roll call.
+
+220
+00:22:51,500 --> 00:22:52,660
+ Councilman Assetulli?
+
+221
+00:22:52,720 --> 00:22:53,000
+ Yes.
+
+222
+00:22:53,340 --> 00:22:54,400
+ Councilman De Palma?
+
+223
+00:22:54,580 --> 00:22:54,860
+ Yes.
+
+224
+00:22:55,160 --> 00:22:56,120
+ Councilman Merwin?
+
+225
+00:22:56,780 --> 00:22:57,020
+ Here.
+
+226
+00:22:57,940 --> 00:22:58,580
+ Yes.
+
+227
+00:22:58,860 --> 00:22:59,900
+ Councilman Paskitti?
+
+228
+00:23:00,100 --> 00:23:00,360
+ Yes.
+
+229
+00:23:00,900 --> 00:23:01,900
+ Councilman Rizzoli?
+
+230
+00:23:01,980 --> 00:23:08,240
+ Yes. Councilman Von Stetten. Yes. Council Vice President Dr. Greenberg-Belli. Yes. And Council
+
+231
+00:23:08,240 --> 00:23:14,760
+ President Soho. Yes. Okay, next will be our bill list. Councilman De Palma. Yes, bill list as of
+
+232
+00:23:14,760 --> 00:23:26,420
+ December 1st, 2026. Accounts payable December 1st, 2026, $27,800,503.72. Payroll November 20th,
+
+233
+00:23:26,420 --> 00:23:41,020
+ 2026, $1,292,967.77, and payroll overtime November 20th, 2026, $49,036.01. That is all.
+
+234
+00:23:41,400 --> 00:23:44,880
+ Okay, thank you. Can we have a breakdown of the overtime, Anna, please?
+
+235
+00:23:45,480 --> 00:23:51,840
+ Yes, the only major uptick in this overtime was the election. The sworn police officer
+
+236
+00:23:51,840 --> 00:24:04,240
+ overtime for that pay period was $29,059.67, deduct grant $6,510, deduct ETO $7,619.75 for a total of
+
+237
+00:24:04,240 --> 00:24:12,360
+ $14,929.92. We have currently two officers on light duty. Thank you. Okay, thank you. Do I have
+
+238
+00:24:12,360 --> 00:24:18,740
+ a motion to approve the bill list? Second. Moved by Council Vice President Dr. Greenberg-Belli,
+
+239
+00:24:18,740 --> 00:24:20,780
+ Second by Councilman Von Stetten.
+
+240
+00:24:21,020 --> 00:24:21,500
+ Roll call.
+
+241
+00:24:21,640 --> 00:24:22,680
+ Councilman Asatouli.
+
+242
+00:24:22,800 --> 00:24:23,080
+ Yes.
+
+243
+00:24:23,240 --> 00:24:24,340
+ Councilman De Palma.
+
+244
+00:24:24,520 --> 00:24:24,780
+ Yes.
+
+245
+00:24:25,020 --> 00:24:25,900
+ Councilman Merwin.
+
+246
+00:24:26,320 --> 00:24:26,520
+ Yes.
+
+247
+00:24:26,880 --> 00:24:27,860
+ Councilman Paschetti.
+
+248
+00:24:28,100 --> 00:24:28,300
+ Yes.
+
+249
+00:24:28,560 --> 00:24:29,460
+ Councilman Rizzoli.
+
+250
+00:24:29,660 --> 00:24:29,880
+ Yes.
+
+251
+00:24:30,160 --> 00:24:31,120
+ Councilman Von Stetten.
+
+252
+00:24:31,320 --> 00:24:31,520
+ Yes.
+
+253
+00:24:31,720 --> 00:24:33,560
+ Council Vice President Dr. Greenberg-Vellay.
+
+254
+00:24:33,800 --> 00:24:34,140
+ Yes.
+
+255
+00:24:34,240 --> 00:24:35,420
+ And Council President Sohar.
+
+256
+00:24:35,520 --> 00:24:35,800
+ Yes.
+
+257
+00:24:36,040 --> 00:24:36,660
+ Motion carries.
+
+258
+00:24:36,880 --> 00:24:38,540
+ Okay, next will be our consent agenda.
+
+259
+00:24:38,720 --> 00:24:42,320
+ I'd like a motion and a second, and then we'll bring it back for separations.
+
+260
+00:24:42,460 --> 00:24:42,720
+ Moving.
+
+261
+00:24:42,900 --> 00:24:43,140
+ Second.
+
+262
+00:24:43,920 --> 00:24:46,440
+ Moved by Council Vice President Dr. Greenberg-Vellay.
+
+263
+00:24:46,440 --> 00:24:48,340
+ Second by Councilman Paschetti.
+
+264
+00:24:48,740 --> 00:24:56,480
+ Councilman Asetuli any items for separation? No thank you. Councilman De Palma? C6 please. C6.
+
+265
+00:24:57,020 --> 00:25:03,040
+ Councilman Merwin? None. Councilman Paschetti? No separations thank you. Councilman Rizzoli?
+
+266
+00:25:03,480 --> 00:25:08,540
+ No separations thank you. Councilman Bonstetten? No separations thank you. Council Vice President
+
+267
+00:25:08,540 --> 00:25:14,380
+ Dr. Greenberg-Belli? No separations thank you. And Council President Sohar? None thank you. Okay
+
+268
+00:25:14,380 --> 00:25:22,700
+ so uh roll call for the balance of the consent agenda with the removal of c6 councilman asetuli
+
+269
+00:25:22,700 --> 00:25:32,460
+ i'm sorry say yes yes no i'm good councilman de palma yes councilman merwin councilman paschetti
+
+270
+00:25:32,460 --> 00:25:38,940
+ yes councilman risoli yes councilman von stetten yes council vice president dr greenberg belli
+
+271
+00:25:38,940 --> 00:25:44,560
+ yes and council president sohar yes motion carries a c6 councilman de palma
+
+272
+00:25:44,560 --> 00:25:50,860
+ yes anna or the mayor can you guys explain the why we're rejecting the bid
+
+273
+00:25:50,860 --> 00:26:00,400
+ i can do it thanks so uh we went out the bid uh for this particular project um back in september
+
+274
+00:26:00,400 --> 00:26:07,080
+ and we received the bids in october uh there's two bases for the uh uh bid rejection number one
+
+275
+00:26:07,080 --> 00:26:15,540
+ the municipality had $850,000 budgeted for the particular project, and the lowest bid,
+
+276
+00:26:16,260 --> 00:26:23,720
+ well, that's not the responsible bid, came in at almost $1.3 million. Secondly, one of the
+
+277
+00:26:23,720 --> 00:26:31,820
+ requirements of the bid specification was that bidders return what was called an acknowledgement
+
+278
+00:26:31,820 --> 00:26:37,340
+ of addenda or change of revisions to the extent that a clarification or anything was changed in the
+
+279
+00:26:37,340 --> 00:26:44,140
+ FIT spec. A clarification was issued by the architect, and the clarification clearly stated
+
+280
+00:26:44,140 --> 00:26:49,820
+ that everybody and all the bidders were to return the acknowledgement filled out, acknowledging that
+
+281
+00:26:49,820 --> 00:26:58,860
+ they received the clarification, and then include a copy of the clarification that was issued.
+
+282
+00:26:59,900 --> 00:27:05,040
+ Only one of the bidders complied with that requirement, the way it was supposed to be
+
+283
+00:27:05,040 --> 00:27:09,320
+ done, and that was the last bidder, or the eighth bidder, and that particular bid came
+
+284
+00:27:09,320 --> 00:27:10,340
+ in at over $2 million.
+
+285
+00:27:11,520 --> 00:27:16,980
+ So, based upon the fact that it exceeded the budget amount for the bid, and the failure
+
+286
+00:27:16,980 --> 00:27:20,600
+ to comply with the bid requirements, we're compelled to reject all bids.
+
+287
+00:27:21,340 --> 00:27:26,420
+ So, what's the plan going forward now with the playground?
+
+288
+00:27:27,560 --> 00:27:33,280
+ So obviously, this is a project that's very near and dear to our hearts and our community as well.
+
+289
+00:27:33,640 --> 00:27:40,060
+ So since we realized that the bid had came in a little higher than we anticipated, I've been
+
+290
+00:27:40,060 --> 00:27:44,620
+ working for the last month or so trying to come up with alternatives that would not change the
+
+291
+00:27:44,620 --> 00:27:50,860
+ design and everything that we want to have at this playground. We were able to connect with a
+
+292
+00:27:50,860 --> 00:27:58,120
+ vendor through a state contract and co-op. So currently we are working on that to see if we
+
+293
+00:27:58,120 --> 00:28:03,080
+ could get a price that would be more along the lines of what we can afford with this project
+
+294
+00:28:03,080 --> 00:28:08,200
+ without compromising anything. I should have another update for you all at the December 15th
+
+295
+00:28:08,200 --> 00:28:15,140
+ meeting. Also in the meantime, because of the vendor that we are looking to work with, I did
+
+296
+00:28:15,140 --> 00:28:21,800
+ preemptively apply for an additional grant through a non-profit organization called Unlimited Play
+
+297
+00:28:21,800 --> 00:28:27,000
+ that supports inclusive playgrounds across the country that could bring us another additional
+
+298
+00:28:27,000 --> 00:28:32,640
+ $100,000 in a grant to be able to apply towards this project so I'm hoping at the December 15th
+
+299
+00:28:32,640 --> 00:28:38,720
+ meeting we can announce maybe the award of that grant as well as how we plan on moving forward but
+
+300
+00:28:38,720 --> 00:28:43,460
+ the project is very much moving forward and we should have something more concrete at the next
+
+301
+00:28:43,460 --> 00:28:56,500
+ meeting. I'm good. There's nothing else. I'll move it. Second. Moved by Councilman De Palma. Second by
+
+302
+00:28:56,500 --> 00:29:02,280
+ Councilman Assetulli. Roll call. Councilman Assetulli. Yes. Councilman De Palma. Yes. Councilman
+
+303
+00:29:02,280 --> 00:29:08,240
+ Merwin. Yes. Councilman Paschetti. Yes. Councilman Rizzoli. Yes. Councilman Von Stetten. Yes. Council
+
+304
+00:29:08,240 --> 00:29:12,820
+ Vice President Dr. Greenberg-Belli. Yes. And Council President Sohar. Yes. Motion carries.
+
+305
+00:29:13,460 --> 00:29:19,360
+ Okay, next will be discussion, safety concerns on Disbrow Road.
+
+306
+00:29:19,520 --> 00:29:20,780
+ Councilman Azzatulli.
+
+307
+00:29:21,200 --> 00:29:22,000
+ Yes, thank you.
+
+308
+00:29:22,740 --> 00:29:29,300
+ So I don't know if many of you drive down Disbrow Road, but it's extremely narrow.
+
+309
+00:29:30,920 --> 00:29:35,780
+ And there's been, I guess there's been discussion over the years that, God forbid, something's going to happen.
+
+310
+00:29:35,780 --> 00:29:43,740
+ Well, the other day, as I was driving, I saw a school bus go down that road.
+
+311
+00:29:45,900 --> 00:29:50,600
+ God forbid that that school bus falls down the mountain.
+
+312
+00:29:54,780 --> 00:29:55,980
+ We'll lose those children.
+
+313
+00:29:57,040 --> 00:30:04,260
+ So I want to discuss what we can do today to kind of make it maybe a one-way, put a barrier up,
+
+314
+00:30:04,560 --> 00:30:10,240
+ because god forbid something happens i certainly don't want that on my conscience and i don't think
+
+315
+00:30:10,240 --> 00:30:15,900
+ the township wants it either so anybody have any ideas how we can make that a little safer well
+
+316
+00:30:15,900 --> 00:30:21,320
+ we've been met with the state several times even i met with the state with senator henry and the
+
+317
+00:30:21,320 --> 00:30:27,240
+ state does not want to make it a one way we discussed how unsafe it is and since it is
+
+318
+00:30:27,240 --> 00:30:33,100
+ connecting a state road with a county road we have to deal with two entities um so they don't want
+
+319
+00:30:33,100 --> 00:30:41,440
+ entertain that. So there's nothing we can do about it locally? Isn't that a town road? It is a town
+
+320
+00:30:41,440 --> 00:30:47,720
+ road, but it connects a state road and a county road, so they have to agree to it. And when you're
+
+321
+00:30:47,720 --> 00:30:52,600
+ saying they, you're saying? The state. The state does not want to entertain making it a one-way.
+
+322
+00:30:54,320 --> 00:30:58,920
+ Then someone's going to get hurt. I agree. So what do we do moving forward? How can we push the
+
+323
+00:30:58,920 --> 00:31:06,360
+ envelope i've been begging for this for several years even uh mayor former mayor henry tried to
+
+324
+00:31:06,360 --> 00:31:14,040
+ do it as well uh he he met with them and even our engineer nicole could tell you they said no
+
+325
+00:31:14,040 --> 00:31:19,820
+ i agree it's very unsafe and anybody over there actually one of our fire trucks had an accident
+
+326
+00:31:19,820 --> 00:31:24,040
+ there years ago and they don't let the fire trucks go down there anymore and i think the
+
+327
+00:31:24,040 --> 00:31:28,460
+ school buses unless they have a pickup they shouldn't be going down there because it's very
+
+328
+00:31:28,460 --> 00:31:32,540
+ very unsafe they use it as a cut through because if you have a car coming from the other direction
+
+329
+00:31:32,540 --> 00:31:36,940
+ there's not enough room for two vehicles at one time it's not but i don't know why this state
+
+330
+00:31:36,940 --> 00:31:42,480
+ doesn't want to entertain a one-way which would make the intersection of disbrow and amboy extremely
+
+331
+00:31:42,480 --> 00:31:49,600
+ safe because the cars coming from 35 to amboy they can't see it's a blind hill and 90 of the
+
+332
+00:31:49,600 --> 00:31:53,020
+ accidents are caused by the people cannot see because the cars are coming over the hill
+
+333
+00:31:53,020 --> 00:31:58,260
+ and the people have died on that corner and that's the reason one of the main reasons i wanted to
+
+334
+00:31:58,260 --> 00:32:19,080
+ make it a one-way do you think that okay thanks can we do a petition a resolution we could do a
+
+335
+00:32:19,080 --> 00:32:23,280
+ resolution and the residents did a petition in the area but unfortunately there's not that many people
+
+336
+00:32:23,280 --> 00:32:29,360
+ they did do a petition I mean a resolution resolution sends it to the state and then we'll
+
+337
+00:32:29,360 --> 00:32:35,200
+ get the uh residents to do a petition but we'll get the whole town involved you know I don't see
+
+338
+00:32:35,200 --> 00:32:39,520
+ any reason why it's very dangerous and very very dangerous there yeah
+
+339
+00:32:42,000 --> 00:32:50,000
+ no I agree petition but real quick oh I'm sorry sorry would um would they entertain maybe a
+
+340
+00:32:50,000 --> 00:32:54,040
+ a traffic signal in that small area where it's narrow because there's gonna be a lot more traffic
+
+341
+00:32:54,040 --> 00:33:00,020
+ now with um uh with the gym opening up right there they're not gonna put a traffic signal there no
+
+342
+00:33:00,020 --> 00:33:01,880
+ they're not gonna put traffic signal there
+
+343
+00:33:01,880 --> 00:33:10,080
+ yeah may i suggest we do um we can do a study let the uh go into the cad system and see how many
+
+344
+00:33:10,080 --> 00:33:14,120
+ accidents calls a service i don't go back two years whatever they feel is necessary they can
+
+345
+00:33:14,120 --> 00:33:19,220
+ use that as like a boilerplate to move from there they want to put at the end of the day you're gonna
+
+346
+00:33:19,220 --> 00:33:26,260
+ to have some type of documentation for accidents in the area that usually that's very important yeah
+
+347
+00:33:28,740 --> 00:33:34,180
+ yeah now there's a concern that the school buses are going to go over the hill
+
+348
+00:33:35,060 --> 00:33:40,580
+ is there not a guard rail there there's no guard rail there most of it's gone dave like if you make
+
+349
+00:33:40,580 --> 00:33:46,020
+ a if you make the the left over there it's half of it's not even there till the end literally
+
+350
+00:33:46,020 --> 00:33:47,300
+ That's what got me really concerned.
+
+351
+00:33:47,400 --> 00:33:48,040
+ I saw a school bus.
+
+352
+00:33:48,140 --> 00:33:49,920
+ I mean, we know they're not supposed to be there, but guess what?
+
+353
+00:33:49,940 --> 00:33:53,460
+ Yeah, I mean, school buses have been going down there for over 60 years.
+
+354
+00:33:53,640 --> 00:33:59,160
+ I mean, but there's a guardrail there, and it's in the disrepair.
+
+355
+00:33:59,780 --> 00:34:00,760
+ Well, who's that fall on?
+
+356
+00:34:02,820 --> 00:34:04,220
+ Yeah, it's ours.
+
+357
+00:34:04,540 --> 00:34:08,800
+ I mean, we should be making sure that the guardrail is in proper condition.
+
+358
+00:34:11,880 --> 00:34:13,400
+ Well, maybe we can start there, right?
+
+359
+00:34:14,260 --> 00:34:19,960
+ You know, I mean, they've been going down there for over 60 years.
+
+360
+00:34:21,520 --> 00:34:24,760
+ You know, and it's not that they can get speeding there.
+
+361
+00:34:24,900 --> 00:34:26,860
+ I mean, they're not going that fast there.
+
+362
+00:34:28,440 --> 00:34:31,600
+ It's a 25-mile-an-hour zone, and I know it's narrow.
+
+363
+00:34:32,660 --> 00:34:36,220
+ It's extremely narrow, and I don't want to wait for something really got a bit to happen
+
+364
+00:34:36,220 --> 00:34:37,380
+ and then say we should have done something.
+
+365
+00:34:37,960 --> 00:34:40,640
+ Well, the first thing we can do is fix the guardrail.
+
+366
+00:34:41,680 --> 00:34:42,780
+ That's on our side?
+
+367
+00:34:43,480 --> 00:34:50,680
+ that's our liability yeah has there been communications with the school to find
+
+368
+00:34:50,680 --> 00:34:57,080
+ alternate route for the buses instead of going down there i mean i i think that would be a good start
+
+369
+00:34:57,080 --> 00:35:02,520
+ because the bus is very wide the road is narrow it's unfortunate i know that mayor walker's been
+
+370
+00:35:02,520 --> 00:35:08,840
+ talking about this um for years and other people on the um council it's going back to where the
+
+371
+00:35:08,840 --> 00:35:15,400
+ engineer redesigned that road making it you know come straight and with
+
+372
+00:35:15,400 --> 00:35:20,000
+ Lambertson which was a problem for so many accidents there and I know now it's
+
+373
+00:35:20,000 --> 00:35:26,960
+ going to be a four-way stop I do know that Nicole our engineer you know put a
+
+374
+00:35:26,960 --> 00:35:31,500
+ lot of time in this and as you said the state doesn't want to do this and you've
+
+375
+00:35:31,500 --> 00:35:35,720
+ been pushing for this we've done letter campaigns for other things you don't
+
+376
+00:35:35,720 --> 00:35:39,860
+ have to live there to say that you want safety in your town you could reach out
+
+377
+00:35:39,860 --> 00:35:43,760
+ to the state I mean it's in some fathomable that the state wouldn't want
+
+378
+00:35:43,760 --> 00:35:47,600
+ to make sure that people are safe that's their there should be their first
+
+379
+00:35:47,600 --> 00:35:52,880
+ priority so I would contact start also contacting with the school so there's no
+
+380
+00:35:52,880 --> 00:35:57,920
+ buses there's an alternate route I know it may save time when they go across you
+
+381
+00:35:57,920 --> 00:36:02,420
+ know just Brown and 34 but if it's not safe doesn't make sense to do it a
+
+382
+00:36:02,420 --> 00:36:08,420
+ a little bit more time would be you know in the best interest of everybody okay so i will i took
+
+383
+00:36:08,420 --> 00:36:13,380
+ some notes i will reach out to the school district regarding their road a bit regarding their uh
+
+384
+00:36:14,500 --> 00:36:21,940
+ routes and um i will have um ppw go out and inspect the guardrail and i'll speak to engineering
+
+385
+00:36:21,940 --> 00:36:25,780
+ and i'll see about what the feasibility is also as far as widening the road
+
+386
+00:36:26,340 --> 00:36:30,260
+ right so i will also follow up and see what that feasibility looks like as well
+
+387
+00:36:31,460 --> 00:36:37,540
+ yeah i mean we've had nicole discuss the cost of widening that road it's very very expensive but i
+
+388
+00:36:37,540 --> 00:36:41,620
+ think it's going to pick up speed people are going to speed more down there because they
+
+389
+00:36:41,620 --> 00:36:46,740
+ they come around that curve so fast and if you're coming the other way and i think if you widen it
+
+390
+00:36:46,740 --> 00:36:53,220
+ it's going to increase the speed maybe even those blinking lights that we put there like halfway but
+
+391
+00:36:53,220 --> 00:36:58,420
+ you know our road or you know signs there you know for a while but but people ignore them
+
+392
+00:36:58,420 --> 00:37:00,400
+ People don't stop at the stop sign.
+
+393
+00:37:00,400 --> 00:37:02,520
+ They read the sign as they're speeding by, unfortunately.
+
+394
+00:37:04,060 --> 00:37:10,800
+ I think that was the best idea that we can do is send something to the Board of Education
+
+395
+00:37:10,800 --> 00:37:13,400
+ and say, hey, it's on you now.
+
+396
+00:37:13,900 --> 00:37:15,880
+ We're letting you know that it's not safe.
+
+397
+00:37:16,980 --> 00:37:21,660
+ And let them, listen, it's not going to take them that far out of the way
+
+398
+00:37:21,660 --> 00:37:25,760
+ to go up to 34 in Marstown and make a right on tomorrow.
+
+399
+00:37:27,000 --> 00:37:30,340
+ Because there's a lot of currency there to go to the high school in the morning,
+
+400
+00:37:30,480 --> 00:37:31,860
+ the kids, it's really...
+
+401
+00:37:31,860 --> 00:37:33,720
+ They have the most precious cargo, so...
+
+402
+00:37:33,720 --> 00:37:34,140
+ That's right.
+
+403
+00:37:34,740 --> 00:37:34,920
+ Yeah.
+
+404
+00:37:35,040 --> 00:37:35,180
+ Right?
+
+405
+00:37:35,460 --> 00:37:35,860
+ Absolutely.
+
+406
+00:37:36,080 --> 00:37:36,300
+ Okay.
+
+407
+00:37:36,560 --> 00:37:37,220
+ Thank you, Anna.
+
+408
+00:37:37,300 --> 00:37:37,740
+ Thank you, Anna.
+
+409
+00:37:37,900 --> 00:37:38,480
+ Appreciate it.
+
+410
+00:37:38,600 --> 00:37:38,940
+ Thank you.
+
+411
+00:37:39,380 --> 00:37:40,760
+ Everybody else, everybody good?
+
+412
+00:37:41,060 --> 00:37:41,220
+ Yep.
+
+413
+00:37:41,580 --> 00:37:41,940
+ Okay.
+
+414
+00:37:42,020 --> 00:37:42,560
+ Very good.
+
+415
+00:37:43,060 --> 00:37:43,380
+ All right.
+
+416
+00:37:43,480 --> 00:37:46,380
+ Next will be reported the township clerk.
+
+417
+00:37:47,480 --> 00:37:48,260
+ Thank you, Mayor.
+
+418
+00:37:49,640 --> 00:37:51,000
+ Thank you, Council President.
+
+419
+00:37:51,540 --> 00:37:55,500
+ The Old Bridge Township Annual Rabies Clinic will be held at the Old Bridge Public Works
+
+420
+00:37:55,500 --> 00:37:56,740
+ Garage on Saturday.
+
+421
+00:37:57,000 --> 00:38:00,180
+ December 5th from 12 p.m. to 5 p.m.
+
+422
+00:38:00,180 --> 00:38:02,640
+ Pre-registration for this event is required
+
+423
+00:38:02,640 --> 00:38:05,440
+ and is being handled by the Municipal Clerk's Office.
+
+424
+00:38:05,940 --> 00:38:10,000
+ Kindly contact the office at 732-721-5600,
+
+425
+00:38:10,260 --> 00:38:14,860
+ extension 2200 between the hours of 8.30 and 4.30 p.m.
+
+426
+00:38:15,800 --> 00:38:18,040
+ Also, the blood drive.
+
+427
+00:38:18,160 --> 00:38:20,680
+ Old Bridge Township will be co-sponsoring a blood drive
+
+428
+00:38:20,680 --> 00:38:23,800
+ with the Middlesex County Clerks Association
+
+429
+00:38:23,800 --> 00:38:28,040
+ on Tuesday, December 8th from 11 a.m. to 5 p.m.
+
+430
+00:38:28,060 --> 00:38:29,860
+ at the Old Bridge Civic Center.
+
+431
+00:38:31,320 --> 00:38:32,040
+ That's all I have.
+
+432
+00:38:32,140 --> 00:38:35,660
+ Anyone have any questions for Kate about the report?
+
+433
+00:38:36,720 --> 00:38:42,520
+ The blood drive is Tuesday, December 8th from 11 a.m. to 5 p.m.
+
+434
+00:38:45,860 --> 00:38:46,820
+ Anyone else?
+
+435
+00:38:48,200 --> 00:38:51,060
+ Okay, then I'll ask for a motion to accept a report.
+
+436
+00:38:51,460 --> 00:38:52,020
+ Second.
+
+437
+00:38:52,360 --> 00:38:57,300
+ Moved by Council Vice President Dr. Greenberg-Belli, seconded by Councilman Von Setten.
+
+438
+00:38:57,460 --> 00:38:58,120
+ All in favor?
+
+439
+00:38:58,340 --> 00:38:58,580
+ Aye.
+
+440
+00:38:58,900 --> 00:38:59,640
+ Any opposed?
+
+441
+00:39:00,100 --> 00:39:02,980
+ Hearing none, report is accepted.
+
+442
+00:39:03,320 --> 00:39:04,300
+ Okay, thank you, Kate.
+
+443
+00:39:04,540 --> 00:39:05,340
+ Township attorney?
+
+444
+00:39:05,540 --> 00:39:07,200
+ Nothing to report, Madam President.
+
+445
+00:39:07,280 --> 00:39:07,600
+ Thank you.
+
+446
+00:39:10,300 --> 00:39:11,060
+ Thank you.
+
+447
+00:39:12,460 --> 00:39:18,560
+ The Township of Ulbricht has been selected to receive $717,000.
+
+448
+00:39:20,220 --> 00:39:20,700
+ Sorry.
+
+449
+00:39:22,100 --> 00:39:30,720
+ $717,377 in funding from the New Jersey Department of Transportation Fiscal Year 2027 Municipal
+
+450
+00:39:30,720 --> 00:39:35,160
+ Aid Program for Ocean Boulevard Roadway Reconstruction Phase 2.
+
+451
+00:39:35,360 --> 00:39:39,620
+ This application is for reconstruction of Ocean Boulevard Phase 2 between Middlesex
+
+452
+00:39:39,620 --> 00:39:45,120
+ Avenue and Lake Avenue, consisting of 0.38 miles, and includes but is not limited to a
+
+453
+00:39:45,120 --> 00:39:50,840
+ complete removal and replacement of 20-foot-wide concrete roadway slab, milling and resurfacing
+
+454
+00:39:50,840 --> 00:39:56,200
+ of flexible shoulder pavement, repairs to portions of stabilized base cores that exhibit
+
+455
+00:39:56,200 --> 00:40:02,560
+ alligator cracking, construction of ADA-compliant curb ramps, and traffic striping and signage.
+
+456
+00:40:02,960 --> 00:40:07,480
+ Design of Ocean Boulevard Boway construction phases 1 and 2 will begin immediately, and
+
+457
+00:40:07,480 --> 00:40:12,420
+ construction is anticipated to begin in late fall 2027, early spring 2028.
+
+458
+00:40:13,720 --> 00:40:18,120
+ The Old Bridge Township Municipal Alliance is proud to announce that Principal Lori
+
+459
+00:40:18,120 --> 00:40:24,840
+ Ann Coletti has been selected as the recipient of the 2026 W. Carey Edwards Statewide Volunteer
+
+460
+00:40:24,840 --> 00:40:29,920
+ of the Year Award by the Governor's Council on Substance Use Disorder. Ms. Coletti is being
+
+461
+00:40:29,920 --> 00:40:34,340
+ recognized for her more than 30 years of outstanding leadership and dedicated service as
+
+462
+00:40:34,340 --> 00:40:39,320
+ Chairwoman of the Old Witch Township Municipal Alliance. Her long-standing commitment to substance
+
+463
+00:40:39,320 --> 00:40:44,920
+ use prevention and intervention through education has made a lasting impact on Old Witch Township.
+
+464
+00:40:44,920 --> 00:40:49,640
+ She will be honored on Tuesday, December 8th during a virtual Volunteer of the Year celebration.
+
+465
+00:40:50,180 --> 00:40:55,560
+ On behalf of the mayor administration, we congratulate Ms. Coletti and the council.
+
+466
+00:41:04,240 --> 00:41:11,440
+ Keep the holiday celebration going with a festive afternoon on December 5th, 2026, from 1 p.m. to 4 p.m. at Cottrell Farm Park.
+
+467
+00:41:11,600 --> 00:41:16,900
+ Enjoy holiday photos with Santa, holiday crafts and activities, a wagon ride, interactive
+
+468
+00:41:16,900 --> 00:41:19,000
+ inflatables, live carolers, and more.
+
+469
+00:41:19,500 --> 00:41:22,500
+ Bring the whole family and celebrate the magic of the holiday season.
+
+470
+00:41:22,940 --> 00:41:25,240
+ Overflow parking will be at the municipal parking lot.
+
+471
+00:41:25,380 --> 00:41:26,680
+ Shuttle buses will be provided.
+
+472
+00:41:27,400 --> 00:41:30,600
+ A rain date is scheduled for Saturday, December 12th.
+
+473
+00:41:30,740 --> 00:41:33,920
+ We look forward to celebrating the holiday season with you.
+
+474
+00:41:33,920 --> 00:41:41,840
+ For more information, please visit overage.com slash recreation or call 732-721-5600 extension
+
+475
+00:41:41,840 --> 00:41:42,760
+ 4999.
+
+476
+00:41:43,520 --> 00:41:46,520
+ And I did have something else to add very quickly.
+
+477
+00:41:47,240 --> 00:41:53,280
+ A couple of weeks ago, Mayor Walker and I had the opportunity to meet with Senator Gopal,
+
+478
+00:41:53,760 --> 00:41:57,220
+ who serves on the state's Senate Education Committee.
+
+479
+00:41:57,900 --> 00:42:02,820
+ We were able to raise our concerns regarding the school funding formula and how it's impacted
+
+480
+00:42:02,820 --> 00:42:03,520
+ our community.
+
+481
+00:42:03,920 --> 00:42:10,500
+ It was a really good meeting. We enjoyed speaking with the Senator and expressing our concerns,
+
+482
+00:42:10,700 --> 00:42:16,120
+ and he ended up connecting us with the Department of Education and the Deputy Commissioner at the
+
+483
+00:42:16,120 --> 00:42:21,700
+ Department of Education, and we will be meeting with them next Thursday, December 10th. We've
+
+484
+00:42:21,700 --> 00:42:26,260
+ asked that the Superintendent, Dr. Sasso, as well as the Board President, Elena Francesco,
+
+485
+00:42:26,380 --> 00:42:32,880
+ also attend that meeting, so that way they can speak on the school's behalf. I think this is a
+
+486
+00:42:32,880 --> 00:42:37,940
+ step in the right direction this will be upcoming our third meeting regarding school funding
+
+487
+00:42:37,940 --> 00:42:43,080
+ we keep opening more doors we're slowly getting closer to the governor's door
+
+488
+00:42:43,080 --> 00:42:48,120
+ but we hope that next week's meeting is going to continue getting us in the right direction so we'll
+
+489
+00:42:48,120 --> 00:42:54,160
+ most likely have a report for you at the December 15th meeting I just want to add the senator agreed
+
+490
+00:42:54,160 --> 00:42:59,980
+ with us that the funding formula needs fixing and it was really good to hear and I really think
+
+491
+00:42:59,980 --> 00:43:04,920
+ we're moving in a positive direction. Hopefully we'll have good news. We thank you for all the
+
+492
+00:43:04,920 --> 00:43:11,820
+ hard efforts. This is such an important thing to the town. And for you to reach out to Senator
+
+493
+00:43:11,820 --> 00:43:17,380
+ Gopal and try to get us some more attention is wonderful. Thank you so much. That really means
+
+494
+00:43:17,380 --> 00:43:26,860
+ a lot to us. It really does. Mary. Yes. Yes, they did a great job. I have a question.
+
+495
+00:43:28,860 --> 00:43:39,700
+ Number one, I'm just wondering, can you please tell me why we're in construction
+
+496
+00:43:39,700 --> 00:43:47,780
+ as anticipated in the late fall 27 or early spring 28 when we've had the first phase
+
+497
+00:43:47,780 --> 00:43:52,900
+ of that grant for how long now?
+
+498
+00:43:53,920 --> 00:43:57,240
+ Why was this not a priority project?
+
+499
+00:43:58,100 --> 00:44:01,300
+ This is, I mean, this is totally ridiculous.
+
+500
+00:44:02,100 --> 00:44:05,020
+ We got the money, and now we're going to design it.
+
+501
+00:44:05,880 --> 00:44:06,920
+ This should have been done.
+
+502
+00:44:07,000 --> 00:44:08,260
+ This should have been done in-house.
+
+503
+00:44:08,360 --> 00:44:09,780
+ It should have been done last year.
+
+504
+00:44:10,700 --> 00:44:11,860
+ This is ridiculous.
+
+505
+00:44:15,580 --> 00:44:16,880
+ I'm going to have Nicole Shapiro,
+
+506
+00:44:16,980 --> 00:44:18,320
+ I tell you what you're going to come up and address.
+
+507
+00:44:18,740 --> 00:44:19,120
+ Thank you.
+
+508
+00:44:25,120 --> 00:44:26,560
+ Good evening, Nicole.
+
+509
+00:44:28,100 --> 00:44:39,420
+ Thank you, Councilman Merwin, for bringing that up because it's important that we tell
+
+510
+00:44:39,420 --> 00:44:44,080
+ the public the certain strategies that the engineering department uses.
+
+511
+00:44:44,080 --> 00:44:49,000
+ I don't know if you recall Thromorton Lane that we had resurfaced with local aid money.
+
+512
+00:44:49,000 --> 00:44:50,800
+ We did the same procedure.
+
+513
+00:44:50,800 --> 00:44:57,780
+ We filed for a local aid grant, and then we did a second phase about a year later.
+
+514
+00:44:57,780 --> 00:45:05,780
+ We wait to get two phases together because when we put the project out as a whole, it's an economy of scale, right?
+
+515
+00:45:05,900 --> 00:45:11,140
+ Now the unit price has come down because your quantity is now increased.
+
+516
+00:45:11,520 --> 00:45:13,700
+ So that gives us a savings.
+
+517
+00:45:14,260 --> 00:45:17,520
+ We want to use all of grant funding.
+
+518
+00:45:17,720 --> 00:45:19,820
+ We don't want to use any capital dollars.
+
+519
+00:45:19,820 --> 00:45:30,080
+ So to stretch those grant monies, I wait, I patiently wait and buy my time so I can get that second grants application so then I can do the work out there.
+
+520
+00:45:30,580 --> 00:45:31,140
+ I get it.
+
+521
+00:45:31,400 --> 00:45:42,620
+ We have an extremely great DPW who goes out there and buys me that additional time to repair the roadway, to buy time, to get that second grants application.
+
+522
+00:45:45,260 --> 00:45:46,600
+ Savings is significant?
+
+523
+00:45:47,240 --> 00:45:47,800
+ Significant.
+
+524
+00:45:47,800 --> 00:45:53,560
+ So, for example, Throckmorton Lane, we didn't spend any capital dollars.
+
+525
+00:45:53,740 --> 00:45:56,660
+ Everything that was participating got paid through the grant.
+
+526
+00:45:56,980 --> 00:45:59,740
+ Same thing with Perrine Road and Waterworks Road.
+
+527
+00:46:00,160 --> 00:46:03,040
+ Two local freight grants applications, we waited.
+
+528
+00:46:03,260 --> 00:46:06,820
+ We waited so that we could increase our quantities
+
+529
+00:46:06,820 --> 00:46:11,840
+ so it makes it more attractive for a contractor to come in and reduce his unit costs.
+
+530
+00:46:12,280 --> 00:46:15,120
+ We have been successful more times than not.
+
+531
+00:46:15,120 --> 00:46:24,680
+ And that is exactly my question, is why was this project not ready to go when we got the second one?
+
+532
+00:46:25,440 --> 00:46:27,920
+ You knew what the road was like.
+
+533
+00:46:27,920 --> 00:46:34,740
+ That does not mean that we don't start our design phase on the collective in hopes of getting that grant application.
+
+534
+00:46:35,460 --> 00:46:36,160
+ Certainly we do that.
+
+535
+00:46:36,160 --> 00:46:42,620
+ Well, why is it waiting until fall of 27 to get this road done that should have been done years ago?
+
+536
+00:46:42,620 --> 00:46:47,020
+ first of all it's fall of 27 because by the time we get the plans done it would be summer
+
+537
+00:46:47,020 --> 00:46:53,020
+ there are three engineers in my department and a new a new graduate we do all of our capital
+
+538
+00:46:53,020 --> 00:46:58,500
+ improvement projects plans specs estimate going out to bid and most times inspection in-house
+
+539
+00:46:58,500 --> 00:47:05,300
+ with three engineers for a size of a town 42 square miles and 65 000 people that is a feat
+
+540
+00:47:05,300 --> 00:47:12,260
+ onto itself our capital improvement project is just a piece of that engineering puzzle right
+
+541
+00:47:12,260 --> 00:47:18,060
+ we have planning board applications that come in we have zoning board applications for review
+
+542
+00:47:18,060 --> 00:47:25,140
+ for inspection for processes on permits we all we do that all in-house that's a monumental
+
+543
+00:47:25,140 --> 00:47:32,160
+ feat for three engineers in our department and a newbie and you're saying the design phase is done
+
+544
+00:47:32,160 --> 00:47:39,920
+ no we started the design phase that design phase requires surveying we have our our own crews go
+
+545
+00:47:39,920 --> 00:47:44,580
+ out and survey while we're still inspecting other projects while we're designing our regular
+
+546
+00:47:44,580 --> 00:47:49,360
+ projects we have about four four point five million dollars worth of projects that we put
+
+547
+00:47:49,360 --> 00:47:56,000
+ on the on the streets to contractors we do all that design in-house we do most of that inspection
+
+548
+00:47:56,000 --> 00:48:01,980
+ in-house i asked about this at the beginning of the year before we before we got it i thought we
+
+549
+00:48:01,980 --> 00:48:07,540
+ would have done this i thought we would have had this ready when this grant came we'd be off and
+
+550
+00:48:07,540 --> 00:48:14,040
+ running and paving that street I am pretty sure if you go back to the resolution submitting the
+
+551
+00:48:14,040 --> 00:48:20,220
+ application or the resolution accepting the money that you yourself had pulled it out I want to go
+
+552
+00:48:20,220 --> 00:48:25,660
+ back to the tapes of me sitting at this desk and saying don't don't forget I'm going to submit a
+
+553
+00:48:25,660 --> 00:48:31,980
+ second phase there's only so many dollars that local aid will give this township I leverage that
+
+554
+00:48:31,980 --> 00:48:41,020
+ that's great for the for the end result i i this is we got the money let's get going
+
+555
+00:48:41,020 --> 00:48:44,660
+ we did that road is in desperate need of being done
+
+556
+00:48:44,660 --> 00:48:51,060
+ and if you don't believe me ask the public work director he'll tell you that that road
+
+557
+00:48:51,060 --> 00:48:58,520
+ is in desperate need of getting done it's ridiculous this is we're talking late fall
+
+558
+00:48:58,520 --> 00:48:59,940
+ early spring of 28.
+
+559
+00:49:00,540 --> 00:49:02,460
+ Come on, that's a year from now.
+
+560
+00:49:06,260 --> 00:49:08,700
+ I understand
+
+561
+00:49:08,700 --> 00:49:10,700
+ that you guys are overworked
+
+562
+00:49:10,700 --> 00:49:11,200
+ over there.
+
+563
+00:49:13,220 --> 00:49:14,660
+ Maybe we should put more
+
+564
+00:49:14,660 --> 00:49:15,680
+ out. I don't know.
+
+565
+00:49:16,560 --> 00:49:18,360
+ But this was a project
+
+566
+00:49:18,360 --> 00:49:20,660
+ this project should have been ready to go.
+
+567
+00:49:20,660 --> 00:49:22,680
+ Listen, my department takes
+
+568
+00:49:22,680 --> 00:49:24,660
+ pride in the fact that we'd rather
+
+569
+00:49:24,660 --> 00:49:26,760
+ save that design cost
+
+570
+00:49:26,760 --> 00:49:32,580
+ and use those dollars to pay for design costs in the construction of a project.
+
+571
+00:49:32,860 --> 00:49:35,900
+ We get more done that way by keeping the design in-house.
+
+572
+00:49:36,280 --> 00:49:37,540
+ That's why we do it that way.
+
+573
+00:49:37,540 --> 00:49:40,120
+ Okay, then why wasn't it done?
+
+574
+00:49:42,060 --> 00:49:43,880
+ She just explained it.
+
+575
+00:49:43,880 --> 00:49:44,980
+ You knew it was coming.
+
+576
+00:49:46,060 --> 00:49:48,860
+ Councilman Morwin, you worked for our township.
+
+577
+00:49:49,380 --> 00:49:52,800
+ You know the workload that our engineering department has experienced.
+
+578
+00:49:53,080 --> 00:49:53,780
+ I surely do.
+
+579
+00:49:53,800 --> 00:50:00,860
+ I was actually quite surprised that you would even say comments like that about the work that the engineering department puts out.
+
+580
+00:50:02,040 --> 00:50:05,800
+ Maybe the frustration of that road is finally getting to me.
+
+581
+00:50:06,100 --> 00:50:09,360
+ I know it's surely getting to the residents of Flipwood Beach.
+
+582
+00:50:09,500 --> 00:50:11,760
+ And I want to give them a finished product.
+
+583
+00:50:11,820 --> 00:50:13,100
+ But you're talking a year from now.
+
+584
+00:50:13,100 --> 00:50:16,500
+ I don't want to give them half in one year and half in the other year.
+
+585
+00:50:16,520 --> 00:50:17,700
+ I don't want you to do half the street.
+
+586
+00:50:17,820 --> 00:50:19,800
+ I want the project ready to go and do the whole thing.
+
+587
+00:50:19,800 --> 00:50:20,780
+ I don't want to expend.
+
+588
+00:50:20,780 --> 00:50:25,360
+ And I take it very seriously when I expend taxpayer dollars in this town.
+
+589
+00:50:25,760 --> 00:50:27,580
+ I try and save every bit of money.
+
+590
+00:50:27,960 --> 00:50:34,060
+ You've seen me up here in front of you trying to get every single grant application out of local aid, out of federal grants.
+
+591
+00:50:34,720 --> 00:50:36,140
+ Mr. Peer, I agree with you.
+
+592
+00:50:36,740 --> 00:50:42,360
+ I just thought that this would have taken a little bit more effort.
+
+593
+00:50:42,800 --> 00:50:46,780
+ We would have had it ready to go, and we got the money, and that's it.
+
+594
+00:50:46,800 --> 00:50:48,840
+ Councilman Merwin, you know my door is always open.
+
+595
+00:50:48,840 --> 00:50:53,820
+ And if there's any questions on the timing of any projects, I'm happy to answer them at any time.
+
+596
+00:50:53,820 --> 00:50:57,980
+ When I questioned it at the beginning of the year, I thought you would have taken that hint.
+
+597
+00:50:58,100 --> 00:51:04,920
+ I have certainly been up here, and I know that this is the third time I've talked about Ocean Boulevard sitting in this chair.
+
+598
+00:51:05,260 --> 00:51:07,140
+ I'm happy to have that conversation with you.
+
+599
+00:51:07,260 --> 00:51:12,420
+ I'm going to actually go back and look at the videotape to see what I said back when we had this conversation.
+
+600
+00:51:12,940 --> 00:51:14,800
+ The tune has never changed in my office.
+
+601
+00:51:15,500 --> 00:51:16,640
+ We've done this repeatedly.
+
+602
+00:51:17,100 --> 00:51:18,720
+ You have voted on it repeatedly.
+
+603
+00:51:18,840 --> 00:51:26,380
+ again local freight grant local aid grant drop morton lane we this is our this is our method
+
+604
+00:51:26,380 --> 00:51:33,760
+ to get more for our dollars i understand i just thought that this project would be ready to go
+
+605
+00:51:33,760 --> 00:51:42,660
+ that that's what i'm saying all right that's it i'm sorry thank you mr superior we appreciate
+
+606
+00:51:42,660 --> 00:51:54,560
+ your time. Thank you, Nicole. Any more comments for Anna? Yes, Mr. DePalma.
+
+607
+00:51:54,560 --> 00:52:03,980
+ So one thing on Mrs. Coletti winning that award, also just recognize that this is also her final
+
+608
+00:52:03,980 --> 00:52:10,980
+ month as principal of McDivitt. So as a parent, I put one child through McDivitt. My youngest is a
+
+609
+00:52:10,980 --> 00:52:16,860
+ fifth grader in McDivitt now, and I know she's had a very good relationship with the PTA as well
+
+610
+00:52:16,860 --> 00:52:21,700
+ as the parents. She's been strict, but she's one of those old school principals that I think most of
+
+611
+00:52:21,700 --> 00:52:27,060
+ us in this audience remember when we were younger, and she has been absolutely phenomenal to the
+
+612
+00:52:27,060 --> 00:52:33,720
+ children, so I just wanted to congratulate her on her retirement as well. Absolutely. We all really,
+
+613
+00:52:33,980 --> 00:52:39,320
+ Lori is a fantastic person. She's had a wonderful career here in Old Bridge, and she's going to be
+
+614
+00:52:39,320 --> 00:52:44,700
+ staying around and hopefully we'll see more of her you know here in the community she's a she's a
+
+615
+00:52:44,700 --> 00:52:51,760
+ wonderful lady anyone else Mr. Peschetti yeah I just want to thank our engineer Nicole for that
+
+616
+00:52:51,760 --> 00:53:00,020
+ presentation I know what she's under a lot of stress and she saves our township a lot of money
+
+617
+00:53:00,020 --> 00:53:06,900
+ and what she did is she waited we just need to be patient and we probably saved millions of dollars
+
+618
+00:53:06,900 --> 00:53:11,900
+ Thank you, Nicole.
+
+619
+00:53:11,900 --> 00:53:14,900
+ To accept the administrative report.
+
+620
+00:53:14,900 --> 00:53:15,900
+ Move it.
+
+621
+00:53:15,900 --> 00:53:16,900
+ Second.
+
+622
+00:53:16,900 --> 00:53:18,900
+ Moved by Councilman Paschetti.
+
+623
+00:53:18,900 --> 00:53:20,900
+ Who seconded?
+
+624
+00:53:20,900 --> 00:53:23,900
+ Council Vice President Dr. Greenberg-Belli.
+
+625
+00:53:23,900 --> 00:53:24,900
+ All in favor?
+
+626
+00:53:24,900 --> 00:53:25,900
+ Aye.
+
+627
+00:53:25,900 --> 00:53:26,900
+ Any opposed?
+
+628
+00:53:26,900 --> 00:53:30,900
+ Hearing none, the administrator's report is accepted.
+
+629
+00:53:30,900 --> 00:53:31,900
+ Thank you.
+
+630
+00:53:31,900 --> 00:53:37,180
+ Next will be public comment on any subject matter for a maximum period of 3 minutes.
+
+631
+00:53:37,180 --> 00:53:41,280
+ Can we have a motion to enter public comment?
+
+632
+00:53:41,280 --> 00:53:42,280
+ Second.
+
+633
+00:53:42,280 --> 00:53:45,740
+ Moved by Councilman Von Stetten, second by Councilman De Palma.
+
+634
+00:53:45,740 --> 00:53:46,740
+ All in favor?
+
+635
+00:53:46,740 --> 00:53:47,740
+ Aye.
+
+636
+00:53:47,740 --> 00:53:48,740
+ Any opposed?
+
+637
+00:53:48,740 --> 00:53:51,520
+ Hearing none, we're now open to public comment.
+
+638
+00:53:51,520 --> 00:53:55,040
+ The public comment portion of our meeting is to allow the public to bring the Council's
+
+639
+00:53:55,040 --> 00:53:57,720
+ attention, their concerns, or comments.
+
+640
+00:53:57,720 --> 00:54:01,700
+ This section is open for any topic or items on the consent agenda.
+
+641
+00:54:01,700 --> 00:54:07,500
+ In accordance with NJSA 10:4-12A and the Old Bridge Rules of Council, the Council asks
+
+642
+00:54:07,500 --> 00:54:10,980
+ the public to limit their comments to three minutes or less.
+
+643
+00:54:10,980 --> 00:54:14,800
+ Only one member of the public shall approach to speak to Council at a time.
+
+644
+00:54:14,800 --> 00:54:18,700
+ The Council will respect the public's time by refraining from any comment until the Speaker
+
+645
+00:54:18,700 --> 00:54:21,100
+ has finished with their allotted time.
+
+646
+00:54:21,100 --> 00:54:25,460
+ It should be further noted that the public comment portion of our meeting is not structured
+
+647
+00:54:25,460 --> 00:54:27,520
+ as a question and answer session.
+
+648
+00:54:27,520 --> 00:54:32,140
+ If a member of the public has questions they seek answers to, an appointment can be made
+
+649
+00:54:32,140 --> 00:54:35,520
+ with the corresponding department's office during regular business hours.
+
+650
+00:54:36,040 --> 00:54:39,800
+ Township clerk will regulate the time during the comment portion of our meeting.
+
+651
+00:54:40,180 --> 00:54:43,680
+ As you approach the microphone, please state your name and whether you're an Old Bridge
+
+652
+00:54:43,680 --> 00:54:45,740
+ resident or not, no addresses.
+
+653
+00:54:46,120 --> 00:54:52,240
+ Also, for the sake of the minutes and for any follow-up contact, please fill out the
+
+654
+00:54:52,240 --> 00:54:54,480
+ form located at the podium.
+
+655
+00:54:56,380 --> 00:54:57,480
+ Okay, good evening.
+
+656
+00:54:57,520 --> 00:54:59,900
+ Is there anyone in the public who wishes to be heard?
+
+657
+00:55:17,500 --> 00:55:18,540
+ Good evening.
+
+658
+00:55:18,540 --> 00:55:20,280
+ Good evening, how are you?
+
+659
+00:55:20,280 --> 00:55:24,080
+ Good evening, mayor, township, members,
+
+660
+00:55:24,080 --> 00:55:27,220
+ administration, council members.
+
+661
+00:55:27,520 --> 00:55:36,760
+ Thank you so much, Mayor Walker, for your response earlier and for taking the time to seek clarification from the township attorney and the general counsel.
+
+662
+00:55:37,420 --> 00:55:43,260
+ Last year, we had the honor of having a crescent lighting here in Old Bridge for the first time in history.
+
+663
+00:55:43,940 --> 00:55:49,320
+ It was a beautiful ceremony in which we all enjoyed and we had a great time.
+
+664
+00:55:49,320 --> 00:55:57,800
+ However, there was one small issue that we had, which was the actual crescent was not
+
+665
+00:55:57,800 --> 00:56:06,000
+ allowed to be lit and to be kept outside of in front of the township as a display.
+
+666
+00:56:06,920 --> 00:56:13,700
+ So I reached out to the mayor, who thanks again for replying today, and Council, I'm
+
+667
+00:56:13,700 --> 00:56:17,960
+ happy that you're here today so that we can help navigate through this issue.
+
+668
+00:56:18,960 --> 00:56:32,980
+ You know, I think it's really important that we remember first and foremost that diversity and inclusion is something that makes our children feel happy.
+
+669
+00:56:32,980 --> 00:56:41,820
+ When I was outside earlier today, my heart was warm to see the children were singing songs of joy for Christmas and for Hanukkah.
+
+670
+00:56:42,080 --> 00:56:47,920
+ But we do have another portion of individuals and community that live here.
+
+671
+00:56:48,700 --> 00:56:52,220
+ And as you know, over 400 people showed up last year.
+
+672
+00:56:52,560 --> 00:56:57,580
+ So I hope that you'll take some of the things that are to be taken into consideration.
+
+673
+00:56:58,220 --> 00:57:02,680
+ According to the email that I received, it was interesting to me a few things.
+
+674
+00:57:02,680 --> 00:57:07,700
+ Council, if you could help me navigate this, that would be great. The township already permits
+
+675
+00:57:07,700 --> 00:57:11,740
+ Christmas tree and menorah displays, but is treating the crescent differently because
+
+676
+00:57:11,740 --> 00:57:18,220
+ there's no specific Supreme Court precedent addressing it. The absence of a Supreme Court
+
+677
+00:57:18,220 --> 00:57:24,400
+ decision specifically addressing the crescent display does not in itself mean that displaying
+
+678
+00:57:24,400 --> 00:57:31,120
+ one is unconstitutional. The federal lawsuit that was referenced is not identified, making it
+
+679
+00:57:31,120 --> 00:57:37,440
+ difficult to determine whether it is even relevant to your request. The same legal concerns were
+
+680
+00:57:37,440 --> 00:57:43,500
+ apparently raised last year, yet there was still no resolution. There is no firm deadline for
+
+681
+00:57:43,500 --> 00:57:49,800
+ providing us with the determination, and I would approach this from the standpoint, again, of equal
+
+682
+00:57:49,800 --> 00:57:55,020
+ treatment, religious inclusion, rather than requesting a special religious accommodation.
+
+683
+00:57:55,840 --> 00:58:03,600
+ We are asking for comparable recognition of Ramadan within a community that already recognizes other religious holidays.
+
+684
+00:58:04,980 --> 00:58:14,260
+ Our intention has always been to celebrate our faith while embracing the very principles of religious freedom and inclusion that makes our community stronger.
+
+685
+00:58:14,800 --> 00:58:22,380
+ We fully respect the township's responsibility to seek appropriate legal guidance, and we equally hope that you will take this into consideration.
+
+686
+00:58:22,660 --> 00:58:23,000
+ Thank you.
+
+687
+00:58:23,100 --> 00:58:23,500
+ Thank you.
+
+688
+00:58:25,840 --> 00:58:32,680
+ I'm Steve Calagira, Old Bridge resident.
+
+689
+00:58:33,700 --> 00:58:38,340
+ I am with Freshta on the committee for planning this event.
+
+690
+00:58:38,440 --> 00:58:40,440
+ It's an interfaith committee, obviously.
+
+691
+00:58:42,020 --> 00:58:45,780
+ You know, I have a bunch of things from the state constitution I can come up here and read,
+
+692
+00:58:45,880 --> 00:58:46,860
+ which is pointless.
+
+693
+00:58:47,040 --> 00:58:48,560
+ There's people behind me will probably read them.
+
+694
+00:58:48,560 --> 00:58:53,340
+ I just think it's obvious that what Freshta said, yes, the absence of the Supreme Court
+
+695
+00:58:53,340 --> 00:58:57,000
+ addressing it doesn't mean there's nothing anything prohibiting it right and i would say
+
+696
+00:58:57,000 --> 00:59:02,280
+ there's almost certainly nothing that prohibits the township from doing it if they want so given
+
+697
+00:59:02,280 --> 00:59:09,040
+ that this is kind of read as request made township doesn't want to accommodate it therefore won't
+
+698
+00:59:09,040 --> 00:59:14,800
+ there's nothing standing in the way if the township wants to let this go through to let it
+
+699
+00:59:14,800 --> 00:59:21,620
+ happen so unless there is and i'm wrong i think this region is just a willful because we want to
+
+700
+00:59:21,620 --> 00:59:24,280
+ legislate culture in the community, that's what we're doing.
+
+701
+00:59:34,840 --> 00:59:35,960
+ Oops, I'm a lot shorter.
+
+702
+00:59:36,600 --> 00:59:37,240
+ Good evening.
+
+703
+00:59:37,400 --> 00:59:40,680
+ My name is Ruth, and I've lived in Old Bridge for nearly 40 years.
+
+704
+00:59:41,220 --> 00:59:46,020
+ I came from Queens, New York, the most diverse county in the U.S., and that's the wonderful
+
+705
+00:59:46,020 --> 00:59:49,400
+ part of Old Bridge, New Jersey, our diverse community.
+
+706
+00:59:49,400 --> 00:59:53,100
+ When my kids were growing up, my yard was the center of sports activities.
+
+707
+00:59:53,960 --> 00:59:55,780
+ My mother called it the United Nations.
+
+708
+00:59:56,360 --> 01:00:00,480
+ We had Filipino kids, Indian kids, Pakistani kids, and they didn't fight.
+
+709
+01:00:01,060 --> 01:00:05,200
+ Chinese, Jewish, African American, and white kids of all different backgrounds.
+
+710
+01:00:05,820 --> 01:00:07,880
+ No one cared about their colors or religions.
+
+711
+01:00:08,560 --> 01:00:11,880
+ Tonight there was a lighting of the Christmas tree for the month of December.
+
+712
+01:00:12,440 --> 01:00:15,460
+ The menorah was lit and will be lit throughout Hanukkah.
+
+713
+01:00:15,600 --> 01:00:19,460
+ As an American who happens to be Jewish, I appreciate the inclusion.
+
+714
+01:00:20,120 --> 01:00:25,280
+ So I ask, why can't the Crescent stay lit in the same area during the month of Ramadan?
+
+715
+01:00:25,840 --> 01:00:28,220
+ We are a diverse town. It is only fair.
+
+716
+01:00:28,860 --> 01:00:32,280
+ Recognition of the many religions in Old Bridge is the right thing to do.
+
+717
+01:00:32,780 --> 01:00:38,020
+ Excluding one is just plain wrong, and then as I researched this afternoon, illegal.
+
+718
+01:00:38,020 --> 01:00:57,140
+ If you go to New Jersey Law Against Discrimination, NJSA 10-5-4, the New Jersey Law Against Discrimination prohibits discrimination based on religion or creed in places of public accommodation, including qualifying governmental facilities and services.
+
+719
+01:00:57,640 --> 01:01:02,640
+ Accordingly, if the township makes municipal property available to religious organizations
+
+720
+01:01:02,640 --> 01:01:09,520
+ but denies comparable access to the Muslim community because of its religion, such conduct
+
+721
+01:01:09,520 --> 01:01:14,840
+ may constitute unlawful discrimination under the New Jersey Law Against Discrimination.
+
+722
+01:01:15,720 --> 01:01:19,780
+ The First Amendment, free speech and religious viewpoint discrimination.
+
+723
+01:01:20,660 --> 01:01:25,280
+ And I want to say that I can read a lot of this to you, but basically, Capitol Square
+
+724
+01:01:25,280 --> 01:01:32,280
+ Review and Advisory Board v. Pinett from 1995, the U.S. Supreme Court protected private religious
+
+725
+01:01:32,280 --> 01:01:38,940
+ expression on government property made available as a public forum. Again, I say, recognition of
+
+726
+01:01:38,940 --> 01:01:44,200
+ the many religions in Old Bridge is just the right thing to do, excluding one is just plain wrong.
+
+727
+01:01:55,280 --> 01:02:00,940
+ Hi, my name is Lorraine Kelly, and I'm an Old Bridge resident, and I also want to speak
+
+728
+01:02:00,940 --> 01:02:06,980
+ on the crescent lighting and the denial of letting it be lit through Ramadan in February.
+
+729
+01:02:07,400 --> 01:02:13,560
+ In the Larson v. Valente 1982, the United States Supreme Court stated that one religious
+
+730
+01:02:13,560 --> 01:02:16,720
+ denomination cannot be officially preferred over another.
+
+731
+01:02:17,480 --> 01:02:22,640
+ Governmental discrimination among religious denominations is subject to strict constitutional
+
+732
+01:02:22,640 --> 01:02:29,200
+ scrutiny the township's different differential treatment of religious holidays displays raises
+
+733
+01:02:29,200 --> 01:02:35,520
+ serious questions regarding its obligation to maintain religious neutrality the first amendment
+
+734
+01:02:35,520 --> 01:02:43,800
+ free exercise clause in church of lukumi versus city of halai 1993 the united states supreme court
+
+735
+01:02:43,800 --> 01:02:48,560
+ held that the government actions targeting religious practices and failing the requirements
+
+736
+01:02:48,560 --> 01:02:54,840
+ of neutrality and general applicability are subject to strict scrutiny. A municipal policy
+
+737
+01:02:54,840 --> 01:03:00,520
+ or practice that specifically singles out Islamic religious expression for unfavorable treatment
+
+738
+01:03:00,520 --> 01:03:06,640
+ could violate these constitutional protections. The 14th Amendment, the Equal Protection Clause.
+
+739
+01:03:07,080 --> 01:03:12,080
+ The 14th Amendment prohibits government entities from denying individuals equal protection under
+
+740
+01:03:12,080 --> 01:03:18,860
+ the law intentionally treating similarly situated religious communities differently because of their
+
+741
+01:03:18,860 --> 01:03:24,960
+ religious affiliation without a constitutionally sufficient justification may constitute a violation
+
+742
+01:03:24,960 --> 01:03:35,200
+ of the equal protection clause federal civil rights liability 42 s usc under 42 usc 1983
+
+743
+01:03:35,200 --> 01:03:41,320
+ municipalities may be held liable for constitutional violations or attributable to an official
+
+744
+01:03:41,320 --> 01:03:48,560
+ municipal policy custom or decision in monell versus department of social services in 1978
+
+745
+01:03:48,560 --> 01:03:53,400
+ the united states supreme court established the basis for municipal liability under federal
+
+746
+01:03:53,400 --> 01:04:00,320
+ civil rights law such litigation may result in the declaratory relief injunctive relief damages
+
+747
+01:04:00,320 --> 01:04:08,980
+ where applicable and an award of reasonable attorney's fees under 42 sc 1988 and also just
+
+748
+01:04:08,980 --> 01:04:14,740
+ allowing the crescent to be displayed during Ramadan should be treated the same way as allowing
+
+749
+01:04:14,740 --> 01:04:20,600
+ the Christmas tree to be up all of December and allowing the menorah to be up for the eight days
+
+750
+01:04:20,600 --> 01:04:24,940
+ of Hanukkah. Distinguishing between those makes no sense. Thank you.
+
+751
+01:04:38,980 --> 01:04:48,760
+ hi my name is Natalie flies that pronouns she they there's four points I want to talk on first
+
+752
+01:04:48,760 --> 01:04:57,640
+ one about the lack of a crescent lighting I think enough has been said about that but just because
+
+753
+01:04:57,640 --> 01:05:05,500
+ the government doesn't represent sorry just because no one on the stand celebrates Kwanzaa
+
+754
+01:05:05,500 --> 01:05:09,220
+ doesn't mean that the rest of the town doesn't want to.
+
+755
+01:05:11,740 --> 01:05:16,780
+ Next thing is about the inclusive park.
+
+756
+01:05:17,160 --> 01:05:20,120
+ I'm happy to hear that there is a grant being applied for.
+
+757
+01:05:20,780 --> 01:05:23,680
+ I just want to know if you guys are aware of another grant
+
+758
+01:05:23,680 --> 01:05:25,640
+ called the Green Acres Funding Grant.
+
+759
+01:05:26,660 --> 01:05:31,180
+ They're starting the next round of funding in January.
+
+760
+01:05:32,120 --> 01:05:37,900
+ They're nonprofit funding for parks to preserve and enhance them.
+
+761
+01:05:37,900 --> 01:05:42,840
+ And I think over the years since it's been started,
+
+762
+01:05:42,840 --> 01:05:46,940
+ it's been like a couple million dollars, almost billions,
+
+763
+01:05:46,940 --> 01:05:51,300
+ in grants given.
+
+764
+01:05:51,300 --> 01:05:55,900
+ The next thing I want to talk about is the Disbrow Road.
+
+765
+01:05:55,900 --> 01:05:57,720
+ I don't know if you guys are aware of something
+
+766
+01:05:57,720 --> 01:06:03,560
+ called bulb outs and pinch points but they are well let me have the definition
+
+767
+01:06:10,040 --> 01:06:16,680
+ they're low-cost temporary curb extensions that use paint bollards and planters to physically
+
+768
+01:06:16,680 --> 01:06:22,360
+ narrow roads slow down cars and protect pedestrians before city commits to expensive
+
+769
+01:06:22,360 --> 01:06:28,040
+ concrete construction i think it's a really good temporary solution while a study is being made
+
+770
+01:06:30,200 --> 01:06:37,000
+ and finally on the note of street safety i'm wondering i'm hoping that there's this much
+
+771
+01:06:37,000 --> 01:06:43,320
+ deliberation and care about schulmeister road currently there's a gigantic warehouse being
+
+772
+01:06:43,320 --> 01:06:48,600
+ built there right across the street from the cheesecake baseball league there's no sidewalks
+
+773
+01:06:48,600 --> 01:06:56,760
+ on that road there's no crosswalks um there's no lights but there is a massive warehouse
+
+774
+01:06:56,760 --> 01:07:02,760
+ right up against it and i can't imagine the amount of tragedies that would happen
+
+775
+01:07:03,560 --> 01:07:16,600
+ if there is no street safety on that road once baseball season starts thank you
+
+776
+01:07:18,600 --> 01:07:25,800
+ Hi, my name is Jasmine. I'm from North Brunswick, New Jersey. I'm here originally, actually,
+
+777
+01:07:26,180 --> 01:07:32,800
+ I think your name is Mr. Asatouli. I have been affected by serious car accidents and I'm
+
+778
+01:07:32,800 --> 01:07:39,520
+ permanently disabled. I have more metal in my body than I'd like to admit. So your comments,
+
+779
+01:07:40,160 --> 01:07:45,920
+ you know, people's lives are not worth, you know, I know our budget is what it is, but
+
+780
+01:07:45,920 --> 01:07:52,720
+ um this is something that definitely needs to be addressed um through city planning um i wanted
+
+781
+01:07:52,720 --> 01:08:00,400
+ um looking forward to december 15th um meeting to hear more about that hundred thousand dollar grant
+
+782
+01:08:00,400 --> 01:08:10,480
+ um uh and i also want to just say that um as a christian prayer means a great deal to me
+
+783
+01:08:10,480 --> 01:08:14,260
+ And I respect people of every single faith in the way we all pray.
+
+784
+01:08:15,480 --> 01:08:20,760
+ When Jesus tells me to love my neighbor, that includes caring about what is sacred to my neighbor.
+
+785
+01:08:21,340 --> 01:08:24,360
+ I know the joy I feel when the community comes together at Christmas,
+
+786
+01:08:24,660 --> 01:08:29,460
+ and I want Muslim families in Old Bridge to feel that same welcome when Ramadan comes around.
+
+787
+01:08:30,480 --> 01:08:38,560
+ That's why it meant so much to me when the Old Bridge announced its first Ramadan crescent lighting at the Civic Center in February 2026.
+
+788
+01:08:39,340 --> 01:08:47,280
+ Think about what it means for a Muslim child to see the crescent glowing in their own town and say, that's for Ramadan.
+
+789
+01:08:47,720 --> 01:08:54,380
+ I love for families to have that moment every year, just like I do as a Christian and as Jewish people feel during Hanukkah.
+
+790
+01:08:54,980 --> 01:09:02,860
+ I take very seriously the concern raised in this flyer, in this meeting, excuse me, and I'm asking the township officials.
+
+791
+01:09:03,640 --> 01:09:07,660
+ And you can reply to me via email if you'd like, because I'll send an email.
+
+792
+01:09:09,340 --> 01:09:15,900
+ you know, the standards that, you know, what the standards are based, you based on, you know,
+
+793
+01:09:15,920 --> 01:09:20,220
+ the Christmas tree and the menorah. I know that's like the majority, but we have to really respect
+
+794
+01:09:20,220 --> 01:09:23,500
+ everybody and the way they pray. Thank you so much.
+
+795
+01:09:33,560 --> 01:09:38,140
+ Good evening, council. My name is Alita Kovace. I'm new to the township, and I do really appreciate
+
+796
+01:09:38,140 --> 01:09:44,020
+ your concerns on Disco Road. I ironically live on Disco Road, new member of the town, and I am
+
+797
+01:09:44,020 --> 01:09:49,420
+ really concerned with the safety of Disco Road. I have two young children, five and nine. My heart
+
+798
+01:09:49,420 --> 01:09:56,180
+ stops at 8.35 a.m. and again at 3.45 p.m. I do not have the luxury of being able to take them to
+
+799
+01:09:56,180 --> 01:10:02,160
+ and from school, and I know Ms. Jessica, our school bus driver, is as concerned as I am. Not only are
+
+800
+01:10:02,160 --> 01:10:07,500
+ my children and my mother that is unable to drive, subjected to crude language, excessive honking,
+
+801
+01:10:08,140 --> 01:10:15,060
+ and extreme speed at these times, it's been very concerning, and I think that there should be more
+
+802
+01:10:15,060 --> 01:10:19,860
+ patrol, at least during bus pickup and drop-offs. I know there's at least 10 children on our street
+
+803
+01:10:19,860 --> 01:10:27,160
+ alone that are feeling the same way. In addition to that, I want to come here as a Muslim mother
+
+804
+01:10:27,160 --> 01:10:33,500
+ and a special education teacher. Every single day, I dedicate my career to teaching children
+
+805
+01:10:33,500 --> 01:10:39,060
+ that our differences do not make us any less deserving of respect dignity or belonging my
+
+806
+01:10:39,060 --> 01:10:46,200
+ classroom we speak about inclusion daily not simply as a word we use but as a value we practice
+
+807
+01:10:46,200 --> 01:10:51,940
+ as a mother I see those values reflected in my own children I watch how excited they are to watch
+
+808
+01:10:51,940 --> 01:10:57,900
+ Christmas movies or any other type of holiday or event they learn about different religions
+
+809
+01:10:57,900 --> 01:11:02,380
+ holidays and cultures in their classroom and throughout our community they embrace those
+
+810
+01:11:02,380 --> 01:11:08,540
+ differences with genuine curiosity and joy and at that exactly how I want to raise them and I cannot
+
+811
+01:11:08,540 --> 01:11:14,240
+ help but ask myself why shouldn't my children experience that same excitement pride when it
+
+812
+01:11:14,240 --> 01:11:20,000
+ comes to their own faith at times they feel they need to shield it from others to hide who they are
+
+813
+01:11:20,000 --> 01:11:25,560
+ or what they are why should they grow up learning to celebrate traditions of others yet question
+
+814
+01:11:25,560 --> 01:11:31,200
+ whether their own traditions are equally worthy of recognition as an educator I teach inclusion
+
+815
+01:11:31,200 --> 01:11:37,040
+ as a mother i try to model it and as members of this community i expect our leaders to practice
+
+816
+01:11:37,040 --> 01:11:38,300
+ it thank you so much
+
+817
+01:12:01,200 --> 01:12:10,240
+ Hello, Mayor, Council, my name is Craig Laspaludo, I am from Aberdeen, New Jersey.
+
+818
+01:12:10,980 --> 01:12:19,140
+ What I'm doing is I am going from town to town for something that really hit home for
+
+819
+01:12:19,140 --> 01:12:19,360
+ me.
+
+820
+01:12:20,120 --> 01:12:24,180
+ Back in 2000, I lost a brother in Desert Storm.
+
+821
+01:12:26,180 --> 01:12:33,780
+ The way it happened, I don't even like to talk about it, but let me rephrase that, Desert Shield.
+
+822
+01:12:34,260 --> 01:12:34,700
+ I'm sorry.
+
+823
+01:12:35,480 --> 01:12:43,660
+ What I've done since then is I've become an advocate with the Knights of Columbus out of Keyport
+
+824
+01:12:43,660 --> 01:12:51,700
+ and working with the Middlesex County Knights of Columbus, which is the County Assembly 0679.
+
+825
+01:12:52,260 --> 01:13:03,940
+ What we're doing is we are having a benefit show on December 19th in Middlesex, Borough.
+
+826
+01:13:04,760 --> 01:13:07,420
+ It's at a place called Tim Kerwin's Tavern.
+
+827
+01:13:07,860 --> 01:13:09,260
+ I don't know if you're familiar with it.
+
+828
+01:13:10,040 --> 01:13:15,280
+ Well, what I've done is I have brought this is the second year in a row, our second annual.
+
+829
+01:13:15,800 --> 01:13:17,860
+ And I brought my band there.
+
+830
+01:13:17,860 --> 01:13:35,680
+ And what we're doing is we're doing a benefit show for Warriors to Lourdes, which is where you bring a injured, be a physically, emotionally soldier to Lourdes.
+
+831
+01:13:36,060 --> 01:13:42,980
+ I'm sure you know what Lourdes France is to try to bring some peace of mind.
+
+832
+01:13:43,440 --> 01:13:58,540
+ What we do is it helps helping reach our $3,000 funding goal by February 18th to send a wounded, ill, or injured service member on a healing pilgrimage to Lourdes.
+
+833
+01:13:58,880 --> 01:14:12,120
+ We're also working with Send a Soldier Home for Christmas, helping cover holiday travel expenses for an active duty service member, allowing them to spend Christmas at their home.
+
+834
+01:14:12,120 --> 01:14:18,220
+ So what myself and my band has done is this will be our second annual.
+
+835
+01:14:18,640 --> 01:14:21,240
+ We donate all of our pay.
+
+836
+01:14:21,800 --> 01:14:31,920
+ We then go out and gain gift certificates, gift cards from local vendors, which we raffle off.
+
+837
+01:14:32,820 --> 01:14:37,960
+ And the charity, which is a 501c3, will get everything.
+
+838
+01:14:37,960 --> 01:14:41,860
+ Everything is done through their EIN number.
+
+839
+01:14:42,120 --> 01:14:45,540
+ So that it is completely 100% legit.
+
+840
+01:14:46,200 --> 01:14:53,460
+ What I'm here to ask is, is there any way the township can help us and make a donation?
+
+841
+01:15:00,780 --> 01:15:09,880
+ I'm sure there will be individuals who will make a donation, and I'll be happy to make a donation.
+
+842
+01:15:10,880 --> 01:15:11,480
+ Thank you.
+
+843
+01:15:11,680 --> 01:15:12,620
+ Thank you very much.
+
+844
+01:15:12,860 --> 01:15:13,240
+ Thank you.
+
+845
+01:15:13,500 --> 01:15:13,820
+ Thank you.
+
+846
+01:15:20,780 --> 01:15:21,920
+ Hi, good evening.
+
+847
+01:15:22,220 --> 01:15:23,820
+ I'm Kim Blander from Old Bridge.
+
+848
+01:15:24,340 --> 01:15:25,120
+ Is this too loud?
+
+849
+01:15:26,480 --> 01:15:29,760
+ I wasn't planning to come up, but I just wanted to say thank you.
+
+850
+01:15:29,760 --> 01:15:37,040
+ The tree lighting and the Hanukkah ceremony was very nice and beautiful.
+
+851
+01:15:37,220 --> 01:15:39,480
+ The choir was beautiful, and I love the snow.
+
+852
+01:15:39,880 --> 01:15:42,420
+ I just noticed that there was the name of Jesus.
+
+853
+01:15:42,880 --> 01:15:43,980
+ I didn't hear it.
+
+854
+01:15:44,480 --> 01:15:51,740
+ And I just wanted to say maybe next year there can be at least one song about the true meaning of Christmas.
+
+855
+01:15:52,500 --> 01:15:53,680
+ You know, that would be nice.
+
+856
+01:15:53,720 --> 01:15:54,340
+ But thank you.
+
+857
+01:15:54,380 --> 01:15:55,060
+ It was beautiful.
+
+858
+01:15:55,660 --> 01:15:55,920
+ Thank you.
+
+859
+01:15:55,920 --> 01:16:00,400
+ Ma'am, ma'am, could you just fill out the sheet for me, please?
+
+860
+01:16:00,540 --> 01:16:00,880
+ Thank you.
+
+861
+01:16:09,880 --> 01:16:24,940
+ My name is Joan Habenowski, and I don't even know if I'm allowed to talk about this, but
+
+862
+01:16:24,940 --> 01:16:29,260
+ the assessors that are coming around, everybody is in an upper on Facebook because they think
+
+863
+01:16:29,260 --> 01:16:32,280
+ they're going to charge in, the police are going to come if they don't let them in, they're
+
+864
+01:16:32,280 --> 01:16:34,920
+ going to make their own decisions and everything else.
+
+865
+01:16:35,380 --> 01:16:39,800
+ I know that it's going to be fair, it's going to be an average, it's going to, you're going
+
+866
+01:16:39,800 --> 01:16:43,840
+ to do the right thing. You're not going to, you know, if the guy next door is a millionaire,
+
+867
+01:16:44,180 --> 01:16:48,160
+ you know, has a million dollar home and mine is only worth 500,000, I'm not paying his taxes.
+
+868
+01:16:48,160 --> 01:16:52,540
+ I understand that. And that's been going on since I moved down here in 1978.
+
+869
+01:16:53,540 --> 01:16:58,340
+ What I'm concerned about is that people are saying that people are showing up at their doors and they
+
+870
+01:16:58,340 --> 01:17:04,460
+ have no notice. And all I'm asking is that somehow they post, whether it be on the website or a
+
+871
+01:17:04,460 --> 01:17:10,400
+ letter comes that in January we're going to do, say, with South. In February we're going to go
+
+872
+01:17:10,400 --> 01:17:15,300
+ over into the South Oak Ridge area. Then you sort of know if somebody's knocking on your door that
+
+873
+01:17:15,300 --> 01:17:22,580
+ they are supposed to be there. I'm home by myself. I'm 73 and I have three or two sick grandchildren
+
+874
+01:17:22,580 --> 01:17:28,020
+ that are in my house most of the time. So I don't want somebody coming in with them now reacting to
+
+875
+01:17:28,020 --> 01:17:33,280
+ the door barking and somebody strange and, you know, it's all I'm asking is that we're notified.
+
+876
+01:17:33,720 --> 01:17:36,780
+ WHEN PUBLIC SERVICE DID THE STREETS,
+
+877
+01:17:36,780 --> 01:17:39,300
+ WE GOT A THING IN THE MAIL A MONTH AHEAD OF TIME
+
+878
+01:17:39,300 --> 01:17:42,460
+ THAT COME JANUARY 3rd, PUBLIC SERVICE
+
+879
+01:17:42,460 --> 01:17:44,840
+ WAS GOING TO DIG UP MY FRONT YARD.
+
+880
+01:17:44,840 --> 01:17:46,160
+ WELL, THAT'S ALL WE'RE ASKING.
+
+881
+01:17:46,160 --> 01:17:48,900
+ I'M NOT AFRAID OF YOU COMING IN.
+
+882
+01:17:48,900 --> 01:17:51,500
+ I JUST WANT TO KNOW YOU'RE COMING IN, OKAY?
+
+883
+01:17:51,500 --> 01:17:53,600
+ THAT'S ALL -- I DON'T KNOW IF I STILL HAVE TO SAY THAT
+
+884
+01:17:53,600 --> 01:17:56,680
+ BECAUSE IT'S NOT ON THE CONSENT AGENDA.
+
+885
+01:17:56,680 --> 01:17:59,580
+ THAT'S ALL I THINK MOSTLY EVERYBODY IS ASKING
+
+886
+01:17:59,580 --> 01:18:03,280
+ THAT WE'RE NOTIFIED WHEN OUR AREA IS GOING
+
+887
+01:18:03,280 --> 01:18:32,900
+ TO BE. CAN YOU JUST WRITE YOUR NAME AND INFORMATION ON THERE FOR US, PLEASE. THANK YOU.
+
+888
+01:18:33,280 --> 01:19:03,260
+ Thank you.
+
+889
+01:19:03,280 --> 01:19:10,000
+ Good evening, Old Bridge Council. My name is Alexander Davis. I'm a resident of
+
+890
+01:19:10,000 --> 01:19:14,740
+ Old Bridge since 2018, and I've been living here full-time since 2024. I'm up
+
+891
+01:19:14,740 --> 01:19:18,820
+ here to address two things. Firstly, the Islamic crescent moon debacle. I would
+
+892
+01:19:18,820 --> 01:19:21,940
+ first and foremost like to say that I do not oppose an Islamic crescent moon
+
+893
+01:19:21,940 --> 01:19:24,920
+ being lit in Old Bridge, given that it reflects the diverse demographics of the
+
+894
+01:19:24,920 --> 01:19:29,140
+ town itself. But on the other hand, I do find it strange that it's happening now,
+
+895
+01:19:29,140 --> 01:19:34,660
+ given Ramadan isn't even until February. Now my main point is something that I
+
+896
+01:19:34,660 --> 01:19:38,200
+ wanted to share before this whole thing went down, less political, not even
+
+897
+01:19:38,200 --> 01:19:42,160
+ connected at all, and more of a general speech to everyone. Given that it's
+
+898
+01:19:42,160 --> 01:19:44,740
+ almost Christmas, I would like to address a subject that many people are
+
+899
+01:19:44,740 --> 01:19:47,320
+ uncomfortable discussing, which may explain why it's completely
+
+900
+01:19:47,320 --> 01:19:51,640
+ unrepresented in mainstream American global media. Now we often complain about
+
+901
+01:19:51,640 --> 01:19:57,220
+ mundane things, we fight, we argue, but the truth is we have no idea
+
+902
+01:19:57,220 --> 01:20:04,340
+ how good we have it to even be able to celebrate Christmas at all. In Nigeria, Christians are
+
+903
+01:20:04,340 --> 01:20:09,140
+ targeted by groups like Boko Haram and are subjected to Sharia law in the country's northern
+
+904
+01:20:09,140 --> 01:20:14,700
+ states. Churches in Syria have faced repeated persecution and vandalism by Islamist groups
+
+905
+01:20:14,700 --> 01:20:20,720
+ ever since the collapse of Bashar al-Assad's regime in 2024. Azerbaijan, thanks to it and
+
+906
+01:20:20,720 --> 01:20:25,480
+ Turkey's continued denial of the Armenian genocide, crusaded against Christian Armenians in the
+
+907
+01:20:25,480 --> 01:20:32,260
+ separatist community of Artsakh from 1988 up until their expulsion in 2023. Christian groups and
+
+908
+01:20:32,260 --> 01:20:36,760
+ events were attacked all over India during the Christmas season of 2025 as part of the growing
+
+909
+01:20:36,760 --> 01:20:42,200
+ anti-minority Hindu nationalist sentiment popularized by the prime minister. How about
+
+910
+01:20:42,200 --> 01:20:46,440
+ North Korea, where Christians are hunted down and martyred all because their beliefs go against the
+
+911
+01:20:46,440 --> 01:20:51,220
+ Kim dynasty's tyrannical system and dogma that makes Kim Jong-un's entire bloodline into gods.
+
+912
+01:20:51,780 --> 01:20:56,920
+ And lastly, the event that inspired me to come up here and say this, just today, Israeli
+
+913
+01:20:56,920 --> 01:21:02,140
+ settlers in the West Bank burned down and vandalized Orthodox and Catholic cathedrals
+
+914
+01:21:02,140 --> 01:21:07,980
+ in majority Christian Palestinian villages of Abood and Taipei, which is but one example
+
+915
+01:21:07,980 --> 01:21:12,020
+ in a lengthy series of culturally accepted hate crimes against Christians in Israel.
+
+916
+01:21:12,700 --> 01:21:15,380
+ I could go on and on, but unfortunately, I like the time.
+
+917
+01:21:16,000 --> 01:21:19,380
+ I'm sharing all of this because while we sit here and complain about mundane first world
+
+918
+01:21:19,380 --> 01:21:25,360
+ problems, we are completely oblivious to the freedoms we have here. We live in a nation where
+
+919
+01:21:25,360 --> 01:21:29,440
+ people of all religions can celebrate whatever religion they choose, while others can't even say
+
+920
+01:21:29,440 --> 01:21:35,020
+ what they truly think around the world. So this Christmas, instead of complaining and arguing,
+
+921
+01:21:35,680 --> 01:21:40,000
+ be grateful that you live in this country at all, a country where you can freely express yourself
+
+922
+01:21:40,000 --> 01:21:44,380
+ and celebrate this beautiful holiday that started with the greatest story ever told,
+
+923
+01:21:44,380 --> 01:21:50,780
+ a story of hope, redemption, and humility, where God became man and set every man free
+
+924
+01:21:50,780 --> 01:21:55,560
+ from a debt they could not pay in their own strength. Thank you, and God bless.
+
+925
+01:22:14,380 --> 01:22:33,120
+ god bless that young man dan finney colts neck retired military of 30 years and i can tell you
+
+926
+01:22:33,120 --> 01:22:41,400
+ the oppression in many countries across the world would just shock the people in this room if they
+
+927
+01:22:41,400 --> 01:22:47,080
+ really work closer to it and understood it and where that oppression comes from in many, many
+
+928
+01:22:47,080 --> 01:22:55,720
+ cases. I saw the call to action flyer with the supposition that crescent lighting to represent
+
+929
+01:22:55,720 --> 01:23:01,920
+ Islam should be allowed and that this council is discriminatory, partial, and not inclusive.
+
+930
+01:23:03,220 --> 01:23:09,760
+ In addition, it encouraged people to come voice concerns about Islamophobia and anti-Muslim
+
+931
+01:23:09,760 --> 01:23:17,920
+ discrimination i found the accusatory tone offensive and want to point out that islamic
+
+932
+01:23:17,920 --> 01:23:26,320
+ ideology is neither inclusive nor any of the other things in that complaint flyer christmas
+
+933
+01:23:26,320 --> 01:23:34,360
+ is a christian festival march marking the birth of jesus as the son of god that is a belief islam
+
+934
+01:23:34,360 --> 01:23:42,460
+ does not share. Participating in religious rituals tied to beliefs that Islam rejects,
+
+935
+01:23:43,280 --> 01:23:52,000
+ such as Jesus is divine, is discouraged to protect Islamic monotheism. You can Google that.
+
+936
+01:23:53,900 --> 01:24:00,360
+ And Muslims have their own holidays. As the young man mentioned, Ramadan is February this year.
+
+937
+01:24:01,960 --> 01:24:08,740
+ I would also note that Christianity offers an invitation, forgiveness, and a call to
+
+938
+01:24:08,740 --> 01:24:16,680
+ service, whereas Islam demands conversion, compliance, and submission around the world.
+
+939
+01:24:20,040 --> 01:24:25,420
+ There is nothing inclusive or voluntary about the Muslim faith and ideology
+
+940
+01:24:25,420 --> 01:24:35,300
+ in countries where they are a majority the elephant in the room aside from the effort to
+
+941
+01:24:35,300 --> 01:24:41,400
+ usurp christmas is that sharia law and our constitutional liberties and religious freedoms
+
+942
+01:24:41,400 --> 01:24:49,940
+ are not at all compatible even from a law and order standpoint of what is legal in this country
+
+943
+01:24:49,940 --> 01:24:58,900
+ regarding islamophobia i'm not sure exactly what this is but if it includes a dislike of public
+
+944
+01:24:58,900 --> 01:25:04,940
+ calls to prayer broadcast on loudspeakers across old bridge five times a day being eventually
+
+945
+01:25:04,940 --> 01:25:10,660
+ relegated to a second class citizen that is with a special submission tax
+
+946
+01:25:10,660 --> 01:25:19,300
+ and potentially getting your head lopped off if you refuse well i'd say i'm in that camp
+
+947
+01:25:19,300 --> 01:25:27,080
+ and if you think that's a stretch read the news of what's going on across in many places
+
+948
+01:25:27,080 --> 01:25:34,920
+ so that's your time when you have sir i would like to reclimate i would like to reclaim a few
+
+949
+01:25:34,920 --> 01:25:45,140
+ seconds stop excuse me sir you're done you're done all right all right let's stop jesus bless
+
+950
+01:25:45,140 --> 01:26:04,580
+ America. No, no. Hey, hey. No. Oh, okay. So, so stop. All right. Really, it's uncalled for.
+
+951
+01:26:06,500 --> 01:26:11,680
+ Obviously, it's public comment. And up until that time, I was going to applaud everybody
+
+952
+01:26:11,680 --> 01:26:16,880
+ for their demeanor because i mean i was like this is i love it i mean it's a topic
+
+953
+01:26:16,880 --> 01:26:24,140
+ and we can and i've always said let's have discussion right and they're excuse me excuse
+
+954
+01:26:24,140 --> 01:26:33,300
+ me thank you so right you can have a disagree a disagreement or an entend but this is not a forum
+
+955
+01:26:33,300 --> 01:26:41,640
+ where where where the public you know is is making criticizing uh the the other other people's faith
+
+956
+01:26:41,640 --> 01:26:43,920
+ and other religions, that's not what this is about.
+
+957
+01:26:44,480 --> 01:26:50,220
+ And I'm going to wait until everybody comments, you know,
+
+958
+01:26:50,280 --> 01:26:52,100
+ to address some of the legal issues.
+
+959
+01:26:52,480 --> 01:26:56,860
+ Unfortunately with AI, and I'm not, and I am not criticizing anyone,
+
+960
+01:26:57,280 --> 01:27:00,340
+ but I wasted time going to law school and practiced law for 40 years.
+
+961
+01:27:00,340 --> 01:27:07,580
+ But aside from that, yeah, but there's very significant legal issues,
+
+962
+01:27:08,360 --> 01:27:09,980
+ and we can discuss those.
+
+963
+01:27:10,360 --> 01:27:12,740
+ And that's what public discourse should be.
+
+964
+01:27:13,080 --> 01:27:14,300
+ That's what it should be.
+
+965
+01:27:14,620 --> 01:27:19,360
+ And it's not about saying, you know, this religion's good or this religion's bad.
+
+966
+01:27:19,940 --> 01:27:21,020
+ Religions are religions.
+
+967
+01:27:21,160 --> 01:27:22,680
+ People have their faith, their types of beliefs.
+
+968
+01:27:22,800 --> 01:27:23,880
+ We have to deal with that.
+
+969
+01:27:24,520 --> 01:27:32,260
+ But there's no room for stating things that's not really part of the topic being discussed.
+
+970
+01:27:33,340 --> 01:27:33,480
+ Right?
+
+971
+01:27:33,540 --> 01:27:39,860
+ The topic being discussed is, when or how can the municipality have a crescent lighting
+
+972
+01:27:39,860 --> 01:27:40,860
+ ceremony?
+
+973
+01:27:40,860 --> 01:27:44,780
+ And there's some real legal issues associated with that.
+
+974
+01:27:44,780 --> 01:27:49,840
+ Let's go back to where we started, and let's finish that way, because I really was going
+
+975
+01:27:49,840 --> 01:27:52,660
+ to say I appreciate it up to that point.
+
+976
+01:27:52,660 --> 01:27:56,780
+ Everybody's comment, everybody's tone.
+
+977
+01:27:56,780 --> 01:28:00,080
+ And there's no reason to get up in anybody's grill, believe me.
+
+978
+01:28:00,080 --> 01:28:02,580
+ I was born and raised in Camden, I could do with the best of you.
+
+979
+01:28:02,580 --> 01:28:05,360
+ So if need be, I can fly over and do the same thing.
+
+980
+01:28:05,780 --> 01:28:06,760
+ But thank you.
+
+981
+01:28:08,700 --> 01:28:09,500
+ Good evening.
+
+982
+01:28:09,920 --> 01:28:10,260
+ Hello.
+
+983
+01:28:10,820 --> 01:28:11,440
+ Oh, goodness.
+
+984
+01:28:13,040 --> 01:28:16,120
+ I hope that didn't cut into my three minutes, just to be sure.
+
+985
+01:28:16,240 --> 01:28:16,740
+ Okay, thank you.
+
+986
+01:28:18,480 --> 01:28:20,300
+ I am also a Christian.
+
+987
+01:28:20,580 --> 01:28:22,160
+ I'm, in fact, a queer Christian.
+
+988
+01:28:22,160 --> 01:28:29,280
+ So the idea of being free to, like, practice my particular take on religion is very important to me.
+
+989
+01:28:30,160 --> 01:28:39,920
+ The right to practice Christianity specifically, despite what other Christians would like to say about my belonging, is also very important to me.
+
+990
+01:28:40,960 --> 01:28:54,060
+ And I cannot stand, personally, the tendency of other Christians to come up here to spaces like these and proselytize and then play the victim.
+
+991
+01:28:55,560 --> 01:29:05,200
+ I think we were all a lot calmer before that my predecessor was speaking because we were so much more civil than he was.
+
+992
+01:29:05,320 --> 01:29:07,880
+ So anyway, yes, yes, whatever.
+
+993
+01:29:09,000 --> 01:29:22,660
+ So I just would like to point out if we were to hold religions wholesale to the actions of their worst adherence at the peak of their power,
+
+994
+01:29:23,160 --> 01:29:31,380
+ Christians and American Christians in particular would have so much more to answer for than Muslims ever could.
+
+995
+01:29:32,460 --> 01:29:44,780
+ So coming up and spouting about atrocities that are atrocities, I'm not arguing that, by Muslim-led governments is just not constructive.
+
+996
+01:29:44,780 --> 01:29:53,540
+ And so while I like civil discourse as much as the next person, but that was just completely unacceptable to me.
+
+997
+01:29:54,260 --> 01:30:05,660
+ And it makes me such thing that that's the sort of thing that's being catered to by refusing to allow crescent lightings and Ramadan, which has nothing to do with Christmas.
+
+998
+01:30:06,980 --> 01:30:07,540
+ Okay.
+
+999
+01:30:08,300 --> 01:30:13,420
+ Don't make us, he can, I'm not breaking up this time.
+
+1000
+01:30:13,820 --> 01:30:19,320
+ You just, you can't make assumptions or, you know, make judgments based upon what somebody else said right from the township's perspective.
+
+1001
+01:30:19,660 --> 01:30:20,640
+ That's all I want to remind you.
+
+1002
+01:30:20,840 --> 01:30:25,200
+ You can say what, you're drawing a conclusion that there's no basis in fact.
+
+1003
+01:30:26,500 --> 01:30:27,100
+ How so?
+
+1004
+01:30:27,660 --> 01:30:28,820
+ I'm not going to debate on this.
+
+1005
+01:30:28,820 --> 01:30:30,760
+ Okay, well then don't, actually.
+
+1006
+01:30:32,240 --> 01:30:33,460
+ That's really all I had to say.
+
+1007
+01:30:33,540 --> 01:30:33,960
+ Thank you.
+
+1008
+01:30:41,960 --> 01:30:42,360
+ Hello.
+
+1009
+01:30:43,320 --> 01:30:47,480
+ My name is James, and I am a resident of Old Bridge for a little over 20 years.
+
+1010
+01:30:48,600 --> 01:30:57,480
+ I would like to point out and thank you for the beautiful Christmas tree I see out there in the town center.
+
+1011
+01:30:57,940 --> 01:31:01,240
+ The beautiful menorah I see out there in the town center.
+
+1012
+01:31:01,900 --> 01:31:05,720
+ Great touch with the Santa Claus mailbox.
+
+1013
+01:31:06,680 --> 01:31:07,500
+ That's fantastic.
+
+1014
+01:31:07,920 --> 01:31:21,240
+ I can only imagine the joy that the children of Old Bridge will feel when they see their holiday traditions recognized and how important that must be to them to feel included in this community.
+
+1015
+01:31:24,580 --> 01:31:30,360
+ I have to wonder, do we do that because we're legally compelled to do that?
+
+1016
+01:31:30,480 --> 01:31:35,400
+ Do we put that tree out there because the law compels us to put that tree because we're afraid of being sued if we don't?
+
+1017
+01:31:36,040 --> 01:31:39,160
+ Do we put the menorah up there because the law compels us to do so?
+
+1018
+01:31:40,120 --> 01:31:48,100
+ Or do we do that because we want our Christian and Jewish neighbors and friends to feel included?
+
+1019
+01:31:49,400 --> 01:31:53,700
+ To feel like they're part of this community, to feel like their traditions that they celebrate at home
+
+1020
+01:31:53,700 --> 01:31:59,660
+ are accepted and shared by the greater community that is the government of Old Bridge.
+
+1021
+01:32:00,780 --> 01:32:02,260
+ I suspect it's the latter.
+
+1022
+01:32:03,620 --> 01:32:08,240
+ And so I would just ask you, why on earth would we not extend that same courtesy and that same
+
+1023
+01:32:08,240 --> 01:32:16,320
+ inclusion to the Muslim community? They're asking you, they're asking you to include them.
+
+1024
+01:32:18,400 --> 01:32:24,140
+ They're our friends. They're our neighbors. Frankly, they're your constituents.
+
+1025
+01:32:25,420 --> 01:32:31,740
+ You're here to listen to them, and you're here to help them, and you're here to facilitate
+
+1026
+01:32:31,740 --> 01:32:37,360
+ as you are for all the people of Old Bridge. You're here to facilitate their inclusion in
+
+1027
+01:32:37,360 --> 01:32:41,660
+ this community. That's why you're elected. That's why you're running this town.
+
+1028
+01:32:43,500 --> 01:32:47,980
+ You know, we recognize in this great country of ours that the Constitution
+
+1029
+01:32:47,980 --> 01:32:57,780
+ requires us to protect the rights of bigots and racists to say bigoted and racist things.
+
+1030
+01:32:57,780 --> 01:32:59,300
+ We all understand that.
+
+1031
+01:33:00,300 --> 01:33:03,760
+ That's, oddly, one of the things that makes this country great.
+
+1032
+01:33:04,560 --> 01:33:10,460
+ Why wouldn't we also use the Constitution to protect the rights of people to want to feel included?
+
+1033
+01:33:11,340 --> 01:33:13,460
+ Of people to want their children to feel included?
+
+1034
+01:33:21,800 --> 01:33:30,600
+ if the only reason we're on the fence about this is because we don't know if there's a legal
+
+1035
+01:33:30,600 --> 01:33:37,460
+ requirement, then that's just frankly not good enough. Why not just do it because it's the right
+
+1036
+01:33:37,460 --> 01:33:43,000
+ thing to do? Because it's going to make people happy. Because it's going to make some of the
+
+1037
+01:33:43,000 --> 01:33:47,020
+ children in Old Bridge happy. Isn't that a good enough reason to do it? Thank you. Thank you.
+
+1038
+01:33:47,020 --> 01:33:52,420
+ thank you
+
+1039
+01:33:52,420 --> 01:34:14,000
+ hello i am one of approximately 5 000 muslim residents of old bridge i've pretty much lived
+
+1040
+01:34:14,000 --> 01:34:20,200
+ here my own life from the starting of school till I went to law school and became an attorney.
+
+1041
+01:34:20,840 --> 01:34:26,700
+ So I've been an attorney for about 12 years now. 5,000 Muslims, I think about 3,000 are registered
+
+1042
+01:34:26,700 --> 01:34:31,460
+ voters for those of you that are looking to see office in the future. Unlike most of the people
+
+1043
+01:34:31,460 --> 01:34:37,200
+ here, I actually know what the violations of, possibly all of the violations of rights that
+
+1044
+01:34:37,200 --> 01:34:40,540
+ can come from this. And I would like to read them to you, especially because there's an attorney here.
+
+1045
+01:34:41,380 --> 01:34:45,480
+ You could possibly be, by not allowing the crescent lighting, you could be possibly
+
+1046
+01:34:45,480 --> 01:34:56,320
+ violating all or most of these New Jersey Constitution, Article 1, Paragraph 4, Article
+
+1047
+01:34:56,320 --> 01:35:02,860
+ 1, Paragraph 5, Article 1, Paragraph 1, 3, 6, New Jersey Law Against Discrimination,
+
+1048
+01:35:03,100 --> 01:35:10,920
+ NJSA 1054, as well as a bunch of federal laws as well, which I shouldn't have to read
+
+1049
+01:35:10,920 --> 01:35:16,820
+ to you guys. I can actually send you guys what I wrote up in regarding to this issue. I've also
+
+1050
+01:35:16,820 --> 01:35:23,100
+ worked with civil rights and constitutional rights groups such as CARE, MLFA, and PAC.
+
+1051
+01:35:23,680 --> 01:35:28,220
+ Just because it's not stated that there's been a Supreme Court case regarding the Crescent
+
+1052
+01:35:28,220 --> 01:35:32,880
+ Lighting doesn't mean that this wouldn't be discrimination straight to the face. So I do ask
+
+1053
+01:35:32,880 --> 01:35:39,240
+ this administration to consider because I highly doubt that people sitting here would want to be
+
+1054
+01:35:39,240 --> 01:35:45,260
+ the one to actually go through this case and be remembered for this in 2026. Thank you.
+
+1055
+01:35:46,600 --> 01:35:49,860
+ Sir, could you just write your name for me? You did? Thank you.
+
+1056
+01:36:04,020 --> 01:36:33,560
+ My name is Sal. I've lived here. I moved here in, uh, in 96. I bought my house. My taxes started out at $6,000. Okay. Brooklyn I came from, it was $3,000. Now I'm at $16,000 and you're talking about reevaluating it even more. What's it going to go to? My mom lives down in South Jersey. She lives on a waterfront house, a little house. That was the original house. She did a little addition to it, but she's 90 years old.
+
+1057
+01:36:34,020 --> 01:36:36,940
+ Her taxes are actually fixed.
+
+1058
+01:36:37,260 --> 01:36:38,200
+ They can't raise it.
+
+1059
+01:36:39,040 --> 01:36:41,060
+ But they came in, they re-evaluated.
+
+1060
+01:36:42,000 --> 01:36:44,780
+ Her taxes went from $6,000 to $10,000.
+
+1061
+01:36:46,720 --> 01:36:48,300
+ I says, how's she supposed to pay this?
+
+1062
+01:36:48,400 --> 01:36:49,480
+ She's on a fixed income.
+
+1063
+01:36:49,600 --> 01:36:50,520
+ She doesn't have this money.
+
+1064
+01:36:51,020 --> 01:36:54,700
+ I says, she gets the money back every year from the state.
+
+1065
+01:36:55,180 --> 01:36:56,900
+ They say, well, she got to pay it to the township,
+
+1066
+01:36:57,080 --> 01:36:59,240
+ and then she'll get the money back later on from the state.
+
+1067
+01:36:59,760 --> 01:37:02,440
+ I said, so she's supposed to come up with another $1,000 every quarter?
+
+1068
+01:37:03,160 --> 01:37:03,800
+ That's the answer.
+
+1069
+01:37:04,020 --> 01:37:08,680
+ We're going to go through the same thing here. I don't know if you guys are aware of this, but that's what's going to happen here
+
+1070
+01:37:08,680 --> 01:37:12,940
+ You're going to go from 16 to 20 to 24,000
+
+1071
+01:37:12,940 --> 01:37:15,420
+ Because it's going to go up that much money
+
+1072
+01:37:15,420 --> 01:37:19,540
+ And I don't know how people are going to be able to afford it. A lot of the people here are senior citizens
+
+1073
+01:37:19,540 --> 01:37:22,160
+ I'm a senior citizen. I'm 65 years old
+
+1074
+01:37:22,160 --> 01:37:24,720
+ My money is limited to what I can do
+
+1075
+01:37:24,720 --> 01:37:26,520
+ I don't know how I'm going to do it
+
+1076
+01:37:26,520 --> 01:37:31,020
+ I just want to make you aware this is not going to happen good here
+
+1077
+01:37:31,020 --> 01:37:34,160
+ there's going to be a lot of problems and i don't know what you think is going to happen
+
+1078
+01:37:34,160 --> 01:37:36,980
+ but we're going to get screwed around here i'm telling you now
+
+1079
+01:37:36,980 --> 01:37:56,220
+ hi my name is jennifer woodruff and i am a resident of marlboro my family's from old bridge
+
+1080
+01:37:56,220 --> 01:38:03,840
+ and have many friends in Albridge. Regarding the lighting display in observance of Ramadan,
+
+1081
+01:38:04,900 --> 01:38:10,520
+ we are a country of religious freedoms and people of all faith should be able to celebrate their
+
+1082
+01:38:10,520 --> 01:38:18,060
+ traditions. Ramadan does not begin until February and the dates change yearly. So the celebration of
+
+1083
+01:38:18,060 --> 01:38:22,640
+ this holiday should be done at the proper time. I don't know if I got the right information,
+
+1084
+01:38:22,640 --> 01:38:25,440
+ but it seemed like it was going to be displayed in December.
+
+1085
+01:38:25,740 --> 01:38:27,000
+ If I'm wrong, forgive me.
+
+1086
+01:38:27,260 --> 01:38:27,400
+ Okay.
+
+1087
+01:38:29,220 --> 01:38:30,160
+ Oh, okay.
+
+1088
+01:38:32,460 --> 01:38:41,060
+ My only concern is if this observance is intended or used to extend beyond religious and cultural
+
+1089
+01:38:41,060 --> 01:38:47,800
+ recognition and includes the promotion of political agenda, as I understand it was done
+
+1090
+01:38:47,800 --> 01:38:55,080
+ last year um here in old bridge um the event should be monitored and made sure it's restricted
+
+1091
+01:38:55,080 --> 01:39:05,960
+ to religious festivities that's all thank you very much ma'am ma'am can you just please thank you
+
+1092
+01:39:17,320 --> 01:39:22,560
+ Good evening. My name is Shanaz and I'm here representing East Committee, a non-profit
+
+1093
+01:39:22,560 --> 01:39:28,560
+ organization that supports Ramadan Crescent Lightings across New Jersey, including at Drum
+
+1094
+01:39:28,560 --> 01:39:33,600
+ Talk at the Governor's Mansion. I'm here to support the residents of Old Bridge in their
+
+1095
+01:39:33,600 --> 01:39:38,360
+ quest for Ramadan Crescent Lighting displayed, much like the beautiful Christmas tree lighting
+
+1096
+01:39:38,360 --> 01:39:45,320
+ held today. Speaking of Christmas, in the homeland of Jesus Christ stands one of Christianity's
+
+1097
+01:39:45,320 --> 01:39:53,340
+ holiest churches, the Church of Holy Sepulchre. For centuries, two Muslim families have shared
+
+1098
+01:39:53,340 --> 01:40:00,900
+ responsibility for safeguarding its keys and opening the doors of the church. That is a powerful
+
+1099
+01:40:00,900 --> 01:40:08,580
+ example of coexistence, mutual respect, and inclusivity, values that are also fundamental
+
+1100
+01:40:08,580 --> 01:40:15,880
+ to our America's democracy. Thomas Jefferson, who owned and studied the Quran, championed the
+
+1101
+01:40:15,880 --> 01:40:22,140
+ Virginia Statute for Religious Freedom. In his autobiography, he explained that its protections
+
+1102
+01:40:22,140 --> 01:40:29,720
+ were intended to encompass people of all faiths, including Christians, Jews, and Muslims. That
+
+1103
+01:40:29,720 --> 01:40:36,560
+ principle became a cornerstone of our First Amendment. Tonight, we're asking this council
+
+1104
+01:40:36,560 --> 01:40:39,340
+ to uphold that very American principle.
+
+1105
+01:40:40,200 --> 01:40:42,260
+ Old Bridge has a long-standing tradition
+
+1106
+01:40:42,260 --> 01:40:44,620
+ of celebrating Christmas and Hanukkah
+
+1107
+01:40:44,620 --> 01:40:45,940
+ in its public spaces.
+
+1108
+01:40:46,400 --> 01:40:49,100
+ We welcome and respect these celebrations.
+
+1109
+01:40:49,760 --> 01:40:51,300
+ The question tonight is not
+
+1110
+01:40:51,300 --> 01:40:53,780
+ whether these traditions should continue,
+
+1111
+01:40:54,180 --> 01:40:55,860
+ but whether Muslim residents
+
+1112
+01:40:55,860 --> 01:40:58,880
+ deserve the same recognition and opportunity.
+
+1113
+01:40:58,880 --> 01:41:01,420
+ When familiar traditions are welcomed
+
+1114
+01:41:01,420 --> 01:41:03,220
+ while others are excluded,
+
+1115
+01:41:03,780 --> 01:41:05,680
+ we risk creating a hierarchy
+
+1116
+01:41:05,680 --> 01:41:14,360
+ among our residents, one in which some communities feel valued while others feel invisible. That is
+
+1117
+01:41:14,360 --> 01:41:21,620
+ neither equality nor neutrality. In County of Allegheny versus ACLU, the Supreme Court recognized
+
+1118
+01:41:21,620 --> 01:41:27,260
+ that the constitutional permissibility of seasonal displays depends on their context.
+
+1119
+01:41:27,260 --> 01:41:33,020
+ Furthermore, when municipalities open public spaces to private community expressions,
+
+1120
+01:41:33,420 --> 01:41:39,200
+ Excluding a particular religious viewpoint can raise serious First Amendment concerns.
+
+1121
+01:41:39,200 --> 01:41:44,700
+ If a Christmas tree and a menorah can be accompanied within a public seasonal celebration,
+
+1122
+01:41:45,380 --> 01:41:49,680
+ surely a Ramadan crescent deserves the same fair consideration.
+
+1123
+01:41:50,380 --> 01:41:53,920
+ The Eid Committee is not asking you to abandon your traditions.
+
+1124
+01:41:54,380 --> 01:41:58,700
+ We're asking you to extend the same opportunity to your Muslim neighbors.
+
+1125
+01:41:59,440 --> 01:42:01,880
+ Inclusion takes nothing away from anyone.
+
+1126
+01:42:02,320 --> 01:42:03,680
+ It enriches everyone.
+
+1127
+01:42:04,140 --> 01:42:08,020
+ We respectfully urge the council to consider its decision
+
+1128
+01:42:08,020 --> 01:42:10,780
+ and affirm that Old Bridge is a community
+
+1129
+01:42:10,780 --> 01:42:13,420
+ where every resident is valued,
+
+1130
+01:42:13,800 --> 01:42:15,620
+ every culture is respected,
+
+1131
+01:42:15,620 --> 01:42:19,560
+ and every community is treated with equal dignity.
+
+1132
+01:42:19,800 --> 01:42:21,080
+ Let Old Bridge be known,
+
+1133
+01:42:21,500 --> 01:42:22,980
+ not for the traditions it excludes,
+
+1134
+01:42:23,060 --> 01:42:24,880
+ but for communities it brings together
+
+1135
+01:42:24,880 --> 01:42:26,620
+ by approving Ramadan present.
+
+1136
+01:42:26,880 --> 01:42:30,800
+ Ma'am, ma'am, ma'am, would you mind signing, please?
+
+1137
+01:42:31,040 --> 01:42:31,460
+ Thank you.
+
+1138
+01:42:32,320 --> 01:42:59,400
+ Hi, thank you for giving me the opportunity to speak.
+
+1139
+01:42:59,660 --> 01:43:03,040
+ My name is Joe Hallos. I've been a resident for 31 years.
+
+1140
+01:43:03,560 --> 01:43:13,720
+ I'm just going to actually speak, and I know that you guys are going to be meeting with the state about some of the aid for the school districts coming up, and I applaud that.
+
+1141
+01:43:14,060 --> 01:43:22,900
+ But I'm not sure if folks are aware of the discrepancies in funding from the state that we receive versus other communities.
+
+1142
+01:43:22,900 --> 01:43:38,460
+ And specifically, I looked at other communities in Middlesex County, and I looked at what I consider to be peer communities, communities with similar size school districts and similar, if not greater, average incomes.
+
+1143
+01:43:38,960 --> 01:43:43,140
+ And I'm not sure if folks are aware of what we get versus what other folks get.
+
+1144
+01:43:43,700 --> 01:43:47,460
+ And I just wanted to make the council aware of that.
+
+1145
+01:43:47,460 --> 01:43:53,800
+ So for fiscal year 2027, Old Bridge is going to get $25 million.
+
+1146
+01:43:55,400 --> 01:44:02,120
+ East Brunswick, similar size school district, wealthier community, is getting close to $40 million.
+
+1147
+01:44:03,460 --> 01:44:11,360
+ North Brunswick, higher per capita income, smaller school district is receiving $54 million.
+
+1148
+01:44:11,500 --> 01:44:14,100
+ So that's over double what we're receiving.
+
+1149
+01:44:15,600 --> 01:44:23,360
+ Edison, yes, it's a bigger community, but it is a wealthier per capita basis than we are, receiving $90 million.
+
+1150
+01:44:24,780 --> 01:44:31,780
+ Woodbridge, it is bigger than Old Bridge as far as the school district, is receiving $130 million.
+
+1151
+01:44:33,060 --> 01:44:40,880
+ I just find that these numbers are just crazy and that we really do need to speak to the state to try and get these justified.
+
+1152
+01:44:40,880 --> 01:44:46,480
+ I know that there's an algorithm there that they're coming up with, but an algorithm that
+
+1153
+01:44:46,480 --> 01:44:49,520
+ comes up with these sorts of numbers just seems to be wrong to me.
+
+1154
+01:44:49,700 --> 01:44:50,860
+ And I just wanted to make that point.
+
+1155
+01:44:51,000 --> 01:44:55,840
+ So thank you very much for listening to me and happy to share this information because
+
+1156
+01:44:55,840 --> 01:44:56,900
+ I did get this from the state.
+
+1157
+01:44:57,360 --> 01:45:00,680
+ Sir, can you please sign the sheet for us?
+
+1158
+01:45:00,780 --> 01:45:01,000
+ Sure.
+
+1159
+01:45:10,880 --> 01:45:19,160
+ Seeing no hands, I will ask for a motion to close public.
+
+1160
+01:45:19,160 --> 01:45:20,160
+ Moving.
+
+1161
+01:45:20,160 --> 01:45:31,200
+ The next question is now closed.
+
+1162
+01:45:31,200 --> 01:45:36,940
+ Madam President, if I could, because I promised I would, just want to address some of the
+
+1163
+01:45:36,940 --> 01:45:42,780
+ issues from a perspective of, you know, the considerations by the township.
+
+1164
+01:45:42,780 --> 01:45:51,020
+ So just to be clear, it's not an official township policy, but the issue relative to
+
+1165
+01:45:51,020 --> 01:45:55,740
+ these types of ceremonies and programs is difficult.
+
+1166
+01:45:55,740 --> 01:45:59,340
+ It's not as clear-cut as some of you think.
+
+1167
+01:45:59,340 --> 01:46:05,520
+ And just so you know, ultimately, these decisions are fact-sensitive.
+
+1168
+01:46:05,520 --> 01:46:10,640
+ And relative to, number one, there's been no final determination that there would not
+
+1169
+01:46:10,640 --> 01:46:13,480
+ be a program allowed or a crescent lighting.
+
+1170
+01:46:13,480 --> 01:46:17,340
+ So I just want to put that out there, because that narrative is false.
+
+1171
+01:46:17,340 --> 01:46:22,520
+ Secondly, ultimately, the decision to be made, and I've been discussing with the General
+
+1172
+01:46:22,520 --> 01:46:28,120
+ Council for the Township's Insurance Fund, is that, you know, there was the Christmas
+
+1173
+01:46:28,120 --> 01:46:29,440
+ tree lighting and manure lighting.
+
+1174
+01:46:29,440 --> 01:46:36,160
+ And when I talk about the legal precedent, again, remember, the United States of America,
+
+1175
+01:46:36,480 --> 01:46:39,840
+ somebody brought up the Constitution, is based on the Constitution.
+
+1176
+01:46:40,200 --> 01:46:41,240
+ We're a nation of laws.
+
+1177
+01:46:41,620 --> 01:46:43,560
+ The rule of law always applies.
+
+1178
+01:46:44,320 --> 01:46:49,900
+ And feelings and emotions, while I understand that, it doesn't carry the day relative to
+
+1179
+01:46:49,900 --> 01:46:52,480
+ decisions, especially when it comes to governmental entities.
+
+1180
+01:46:53,280 --> 01:46:57,700
+ That being said, the issue with respect to traditional holiday displays, Christmas trees
+
+1181
+01:46:57,700 --> 01:47:05,240
+ with menorahs and Santa Claus and Christmas decorations, Supreme Court ruled many years
+
+1182
+01:47:05,240 --> 01:47:13,440
+ ago in the 80s, those types of displays are constitutional. Frankly, the court in the
+
+1183
+01:47:13,440 --> 01:47:18,400
+ Allegheny decision that I think the woman had cited found that Christmas trees are secular
+
+1184
+01:47:18,400 --> 01:47:24,880
+ and they have no religious connotation. And the idea that you have a holiday display that includes
+
+1185
+01:47:24,880 --> 01:47:31,680
+ a myriad of a Christmas tree, a menorah, and other traditional Christmas types of items,
+
+1186
+01:47:32,120 --> 01:47:39,140
+ holiday items, the courts found that that passes political muster, constitutional muster.
+
+1187
+01:47:39,800 --> 01:47:44,760
+ That included in the Allegheny decision, it was interesting, there were two different
+
+1188
+01:47:44,760 --> 01:47:45,480
+ situations.
+
+1189
+01:47:46,880 --> 01:47:54,660
+ The town, I think it was the city of Pittsburgh, in its municipal building, it had a nativity
+
+1190
+01:47:54,660 --> 01:48:01,260
+ scene isolated by itself but outside outside of the building there was a there was a Christmas
+
+1191
+01:48:01,260 --> 01:48:08,960
+ tree with a with a menorah with a sign that the city put up about that the lights basically were
+
+1192
+01:48:08,960 --> 01:48:14,600
+ celebrating liberty. The Supreme Court in that case decided that the creche scene in of itself
+
+1193
+01:48:14,600 --> 01:48:19,220
+ isolated was unconstitutional but they found that the Christmas tree and the menorah together
+
+1194
+01:48:19,220 --> 01:48:27,400
+ pass political muster because the issue isn't the issue isn't again religion in and of itself
+
+1195
+01:48:27,400 --> 01:48:33,420
+ the issue is that governments especially must have to stay neutral they have to stay neutral
+
+1196
+01:48:33,420 --> 01:48:39,560
+ relative to the display and so the supreme court and again because we are a nation of laws
+
+1197
+01:48:39,560 --> 01:48:44,120
+ and that law is based in the constitution and the constitution establishes the rule of law
+
+1198
+01:48:44,120 --> 01:48:50,000
+ That's why precedents are significant, why you have to rely upon them.
+
+1199
+01:48:50,300 --> 01:48:52,480
+ They've ruled on the issues of holiday displays.
+
+1200
+01:48:52,940 --> 01:48:57,920
+ Relative to Ramadan and the crescent lighting, there hasn't been a federal decision on that.
+
+1201
+01:48:58,300 --> 01:49:01,660
+ And the reason why it's significant, and again, I'm not a Muslim.
+
+1202
+01:49:02,240 --> 01:49:05,040
+ I'm a Catholic, Roman Catholic, I've been practicing all my life.
+
+1203
+01:49:05,280 --> 01:49:11,020
+ But I think most Muslims would agree that Ramadan is not a holiday.
+
+1204
+01:49:11,500 --> 01:49:13,540
+ There's a spiritual, religious aspect to it.
+
+1205
+01:49:13,540 --> 01:49:18,080
+ because you do fasting, you do prayers, which is, which again, it's a religious component.
+
+1206
+01:49:19,460 --> 01:49:24,100
+ That being said, what a government cannot do, and a municipal government in particular,
+
+1207
+01:49:24,660 --> 01:49:31,440
+ it cannot be seen to sponsor a particular religion. The difference, for instance, the difference about
+
+1208
+01:49:31,440 --> 01:49:35,040
+ Ramadan right now, because, right, it travels throughout the year, I understand depending on
+
+1209
+01:49:35,040 --> 01:49:39,380
+ when it is, but it's in February, starts in February. The fact that you have a crescent
+
+1210
+01:49:39,380 --> 01:49:47,380
+ lighting in and of itself just for Ramadan. The concern is that if the municipality or governmental
+
+1211
+01:49:47,380 --> 01:49:53,220
+ entity allowed that for the duration of it, that it could be seen as promoting the Muslim faith.
+
+1212
+01:49:54,420 --> 01:49:58,660
+ The litigation, the case that the mayor had referred to that I talked to her about,
+
+1213
+01:49:58,660 --> 01:50:02,180
+ it was filed in September of this year, was against the city of Dearborn, Michigan.
+
+1214
+01:50:02,180 --> 01:50:08,260
+ In that instance, the city of Dearborn had a lot of have had for the last couple of years had
+
+1215
+01:50:08,260 --> 01:50:16,260
+ significant Ramadan celebrations. They had lights. They had the town. They had different types of
+
+1216
+01:50:16,260 --> 01:50:24,880
+ things that they did. And a resident from Dearborn approached the city council and asked them that
+
+1217
+01:50:24,880 --> 01:50:30,080
+ if you're going to have that for Ramadan, you should do the same thing for Easter and Passover,
+
+1218
+01:50:30,500 --> 01:50:36,800
+ because otherwise you're sponsoring one religion or the other. The city council and the mayor and
+
+1219
+01:50:36,800 --> 01:50:43,180
+ Dearborn refused to do it. That's the basis of the lawsuit. So my sense is ultimately there will
+
+1220
+01:50:43,180 --> 01:50:48,520
+ be a decision out of that case that might bring clarity to this particular issue, because it
+
+1221
+01:50:48,520 --> 01:50:54,920
+ doesn't stop it. It doesn't stop at, again, it doesn't, it's not a matter of at what more
+
+1222
+01:50:54,920 --> 01:51:00,500
+ traditional faiths. The question then becomes is, okay, if in fact there's an event for, again,
+
+1223
+01:51:00,640 --> 01:51:05,220
+ for Easter, what do you do for the Christian religion for Easter? The towns then have to put
+
+1224
+01:51:05,220 --> 01:51:15,480
+ up a cross or a crucifix for Passover? Do they have to put up a Star of David? They may. And
+
+1225
+01:51:15,480 --> 01:51:22,080
+ again, I'm bringing this out because it's not so clear cut. It's not a simple saying about being
+
+1226
+01:51:22,080 --> 01:51:27,540
+ inclusion, not being inclusive. Look, all you need to do when you look about inclusivity of
+
+1227
+01:51:27,540 --> 01:51:31,740
+ this municipality is look at the number of the employees who are employed by this town,
+
+1228
+01:51:31,740 --> 01:51:36,260
+ and you'll see race, creed, color, religion.
+
+1229
+01:51:36,460 --> 01:51:39,840
+ They're all represented, every single one, male, female.
+
+1230
+01:51:40,160 --> 01:51:41,600
+ I mean, even if you go through the department heads,
+
+1231
+01:51:41,680 --> 01:51:44,300
+ I think the majority of department heads are female, if I believe.
+
+1232
+01:51:45,560 --> 01:51:50,080
+ And even last year, that was the initial time that it was brought to the town.
+
+1233
+01:51:50,160 --> 01:51:51,320
+ The town didn't say no.
+
+1234
+01:51:51,620 --> 01:51:56,800
+ What we tried to do was work with your organization to allow an event to happen.
+
+1235
+01:51:56,800 --> 01:52:02,880
+ So, again, my job as a township attorney is to ensure that the town doesn't get sued, right?
+
+1236
+01:52:02,920 --> 01:52:04,020
+ That's what I need to do.
+
+1237
+01:52:04,540 --> 01:52:14,700
+ And whatever that takes or whatever may happen, it would be reckless for the mayor and administration to just, you know, knee-jerk say no.
+
+1238
+01:52:14,860 --> 01:52:17,740
+ Now, did I know there was going to be a second request?
+
+1239
+01:52:17,840 --> 01:52:18,380
+ I did not.
+
+1240
+01:52:18,860 --> 01:52:33,780
+ But that being said, one of the concerns that I raised last year was that the crescent lighting, and it's not if it was, you know, the event, it was the fact that it would be stayed lit for the duration of Ramadan on governmental property.
+
+1241
+01:52:33,780 --> 01:52:43,320
+ And because it's simply that one particular lighting, it could be seen as supporting one religion.
+
+1242
+01:52:43,800 --> 01:52:46,800
+ And again, my concern was that, you know, the town could be sued.
+
+1243
+01:52:46,880 --> 01:52:48,420
+ Well, that's basically what happened in Dearborn.
+
+1244
+01:52:48,860 --> 01:52:50,860
+ So from that perspective, it was a little prophetic.
+
+1245
+01:52:51,520 --> 01:52:55,560
+ Look, I'm not a legal scholar, but a lot of this stuff is common sense.
+
+1246
+01:52:55,560 --> 01:53:03,500
+ And I don't think it's to say that, hey, it can't necessarily, the town can't necessarily allow it.
+
+1247
+01:53:03,940 --> 01:53:12,760
+ But my personal belief is that once you start allowing, because, again, these are religious events,
+
+1248
+01:53:13,540 --> 01:53:16,820
+ the Supreme Court has ruled that a Christmas tree is a secular event.
+
+1249
+01:53:17,160 --> 01:53:21,140
+ They've ruled that holiday displays are secular events, not religious.
+
+1250
+01:53:22,540 --> 01:53:33,260
+ Traditionally, people, you know, associate a Christmas tree with Christmas and Christianities and the menorah relative lighting, you know, with respect to Hanukkah.
+
+1251
+01:53:33,700 --> 01:53:37,900
+ But the Supreme Court has said, no, these types of displays, it's purely secular.
+
+1252
+01:53:38,800 --> 01:53:40,260
+ This is not a little bit different.
+
+1253
+01:53:40,320 --> 01:53:40,940
+ It's a lot different.
+
+1254
+01:53:41,400 --> 01:53:47,040
+ So we have to navigate that because, again, in the town, you know, it's not a matter of excluding anybody.
+
+1255
+01:53:47,160 --> 01:53:52,700
+ uh and that's not the point i've worked with i worked with personally myself i worked with you
+
+1256
+01:53:52,700 --> 01:53:57,020
+ know the there's a group you know trying to expand uh their mosque building and getting
+
+1257
+01:53:57,020 --> 01:54:01,600
+ navigate those i've worked with this town has always worked with people to try to to do what's
+
+1258
+01:54:01,600 --> 01:54:06,960
+ what's right what's right and what's best and i think that's that's that is what we have i have
+
+1259
+01:54:06,960 --> 01:54:13,340
+ to navigate and and and provide um the the advice and seek the way that that can happen so that
+
+1260
+01:54:13,340 --> 01:54:19,820
+ ultimately however it shakes out and i don't know i can't i won't form an opinion and when you read
+
+1261
+01:54:19,820 --> 01:54:24,380
+ the decisions really regarding these displays even the supreme court said look they're very
+
+1262
+01:54:24,380 --> 01:54:31,240
+ fact sensitive uh there's no clear cut answer on all these issues um and so that's how we make law
+
+1263
+01:54:31,240 --> 01:54:37,200
+ in this country right uh it is yeah are are are certain people protected yes are religion
+
+1264
+01:54:37,200 --> 01:54:42,180
+ expression protected yes but when you're a governmental entity uh there are restrictions
+
+1265
+01:54:42,180 --> 01:54:47,320
+ and so we try to work within the boundary of what what a government government entity can do
+
+1266
+01:54:47,320 --> 01:54:54,460
+ and so that's that is that's how we're trying to progress um and again has nothing to do with
+
+1267
+01:54:54,460 --> 01:55:00,080
+ discriminating anybody it's not trying to include not be inclusive relative to any faith or any
+
+1268
+01:55:00,080 --> 01:55:07,400
+ religion because that's not what the issue is uh the issue becomes uh to the extent that can it
+
+1269
+01:55:07,400 --> 01:55:12,980
+ happen and and even if the town were to support it then then my sense would be is right if you're
+
+1270
+01:55:12,980 --> 01:55:18,060
+ going to do it for for for ramadan then most likely you're going to probably have to do something for
+
+1271
+01:55:18,060 --> 01:55:23,580
+ for easter and you're going to have to do something for uh passover and you're going to have to be do
+
+1272
+01:55:23,580 --> 01:55:29,500
+ something for i don't know wiccans whatever they with whatever they may celebrate and you may have
+
+1273
+01:55:29,500 --> 01:55:34,260
+ to do something for you know people who celebrate uh again more non-traditional religions but the
+
+1274
+01:55:34,260 --> 01:55:36,280
+ The court recognizes religions, right?
+
+1275
+01:55:36,280 --> 01:55:38,100
+ That's the issue, right?
+
+1276
+01:55:38,100 --> 01:55:41,320
+ So towns have to consider that.
+
+1277
+01:55:41,320 --> 01:55:43,400
+ These were issues that were not traditional.
+
+1278
+01:55:43,400 --> 01:55:47,700
+ They were not traditionally dealt with through the court
+
+1279
+01:55:47,700 --> 01:55:49,440
+ system, and now they are.
+
+1280
+01:55:49,440 --> 01:55:51,320
+ So that's where we are.
+
+1281
+01:55:51,320 --> 01:55:54,240
+ Again, it's not an amount of counsel.
+
+1282
+01:55:54,240 --> 01:55:56,600
+ We certainly appreciate, and I did appreciate,
+
+1283
+01:55:56,600 --> 01:55:59,740
+ everyone coming up and expressing themselves.
+
+1284
+01:55:59,740 --> 01:56:00,880
+ It was, again, for the one--
+
+1285
+01:56:00,880 --> 01:56:02,860
+ but that's the way it should happen.
+
+1286
+01:56:02,860 --> 01:56:08,400
+ And the council, you know, certainly, and I'll speak for them, but I know they appreciate you all coming up here.
+
+1287
+01:56:08,720 --> 01:56:10,820
+ But it's not a matter of them saying yes or no.
+
+1288
+01:56:10,820 --> 01:56:24,040
+ We have to work, the township has to work within what the law allows and then what that means if, in fact, going forward, the Crescent Lighting is allowed and what that would mean for the township.
+
+1289
+01:56:24,740 --> 01:56:25,700
+ That's what it is.
+
+1290
+01:56:25,740 --> 01:56:29,200
+ And that's why I can't say yes or no, because it's not that simple.
+
+1291
+01:56:30,140 --> 01:56:32,140
+ And there has never been a final determination.
+
+1292
+01:56:32,440 --> 01:56:36,380
+ Again, like I said, the holiday display, that was settled years ago, right?
+
+1293
+01:56:36,580 --> 01:56:38,220
+ So as an attorney, that's important.
+
+1294
+01:56:38,320 --> 01:56:41,100
+ That's easy for me because the Supreme Court said, here you go.
+
+1295
+01:56:41,440 --> 01:56:44,640
+ And unfortunately, you know, that doesn't always happen, but they did.
+
+1296
+01:56:45,360 --> 01:56:50,900
+ But now things have changed and cultures have changed and more different cultures are now
+
+1297
+01:56:50,900 --> 01:56:51,520
+ in this country.
+
+1298
+01:56:52,580 --> 01:56:54,980
+ But that's why we have a constitution, right?
+
+1299
+01:56:54,980 --> 01:56:57,320
+ And we are a rule of law.
+
+1300
+01:56:57,580 --> 01:56:59,600
+ The constitution protects everybody's freedoms.
+
+1301
+01:57:00,280 --> 01:57:02,640
+ But, again, as a governmental entity, we do have restrictions.
+
+1302
+01:57:03,680 --> 01:57:05,040
+ So that's what we're working towards.
+
+1303
+01:57:05,260 --> 01:57:09,640
+ And, again, we'll work with the EIB to see what we can do.
+
+1304
+01:57:09,700 --> 01:57:10,800
+ We'll keep you in contact.
+
+1305
+01:57:11,140 --> 01:57:13,680
+ The reason why I don't have a time, we understand when Ramadan is.
+
+1306
+01:57:13,960 --> 01:57:14,860
+ I know it's February.
+
+1307
+01:57:15,280 --> 01:57:17,520
+ The request came early November.
+
+1308
+01:57:19,600 --> 01:57:22,340
+ Ultimately, a final decision how it's going to shake out,
+
+1309
+01:57:22,720 --> 01:57:23,660
+ you'll have plenty of time.
+
+1310
+01:57:23,780 --> 01:57:24,860
+ You'll know in plenty of time.
+
+1311
+01:57:25,820 --> 01:57:28,480
+ That's the best I can do, and that's the best this township can do.
+
+1312
+01:57:28,840 --> 01:57:34,620
+ I think this is the best, you know, from the mayor's perspective, and again, ultimately, they're guided by law.
+
+1313
+01:57:34,620 --> 01:57:40,480
+ And that's what we have to do, because we have to uphold the Constitution, whatever the courts have ruled.
+
+1314
+01:57:40,760 --> 01:57:42,080
+ And that's why it is significant.
+
+1315
+01:57:42,600 --> 01:57:45,240
+ We can't just say, I'm aware of the discrimination laws.
+
+1316
+01:57:45,520 --> 01:57:47,620
+ I'm aware of what the Constitution says.
+
+1317
+01:57:47,780 --> 01:57:50,420
+ And most of this is guided by federal law and federal Constitution.
+
+1318
+01:57:50,740 --> 01:57:51,780
+ I'm aware of that.
+
+1319
+01:57:52,020 --> 01:57:55,700
+ But would I be doing my job if I would allow the town
+
+1320
+01:57:55,700 --> 01:57:59,420
+ to just say, OK, we shouldn't think about it?
+
+1321
+01:57:59,420 --> 01:58:01,560
+ And people may say, well, other towns do it.
+
+1322
+01:58:01,560 --> 01:58:03,000
+ OK, well, I don't care what other towns do,
+
+1323
+01:58:03,000 --> 01:58:04,560
+ because that necessarily may not be legal.
+
+1324
+01:58:04,560 --> 01:58:06,840
+ And I'm not doing my job as an attorney representing
+
+1325
+01:58:06,840 --> 01:58:08,980
+ the residents of Old Bridge, representing council,
+
+1326
+01:58:08,980 --> 01:58:10,480
+ representing the mayor.
+
+1327
+01:58:10,480 --> 01:58:11,460
+ That's my job.
+
+1328
+01:58:11,460 --> 01:58:14,300
+ And the same way, if issues were to happen relative
+
+1329
+01:58:14,300 --> 01:58:16,440
+ to the residents and the governing body,
+
+1330
+01:58:16,440 --> 01:58:18,260
+ and the mayor asked me to help residents,
+
+1331
+01:58:18,260 --> 01:58:19,620
+ I would do the same thing.
+
+1332
+01:58:19,620 --> 01:58:21,900
+ Doesn't matter what your faith is, or what religion is,
+
+1333
+01:58:21,900 --> 01:58:30,360
+ what your beliefs are. It truly is blind in that perspective. So that's the pledge I can give you
+
+1334
+01:58:30,360 --> 01:58:36,340
+ all, knowing that this town and this government and this governing body, this mayor, is not
+
+1335
+01:58:36,340 --> 01:58:43,120
+ discriminatory. They have no animus against any faith, any color, any creed. It's just we have a
+
+1336
+01:58:43,120 --> 01:58:48,180
+ structure, and that's the way this country has worked. That's the way it's existed for 250 years,
+
+1337
+01:58:48,640 --> 01:58:53,940
+ And hopefully, until I die, which, you know, I'm getting old, it'll continue to operate
+
+1338
+01:58:53,940 --> 01:58:54,420
+ that way.
+
+1339
+01:58:55,460 --> 01:58:56,120
+ That's all.
+
+1340
+01:58:58,080 --> 01:58:59,700
+ Thank you very much, Mark.
+
+1341
+01:59:00,140 --> 01:59:02,300
+ And then we'll go on to Council comments.
+
+1342
+01:59:02,960 --> 01:59:04,060
+ Councilman Asatouli.
+
+1343
+01:59:04,400 --> 01:59:05,700
+ No comments, thank you.
+
+1344
+01:59:06,560 --> 01:59:07,580
+ Councilman De Palma.
+
+1345
+01:59:08,220 --> 01:59:09,060
+ Thank you, Kate.
+
+1346
+01:59:10,380 --> 01:59:17,140
+ Mr. Asatouli, I do want, I think you should congratulate your daughter and the rest of
+
+1347
+01:59:17,140 --> 01:59:17,660
+ her team.
+
+1348
+01:59:18,640 --> 01:59:27,380
+ but Darren and Darren's daughter is part of the Old Bridge High School
+
+1349
+01:59:27,380 --> 01:59:35,500
+ volleyball team that won the group four championship I was trying to give you a
+
+1350
+01:59:35,500 --> 01:59:39,480
+ layup and congratulate her when you go home make sure you tell her that I
+
+1351
+01:59:39,480 --> 01:59:47,300
+ congratulate her not have not her father I had a couple comments but I just
+
+1352
+01:59:47,300 --> 01:59:53,780
+ wanted to just touch on a couple of things that were brought up, and ma'am, I'm sorry if I didn't
+
+1353
+01:59:53,780 --> 01:59:59,300
+ catch your name. The inclusive park, so you brought up the green acres funding, that is part, we did
+
+1354
+01:59:59,300 --> 02:00:05,520
+ get funding from green acres. I think it's approximately $750,000. We have to contribute
+
+1355
+02:00:05,520 --> 02:00:11,240
+ a certain portion of it, so we did get that. There are also green acre funding that we got for the
+
+1356
+02:00:11,240 --> 02:00:18,040
+ Ticetown Fields as well, which is 1.7, 1.4 million. So we do actively look at all those
+
+1357
+02:00:18,040 --> 02:00:23,780
+ Green Acres fundings. And then on the Schulmeister project that's happening, there are roadway
+
+1358
+02:00:23,780 --> 02:00:28,920
+ improvements and pedestrian things that are happening. So there's sidewalks that are going
+
+1359
+02:00:28,920 --> 02:00:34,260
+ to be occurring there. And then mid-street coming from Cheesequake, there's going to be a mid-road
+
+1360
+02:00:34,260 --> 02:00:40,740
+ crosswalk that'll allow the Cheesequake baseball fields to utilize the parking lots.
+
+1361
+02:00:41,100 --> 02:00:45,340
+ there is there are roadway improvements that are happening you're just not seeing them because they
+
+1362
+02:00:45,340 --> 02:00:54,300
+ typically happen afterwards. I I could find out if you just send me an email and I will find out.
+
+1363
+02:00:55,100 --> 02:01:02,380
+ Yes. Okay and then I also wanted to congratulate the Old Bridge High School Chinese language
+
+1364
+02:01:02,380 --> 02:01:09,500
+ program. So they were recognized as a national outstanding outstanding K-16 Chinese program.
+
+1365
+02:01:10,460 --> 02:01:14,940
+ They're one of 12 schools awarded throughout the country for it.
+
+1366
+02:01:15,020 --> 02:01:19,660
+ I was lucky enough to be able to write one of the letters of recommendation coming on behalf of the township.
+
+1367
+02:01:19,840 --> 02:01:20,180
+ In Chinese?
+
+1368
+02:01:20,640 --> 02:01:21,280
+ Not in Chinese.
+
+1369
+02:01:23,620 --> 02:01:25,900
+ It's one of the many languages I do not speak.
+
+1370
+02:01:27,480 --> 02:01:33,300
+ So I did want to congratulate Ms. Liao and all the students that are part of that program.
+
+1371
+02:01:38,120 --> 02:01:47,240
+ And then just everyone that is celebrating Hanukkah at the end of this week, just happy Hanukkah, and I hope you have a wonderful time with your family.
+
+1372
+02:01:47,660 --> 02:01:48,040
+ Thank you.
+
+1373
+02:01:50,420 --> 02:01:51,400
+ Councilman Merwin.
+
+1374
+02:01:53,240 --> 02:02:03,360
+ Yeah, we had a town hall committee, town hall meeting committee, and evidently I've been told they met.
+
+1375
+02:02:04,320 --> 02:02:09,460
+ Evidently, they came up with a decision, because when I asked them when we were meeting, they said we met.
+
+1376
+02:02:12,020 --> 02:02:23,380
+ Unfortunately, I had a medical procedure that day, and Councilman De Palma had the stock market crashing, and he wasn't able to attend.
+
+1377
+02:02:23,840 --> 02:02:28,800
+ So my question is, what was the outcome of the meeting?
+
+1378
+02:02:34,320 --> 02:02:47,060
+ well i that's the question what was the outcome of the meeting you had the meeting what was the
+
+1379
+02:02:47,060 --> 02:02:55,500
+ outcome well the outcome was you didn't show up yeah i just i just acknowledged that tony
+
+1380
+02:02:55,500 --> 02:03:03,880
+ you man you're pretty smart i just i just said that yeah you did what was the outcome of the
+
+1381
+02:03:03,880 --> 02:03:09,160
+ meeting there was no outcome because we couldn't actually have a meeting because you guys didn't
+
+1382
+02:03:09,160 --> 02:03:15,080
+ show up well with them when i asked for the meeting why didn't you say that because i said
+
+1383
+02:03:15,080 --> 02:03:21,300
+ who's we and what was the outcome and you never responded it was a zoom meeting all you had to do
+
+1384
+02:03:21,300 --> 02:03:33,360
+ was tune in nobody loves a smart ass is it necessary tonight we were there though dave
+
+1385
+02:03:33,360 --> 02:03:34,520
+ Is it really necessary?
+
+1386
+02:03:34,760 --> 02:03:35,940
+ Dave, we were there, though.
+
+1387
+02:03:36,260 --> 02:03:37,340
+ I understand that.
+
+1388
+02:03:37,340 --> 02:03:38,160
+ No, no, no, no, disrespect.
+
+1389
+02:03:38,160 --> 02:03:39,720
+ No, no, I understand you were there.
+
+1390
+02:03:39,920 --> 02:03:40,860
+ I had a medical procedure.
+
+1391
+02:03:40,860 --> 02:03:41,860
+ You were chasing down for two months.
+
+1392
+02:03:42,340 --> 02:03:43,640
+ No, Dave, two months.
+
+1393
+02:03:44,080 --> 02:03:44,680
+ What two months?
+
+1394
+02:03:44,740 --> 02:03:47,760
+ We were emailing, trying to make meetings, trying to put it together.
+
+1395
+02:03:47,960 --> 02:03:48,400
+ No, hold on.
+
+1396
+02:03:48,420 --> 02:03:48,820
+ Let me speak.
+
+1397
+02:03:49,060 --> 02:03:49,700
+ No, no, no.
+
+1398
+02:03:49,700 --> 02:03:50,180
+ I have receipts.
+
+1399
+02:03:50,440 --> 02:03:51,660
+ Don't try to put this on me.
+
+1400
+02:03:51,660 --> 02:03:52,540
+ We have receipts, Dave.
+
+1401
+02:03:52,540 --> 02:03:53,020
+ You confirmed.
+
+1402
+02:03:53,180 --> 02:03:54,600
+ Don't try to put this on me.
+
+1403
+02:03:54,740 --> 02:03:58,640
+ You and Councilman De Palma confirmed that you'll be on the Zoom meeting.
+
+1404
+02:03:58,800 --> 02:04:00,380
+ We had the meeting, Dave, with all due respect.
+
+1405
+02:04:00,960 --> 02:04:01,480
+ What was the outcome?
+
+1406
+02:04:01,500 --> 02:04:02,160
+ We waited.
+
+1407
+02:04:03,220 --> 02:04:11,220
+ 30 minutes 30 minutes okay i had my wife drive my daughter to volleyball and you fell asleep
+
+1408
+02:04:11,220 --> 02:04:16,620
+ yeah i told you i had a medical first no no no no with all due respect two months
+
+1409
+02:04:16,620 --> 02:04:22,600
+ no too much no it's not too much and then you fell asleep and you better you better go back to
+
+1410
+02:04:22,600 --> 02:04:27,360
+ the email that's what happened was requesting no full stop that's what it was me no that is not
+
+1411
+02:04:27,360 --> 02:04:31,820
+ what i appreciate your time that is not what happened thank you dave no you're full of it i
+
+1412
+02:04:31,820 --> 02:04:33,800
+ Good luck with that, pal.
+
+1413
+02:04:34,000 --> 02:04:35,480
+ Gentlemen, okay, here we go.
+
+1414
+02:04:35,820 --> 02:04:37,860
+ So when will we be having another meeting?
+
+1415
+02:04:38,260 --> 02:04:39,000
+ We'll get back to you.
+
+1416
+02:04:39,300 --> 02:04:40,700
+ No, you won't get back to me.
+
+1417
+02:04:40,980 --> 02:04:41,700
+ We'll get back to you, Dave.
+
+1418
+02:04:41,900 --> 02:04:42,720
+ No, okay.
+
+1419
+02:04:43,100 --> 02:04:44,420
+ There you go, ladies and gentlemen.
+
+1420
+02:04:44,640 --> 02:04:46,680
+ They don't want to give me the town hall meeting.
+
+1421
+02:04:48,420 --> 02:04:50,000
+ My goodness gracious.
+
+1422
+02:04:50,320 --> 02:04:50,560
+ Okay.
+
+1423
+02:04:52,200 --> 02:04:53,680
+ Nobody likes a smart-ass, Dave.
+
+1424
+02:04:54,480 --> 02:04:55,420
+ That's right, Tony.
+
+1425
+02:04:55,540 --> 02:04:56,080
+ They don't.
+
+1426
+02:04:56,080 --> 02:04:57,020
+ Let's move along.
+
+1427
+02:04:57,760 --> 02:04:58,900
+ Let's move along.
+
+1428
+02:04:59,360 --> 02:05:01,000
+ Let's move along, please.
+
+1429
+02:05:01,000 --> 02:05:02,160
+ Councilman Paschetti.
+
+1430
+02:05:06,860 --> 02:05:09,580
+ Well, happy Hanukkah and Merry Christmas to everybody.
+
+1431
+02:05:10,280 --> 02:05:12,760
+ And I wanted to know, for the attorney,
+
+1432
+02:05:13,360 --> 02:05:14,900
+ are you sure you don't get paid by the word?
+
+1433
+02:05:16,520 --> 02:05:18,780
+ I mean, because that was like 17,000 words.
+
+1434
+02:05:19,860 --> 02:05:22,980
+ That's a great job, and people should listen to him.
+
+1435
+02:05:23,760 --> 02:05:24,680
+ It was good.
+
+1436
+02:05:24,740 --> 02:05:25,820
+ Thank you for the explanation.
+
+1437
+02:05:29,700 --> 02:05:31,380
+ No comment, thank you.
+
+1438
+02:05:32,040 --> 02:05:33,120
+ Councilman Von Stetten?
+
+1439
+02:05:33,540 --> 02:05:34,880
+ I have no comment tonight, thank you.
+
+1440
+02:05:35,520 --> 02:05:37,460
+ Council Vice President, Dr. Greenberg-Belli?
+
+1441
+02:05:37,820 --> 02:05:38,340
+ Yes.
+
+1442
+02:05:38,660 --> 02:05:44,180
+ First of all, I want to say what a pleasure it was to see Eva Costa tonight.
+
+1443
+02:05:44,180 --> 02:05:46,000
+ What an amazing young individual.
+
+1444
+02:05:47,960 --> 02:05:54,260
+ It's just incredible to think she's accomplished already, and I'm sure she has a very bright future.
+
+1445
+02:05:54,860 --> 02:06:02,580
+ And I hope more people would focus on the things that she's done in her short time of life and be more positive in theirs.
+
+1446
+02:06:03,460 --> 02:06:11,360
+ Second of all, I want to thank the police department, first responders, and Office of Emergency Management.
+
+1447
+02:06:11,580 --> 02:06:20,740
+ All Thanksgiving, I was getting critical alert signs, and I was saying, oh, my gosh, would they have to endure at this time?
+
+1448
+02:06:21,320 --> 02:06:28,120
+ And everything, first of all, obviously, it's paramount, the concern of everyone for their safety.
+
+1449
+02:06:28,500 --> 02:06:31,560
+ And I'm sure there was a lot of people that were frustrated.
+
+1450
+02:06:31,560 --> 02:06:38,120
+ They were without electricity on Thanksgiving, but they weren't in the rain and they weren't
+
+1451
+02:06:38,120 --> 02:06:42,620
+ doing everything that these individuals do to keep us safe all the time.
+
+1452
+02:06:43,260 --> 02:06:50,080
+ And with that said, I wish people would really focus more on how amazing Old Bridge is as
+
+1453
+02:06:50,080 --> 02:06:55,600
+ a community and all the employees that work here. And if you think of something positive, I think
+
+1454
+02:06:55,600 --> 02:07:02,420
+ we'll all be a lot better off all the time instead of this bickering back and forth. Then also I
+
+1455
+02:07:02,420 --> 02:07:09,120
+ want to wish best wishes to Ms. Coletti for her long positive career. Her dedication and commitment
+
+1456
+02:07:09,120 --> 02:07:16,200
+ has been incredible. I wish her much happiness in her retirement. Then a lot of these issues that
+
+1457
+02:07:16,200 --> 02:07:22,840
+ come up are really not the township that puts it forward. As you know, the state mandate with
+
+1458
+02:07:22,840 --> 02:07:27,720
+ affordable housing, the overdevelopment that's going on in the town, that is a state mandate.
+
+1459
+02:07:28,420 --> 02:07:34,520
+ It's a problem that we've had in our school, and I'm going back years from them taking about the
+
+1460
+02:07:34,520 --> 02:07:40,760
+ funding, and it's, and people have come up tonight, it is unfair what they've taken away from our town,
+
+1461
+02:07:41,060 --> 02:07:47,220
+ and for no reason at all and it affects every taxpayer here and we should all be appalled by
+
+1462
+02:07:47,220 --> 02:07:53,080
+ this behavior because it's unnecessary they have a lot of money for a lot of foolish things you can
+
+1463
+02:07:53,080 --> 02:07:57,760
+ look at the state budget yourself you don't need me to tell you all the time and the waste of money
+
+1464
+02:07:57,760 --> 02:08:03,120
+ and they're on they should be audited and there's no accountability but that funding should be
+
+1465
+02:08:03,120 --> 02:08:09,660
+ reinstated to this town so the residents can live in peace then the second thing the third thing is
+
+1466
+02:08:09,660 --> 02:08:15,740
+ this county tax assessment it is the county it is the county tax office that did this this is
+
+1467
+02:08:15,740 --> 02:08:22,140
+ mandated from the county we have no say in it other than we have to comply but we were told
+
+1468
+02:08:22,140 --> 02:08:29,280
+ that it's revenue neutral so that means yes there may be some going up but it's mostly like if you
+
+1469
+02:08:29,280 --> 02:08:36,040
+ put a bathroom in your house if you redid your house or whatever you did but that's not even the
+
+1470
+02:08:36,040 --> 02:08:43,080
+ issue it is revenue neutral and it is mandated from the county we this reassessment we just have
+
+1471
+02:08:43,080 --> 02:08:49,900
+ to comply with it if you look at other counties mom county does it on a regular basis we haven't
+
+1472
+02:08:49,900 --> 02:08:57,280
+ had it in 30 years so these problems that you bring up we feel your pain we feel the same thing
+
+1473
+02:08:57,280 --> 02:09:05,360
+ that you do but these individual things that i just stated are mandated we have no choice but
+
+1474
+02:09:05,360 --> 02:09:11,880
+ have to comply with it. So we will try to help you in any way we can. Our business administrator
+
+1475
+02:09:11,880 --> 02:09:17,160
+ has been amazing with this. We hired a company that's very professional. They're sending out
+
+1476
+02:09:17,160 --> 02:09:25,680
+ letters. If you have any problems or concern, reach out to us and we'll do everything we can
+
+1477
+02:09:25,680 --> 02:09:30,680
+ to help you to get through this. We're not any happier than you are having these things done,
+
+1478
+02:09:30,680 --> 02:09:36,180
+ especially when the state took away funding from our schools and also as far as with affordable
+
+1479
+02:09:36,180 --> 02:09:42,760
+ housing mandating how many units you have to build a year could you imagine and they call that
+
+1480
+02:09:42,760 --> 02:09:50,520
+ democracy that's insanity but one other thing that is really upsetting to me that people come up
+
+1481
+02:09:50,520 --> 02:09:56,520
+ awesome and talk about open space oh we want open space we want open space we've talked about this
+
+1482
+02:09:56,520 --> 02:10:04,440
+ a million times. You can't purchase open space if you don't have an open space tax fund. It doesn't
+
+1483
+02:10:04,440 --> 02:10:09,640
+ mean your taxes are going to be all the money that pays for it. But look at your tax bill, the amount
+
+1484
+02:10:09,640 --> 02:10:15,360
+ of money that we sent to the county, and that money doesn't come back. If you have an open space
+
+1485
+02:10:15,360 --> 02:10:22,000
+ tax fund, then you get money from the county and the state. So right now, it's a mute point. It was
+
+1486
+02:10:22,000 --> 02:10:27,540
+ voted down in this past election so no one should be talking about oh we should buy open space
+
+1487
+02:10:27,540 --> 02:10:32,560
+ anymore because it doesn't exist the open space trust fund when they talk about the open space
+
+1488
+02:10:32,560 --> 02:10:39,660
+ committee it is an advisory board at all any land that was going to be purchased can only be
+
+1489
+02:10:39,660 --> 02:10:45,700
+ purchased one if there's land and two if you have a willing seller but it all gets voted on by this
+
+1490
+02:10:45,700 --> 02:10:52,000
+ whole council nothing is done in government behind closed doors we make the decision up here
+
+1491
+02:10:52,000 --> 02:10:57,640
+ it comes forward but that's a mute point now because it was voted down so please no more open
+
+1492
+02:10:57,640 --> 02:11:03,520
+ space because we felt the same way we wanted the open space tax fund so we can get money from the
+
+1493
+02:11:03,520 --> 02:11:10,320
+ county and the state and buy land but it's not happening okay so we will as i said i'll circle
+
+1494
+02:11:10,320 --> 02:11:16,640
+ back to the assessment that it's a mandated position from the county and if you have any
+
+1495
+02:11:16,640 --> 02:11:22,380
+ questions reach out to to your council member they'll get the answer for you or the administration
+
+1496
+02:11:22,380 --> 02:11:28,960
+ has been phenomenal about talking about it and I wish you all happy and healthy holiday be safe
+
+1497
+02:11:28,960 --> 02:11:37,020
+ council president Sohar thank you I just want to say that um I do appreciate everyone coming out
+
+1498
+02:11:37,020 --> 02:11:42,660
+ as far as the assessment, Dr. Greenberg is correct. There will be much more information
+
+1499
+02:11:42,660 --> 02:11:48,720
+ coming as this progresses. So please, you know, bear with us. We're in the same boat,
+
+1500
+02:11:48,880 --> 02:11:54,360
+ so to speak. And just give us an opportunity to see where we're progressing with this.
+
+1501
+02:11:54,720 --> 02:11:59,900
+ Please don't let social media take over your life. Because the things that people send me
+
+1502
+02:11:59,900 --> 02:12:07,000
+ that are written about this, they're going up to $50,000. Just please, we are all trying to
+
+1503
+02:12:07,020 --> 02:12:14,620
+ to get through this together, and it has been on point 100% the administration in moving forward.
+
+1504
+02:12:14,980 --> 02:12:20,420
+ So as soon as the information is available, she will make it available, and they will be there
+
+1505
+02:12:20,420 --> 02:12:28,080
+ for you. So just before we get into the social media frenzy, everyone is, you know, an expert at
+
+1506
+02:12:28,080 --> 02:12:36,380
+ this. We have to wait and let this work out as we go step by step. Also, I think that, you know,
+
+1507
+02:12:36,380 --> 02:12:40,780
+ there's a lot of great events going on there's the holiday in the park a lot of good things and
+
+1508
+02:12:40,780 --> 02:12:46,860
+ as far as Ava Costa is concerned that young lady is phenomenal and what she does I'd like her to
+
+1509
+02:12:46,860 --> 02:12:52,960
+ come here to a council meeting and play a little music that might definitely be something that all
+
+1510
+02:12:52,960 --> 02:12:58,280
+ of us would appreciate on this council so thank you very much and everyone have a good evening
+
+1511
+02:12:58,280 --> 02:13:06,340
+ I'd like to ask unless anyone has to add anything mayor no okay all right then I will ask for I will
+
+1512
+02:13:06,340 --> 02:13:07,440
+ ask for an adjournment.
+
+1513
+02:13:07,680 --> 02:13:08,060
+ No, no.
+
+1514
+02:13:08,140 --> 02:13:08,560
+ Oh, wait.
+
+1515
+02:13:09,260 --> 02:13:09,920
+ Oh, right.
+
+1516
+02:13:10,060 --> 02:13:10,400
+ But yeah.
+
+1517
+02:13:10,680 --> 02:13:11,540
+ A motion not to adjourn.
+
+1518
+02:13:11,540 --> 02:13:12,360
+ Oh, that's right.
+
+1519
+02:13:12,420 --> 02:13:13,100
+ A motion to adjourn.
+
+1520
+02:13:13,160 --> 02:13:13,900
+ Where's that music?
+
+1521
+02:13:13,920 --> 02:13:14,180
+ No.
+
+1522
+02:13:14,520 --> 02:13:14,980
+ To return.
+
+1523
+02:13:14,980 --> 02:13:15,340
+ A motion.
+
+1524
+02:13:15,540 --> 02:13:15,920
+ Yes.
+
+1525
+02:13:16,180 --> 02:13:23,000
+ Well, I need a motion to enter executive session for attorney-client privilege discussion
+
+1526
+02:13:23,000 --> 02:13:28,220
+ and potential litigation for JCP&L and contract negotiations for Humana Health.
+
+1527
+02:13:28,760 --> 02:13:35,960
+ And we will be reconvening in open session to vote on a resolution that will come out
+
+1528
+02:13:35,960 --> 02:13:37,900
+ out of executive session.
+
+1529
+02:13:38,260 --> 02:13:38,520
+ Okay.
+
+1530
+02:13:39,080 --> 02:13:39,920
+ Moved by Councilman Von Stettin.
+
+1531
+02:13:39,920 --> 02:13:40,740
+ Thank you for your patience.
+
+1532
+02:13:40,740 --> 02:13:43,200
+ Second by Councilman Asatouli.
+
+1533
+02:13:43,620 --> 02:13:45,240
+ Roll call, Councilman Asatouli.
+
+1534
+02:13:45,260 --> 02:13:45,560
+ Yes.
+
+1535
+02:13:46,060 --> 02:13:47,120
+ Councilman De Palma.
+
+1536
+02:13:47,320 --> 02:13:47,560
+ Yes.
+
+1537
+02:13:47,740 --> 02:13:48,640
+ Councilman Merwin.
+
+1538
+02:13:48,760 --> 02:13:49,140
+ Yes.
+
+1539
+02:13:49,700 --> 02:13:50,740
+ Councilman Paskitti.
+
+1540
+02:13:53,080 --> 02:13:53,960
+ Off-day.
+
+1541
+02:13:54,700 --> 02:13:55,820
+ Councilman Rizzoli.
+
+1542
+02:13:56,000 --> 02:13:56,180
+ Yes.
+
+1543
+02:13:56,500 --> 02:13:57,800
+ Councilman Von Stettin.
+
+1544
+02:13:57,900 --> 02:13:58,140
+ Yes.
+
+1545
+02:13:58,300 --> 02:14:00,540
+ Vice President Dr. Greenberg-Belli.
+
+1546
+02:14:00,800 --> 02:14:01,100
+ Yes.
+
+1547
+02:14:01,220 --> 02:14:02,440
+ And Council President Sohar.
+
+1548
+02:14:02,600 --> 02:14:02,800
+ Yes.
+
+1549
+02:14:02,980 --> 02:14:03,780
+ Motion carries.
+
+1550
+02:14:04,960 --> 02:14:05,320
+ Second.
+
+1551
+02:14:05,960 --> 02:14:35,940
+ Thank you.
+
+1552
+02:14:35,960 --> 02:15:05,940
+ Thank you.
+
+1553
+02:15:05,960 --> 02:15:35,940
+ Thank you.
+
+1554
+02:15:35,960 --> 02:16:05,940
+ Thank you.
+
+1555
+02:16:05,960 --> 02:16:35,940
+ Thank you.
+
+1556
+02:16:35,960 --> 02:17:05,940
+ Thank you.
+
+1557
+02:17:05,960 --> 02:17:35,940
+ Thank you.
+
+1558
+02:17:35,960 --> 02:18:05,940
+ Thank you.
+
+1559
+02:18:05,960 --> 02:18:35,940
+ Thank you.
+
+1560
+02:18:35,960 --> 02:19:05,940
+ Thank you.
+
+1561
+02:19:05,960 --> 02:19:35,940
+ Thank you.
+
+1562
+02:19:35,960 --> 02:20:05,940
+ Thank you.
+
+1563
+02:20:05,960 --> 02:20:35,940
+ Thank you.
+
+1564
+02:20:35,960 --> 02:21:05,940
+ Thank you.
+
+1565
+02:21:05,960 --> 02:21:35,940
+ Thank you.
+
+1566
+02:21:35,960 --> 02:22:05,940
+ Thank you.
+
+1567
+02:22:05,960 --> 02:22:35,940
+ Thank you.
+
+1568
+02:22:35,960 --> 02:23:05,940
+ Thank you.
+
+1569
+02:23:05,960 --> 02:23:35,940
+ Thank you.
+
+1570
+02:23:35,960 --> 02:24:05,940
+ Thank you.
+
+1571
+02:24:05,960 --> 02:24:35,940
+ Thank you.
+
+1572
+02:24:35,960 --> 02:25:05,940
+ Thank you.
+
+1573
+02:25:05,960 --> 02:25:35,940
+ Thank you.
+
+1574
+02:25:35,960 --> 02:26:05,940
+ Thank you.
+
+1575
+02:26:05,960 --> 02:26:35,940
+ Thank you.
+
+1576
+02:26:35,960 --> 02:27:05,940
+ Thank you.
+
+1577
+02:27:05,960 --> 02:27:35,940
+ Thank you.
+
+1578
+02:27:35,960 --> 02:28:05,940
+ Thank you.
+
+1579
+02:28:05,960 --> 02:28:35,940
+ Thank you.
+
+1580
+02:28:35,960 --> 02:29:05,940
+ Thank you.
+
+1581
+02:29:05,960 --> 02:29:35,940
+ Thank you.
+
+1582
+02:29:35,960 --> 02:30:05,940
+ Thank you.
+
+1583
+02:30:05,960 --> 02:30:35,940
+ Thank you.
+
+1584
+02:30:35,960 --> 02:31:05,940
+ Thank you.
+
+1585
+02:31:05,960 --> 02:31:35,940
+ Thank you.
+
+1586
+02:31:35,960 --> 02:32:05,940
+ Thank you.
+
+1587
+02:32:05,960 --> 02:32:35,940
+ Thank you.
+
+1588
+02:32:35,960 --> 02:33:05,940
+ Thank you.
+
+1589
+02:33:05,960 --> 02:33:35,940
+ Thank you.
+
+1590
+02:33:35,960 --> 02:34:05,940
+ Thank you.
+
+1591
+02:34:05,960 --> 02:34:35,940
+ Thank you.
+
+1592
+02:34:35,960 --> 02:35:05,940
+ Thank you.
+
+1593
+02:35:05,960 --> 02:35:35,940
+ Thank you.
+
+1594
+02:35:35,960 --> 02:36:05,940
+ Thank you.
+
+1595
+02:36:05,960 --> 02:36:35,940
+ Thank you.
+
+1596
+02:36:35,960 --> 02:37:05,940
+ Thank you.
+
+1597
+02:37:05,960 --> 02:37:35,940
+ Thank you.
+
+1598
+02:37:35,960 --> 02:38:05,940
+ Thank you.
+
+1599
+02:38:05,960 --> 02:38:35,940
+ Thank you.
+
+1600
+02:38:35,960 --> 02:39:05,940
+ Thank you.
+
+1601
+02:39:05,960 --> 02:39:35,940
+ Thank you.
+
+1602
+02:39:35,960 --> 02:40:05,940
+ Thank you.
+
+1603
+02:40:05,960 --> 02:40:35,940
+ Thank you.
+
+1604
+02:40:35,960 --> 02:41:05,940
+ Thank you.
+
+1605
+02:41:05,960 --> 02:41:35,940
+ Thank you.
+
+1606
+02:41:35,960 --> 02:42:05,940
+ Thank you.
+
+1607
+02:42:05,960 --> 02:42:35,940
+ Thank you.
+
+1608
+02:42:35,960 --> 02:43:05,940
+ Thank you.
+
+1609
+02:43:05,960 --> 02:43:35,940
+ Thank you.
+
+1610
+02:43:35,960 --> 02:44:05,940
+ Thank you.
+
+1611
+02:44:05,960 --> 02:44:35,940
+ Thank you.
+
+1612
+02:44:35,960 --> 02:45:05,940
+ Thank you.
+
+1613
+02:45:05,960 --> 02:45:35,940
+ Thank you.
+
+1614
+02:45:35,960 --> 02:46:05,940
+ Thank you.
+
+1615
+02:46:05,960 --> 02:46:35,940
+ Thank you.
+
+1616
+02:46:35,960 --> 02:47:05,940
+ Thank you.
+
+1617
+02:47:05,960 --> 02:47:35,940
+ Thank you.
+
+1618
+02:47:35,960 --> 02:48:05,940
+ Thank you.
+
+1619
+02:48:05,960 --> 02:48:35,940
+ Thank you.
+
+1620
+02:48:35,960 --> 02:49:05,940
+ Thank you.
+
+1621
+02:49:05,960 --> 02:49:35,940
+ Thank you.
+
+1622
+02:49:35,960 --> 02:50:05,940
+ Thank you.
+
+1623
+02:50:05,960 --> 02:50:35,940
+ We need a motion and a second to reconvene in open session.
+
+1624
+02:50:35,940 --> 02:50:42,240
+ Moved by Councilman Rizzoli, seconded by Council Vice President Dr. Greenberg-Bell-Eye.
+
+1625
+02:50:42,760 --> 02:50:43,480
+ All in favor?
+
+1626
+02:50:43,700 --> 02:50:44,040
+ Aye.
+
+1627
+02:50:44,360 --> 02:50:48,380
+ Any opposed? Hearing none, we're now reconvening in open session.
+
+1628
+02:50:49,480 --> 02:50:55,580
+ We need a motion and a second for the resolution approving group-sponsored Medicare Advantage agreement with Humana.
+
+1629
+02:50:55,940 --> 02:51:05,920
+ Moved by Councilman Merwin, seconded by Council Vice President Dr. Greenberg-Bell-Eye.
+
+1630
+02:51:05,940 --> 02:51:13,220
+ roll call. Councilman Assetulli? Yes. Councilman De Palma? Yes. Councilman Merwin?
+
+1631
+02:51:14,900 --> 02:51:24,780
+ No. Councilman Merwin? Yes. Okay. Councilman Paschetti? Yes. Councilman Rizzoli? Yes. Councilman
+
+1632
+02:51:24,780 --> 02:51:29,400
+ Von Stetten? Yes. Council Vice President Dr. Greenberg-Belli? Yes. And Council President
+
+1633
+02:51:29,400 --> 02:51:37,720
+ sohar abstain abstain so motion carries we need a motion and a second for adjournment moving
+
+1634
+02:51:39,640 --> 02:51:45,400
+ moved by council vice president dr greenberg belli second by councilman rizzoli uh roll call
+
+1635
+02:51:45,400 --> 02:51:54,040
+ councilman acetulli yes councilman de palma yes councilman merwin yes councilman paschetti
+
+1636
+02:51:54,040 --> 02:52:00,200
+ Councilman Razzoli. Yes. Councilman Von Stetten. Yes. Council Vice President Dr. Greenberg-Belli. Yes.
+
+1637
+02:52:00,320 --> 02:52:07,760
+ Council President Sohar. Yes. Meeting adjourned at 10 16 10 17 10 17 p.m.
+
+1638
+02:52:24,040 --> 02:52:53,700
+ Thank you.
+

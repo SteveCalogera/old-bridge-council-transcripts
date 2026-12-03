@@ -1,0 +1,19 @@
+# Machine-specific or large: re-created by ./install.sh
+.venv/
+models/
+__pycache__/
+
+# Batch working files
+downloads/
+logs/
+batch.log
+*.part*
+
+# Per-meeting audio and social-media clips (large; not research material)
+meetings/*/work/audio.wav
+meetings/*/clips/
+
+# Same text as transcripts/, which adds the video links
+meetings/*/* - Transcript.md
+
+.DS_Store
