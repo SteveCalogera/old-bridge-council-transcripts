@@ -319,7 +319,7 @@ def cmd_learn(m):
     for sid, (c, wt) in cents.items():
         n = names.get(str(sid), "")
         if (not n or n == "Unidentified" or is_public(n) or n.startswith("Speaker ")
-                or "(honoree)" in n or "(guest)" in n):
+                or "(honoree)" in n or "(guest)" in n or "(name not stated)" in n):
             continue
         acc, tw = per_name.get(n, (0, 0))
         per_name[n] = (acc + c * wt, tw + wt)

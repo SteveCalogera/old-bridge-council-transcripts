@@ -1,0 +1,3640 @@
+1
+00:00:00,000 --> 00:00:29,980
+ Thank you.
+
+2
+00:00:30,000 --> 00:00:59,980
+ Thank you.
+
+3
+00:01:00,000 --> 00:01:29,980
+ Thank you.
+
+4
+00:01:30,000 --> 00:01:59,980
+ Thank you.
+
+5
+00:02:00,000 --> 00:02:29,980
+ Thank you.
+
+6
+00:02:30,000 --> 00:02:59,980
+ Thank you.
+
+7
+00:03:00,000 --> 00:03:29,980
+ Thank you.
+
+8
+00:03:30,000 --> 00:03:59,980
+ Thank you.
+
+9
+00:04:00,000 --> 00:04:29,980
+ Thank you.
+
+10
+00:04:30,000 --> 00:04:59,980
+ Thank you.
+
+11
+00:05:00,000 --> 00:05:27,380
+ Good evening and welcome to the March 17th, 2026 Old Bridge Township Council meeting.
+
+12
+00:05:27,380 --> 00:05:29,660
+ Please stand for a Pledge of Allegiance.
+
+13
+00:05:29,660 --> 00:05:36,100
+ remain standing for a moment of silence and for our prayer. I pledge allegiance to the flag of the
+
+14
+00:05:36,100 --> 00:05:43,560
+ United States of America and to the republic for which it stands, one nation, under God, indivisible,
+
+15
+00:05:43,560 --> 00:05:50,300
+ with liberty and justice for all. As customary in this chamber, we stand for a moment to remember
+
+16
+00:05:50,300 --> 00:05:55,720
+ those who are protecting our freedoms, both here and abroad, for our first responders,
+
+17
+00:05:56,740 --> 00:05:58,860
+ for those who have made the ultimate sacrifice,
+
+18
+00:05:59,580 --> 00:06:02,100
+ and for everyone who is suffering around the world.
+
+19
+00:06:02,560 --> 00:06:03,420
+ A moment of silence.
+
+20
+00:06:09,040 --> 00:06:11,500
+ Our prayer, Mr. Peskiddy.
+
+21
+00:06:13,640 --> 00:06:17,100
+ Lord, bless our servants in the Ministry of Public Affairs
+
+22
+00:06:17,100 --> 00:06:18,460
+ who serve you in this chamber.
+
+23
+00:06:19,040 --> 00:06:21,640
+ Give us quiet minds and hearts that we may hear your voice.
+
+24
+00:06:22,220 --> 00:06:24,600
+ Help us to know when to speak, when to be silent.
+
+25
+00:06:25,200 --> 00:06:28,140
+ Give us strength to oppose the wrong and uphold the right.
+
+26
+00:06:28,680 --> 00:06:32,740
+ Grant that we have a good conscience and solid peace with thee and with one another.
+
+27
+00:06:32,980 --> 00:06:33,180
+ Amen.
+
+28
+00:06:33,540 --> 00:06:33,780
+ Amen.
+
+29
+00:06:34,500 --> 00:06:35,460
+ Please be seated.
+
+30
+00:06:35,620 --> 00:06:36,060
+ Thank you.
+
+31
+00:06:42,320 --> 00:06:43,100
+ Roll call.
+
+32
+00:06:43,280 --> 00:06:44,420
+ Councilman Asatouli.
+
+33
+00:06:44,940 --> 00:06:45,240
+ Here.
+
+34
+00:06:45,720 --> 00:06:46,700
+ Councilman De Palma.
+
+35
+00:06:46,920 --> 00:06:47,080
+ Here.
+
+36
+00:06:47,420 --> 00:06:48,420
+ Councilman Desai.
+
+37
+00:06:48,800 --> 00:06:49,060
+ Here.
+
+38
+00:06:49,060 --> 00:06:50,320
+ Councilman Merwin.
+
+39
+00:06:50,860 --> 00:06:51,200
+ Yes.
+
+40
+00:06:51,440 --> 00:06:52,500
+ Councilman Paschetti.
+
+41
+00:06:52,740 --> 00:06:52,900
+ Here.
+
+42
+00:06:53,200 --> 00:06:54,120
+ Councilman Rizzoli.
+
+43
+00:06:54,340 --> 00:06:54,520
+ Here.
+
+44
+00:06:55,200 --> 00:06:56,520
+ - Councilman Von Stetten?
+
+45
+00:06:56,520 --> 00:06:57,360
+ - Here.
+
+46
+00:06:57,360 --> 00:06:59,080
+ - Council Vice President Dr. Greenberg-Belli?
+
+47
+00:06:59,080 --> 00:06:59,920
+ - Here.
+
+48
+00:06:59,920 --> 00:07:00,920
+ - Council President Sohar?
+
+49
+00:07:00,920 --> 00:07:01,760
+ - Here.
+
+50
+00:07:01,760 --> 00:07:03,060
+ - This meeting's being held in conformance
+
+51
+00:07:03,060 --> 00:07:04,440
+ with the Open Public Meetings Act.
+
+52
+00:07:04,440 --> 00:07:06,540
+ Notice has been given to the official newspapers
+
+53
+00:07:06,540 --> 00:07:08,840
+ of the Township on January 8th, 2026
+
+54
+00:07:08,840 --> 00:07:11,040
+ and has been posted in public places.
+
+55
+00:07:11,040 --> 00:07:13,220
+ Next open public meeting of the Township Council
+
+56
+00:07:13,220 --> 00:07:18,020
+ will be held on Tuesday, April 7th, 2026 at 7:30 p.m.
+
+57
+00:07:19,980 --> 00:07:23,020
+ - Kate, thank you and everyone welcome to the meeting.
+
+58
+00:07:23,020 --> 00:07:28,840
+ we're going to begin with proclamations and presentations, excuse me, International Women's
+
+59
+00:07:28,840 --> 00:07:35,780
+ Day proclamation. Mayor? Good evening. First, I'd like to say I'm very proud that Old Bridge is
+
+60
+00:07:35,780 --> 00:07:44,300
+ mostly women-run, woman mayor, woman business administrator, woman CFO, head of engineering is
+
+61
+00:07:44,300 --> 00:07:50,340
+ a woman, head of planning is a woman, township clerk is a woman, head of HR is a woman,
+
+62
+00:07:51,060 --> 00:07:52,780
+ And are council presidents a woman
+
+63
+00:07:52,780 --> 00:07:54,200
+ and are council vice presidents a woman?
+
+64
+00:07:54,200 --> 00:07:55,240
+ Did I leave anyone out?
+
+65
+00:07:56,980 --> 00:07:58,780
+ Manager of our senior center, woman.
+
+66
+00:07:58,780 --> 00:08:01,000
+ So we have mostly women, Red Town.
+
+67
+00:08:01,000 --> 00:08:02,920
+ That's why the town has run very well.
+
+68
+00:08:06,220 --> 00:08:07,620
+ Who runs the world?
+
+69
+00:08:07,620 --> 00:08:09,640
+ I have a proclamation to read.
+
+70
+00:08:09,640 --> 00:08:12,040
+ International Women's Day has been celebrated
+
+71
+00:08:12,040 --> 00:08:14,700
+ since the early 1900s, a time period
+
+72
+00:08:14,700 --> 00:08:16,620
+ that marked a historical turning point
+
+73
+00:08:16,620 --> 00:08:19,660
+ as women around the world began to demand equal rights
+
+74
+00:08:19,660 --> 00:08:21,600
+ and opportunities to advance themselves
+
+75
+00:08:21,600 --> 00:08:24,080
+ and fully participate in all areas of life.
+
+76
+00:08:24,960 --> 00:08:27,460
+ Since the movement began, women around the world
+
+77
+00:08:27,460 --> 00:08:29,820
+ have secured the right to vote, sit on juries,
+
+78
+00:08:29,820 --> 00:08:32,220
+ own property, and have broken glass ceilings
+
+79
+00:08:32,220 --> 00:08:33,260
+ in many fields.
+
+80
+00:08:33,260 --> 00:08:35,860
+ However, not all women enjoy this level of freedom,
+
+81
+00:08:35,860 --> 00:08:38,720
+ and the fight for equality continues to this day.
+
+82
+00:08:38,720 --> 00:08:41,300
+ Women are critical thinkers, dependable teammates,
+
+83
+00:08:41,300 --> 00:08:44,100
+ effective decision makers, and capable leaders
+
+84
+00:08:44,100 --> 00:08:46,180
+ who have had much to contribute to the world.
+
+85
+00:08:46,180 --> 00:08:48,580
+ Today, we recognize the considerable progress
+
+86
+00:08:48,580 --> 00:08:51,760
+ that has been made on the journey of inclusion and equality
+
+87
+00:08:51,760 --> 00:08:53,420
+ since International Women's Day
+
+88
+00:08:53,420 --> 00:08:56,580
+ was first celebrated 115 years ago,
+
+89
+00:08:56,580 --> 00:08:58,640
+ and also acknowledge that there is still
+
+90
+00:08:58,640 --> 00:09:00,440
+ much progress to be made.
+
+91
+00:09:00,440 --> 00:09:02,380
+ The United Nations first recognized
+
+92
+00:09:02,380 --> 00:09:06,340
+ International Women's Day on March 8th, 1975,
+
+93
+00:09:06,340 --> 00:09:08,900
+ and we continue to recognize International Women's Day
+
+94
+00:09:08,900 --> 00:09:11,800
+ on March 8th each year during Women's History Month.
+
+95
+00:09:11,800 --> 00:09:13,860
+ On this day, it is important to acknowledge
+
+96
+00:09:13,860 --> 00:09:16,180
+ that there is no history or future without women,
+
+97
+00:09:16,180 --> 00:09:18,280
+ and their story and experiences are crucial
+
+98
+00:09:18,280 --> 00:09:23,080
+ our communities the township old bridge is proud to stand up and recognize the vital role that
+
+99
+00:09:23,080 --> 00:09:28,440
+ women play in our world and celebrate women everywhere now therefore i debbie walker mayor
+
+100
+00:09:28,440 --> 00:09:33,800
+ of township old bridge the township council county of middlesex state in new jersey to hereby proclaim
+
+101
+00:09:33,800 --> 00:09:38,920
+ march 8 2026 as international woman's day in the township of old bridge i strongly
+
+102
+00:09:38,920 --> 00:09:43,880
+ encourage every residence to be aware of this event and participate suitably in its observance
+
+103
+00:09:48,280 --> 00:09:56,100
+ okay thank you mayor walker next will be presentation of recognition plaque to candied
+
+104
+00:09:56,100 --> 00:10:04,540
+ ham softball good evening thank you thank you council
+
+105
+00:10:04,540 --> 00:10:12,880
+ i have a few guests up here with us we have matt mercurio our director of parks of recreation and
+
+106
+00:10:12,880 --> 00:10:18,260
+ social services kristin agambiandi the senior center manager as well as the food bank manager
+
+107
+00:10:18,260 --> 00:10:24,260
+ Leah Markey, the administrative assistant at the senior center as well as the food bank coordinator.
+
+108
+00:10:24,920 --> 00:10:28,600
+ I wanted all of them to be here today as we recognize this special organization
+
+109
+00:10:28,600 --> 00:10:33,220
+ who has done a lot for our township and I will give you a little bit of a background on the
+
+110
+00:10:33,220 --> 00:10:38,260
+ organization. We do have a plaque for them and I will also have them speak to give you a little
+
+111
+00:10:38,260 --> 00:10:44,020
+ bit more of what they're looking to to do with us this year. So founded in 2017 the Candied Ham
+
+112
+00:10:44,020 --> 00:10:48,980
+ softball organization embodies the spirit of softball, social, and service. Originating from
+
+113
+00:10:48,980 --> 00:10:53,460
+ a shared love of the game and the camaraderie it fosters, they have expended over the years to
+
+114
+00:10:53,460 --> 00:10:58,240
+ compete in four weeknight divisions and Sundays. Their on-the-field achievements have been
+
+115
+00:10:58,240 --> 00:11:07,700
+ highlighted by 41 division championships. Their journey has evolved beyond the field,
+
+116
+00:11:07,860 --> 00:11:13,100
+ transforming into a vibrant men's community focused on social activities like ball games,
+
+117
+00:11:13,100 --> 00:11:18,480
+ golf trips, and barbecues. Some key events are their Yankees opening day event, their Memorial
+
+118
+00:11:18,480 --> 00:11:25,220
+ Day barbecue competition, their annual golf trip, and their curbside tailgate. This unique dynamic
+
+119
+00:11:25,220 --> 00:11:29,760
+ has fueled their desire to engage with the community through impactful service initiatives.
+
+120
+00:11:30,540 --> 00:11:36,240
+ Notable achievements include raising $10,000 for Canine for Warriors to support veterans with
+
+121
+00:11:36,240 --> 00:11:41,460
+ service dogs, funding a scoreboard for the Old Bridge Little League, and backing the local PBA
+
+122
+00:11:41,460 --> 00:11:47,560
+ associations through their golf outings and other events in 2026 they proudly partnered with the
+
+123
+00:11:47,560 --> 00:11:52,300
+ old bridge food bank and several linings at old bridge to provide donations and volunteer support
+
+124
+00:11:52,300 --> 00:11:58,540
+ with upcoming events for our seniors such as the i'm sorry for the food bank such as the easter and
+
+125
+00:11:58,540 --> 00:12:03,720
+ thanksgiving food drives and also for the seniors with a trivia night a summer barbecue and movie
+
+126
+00:12:03,720 --> 00:12:06,980
+ night and i'm hearing there's also a yankee game that i'm waiting for an invitation on
+
+127
+00:12:06,980 --> 00:12:13,980
+ I don't want to take a seat from one of our seniors, it's okay.
+
+128
+00:12:15,060 --> 00:12:18,060
+ At Candied Ham, they celebrate the connections made through softball
+
+129
+00:12:18,060 --> 00:12:20,060
+ while committing to fellowship and community service.
+
+130
+00:12:20,360 --> 00:12:21,560
+ We thank them for their support.
+
+131
+00:12:25,260 --> 00:12:31,180
+ Before we present them the plaque, I would like to invite them to say a few words.
+
+132
+00:12:31,180 --> 00:12:43,640
+ mayor anna council thank you so much for having us here today um you know for us there's some
+
+133
+00:12:43,640 --> 00:12:49,360
+ representatives here there's actually 50 members of the candy ham soft organization and uh actually
+
+134
+00:12:49,360 --> 00:12:55,620
+ three of us here we met each other um through the league that's run here at veterans park and has
+
+135
+00:12:55,620 --> 00:13:01,340
+ been since 2010. When I moved into the area, I didn't know anyone except for my wife, who's a
+
+136
+00:13:01,340 --> 00:13:07,180
+ lifetime Old Bridge resident. And it was a way for me to make a connection with the community.
+
+137
+00:13:07,840 --> 00:13:13,360
+ And I'm a big believer in community. And so what started out as really a softball team and
+
+138
+00:13:13,360 --> 00:13:19,100
+ connection made through competition, which I think is incredibly valuable for the township
+
+139
+00:13:19,100 --> 00:13:25,280
+ to continue to support, has really evolved into something that's much more powerful and much more
+
+140
+00:13:25,280 --> 00:13:34,740
+ impactful to the community and so we formed our own community and now we're looking for ways to
+
+141
+00:13:34,740 --> 00:13:40,300
+ give back and for us there's no better way to do that than to engage with Matt and Kristen and Leah
+
+142
+00:13:40,300 --> 00:13:45,560
+ with all the good works that are happening here in Old Bridge to not just give monetarily which
+
+143
+00:13:45,560 --> 00:13:49,880
+ we're happy to do we're we're pretty good fundraisers but we want to give of our time as
+
+144
+00:13:49,880 --> 00:13:54,080
+ well so we've got some great events planned with the Silver Linings Group we're going to help Leah
+
+145
+00:13:54,080 --> 00:13:59,200
+ with the food drives for those families that are in need and give of our time as well.
+
+146
+00:13:59,660 --> 00:14:05,320
+ And in that way, give back to the community in the way that the community has given us
+
+147
+00:14:05,320 --> 00:14:08,560
+ with the platform to be able to compete at the fields.
+
+148
+00:14:08,720 --> 00:14:13,420
+ And I'd be remiss if I didn't say that I was incredibly excited to see on the agenda today
+
+149
+00:14:13,420 --> 00:14:19,380
+ that there's going to be some money put back into the fields.
+
+150
+00:14:20,020 --> 00:14:24,800
+ Because, listen, I mean, the fields and the sports programs, obviously it's kids first.
+
+151
+00:14:25,380 --> 00:14:26,580
+ We recognize that.
+
+152
+00:14:26,760 --> 00:14:34,660
+ But we want everyone to know that there is definitely a place for adult men's, women's competition here in town.
+
+153
+00:14:34,760 --> 00:14:40,040
+ And there's no better way to come together than to compete and have a good time on the field.
+
+154
+00:14:40,200 --> 00:14:42,460
+ So anyway, thank you so much for having us.
+
+155
+00:14:42,580 --> 00:14:46,780
+ We're happy to be part of this township and we're happy to find ways to give back.
+
+156
+00:14:46,940 --> 00:14:53,280
+ We have a little gift, so my friend Joelle here is going to hand out some hats to the folks.
+
+157
+00:14:53,400 --> 00:14:53,940
+ I hope we have enough.
+
+158
+00:14:54,000 --> 00:14:54,680
+ We don't have enough.
+
+159
+00:14:54,800 --> 00:14:55,640
+ Just take a rain check.
+
+160
+00:14:56,020 --> 00:14:57,140
+ We'll make sure we get you one.
+
+161
+00:14:57,340 --> 00:14:58,780
+ Do you want to tell us how you got the name?
+
+162
+00:14:58,980 --> 00:14:59,240
+ Yes.
+
+163
+00:14:59,520 --> 00:14:59,920
+ Sure.
+
+164
+00:15:00,420 --> 00:15:03,700
+ So my business, I'm actually in the candy business.
+
+165
+00:15:05,120 --> 00:15:12,900
+ I work for a candy broker, and one of our other team members owned a franchise, Honey Baked Ham.
+
+166
+00:15:13,060 --> 00:15:16,380
+ So when our groups merged, we came up with Candied Ham.
+
+167
+00:15:16,600 --> 00:15:18,360
+ So that's the origin of the group.
+
+168
+00:15:18,600 --> 00:15:19,940
+ That's how we came up with it.
+
+169
+00:15:20,500 --> 00:15:25,660
+ I'd like to read the plaque.
+
+170
+00:15:25,980 --> 00:15:27,560
+ Candied Ham Soulful Organization
+
+171
+00:15:27,560 --> 00:15:29,920
+ in recognition of your continued support
+
+172
+00:15:29,920 --> 00:15:31,180
+ of the Old Bridge Food Bank
+
+173
+00:15:31,180 --> 00:15:34,440
+ and the PBA Local 127 and 127A.
+
+174
+00:15:34,680 --> 00:15:36,500
+ Your generosity and community spirit
+
+175
+00:15:36,500 --> 00:15:38,100
+ are greatly appreciated.
+
+176
+00:15:38,580 --> 00:15:39,900
+ I want to thank you so much
+
+177
+00:15:39,900 --> 00:15:40,860
+ for all you do for our community.
+
+178
+00:15:41,300 --> 00:15:42,400
+ Really appreciate it.
+
+179
+00:15:44,100 --> 00:15:45,840
+ I would just like to highlight,
+
+180
+00:15:46,040 --> 00:15:50,680
+ top of everything they said they had their first fundraiser of the year at their gala that they held
+
+181
+00:15:50,680 --> 00:15:59,560
+ which was amazing and they donated us a three thousand dollar check to the overage food bank
+
+182
+00:16:16,040 --> 00:16:46,020
+ Thank you.
+
+183
+00:16:46,040 --> 00:17:16,020
+ Thank you.
+
+184
+00:17:16,020 --> 00:17:18,100
+ Well, thank you very much again for all you do.
+
+185
+00:17:18,200 --> 00:17:19,360
+ It's so appreciated.
+
+186
+00:17:19,860 --> 00:17:22,200
+ That's why Old Bridge is just such a special town.
+
+187
+00:17:23,180 --> 00:17:26,000
+ Next will be approval of minutes,
+
+188
+00:17:26,620 --> 00:17:31,920
+ resolution approving the reorganization meeting minutes of January 1st, 2026,
+
+189
+00:17:32,160 --> 00:17:40,980
+ and the executive session meeting minutes of December 16th, 2025, and December 30th, 2025.
+
+190
+00:17:41,400 --> 00:17:41,980
+ Make a motion.
+
+191
+00:17:43,120 --> 00:17:45,180
+ Motion by Councilman Pascitti.
+
+192
+00:17:45,860 --> 00:17:49,120
+ - Second by Council Vice President Dr. Greenberg-Belli.
+
+193
+00:17:49,120 --> 00:17:50,820
+ Roll call, Councilman Asatouli.
+
+194
+00:17:50,820 --> 00:17:51,660
+ - Yes.
+
+195
+00:17:51,660 --> 00:17:52,620
+ - Councilman De Palma.
+
+196
+00:17:52,620 --> 00:17:53,460
+ - Yes.
+
+197
+00:17:53,460 --> 00:17:54,380
+ - Councilman Desai.
+
+198
+00:17:54,380 --> 00:17:55,220
+ - Yes.
+
+199
+00:17:55,220 --> 00:17:56,060
+ - Councilman Merwin.
+
+200
+00:17:56,060 --> 00:17:57,220
+ - Abstain.
+
+201
+00:17:57,220 --> 00:17:58,300
+ - Abstain.
+
+202
+00:17:58,300 --> 00:17:59,460
+ - Councilman Paskitti.
+
+203
+00:17:59,460 --> 00:18:00,640
+ - Yes.
+
+204
+00:18:00,640 --> 00:18:01,820
+ - Councilman Rizzoli.
+
+205
+00:18:01,820 --> 00:18:03,400
+ - Yes.
+
+206
+00:18:03,400 --> 00:18:04,620
+ - Councilman Von Stetten.
+
+207
+00:18:04,620 --> 00:18:06,260
+ - Abstain.
+
+208
+00:18:06,260 --> 00:18:08,700
+ - Council Vice President Dr. Greenberg-Belli.
+
+209
+00:18:08,700 --> 00:18:09,540
+ - Yes.
+
+210
+00:18:09,540 --> 00:18:10,420
+ - Council President Sohar.
+
+211
+00:18:10,420 --> 00:18:11,260
+ - Yes.
+
+212
+00:18:11,260 --> 00:18:12,340
+ - Motion carried.
+
+213
+00:18:12,340 --> 00:18:14,700
+ - Bill List, Mr. De Palma.
+
+214
+00:18:15,860 --> 00:18:30,060
+ Bill list as of March 17, 2026, accounts payable March 17, 2026, $14,838,370.15, payroll
+
+215
+00:18:30,060 --> 00:18:43,940
+ March 13, 2026, $1,271,889.50, and payroll overtime March 13, 2026, $94,033.32.
+
+216
+00:18:43,940 --> 00:18:51,720
+ cents. We have a break down Anna. Yes, thank you. The major uptick that you'll see in our overtime
+
+217
+00:18:51,720 --> 00:18:58,440
+ for this payroll was the blizzard. All we needed was some 65 degree weather day to really take all
+
+218
+00:18:58,440 --> 00:19:03,340
+ that snow a few days later. But again, our teams did a great job working through that blizzard,
+
+219
+00:19:03,340 --> 00:19:10,680
+ so that's where you'll see the uptick. And the sworn police overtime for this payroll was $22,374.63.
+
+220
+00:19:11,300 --> 00:19:22,280
+ Deduct grants $757.91, deduct ETO $3,609.20 for a total of $18,007.52.
+
+221
+00:19:22,880 --> 00:19:30,780
+ Their special events for that payroll was also the blizzard as they were out in full force as well as their PBA mini convention.
+
+222
+00:19:31,360 --> 00:19:38,460
+ And I do want to add that we did submit to the county our costs for the 48 hours of the blizzard.
+
+223
+00:19:38,700 --> 00:19:44,980
+ uh the county did meet the threshold that was required um to send to the state so our numbers
+
+224
+00:19:44,980 --> 00:19:50,080
+ are at the state it is it is being submitted to fema and we will find out it will get reimbursed
+
+225
+00:19:50,080 --> 00:19:54,780
+ just so you know when we submit our numbers to the county it includes us it includes the board
+
+226
+00:19:54,780 --> 00:20:02,980
+ of eds uh cost uh fire ems uh all those entities uh will all send to me and i was uh i sent the
+
+227
+00:20:02,980 --> 00:20:07,680
+ number up to to the county to to submit so i will keep you posted on those reimbursements
+
+228
+00:20:07,680 --> 00:20:14,820
+ thank you thank you very much do we have a motion motion by council vice
+
+229
+00:20:14,820 --> 00:20:19,260
+ president dr. Greenberg Belli second by councilman Assetulli roll call councilman
+
+230
+00:20:19,260 --> 00:20:23,320
+ Assetulli yes councilman De Palma yes councilman Desai
+
+231
+00:20:23,320 --> 00:20:28,980
+ councilman Merwin yes councilman Pascati yes councilman Rizzoli yes councilman
+
+232
+00:20:28,980 --> 00:20:33,300
+ Von Stetten yes council vice president dr. Greenberg Belli yes council
+
+233
+00:20:33,300 --> 00:20:39,440
+ President Sohar. Yes. Nine yeses. Okay next is going to be second reading ordinances and I know
+
+234
+00:20:39,440 --> 00:20:44,900
+ everyone was here for presentations and anyone who has to leave which I fully understand having
+
+235
+00:20:44,900 --> 00:20:50,180
+ been as busy as you guys were at one time with young ones we will not feel put out if you decide
+
+236
+00:20:50,180 --> 00:20:55,060
+ to to leave so by all means we don't want to you know make you feel like oh my god I'm here I have
+
+237
+00:20:55,060 --> 00:21:04,220
+ to stay. Only we do. But anyway, first is H-1, ordinance amending Chapter 250 of the Code of
+
+238
+00:21:04,220 --> 00:21:11,000
+ the Township of Old Bridge entitled Old Bridge Township Land Development Ordinance by amending
+
+239
+00:21:11,000 --> 00:21:20,160
+ 2050-50 entitled Accessory Buildings and Structures. Move it. Can we get a motion to open to the
+
+240
+00:21:20,160 --> 00:21:27,240
+ public first please move by councilman De Palma second by councilman von
+
+241
+00:21:27,240 --> 00:21:33,960
+ Stetten all in favor aye any opposed we're now open to public comment on this
+
+242
+00:21:33,960 --> 00:21:41,840
+ item only okay anyone in the audience wish to be heard on H1 okay seeing no
+
+243
+00:21:41,840 --> 00:21:45,660
+ hands I'll ask for a motion to close to public
+
+244
+00:21:45,660 --> 00:21:50,660
+ Moved by Council Vice President Dr. Greenberg-Belli, second by Councilman Paschetti.
+
+245
+00:21:50,660 --> 00:21:51,660
+ All in favor?
+
+246
+00:21:51,660 --> 00:21:52,660
+ Aye.
+
+247
+00:21:52,660 --> 00:21:53,660
+ Any opposed?
+
+248
+00:21:53,660 --> 00:21:56,660
+ Hearing none, this portion is closed to the public.
+
+249
+00:21:56,660 --> 00:21:57,660
+ Okay.
+
+250
+00:21:57,660 --> 00:22:00,660
+ Anyone on my left have a question?
+
+251
+00:22:00,660 --> 00:22:01,660
+ Anyone on my right?
+
+252
+00:22:01,660 --> 00:22:02,660
+ No?
+
+253
+00:22:02,660 --> 00:22:03,660
+ Okay.
+
+254
+00:22:03,660 --> 00:22:04,660
+ Mr. Merwin.
+
+255
+00:22:04,660 --> 00:22:10,660
+ I just was a little confused with the structure on the front lot.
+
+256
+00:22:10,660 --> 00:22:19,020
+ be on a corner lot it could be in the car or does anybody want yes nicole yes nicole
+
+257
+00:22:19,020 --> 00:22:31,400
+ how's the president and uh i could make a time because i know we talked about this at the
+
+258
+00:22:31,400 --> 00:22:38,180
+ planning board so okay so this this does have to do with um the corner lots so the corner lots if
+
+259
+00:22:38,180 --> 00:22:48,060
+ you have a both considered front side lot is on one side that's considered your front so because
+
+260
+00:22:48,060 --> 00:22:53,780
+ of that the structures aren't allowed so what this does is it allows corner lots to have like
+
+261
+00:22:53,780 --> 00:23:00,260
+ a shed or different accessory structures that's yeah sometimes that's a unique thing being on the
+
+262
+00:23:00,260 --> 00:23:08,100
+ corner okay any other questions no you're good okay the only additional thing I would say is that
+
+263
+00:23:08,100 --> 00:23:14,940
+ if the structure is greater than six feet it then has to go back to the zoning board
+
+264
+00:23:14,940 --> 00:23:22,080
+ that's all and that's because the line of sight you don't want something way bigger than you can't
+
+265
+00:23:22,080 --> 00:23:28,360
+ see when you pull out that's all we need okay do I have a motion move it second okay moved by
+
+266
+00:23:28,360 --> 00:23:30,500
+ Council Vice President Dr. Greenberg-Belli,
+
+267
+00:23:30,500 --> 00:23:32,440
+ seconded by Councilman Paschetti.
+
+268
+00:23:32,440 --> 00:23:34,240
+ Roll call, Councilman Assetulli.
+
+269
+00:23:34,240 --> 00:23:35,080
+ - Yes.
+
+270
+00:23:35,080 --> 00:23:36,000
+ - Councilman DePalma.
+
+271
+00:23:36,000 --> 00:23:36,780
+ - Yes.
+
+272
+00:23:36,780 --> 00:23:37,620
+ - Councilman Desai.
+
+273
+00:23:37,620 --> 00:23:38,460
+ - Yes.
+
+274
+00:23:38,460 --> 00:23:39,300
+ - Councilman Merwin.
+
+275
+00:23:39,300 --> 00:23:40,140
+ - Yes.
+
+276
+00:23:40,140 --> 00:23:40,980
+ - Councilman Paschetti.
+
+277
+00:23:40,980 --> 00:23:41,820
+ - Yes.
+
+278
+00:23:41,820 --> 00:23:42,660
+ - Councilman Rizzoli.
+
+279
+00:23:42,660 --> 00:23:43,500
+ - Yes.
+
+280
+00:23:43,500 --> 00:23:44,340
+ - Councilman Von Stetten.
+
+281
+00:23:44,340 --> 00:23:45,160
+ - Yes.
+
+282
+00:23:45,160 --> 00:23:46,300
+ - Council Vice President Dr. Greenberg-Belli.
+
+283
+00:23:46,300 --> 00:23:47,140
+ - Yes.
+
+284
+00:23:47,140 --> 00:23:48,100
+ - And Council President Sohar.
+
+285
+00:23:48,100 --> 00:23:48,940
+ - Yes.
+
+286
+00:23:48,940 --> 00:23:49,820
+ - Nine yeses.
+
+287
+00:23:49,820 --> 00:23:53,380
+ - H2, Ordinance Establishing the Municipal Budget
+
+288
+00:23:53,380 --> 00:23:56,760
+ Appropriations Limit and Cap Bank.
+
+289
+00:23:56,760 --> 00:24:01,760
+ NJSA40A:4-45.14 for the calendar year 2026.
+
+290
+00:24:08,040 --> 00:24:10,240
+ I need a motion to open to public.
+
+291
+00:24:11,460 --> 00:24:14,640
+ - Motion by Council Vice President Dr. Greenberg-Belli,
+
+292
+00:24:14,640 --> 00:24:16,380
+ second by Councilman De Palma.
+
+293
+00:24:16,380 --> 00:24:17,320
+ All in favor?
+
+294
+00:24:17,320 --> 00:24:18,160
+ - Aye.
+
+295
+00:24:18,160 --> 00:24:19,280
+ - Any opposed?
+
+296
+00:24:19,280 --> 00:24:22,140
+ Hearing none, this is open to,
+
+297
+00:24:22,140 --> 00:24:25,020
+ this item only is open for public comment.
+
+298
+00:24:25,020 --> 00:24:28,340
+ Anyone in the audience wish to be heard on H2?
+
+299
+00:24:30,120 --> 00:24:31,540
+ Okay, seeing no hands,
+
+300
+00:24:31,540 --> 00:24:34,980
+ I will ask for a motion to close public.
+
+301
+00:24:34,980 --> 00:24:36,260
+ - Second.
+
+302
+00:24:36,260 --> 00:24:38,560
+ - Motion by Councilman Asatouli,
+
+303
+00:24:38,560 --> 00:24:43,560
+ second by Councilman Giddey, all in favor?
+
+304
+00:24:43,560 --> 00:24:45,260
+ - Aye. - Any opposed?
+
+305
+00:24:45,260 --> 00:24:47,780
+ Hearing none, this portion is closed to the public.
+
+306
+00:24:47,780 --> 00:24:51,100
+ - Anyone on my left for a comment or a question?
+
+307
+00:24:51,100 --> 00:24:52,560
+ Anyone on my right?
+
+308
+00:24:52,560 --> 00:24:54,520
+ - Okay, we need a motion.
+
+309
+00:24:54,520 --> 00:24:55,780
+ - Move it, second.
+
+310
+00:24:55,780 --> 00:24:58,180
+ - Moved by Council Vice President Dr. Greenberg-Belli,
+
+311
+00:24:58,180 --> 00:25:00,320
+ second by Councilman Pascitti.
+
+312
+00:25:00,320 --> 00:25:01,960
+ Roll call, Councilman Asatouli.
+
+313
+00:25:01,960 --> 00:25:02,800
+ - Yes.
+
+314
+00:25:02,800 --> 00:25:03,840
+ - Councilman De Palma.
+
+315
+00:25:03,840 --> 00:25:04,680
+ - Yes.
+
+316
+00:25:04,680 --> 00:25:05,700
+ - Councilman Desai.
+
+317
+00:25:05,700 --> 00:25:06,540
+ - Yes.
+
+318
+00:25:06,540 --> 00:25:07,760
+ - Councilman Merwin.
+
+319
+00:25:07,760 --> 00:25:08,600
+ - Yes.
+
+320
+00:25:08,600 --> 00:25:09,440
+ - Councilman Pascitti.
+
+321
+00:25:09,440 --> 00:25:10,280
+ - Yes.
+
+322
+00:25:10,280 --> 00:25:11,120
+ - Councilman Rizzoli.
+
+323
+00:25:11,120 --> 00:25:11,960
+ - Yes.
+
+324
+00:25:11,960 --> 00:25:13,440
+ - Councilman Von Stetten.
+
+325
+00:25:13,440 --> 00:25:14,280
+ - Yes.
+
+326
+00:25:14,280 --> 00:25:16,060
+ - Council Vice President Dr. Greenberg-Belli.
+
+327
+00:25:16,060 --> 00:25:16,900
+ - Yes.
+
+328
+00:25:16,900 --> 00:25:17,900
+ - Council President Selhar.
+
+329
+00:25:17,900 --> 00:25:18,740
+ - Yes.
+
+330
+00:25:18,740 --> 00:25:19,580
+ - Nine yeses.
+
+331
+00:25:19,580 --> 00:25:26,980
+ For first reading, FR1, ordinance amending Chapter 108 of the Code of the Township of
+
+332
+00:25:26,980 --> 00:25:35,820
+ Old Bridge, entitled Construction Code Uniform, by amending 108-4, entitled Fees.
+
+333
+00:25:36,140 --> 00:25:37,260
+ Do I have a motion?
+
+334
+00:25:39,620 --> 00:25:44,260
+ Moved by Council Vice President Dr. Greenberg-Belli, second by Councilman Von Stetten.
+
+335
+00:25:45,320 --> 00:25:47,020
+ Roll call, Councilman Asatouli?
+
+336
+00:25:47,160 --> 00:25:47,420
+ Yes.
+
+337
+00:25:47,760 --> 00:25:48,740
+ Councilman De Palma?
+
+338
+00:25:48,740 --> 00:25:49,200
+ Yes.
+
+339
+00:25:49,380 --> 00:25:50,280
+ Councilman Desai.
+
+340
+00:25:50,520 --> 00:25:50,720
+ Yes.
+
+341
+00:25:50,980 --> 00:25:51,880
+ Councilman Merwin.
+
+342
+00:25:52,140 --> 00:25:52,320
+ Yes.
+
+343
+00:25:52,540 --> 00:25:53,520
+ Councilman Paskitti.
+
+344
+00:25:53,780 --> 00:25:54,020
+ No.
+
+345
+00:25:55,160 --> 00:25:55,460
+ No.
+
+346
+00:25:56,120 --> 00:25:57,100
+ Councilman Rizzoli.
+
+347
+00:25:57,300 --> 00:25:57,580
+ Yes.
+
+348
+00:25:58,180 --> 00:25:59,180
+ Councilman Von Stetten.
+
+349
+00:25:59,360 --> 00:25:59,640
+ Yes.
+
+350
+00:25:59,880 --> 00:26:01,680
+ Council Vice President Dr. Greenberg-Belli.
+
+351
+00:26:01,900 --> 00:26:02,220
+ Yes.
+
+352
+00:26:02,540 --> 00:26:03,740
+ Council President Sohar.
+
+353
+00:26:03,880 --> 00:26:04,180
+ Yes.
+
+354
+00:26:04,500 --> 00:26:05,980
+ Eight yeses, one no.
+
+355
+00:26:06,400 --> 00:26:09,360
+ Public hearing set for April 28, 2026.
+
+356
+00:26:09,980 --> 00:26:15,960
+ FR2, ordinance amending Chapter 30 of the Code of the Township of Old Bridge,
+
+357
+00:26:16,180 --> 00:26:19,100
+ entitled alcoholic beverages
+
+358
+00:26:19,100 --> 00:26:24,100
+ by amending 30-8 entitled limitations on transfers
+
+359
+00:26:25,480 --> 00:26:28,240
+ and issuances of new licenses.
+
+360
+00:26:28,240 --> 00:26:30,060
+ - Move it.
+
+361
+00:26:30,060 --> 00:26:31,980
+ - Moved by Council Vice President,
+
+362
+00:26:31,980 --> 00:26:36,400
+ Councilman Paschetti, second by Councilman Bonstetten.
+
+363
+00:26:36,400 --> 00:26:38,320
+ Roll call, Councilman Assetulli.
+
+364
+00:26:38,320 --> 00:26:39,160
+ - Yes.
+
+365
+00:26:39,160 --> 00:26:40,000
+ - Councilman De Palma.
+
+366
+00:26:40,000 --> 00:26:40,840
+ - Yes.
+
+367
+00:26:40,840 --> 00:26:41,840
+ - Councilman Desai.
+
+368
+00:26:41,840 --> 00:26:42,640
+ - Yes.
+
+369
+00:26:42,640 --> 00:26:43,480
+ - Councilman Merwin.
+
+370
+00:26:45,340 --> 00:26:46,380
+ - Councilman Paschetti?
+
+371
+00:26:46,380 --> 00:26:47,220
+ - Yes.
+
+372
+00:26:47,220 --> 00:26:48,280
+ - Councilman Rizzoli?
+
+373
+00:26:48,280 --> 00:26:49,100
+ - No.
+
+374
+00:26:50,060 --> 00:26:51,300
+ - Councilman Von Stetten?
+
+375
+00:26:51,300 --> 00:26:52,140
+ - Yes.
+
+376
+00:26:52,140 --> 00:26:54,060
+ - Council Vice President Dr. Greenberg-Belli?
+
+377
+00:26:54,060 --> 00:26:54,900
+ - Yes.
+
+378
+00:26:54,900 --> 00:26:55,740
+ - Council President Sohar?
+
+379
+00:26:55,740 --> 00:26:56,580
+ - Yes.
+
+380
+00:26:56,580 --> 00:26:57,900
+ - Eight yeses, one no.
+
+381
+00:26:57,900 --> 00:27:01,620
+ Public hearing set for April 7th, 2026.
+
+382
+00:27:01,620 --> 00:27:03,380
+ - Next will be our consent agenda.
+
+383
+00:27:03,380 --> 00:27:04,940
+ I'd like a motion and a second,
+
+384
+00:27:04,940 --> 00:27:06,880
+ and then we'll ask for separations.
+
+385
+00:27:08,280 --> 00:27:11,440
+ - Moved by Council Vice President Dr. Greenberg-Belli,
+
+386
+00:27:11,440 --> 00:27:14,300
+ second by Councilman Asatouli.
+
+387
+00:27:14,300 --> 00:27:17,240
+ - Councilman Asatouli, any items for separation?
+
+388
+00:27:17,240 --> 00:27:18,420
+ - No, thank you.
+
+389
+00:27:18,420 --> 00:27:19,740
+ - Councilman De Palma?
+
+390
+00:27:19,740 --> 00:27:20,940
+ - None, thank you, Kate.
+
+391
+00:27:20,940 --> 00:27:22,200
+ - Councilman Desai?
+
+392
+00:27:22,200 --> 00:27:23,220
+ - No, thanks.
+
+393
+00:27:23,220 --> 00:27:24,940
+ - Councilman Merwin?
+
+394
+00:27:24,940 --> 00:27:25,780
+ - No.
+
+395
+00:27:25,780 --> 00:27:26,740
+ - Councilman Paschetti?
+
+396
+00:27:26,740 --> 00:27:28,100
+ - No separations, thank you.
+
+397
+00:27:28,100 --> 00:27:29,400
+ - Councilman Rizzoli?
+
+398
+00:27:29,400 --> 00:27:30,300
+ - None, thank you.
+
+399
+00:27:30,300 --> 00:27:31,540
+ - Councilman Von Stetten?
+
+400
+00:27:31,540 --> 00:27:32,460
+ - None, thank you.
+
+401
+00:27:32,460 --> 00:27:34,700
+ - Vice President Dr. Greenberg-Belli?
+
+402
+00:27:34,700 --> 00:27:36,180
+ - No separations, thank you.
+
+403
+00:27:36,180 --> 00:27:37,620
+ - And Council President Sohar?
+
+404
+00:27:37,620 --> 00:27:38,560
+ - No.
+
+405
+00:27:38,560 --> 00:27:40,660
+ - Okay, so we'll do a roll call
+
+406
+00:27:40,660 --> 00:27:43,040
+ for the entire consent agenda.
+
+407
+00:27:43,040 --> 00:27:45,140
+ - Councilman Asatulli?
+
+408
+00:27:45,140 --> 00:27:45,980
+ - Yes.
+
+409
+00:27:45,980 --> 00:27:46,920
+ - Councilman De Palma?
+
+410
+00:27:46,920 --> 00:27:47,760
+ - Yes.
+
+411
+00:27:47,760 --> 00:27:48,760
+ - Councilman Desai?
+
+412
+00:27:48,760 --> 00:27:49,600
+ - Yes.
+
+413
+00:27:49,600 --> 00:27:50,420
+ - Councilman Merwin?
+
+414
+00:27:50,420 --> 00:27:51,260
+ - Yes.
+
+415
+00:27:51,260 --> 00:27:52,100
+ - Councilman Paschetti?
+
+416
+00:27:52,100 --> 00:27:52,920
+ - Yes.
+
+417
+00:27:52,920 --> 00:27:53,760
+ - Councilman Rizzoli?
+
+418
+00:27:53,760 --> 00:27:54,600
+ - Yes.
+
+419
+00:27:54,600 --> 00:27:55,440
+ - Councilman Von Stetten?
+
+420
+00:27:55,440 --> 00:27:56,280
+ - Yes.
+
+421
+00:27:56,280 --> 00:27:57,480
+ - Council Vice President Dr. Greenberg-Villay?
+
+422
+00:27:57,480 --> 00:27:58,320
+ - Yes.
+
+423
+00:27:58,320 --> 00:27:59,320
+ - Council President Sohar?
+
+424
+00:27:59,320 --> 00:28:00,160
+ - Yes.
+
+425
+00:28:00,160 --> 00:28:01,000
+ - Nine yeses.
+
+426
+00:28:01,000 --> 00:28:02,960
+ - Do I have a point of order on that?
+
+427
+00:28:02,960 --> 00:28:06,520
+ Don't we have to motion and second and then vote?
+
+428
+00:28:06,520 --> 00:28:09,400
+ - No, we brought up a motion to bring it forward.
+
+429
+00:28:09,400 --> 00:28:10,920
+ We motioned and seconded.
+
+430
+00:28:10,920 --> 00:28:11,760
+ - Okay, thank you.
+
+431
+00:28:11,760 --> 00:28:17,300
+ we open it up to anyone who wants to make a separation then we vote on the balance which
+
+432
+00:28:17,300 --> 00:28:23,720
+ we had already done a motion in a second okay sorry no no that's okay no bad questions it's
+
+433
+00:28:23,720 --> 00:28:30,820
+ st patrick's day you might think i might have had an irish coffee but not yet not yet we will but
+
+434
+00:28:30,820 --> 00:28:37,640
+ not yet okay next next is report of the township clerk i have no report council president okay
+
+435
+00:28:37,640 --> 00:28:40,260
+ Okay, Township Attorney report.
+
+436
+00:28:40,260 --> 00:28:41,200
+ - No report.
+
+437
+00:28:41,200 --> 00:28:43,300
+ - Okay, Administrative report.
+
+438
+00:28:43,300 --> 00:28:44,180
+ - Thank you.
+
+439
+00:28:44,180 --> 00:28:45,060
+ - Okay.
+
+440
+00:28:45,060 --> 00:28:47,980
+ - The annual Middlesex County Paper Shred event
+
+441
+00:28:47,980 --> 00:28:50,520
+ will be held at the Old Bridge Municipal Complex
+
+442
+00:28:50,520 --> 00:28:53,420
+ on Sunday, March 22nd from 9:00 a.m. to 12:00 p.m.,
+
+443
+00:28:53,420 --> 00:28:54,440
+ rain or shine.
+
+444
+00:28:54,440 --> 00:28:56,880
+ This event is open to all Middlesex County residents,
+
+445
+00:28:56,880 --> 00:28:58,540
+ no businesses allowed.
+
+446
+00:28:58,540 --> 00:29:02,440
+ Visit oldbridge.com/papershred for more details
+
+447
+00:29:02,440 --> 00:29:06,440
+ or call the Recycling Center at 732-721-5600
+
+448
+00:29:07,640 --> 00:29:09,960
+ extension 6107.
+
+449
+00:29:11,000 --> 00:29:12,880
+ Registration for full day summer camp
+
+450
+00:29:12,880 --> 00:29:14,000
+ will start next week.
+
+451
+00:29:14,000 --> 00:29:16,620
+ For children going into the first and second grade,
+
+452
+00:29:16,620 --> 00:29:17,760
+ the tiny turtles,
+
+453
+00:29:17,760 --> 00:29:21,420
+ registration begins on Tuesday, March 24th at 6:00 p.m.
+
+454
+00:29:21,420 --> 00:29:24,000
+ For children going into the third, fourth,
+
+455
+00:29:24,000 --> 00:29:26,520
+ or fifth grade great white sharks,
+
+456
+00:29:26,520 --> 00:29:29,960
+ registration begins on Wednesday, March 25th at 6:00 p.m.
+
+457
+00:29:29,960 --> 00:29:32,040
+ And for children going into middle school,
+
+458
+00:29:32,040 --> 00:29:35,720
+ registration begins on Thursday, March 26th at 6:00 p.m.
+
+459
+00:29:35,720 --> 00:29:38,420
+ Registration is online only through RecDesk.
+
+460
+00:29:38,680 --> 00:29:41,740
+ For more information, please visit oldbridge.com
+
+461
+00:29:41,740 --> 00:29:43,400
+ slash full day summer camp
+
+462
+00:29:43,400 --> 00:29:48,980
+ or call 732-721-5600 extension 4999.
+
+463
+00:29:49,800 --> 00:29:51,120
+ And I do want to add something.
+
+464
+00:29:51,740 --> 00:29:54,380
+ Last Wednesday night into Thursday,
+
+465
+00:29:54,560 --> 00:29:56,400
+ that would be the 18th into the 19th,
+
+466
+00:29:56,400 --> 00:29:57,900
+ we experienced some vandalism
+
+467
+00:29:57,900 --> 00:30:01,380
+ in the form of graffiti and property damage
+
+468
+00:30:01,380 --> 00:30:03,540
+ here on our municipal complex.
+
+469
+00:30:04,140 --> 00:30:06,780
+ The township sign on Cottrell Road by the arena,
+
+470
+00:30:06,780 --> 00:30:11,600
+ as well as the electronic marquee at Cottrell and 516
+
+471
+00:30:11,600 --> 00:30:15,100
+ were both tagged with graffiti.
+
+472
+00:30:15,100 --> 00:30:18,500
+ Furthermore, our animal shelter sign that you see on 516
+
+473
+00:30:18,500 --> 00:30:21,900
+ before turning into the parking lot
+
+474
+00:30:21,900 --> 00:30:24,840
+ was also damaged pretty badly.
+
+475
+00:30:24,840 --> 00:30:27,260
+ Police were notified immediately Thursday morning
+
+476
+00:30:27,260 --> 00:30:29,680
+ when it was discovered by our public works team
+
+477
+00:30:29,680 --> 00:30:32,360
+ and have begun their investigation.
+
+478
+00:30:32,360 --> 00:30:34,640
+ Anyone who has any information should contact
+
+479
+00:30:34,640 --> 00:30:39,640
+ our Detective Bureau at 732-721-5600, extension 3001.
+
+480
+00:30:41,800 --> 00:30:43,260
+ I know there may have been questions
+
+481
+00:30:43,260 --> 00:30:45,640
+ why the graffiti was not immediately removed.
+
+482
+00:30:45,640 --> 00:30:47,500
+ As you can see, it's a police investigation.
+
+483
+00:30:47,500 --> 00:30:48,980
+ They needed to do what they needed to do,
+
+484
+00:30:48,980 --> 00:30:50,600
+ pictures, all those things.
+
+485
+00:30:50,600 --> 00:30:52,940
+ But now that we have gone, we go ahead from them,
+
+486
+00:30:52,940 --> 00:30:55,120
+ we will take care of the graffiti
+
+487
+00:30:55,120 --> 00:30:56,620
+ and we'll work towards getting
+
+488
+00:30:56,620 --> 00:30:59,520
+ the animal shelter sign replaced.
+
+489
+00:30:59,520 --> 00:31:00,360
+ Thank you.
+
+490
+00:31:00,360 --> 00:31:01,360
+ It's awful.
+
+491
+00:31:01,360 --> 00:31:04,060
+ If anybody has any information, please bring it forward.
+
+492
+00:31:04,060 --> 00:31:07,180
+ It would be appreciated.
+
+493
+00:31:07,180 --> 00:31:09,240
+ Move it.
+
+494
+00:31:09,240 --> 00:31:10,600
+ Second.
+
+495
+00:31:10,600 --> 00:31:18,480
+ Moved by Councilman De Palma, second by Councilman Pasquetti.
+
+496
+00:31:18,480 --> 00:31:19,480
+ All in favor?
+
+497
+00:31:19,480 --> 00:31:20,480
+ Aye.
+
+498
+00:31:20,480 --> 00:31:21,480
+ Any opposed?
+
+499
+00:31:21,480 --> 00:31:23,380
+ Hearing none, the report is accepted.
+
+500
+00:31:23,380 --> 00:31:24,920
+ Thank you, ma'am.
+
+501
+00:31:24,920 --> 00:31:29,940
+ Next will be public comment on any subject matter for a maximum period of three minutes.
+
+502
+00:31:29,940 --> 00:31:34,020
+ the public comment portion of our meeting is to allow the public to bring
+
+503
+00:31:34,020 --> 00:31:37,340
+ to council's attention their concerns or comments this section is open for any
+
+504
+00:31:37,340 --> 00:31:42,480
+ topic or item in the consent agenda in accordance with NJSA 10-4-12a in
+
+505
+00:31:42,480 --> 00:31:45,600
+ the old bridge rules of council council asked the public to limit their
+
+506
+00:31:45,600 --> 00:31:49,000
+ comments to three minutes or less only one member of the public shall approach
+
+507
+00:31:49,000 --> 00:31:52,680
+ to speak to council at a time the council respect the public's time by
+
+508
+00:31:52,680 --> 00:31:55,560
+ refraining from any comment until the speaker is finished with their allotted
+
+509
+00:31:55,560 --> 00:31:59,100
+ time should be further noted that the public comment portion of our meeting is
+
+510
+00:31:59,100 --> 00:32:03,480
+ not structured as a question and answer session. If a member of the public has questions, they
+
+511
+00:32:03,480 --> 00:32:06,680
+ seek answers to an appointment can be made with the corresponding department's office
+
+512
+00:32:06,680 --> 00:32:10,540
+ during regular business hours. Township clerk will regulate the time during the comment
+
+513
+00:32:10,540 --> 00:32:14,260
+ portion of our meeting. As you approach the microphone, please state your name. Do not
+
+514
+00:32:14,260 --> 00:32:18,180
+ give your address. And we need a motion to enter into public comment.
+
+515
+00:32:18,500 --> 00:32:18,760
+ Second.
+
+516
+00:32:19,440 --> 00:32:26,060
+ Who moved down there? Moved by Councilman Rizzoli, second by Councilman Pascati. All in favor?
+
+517
+00:32:26,340 --> 00:32:30,280
+ Any opposed? Hearing none, we're now open to public comment portion.
+
+518
+00:32:38,620 --> 00:32:46,220
+ Okay. My name is Deborah Phillip. Over the last few months, Old Bridge residents have seen the
+
+519
+00:32:46,220 --> 00:32:52,420
+ same kind of story again and again. A few months ago, there was that ugly incident where a township
+
+520
+00:32:52,420 --> 00:32:59,100
+ appointee went after a local mother speaking about affordable housing and told her she should have
+
+521
+00:32:59,100 --> 00:33:05,100
+ used birth control instead of having so many children. Then there was the nepotism concerns
+
+522
+00:33:05,100 --> 00:33:13,680
+ over the mayor's husband being nominated for the MUA. Now we have Ms. Testaverde. After the last
+
+523
+00:33:13,680 --> 00:33:19,080
+ incident, the mayor said the township would insist that appointees conduct themselves
+
+524
+00:33:19,080 --> 00:33:26,580
+ appropriately, especially when communicating with the public. So people have a fair question now.
+
+525
+00:33:27,320 --> 00:33:33,920
+ Why does the standard seem to have been suspended for Ms. Testaverde? Because this is not just about
+
+526
+00:33:33,920 --> 00:33:40,820
+ one outburst. It's about a pattern emerging of this government appointing people who seem to think
+
+527
+00:33:40,820 --> 00:33:47,240
+ that these little titles put them above their neighbors, as opposed to in service to their
+
+528
+00:33:47,240 --> 00:33:55,140
+ neighbors. That is what ties these things together. In one case, an appointee publicly berated a
+
+529
+00:33:55,140 --> 00:34:02,520
+ resident. In this case, an appointee berated a police officer. Either way, it is the same attitude.
+
+530
+00:34:03,240 --> 00:34:10,120
+ Arrogance, contempt, and the sense that basic standards of decency and decorum are for other
+
+531
+00:34:10,120 --> 00:34:16,200
+ people. You cannot come up here meeting after meeting talking about respect for police,
+
+532
+00:34:16,680 --> 00:34:19,960
+ respect for public workers, and respect for the community,
+
+533
+00:34:20,380 --> 00:34:23,800
+ and then act like this somehow different,
+
+534
+00:34:23,940 --> 00:34:27,760
+ this is somehow different when the person involved is one of your own.
+
+535
+00:34:28,280 --> 00:34:31,320
+ As for the idea that there are three sides to every story,
+
+536
+00:34:32,020 --> 00:34:35,520
+ what third side could possibly justify that video clip
+
+537
+00:34:35,520 --> 00:34:41,260
+ that is on Facebook as well as on Instagram?
+
+538
+00:34:41,980 --> 00:34:45,320
+ Now, as a member of the public, I'd like to know the third side.
+
+539
+00:34:45,700 --> 00:34:49,380
+ And I'm sure everyone here as well would like to know that.
+
+540
+00:34:49,380 --> 00:34:52,080
+ This isn't a string of bad luck.
+
+541
+00:34:52,080 --> 00:34:54,960
+ These are the inevitable effects of a decade
+
+542
+00:34:54,960 --> 00:34:56,840
+ of political cronyism.
+
+543
+00:34:56,840 --> 00:34:59,760
+ Old Bridge need better appointees, real vetting,
+
+544
+00:34:59,760 --> 00:35:02,420
+ and one standard for everyone.
+
+545
+00:35:02,420 --> 00:35:02,920
+ Thank you.
+
+546
+00:35:08,820 --> 00:35:14,600
+ Is there anyone else who wishes to be heard this evening?
+
+547
+00:35:15,700 --> 00:35:28,580
+ hi I'm Peter Shearer I live in Old Bridge over 40 years my basic gripe is part of what she said is
+
+548
+00:35:28,580 --> 00:35:38,100
+ that it seems that there's less seeking skilled people for some of these jobs in the past few
+
+549
+00:35:38,100 --> 00:35:46,000
+ years, I had, you know, contact with the building inspection, with other businesses around. And
+
+550
+00:35:46,000 --> 00:35:52,120
+ when I had a heating installed, there was, you know, a lot of complaint that, oh, they're going
+
+551
+00:35:52,120 --> 00:35:59,760
+ to have to go to Old Bridge, you know, maintenance and or code to, you know, to figure out what to do.
+
+552
+00:36:00,280 --> 00:36:06,960
+ And there was a problem where the job was done perfectly. But instead of just explaining to the
+
+553
+00:36:06,960 --> 00:36:11,040
+ guy, how he should fill out the paperwork. They made a whole big thing out of it that he had to
+
+554
+00:36:11,040 --> 00:36:18,440
+ go down there. I recently had a problem with my water meter. The township sent out four people
+
+555
+00:36:18,440 --> 00:36:24,780
+ with a big truck. They took the whole day and they finally found where the water valve was
+
+556
+00:36:24,780 --> 00:36:30,100
+ instead of just waiting a couple of weeks until the snow melts. And then they could have found
+
+557
+00:36:30,100 --> 00:36:35,920
+ the valve like in 10 minutes and done it. So four people were with a big truck were there.
+
+558
+00:36:36,260 --> 00:36:41,880
+ And then when they finally did find the water valve, they didn't have some kind of a bag that they needed.
+
+559
+00:36:42,080 --> 00:36:49,980
+ So here the administration was, you know, kind of, just the planning of it was, like, really poor.
+
+560
+00:36:51,320 --> 00:36:57,700
+ You know, that's just not, that doesn't happen from good planning and good administration.
+
+561
+00:36:58,100 --> 00:36:58,460
+ Thank you.
+
+562
+00:37:00,580 --> 00:37:01,260
+ Thank you.
+
+563
+00:37:01,340 --> 00:37:03,000
+ Is there anyone else in the audience?
+
+564
+00:37:05,600 --> 00:37:13,700
+ good evening hi Natalie flies back my pronouns are she they figured I'd give a little reminder
+
+565
+00:37:13,700 --> 00:37:19,220
+ of what Patricia Testaverde has done over the past few years she should be removed from her
+
+566
+00:37:19,220 --> 00:37:23,960
+ appointed position on the old bridge zoning board there are multiple police reports filed against
+
+567
+00:37:23,960 --> 00:37:30,440
+ Patricia for physical assault on city-owned property in 2025 she threatened to call ice
+
+568
+00:37:30,440 --> 00:37:34,040
+ known for their belligerent violence
+
+569
+00:37:34,040 --> 00:37:36,440
+ on local tree removal contractors
+
+570
+00:37:36,440 --> 00:37:39,000
+ because they were temporarily blocking her driveway.
+
+571
+00:37:39,780 --> 00:37:41,980
+ She admitted to assuming the contractors
+
+572
+00:37:41,980 --> 00:37:43,320
+ were in the country illegally
+
+573
+00:37:43,320 --> 00:37:45,300
+ because they spoke broken English.
+
+574
+00:37:45,600 --> 00:37:48,380
+ A neighbor who overheard the incident called OBPD
+
+575
+00:37:48,380 --> 00:37:49,980
+ and after arriving to the scene,
+
+576
+00:37:50,100 --> 00:37:52,200
+ Patricia tried to intimidate the officers
+
+577
+00:37:52,200 --> 00:37:55,420
+ with her connections to Senator Owen Henry
+
+578
+00:37:55,420 --> 00:37:57,320
+ and Anita Greenberg-Bellai.
+
+579
+00:37:59,020 --> 00:38:01,380
+ Again, nothing has been done of this.
+
+580
+00:38:02,080 --> 00:38:05,840
+ In 2024, during a township-approved pride event,
+
+581
+00:38:06,760 --> 00:38:08,600
+ she ripped the mini pride flags from the ground
+
+582
+00:38:08,600 --> 00:38:09,340
+ and threw them out,
+
+583
+00:38:09,440 --> 00:38:11,920
+ all while screaming obsidities at the residents.
+
+584
+00:38:12,380 --> 00:38:14,340
+ At a later town council meeting,
+
+585
+00:38:14,640 --> 00:38:16,120
+ she went on a transphobic rant
+
+586
+00:38:16,120 --> 00:38:17,700
+ in which she condemned pride flags
+
+587
+00:38:17,700 --> 00:38:20,180
+ and hopes transgender people get mental help
+
+588
+00:38:20,180 --> 00:38:21,600
+ among other prejudice remarks.
+
+589
+00:38:22,020 --> 00:38:24,960
+ Local residents organized a petition demanding her removal,
+
+590
+00:38:25,360 --> 00:38:26,740
+ yet nothing was done.
+
+591
+00:38:27,700 --> 00:38:34,400
+ In 2020, after an Old Bridge City Council meeting, Patricia physically assaulted a resident from behind.
+
+592
+00:38:34,640 --> 00:38:42,880
+ While on city property, she then spat multiple times on that resident's 16-year-old son, resulting in another police report being filed.
+
+593
+00:38:43,400 --> 00:38:51,860
+ Over her tenure, Patricia Testaverde's reprehensible and violent behavior has made it clear that she is incapable of conducting herself with dignity.
+
+594
+00:38:52,300 --> 00:38:57,280
+ As residents of Old Bridge, do we trust that this person has good intentions for us and the city?
+
+595
+00:38:57,700 --> 00:39:05,380
+ please remove her from her position please mayor walker and city council step
+
+596
+00:39:05,380 --> 00:39:12,680
+ up do your job and take care of all residents of old bridge thank you
+
+597
+00:39:13,060 --> 00:39:20,560
+ is there anyone else who wishes to be heard this evening seeing no hands I
+
+598
+00:39:20,560 --> 00:39:32,060
+ will close public portion motion motion by councilman assatouli all in favor any
+
+599
+00:39:32,060 --> 00:39:41,660
+ opposed public comment portion is now closed council comment so I was gonna
+
+600
+00:39:41,660 --> 00:39:45,680
+ add up something written so I'm gonna start with a simple question right is
+
+601
+00:39:45,680 --> 00:39:50,060
+ this really what overage voted for did they vote for people digging through
+
+602
+00:39:50,060 --> 00:39:56,060
+ people's pasts just to get them in trouble? Did they vote for rumors, smears, and attacks not just
+
+603
+00:39:56,060 --> 00:40:02,340
+ on individuals but on their families? I've seen it. Did they vote for fake stories and accusations
+
+604
+00:40:02,340 --> 00:40:07,260
+ being pushed out before anyone even knows the truth? Because I can tell you right now that is
+
+605
+00:40:07,260 --> 00:40:12,600
+ not what the people of Old Bridge voted for. The residents of this town voted for low taxes,
+
+606
+00:40:13,460 --> 00:40:18,740
+ fiscal responsibility, and safe neighborhoods. It may not make headlines, but it makes people's
+
+607
+00:40:18,740 --> 00:40:25,200
+ lives better. And that is my job. They voted for roads that are paved, streets lights that work,
+
+608
+00:40:25,780 --> 00:40:31,340
+ parks that are maintained, and a strong education for our children. They voted for a government
+
+609
+00:40:31,340 --> 00:40:37,300
+ that actually answers the phone, responds to emails, and helps people when they ask for it.
+
+610
+00:40:37,800 --> 00:40:42,720
+ Like we were just at a budget meeting, and we went over line by line with the administration,
+
+611
+00:40:43,080 --> 00:40:48,120
+ and they were starting on this budget a year before. And what a great job, so we can spend
+
+612
+00:40:48,120 --> 00:40:54,340
+ taxpayers' money appropriately. That's kind of what we do. But instead, what we're seeing more
+
+613
+00:40:54,340 --> 00:41:01,840
+ and more of politics driven by revenge, by personal attacks, and attempts to destroy people's
+
+614
+00:41:01,840 --> 00:41:09,920
+ reputations. That kind of behavior doesn't help this town at all. It doesn't fix a road. It doesn't
+
+615
+00:41:09,920 --> 00:41:16,080
+ lower a tax bill. And it doesn't make our neighborhoods safer. And let's remember something
+
+616
+00:41:16,080 --> 00:41:22,420
+ that used to matter in this country in this town people are innocent until proven guilty
+
+617
+00:41:22,420 --> 00:41:28,880
+ we should be dealing in facts and truth not rumors and accusations meant to take people down
+
+618
+00:41:28,880 --> 00:41:35,340
+ the people of old bridge deserve better than this they deserve leaders who focus on serving the
+
+619
+00:41:35,340 --> 00:41:43,600
+ community not settling political scores they deserve honesty respect and leadership that
+
+620
+00:41:43,600 --> 00:41:50,000
+ spends its time solving problems instead of creating them. So when does it stop?
+
+621
+00:41:50,000 --> 00:41:55,180
+ The residents of this town don't want this kind of politics and I won't stay
+
+622
+00:41:55,180 --> 00:42:00,820
+ silent while it continues. The truth matters and the people of Ulbridge
+
+623
+00:42:00,820 --> 00:42:07,420
+ deserve to hear it. On a more positive note, I just want to say happy St.
+
+624
+00:42:07,420 --> 00:42:15,540
+ patrick's day may god continue to look over our troops here and abroad and tonight in the world
+
+625
+00:42:15,540 --> 00:42:22,360
+ baseball classic i want to wish good luck to the usa playing venezuela and i'm looking forward to
+
+626
+00:42:22,360 --> 00:42:29,300
+ them to bringing the trophy home let's go usa thank you so much for your time councilman de palma
+
+627
+00:42:29,300 --> 00:42:36,640
+ thank you just a couple things first i know we've had issues with jcbl in the past we've had
+
+628
+00:42:36,640 --> 00:42:40,420
+ our JCPL representative last week at last council meeting.
+
+629
+00:42:42,160 --> 00:42:44,820
+ I'm all about giving kudos where it belongs.
+
+630
+00:42:44,980 --> 00:42:49,120
+ And over the past couple of weeks, we've had a number of power outages throughout town.
+
+631
+00:42:49,120 --> 00:42:54,740
+ And JCPL has actually done a phenomenal job over the past couple outages.
+
+632
+00:42:55,380 --> 00:42:58,780
+ We had one in my neighborhood just yesterday morning.
+
+633
+00:42:59,760 --> 00:43:04,340
+ We had one this morning on Route 516.
+
+634
+00:43:04,580 --> 00:43:05,940
+ There was one in Sayrewood South.
+
+635
+00:43:06,640 --> 00:43:13,840
+ last week as well. So there's, there has been a lot of bad press about them in the past, and I think
+
+636
+00:43:13,840 --> 00:43:19,480
+ most of the folks up here can attest that we've all kind of gone at them. I think it's time to
+
+637
+00:43:19,480 --> 00:43:23,920
+ give some credit to them, because they have responded extremely well over the past couple
+
+638
+00:43:23,920 --> 00:43:29,380
+ of outages, and I just wanted to thank them. And for the residents that do experience outages,
+
+639
+00:43:29,600 --> 00:43:34,040
+ please make sure that you report it as soon as possible. The sooner you get it in their system,
+
+640
+00:43:34,120 --> 00:43:39,000
+ sooner they're sending trucks out posting it on facebook should be the second thing you do please
+
+641
+00:43:40,120 --> 00:43:47,000
+ get on to the jcpnl site to make sure that it's there so they know about it and then please go
+
+642
+00:43:47,000 --> 00:43:53,960
+ about your your business if you want to post on facebook to let everybody else know and then also
+
+643
+00:43:53,960 --> 00:43:58,520
+ just everybody um happy saint patrick's day if you are out and kenny i'll be done in a minute
+
+644
+00:43:58,520 --> 00:44:05,240
+ it so we can get everybody moving. If you are out tonight or over the next week, please be careful
+
+645
+00:44:05,240 --> 00:44:10,040
+ driving. Take an Uber. Please do not drink and drive. And also, since our next meeting is not
+
+646
+00:44:10,040 --> 00:44:14,820
+ until after Easter, I just wanted to wish everybody a happy Easter. Please enjoy the
+
+647
+00:44:14,820 --> 00:44:18,980
+ holiday with your family. Thank you. Councilman Desai.
+
+648
+00:44:23,420 --> 00:44:29,620
+ I think on February 24th meeting, I talked about health insurance.
+
+649
+00:44:31,060 --> 00:44:32,960
+ And I don't know what's going on.
+
+650
+00:44:32,960 --> 00:44:39,360
+ I didn't get any response from anyone, not even an attorney.
+
+651
+00:44:40,440 --> 00:44:42,580
+ So I'm still waiting for the reply.
+
+652
+00:44:43,780 --> 00:44:51,240
+ What can be done and how we are going to proceed in next year.
+
+653
+00:44:51,840 --> 00:44:52,360
+ Thank you.
+
+654
+00:44:53,420 --> 00:44:55,760
+ Good night to the people of Holby.
+
+655
+00:44:59,480 --> 00:45:00,560
+ Councilman Merwin.
+
+656
+00:45:15,020 --> 00:45:17,000
+ Happy St. Paddy's Day, everybody.
+
+657
+00:45:18,740 --> 00:45:20,880
+ I had multiple color greens on time.
+
+658
+00:45:23,420 --> 00:45:30,780
+ And a little prayer, may your troubles be less and your blessings be more and nothing but happiness come through your door.
+
+659
+00:45:35,680 --> 00:45:41,260
+ The regular attorney's not here tonight, so I was going to talk.
+
+660
+00:45:41,520 --> 00:45:44,380
+ I had sent a letter in reference to the veteran housing.
+
+661
+00:45:47,840 --> 00:45:53,260
+ I don't know if he was giving me a little pushback or he's not understanding what I'm saying.
+
+662
+00:45:53,420 --> 00:45:58,520
+ I think we need to codify what we need to do
+
+663
+00:45:58,520 --> 00:46:03,340
+ in reference to veteran housing preference and old books.
+
+664
+00:46:04,000 --> 00:46:07,540
+ Now, I know he keeps telling me that veteran prepping housing
+
+665
+00:46:07,540 --> 00:46:10,220
+ doesn't necessarily mean veterans,
+
+666
+00:46:12,200 --> 00:46:15,060
+ that not necessarily they would get it.
+
+667
+00:46:17,040 --> 00:46:23,000
+ Middletown Township just opened up their veteran housing 100%.
+
+668
+00:46:23,000 --> 00:46:26,680
+ veterans, 100%.
+
+669
+00:46:26,680 --> 00:46:31,100
+ Matter of fact, it was so 100%, it was 100%
+
+670
+00:46:31,100 --> 00:46:34,200
+ Middletown residents, veteran prepper.
+
+671
+00:46:35,560 --> 00:46:38,080
+ So there was nobody else coming in and getting it.
+
+672
+00:46:39,040 --> 00:46:41,500
+ So I think the attorney thinks
+
+673
+00:46:41,500 --> 00:46:47,320
+ my understanding of the law and my research
+
+674
+00:46:47,320 --> 00:46:50,920
+ on it is that we can codify what we need to do
+
+675
+00:46:50,920 --> 00:46:56,060
+ as long as we don't supersede the state statute.
+
+676
+00:46:58,900 --> 00:47:02,960
+ Well, it's all part of the state statute is funding it.
+
+677
+00:47:04,540 --> 00:47:07,700
+ Yeah, there's a whole lot of it, but that's it.
+
+678
+00:47:07,960 --> 00:47:12,980
+ I want to make sure, you know, we're very good at putting out press releases
+
+679
+00:47:12,980 --> 00:47:15,380
+ that, hey, we're doing veteran housing.
+
+680
+00:47:16,240 --> 00:47:18,860
+ And we have no veterans in any of that housing.
+
+681
+00:47:20,600 --> 00:47:28,720
+ And that's, you know, and according to the attorney, it wasn't from a lack of trying, but I think we need to codify it.
+
+682
+00:47:30,220 --> 00:47:39,740
+ So, you know, when Mark gets back, I'll go over with him, but it's something that we should be striving for.
+
+683
+00:47:40,600 --> 00:47:43,340
+ You know, I think there's some kind of disconnect in it.
+
+684
+00:47:43,940 --> 00:47:49,280
+ You know, he had a couple of nice groups that they sent the advertising to.
+
+685
+00:47:49,760 --> 00:47:57,600
+ But we have Tunnel to Towers, we have Wounded Warriors, we have, you know, I reached out to Captain Weiss,
+
+686
+00:47:57,600 --> 00:48:07,240
+ retired Captain Weiss in the police department, who is the VFW statewide benefit kind of guy.
+
+687
+00:48:07,960 --> 00:48:15,020
+ So he, you know, he happened to be in Washington during, they were going around Congress and getting all kinds of support.
+
+688
+00:48:15,520 --> 00:48:17,700
+ So he had checked out to a couple of other people.
+
+689
+00:48:18,260 --> 00:48:22,920
+ He says, just give them what we have, and they'll get it out.
+
+690
+00:48:23,280 --> 00:48:24,960
+ But I think we need to codify it.
+
+691
+00:48:25,060 --> 00:48:26,660
+ I don't think it can be willy-nilly.
+
+692
+00:48:26,820 --> 00:48:30,420
+ I think this is what they got to do, but not limit it to.
+
+693
+00:48:30,820 --> 00:48:32,980
+ You know, I mean, if they got more, then they should do it.
+
+694
+00:48:33,600 --> 00:48:34,680
+ Dave, can I ask you one more question?
+
+695
+00:48:34,920 --> 00:48:36,840
+ I know we talked about this, you and I.
+
+696
+00:48:37,560 --> 00:48:41,240
+ Did you actually get any of the marketing that they sent in Middletown?
+
+697
+00:48:41,240 --> 00:48:42,540
+ Well, it's, no.
+
+698
+00:48:43,380 --> 00:48:43,800
+ Can you?
+
+699
+00:48:43,920 --> 00:48:46,840
+ I've seen the press release that it was just two days ago.
+
+700
+00:48:47,020 --> 00:48:47,180
+ Okay.
+
+701
+00:48:47,700 --> 00:48:58,320
+ all right good cool all right that's that's just my thing you know and if we
+
+702
+00:48:58,320 --> 00:49:04,920
+ and if we can then we we just you know we codify it all right thank you
+
+703
+00:49:04,920 --> 00:49:12,460
+ Yes, happy St. Patrick's Day, everybody.
+
+704
+00:49:12,460 --> 00:49:20,000
+ Old Bridge is once again doing the Home Improvement Program, and I want all the residents to
+
+705
+00:49:20,000 --> 00:49:27,800
+ know that if you live in Old Bridge, own your own home, and your total gross annual income
+
+706
+00:49:27,800 --> 00:49:37,400
+ falls below the income limit and the income limit is not bad for two people is $98,000 so it's not
+
+707
+00:49:37,400 --> 00:49:44,360
+ like you have to be you know on the poverty level to get this program there's no cost to apply
+
+708
+00:49:45,320 --> 00:49:53,000
+ funds are provided as no interest zero percent deferred loan there's no monthly payment loan is
+
+709
+00:49:53,000 --> 00:50:01,340
+ not due payable until the sale or transfer of the title. So if you need repairs in your
+
+710
+00:50:01,340 --> 00:50:10,140
+ house, like a roof, heating, electrical, windows, insulation, plumbing, and other things, you
+
+711
+00:50:10,140 --> 00:50:15,180
+ should apply for this. You can go on the Old Bridge Township website, and there'll be a
+
+712
+00:50:15,180 --> 00:50:22,980
+ link there. And it doesn't cost you to apply. And it's a really good program. I wish you
+
+713
+00:50:22,980 --> 00:50:29,460
+ to see a lot more people take advantage you can receive up to twenty thousand
+
+714
+00:50:29,460 --> 00:50:34,260
+ dollars in repair repairs you don't have to pay it back until you sell your
+
+715
+00:50:34,260 --> 00:50:44,780
+ house thank you councilman Rizzoli thank you the council is also responsible for
+
+716
+00:50:44,780 --> 00:50:48,840
+ oversight I watched the body cam footage number of times and Patty Testaverde
+
+717
+00:50:48,840 --> 00:50:54,460
+ Verde should be removed immediately from the zoning board. Her conduct targeting two members
+
+718
+00:50:54,460 --> 00:51:00,340
+ of the Oberst Police Department is unacceptable. It's on video. It's not hearsay. There's no three
+
+719
+00:51:00,340 --> 00:51:06,240
+ sides of the story. It's video footage. It's a police body cam footage. It's evidence. And that
+
+720
+00:51:06,240 --> 00:51:12,920
+ evidence should be taken for fact. There's no hearsay there. It's on video. Telling a cop you're
+
+721
+00:51:12,920 --> 00:51:17,880
+ something running down your father's leg. That's conduct don't be coming. And if another member of
+
+722
+00:51:17,880 --> 00:51:23,020
+ any other party did it we wouldn't accept it I wouldn't it doesn't matter you know for me
+
+723
+00:51:23,020 --> 00:51:29,200
+ there is no politics but it's involving defending a police officer I've lived it I've done it I had
+
+724
+00:51:29,200 --> 00:51:34,580
+ to deal with exactly what went on at that scene and it should be unacceptable the fact that we
+
+725
+00:51:34,580 --> 00:51:38,220
+ have the council vice president took it upon herself to interject and it is a whole nother
+
+726
+00:51:38,220 --> 00:51:42,260
+ thing I'm told while you on the phone with the cop did he tell you to run your animal hospital
+
+727
+00:51:42,260 --> 00:51:43,680
+ because that's what's on the video.
+
+728
+00:51:44,360 --> 00:51:45,760
+ These things should be unacceptable.
+
+729
+00:51:46,600 --> 00:51:49,980
+ When politicians get involved in law enforcement,
+
+730
+00:51:50,080 --> 00:51:50,980
+ this is what happens.
+
+731
+00:51:51,620 --> 00:51:52,920
+ Let the cops do the job.
+
+732
+00:51:52,920 --> 00:51:56,060
+ No elected official should ever interject in a police matter.
+
+733
+00:51:56,140 --> 00:51:58,260
+ We're starting to see that all over this country.
+
+734
+00:51:58,420 --> 00:52:00,280
+ Here in New Jersey, we just had another incident
+
+735
+00:52:00,280 --> 00:52:02,100
+ outside our county recently.
+
+736
+00:52:02,580 --> 00:52:03,820
+ These things should be unacceptable.
+
+737
+00:52:04,920 --> 00:52:06,340
+ And I want to get into the nepotism warrants.
+
+738
+00:52:06,380 --> 00:52:08,180
+ I've been trying to repeal the nepotism warrants
+
+739
+00:52:08,180 --> 00:52:11,380
+ that prevents a cop's family member, child,
+
+740
+00:52:12,260 --> 00:52:15,720
+ DPW's family member trying to get hired here.
+
+741
+00:52:15,720 --> 00:52:18,220
+ But yet, the police chief who was supposed to come
+
+742
+00:52:18,220 --> 00:52:20,260
+ last meeting was stuck in another state,
+
+743
+00:52:20,260 --> 00:52:22,980
+ his flight was delayed, we couldn't afford him
+
+744
+00:52:22,980 --> 00:52:26,600
+ to respect the table, it was voted down.
+
+745
+00:52:26,600 --> 00:52:30,440
+ But we have a JCP&L representative walk through these doors
+
+746
+00:52:30,440 --> 00:52:32,240
+ and all of a sudden it's added to the agenda
+
+747
+00:52:32,240 --> 00:52:33,460
+ he was allowed to speak.
+
+748
+00:52:33,460 --> 00:52:35,220
+ And it wasn't added to the agenda by the council,
+
+749
+00:52:35,220 --> 00:52:36,960
+ it was added by the mayor.
+
+750
+00:52:36,960 --> 00:52:40,320
+ The last time I checked, this is called a council meeting.
+
+751
+00:52:41,640 --> 00:52:44,540
+ Okay, the same respect should have been given
+
+752
+00:52:44,540 --> 00:52:45,540
+ to the chief of police.
+
+753
+00:52:45,540 --> 00:52:47,520
+ But by the way, council vice president,
+
+754
+00:52:47,520 --> 00:52:48,460
+ you didn't speak to the chief
+
+755
+00:52:48,460 --> 00:52:50,500
+ because prior to me entering this room,
+
+756
+00:52:50,500 --> 00:52:52,080
+ he asked me to table it.
+
+757
+00:52:54,640 --> 00:52:56,620
+ So let's get that fact right.
+
+758
+00:52:56,620 --> 00:52:58,420
+ And I hear a lot of concerns about ICE.
+
+759
+00:52:58,420 --> 00:53:02,060
+ Let's get, that brings, that brings headlines.
+
+760
+00:53:02,060 --> 00:53:04,380
+ How about we keep concerned how our police department's
+
+761
+00:53:04,380 --> 00:53:06,160
+ being treated out in the field?
+
+762
+00:53:06,160 --> 00:53:08,200
+ Everybody knows how I feel in general.
+
+763
+00:53:08,200 --> 00:53:09,840
+ I've had a lot of compliments over the years
+
+764
+00:53:09,840 --> 00:53:16,900
+ my I speech so I you know I believe blue I will always defend the blue but here
+
+765
+00:53:16,900 --> 00:53:20,400
+ tonight we should start defending our own police department because what went
+
+766
+00:53:20,400 --> 00:53:26,820
+ on at that scene was ridiculous and is unacceptable and like I said we fired a
+
+767
+00:53:26,820 --> 00:53:30,540
+ police captain over an audio tape that was three years old this tape hasn't
+
+768
+00:53:30,540 --> 00:53:35,520
+ aged and it's not going to continue to age well with that said happy St. Patrick's
+
+769
+00:53:35,520 --> 00:53:44,580
+ - I'll be brief, I just want to thank the residents who spoke today.
+
+770
+00:53:44,580 --> 00:53:48,420
+ Thank you again to the Candy Ham Softball for all you've done, if you need anything
+
+771
+00:53:48,420 --> 00:53:52,980
+ in Ward 6, let me know.
+
+772
+00:53:52,980 --> 00:53:57,020
+ I want to thank Public Works, I've noticed a lot of potholes around obviously due to
+
+773
+00:53:57,020 --> 00:54:01,560
+ the storms and everything and bringing my son to Salk, I noticed some potholes on West
+
+774
+00:54:01,560 --> 00:54:02,560
+ Greystone.
+
+775
+00:54:02,560 --> 00:54:05,800
+ I was gonna email Casey, but I kind of forgot.
+
+776
+00:54:05,800 --> 00:54:08,360
+ Went to go pick them up, and they were already filled.
+
+777
+00:54:08,360 --> 00:54:11,240
+ So I appreciate them being very proactive
+
+778
+00:54:11,240 --> 00:54:14,040
+ in getting some of these potholes filled.
+
+779
+00:54:14,040 --> 00:54:15,220
+ Really important.
+
+780
+00:54:15,220 --> 00:54:18,820
+ And happy St. Patrick's Day to everyone, and happy Easter.
+
+781
+00:54:20,720 --> 00:54:23,400
+ - Council Vice President, Dr. Greenberg-Belli.
+
+782
+00:54:23,400 --> 00:54:24,640
+ - Yes.
+
+783
+00:54:24,640 --> 00:54:26,800
+ First of all, freedom of speech.
+
+784
+00:54:26,800 --> 00:54:30,460
+ The First Amendment grants the freedom of speech to us all.
+
+785
+00:54:30,460 --> 00:54:32,900
+ not just your freedom of speech,
+
+786
+00:54:32,900 --> 00:54:34,780
+ and you can't pick and choose
+
+787
+00:54:34,780 --> 00:54:38,460
+ just because you don't like what other people are saying.
+
+788
+00:54:38,460 --> 00:54:40,240
+ First of all, it seems there's several words
+
+789
+00:54:40,240 --> 00:54:44,120
+ that is like a trigger for everyone, and it's very upsetting.
+
+790
+00:54:44,120 --> 00:54:47,300
+ But since you're bringing it up about this incident
+
+791
+00:54:47,300 --> 00:54:52,220
+ that happened on November 5th, why now is the first question.
+
+792
+00:54:52,220 --> 00:54:53,340
+ But the second question,
+
+793
+00:54:53,340 --> 00:54:55,960
+ I'm saying you don't know the whole situation.
+
+794
+00:54:55,960 --> 00:54:58,260
+ And to say that I had something to do with it,
+
+795
+00:54:58,260 --> 00:54:59,460
+ I'm a council person.
+
+796
+00:54:59,460 --> 00:55:02,260
+ A resident calls me, and I said on the phone,
+
+797
+00:55:02,260 --> 00:55:05,320
+ I'm at work, I don't know what's going on.
+
+798
+00:55:05,320 --> 00:55:08,080
+ But if someone calls me, I'm gonna take the call.
+
+799
+00:55:08,080 --> 00:55:11,340
+ So second of all, I'm sure the situation,
+
+800
+00:55:11,340 --> 00:55:13,540
+ and I spoke to the code department about it,
+
+801
+00:55:13,540 --> 00:55:17,540
+ that if a tree company comes to do work at a house,
+
+802
+00:55:17,540 --> 00:55:19,640
+ and there's neighbors on each side,
+
+803
+00:55:19,640 --> 00:55:21,880
+ those neighbors should be notified
+
+804
+00:55:21,880 --> 00:55:24,420
+ in case there's damage to their property,
+
+805
+00:55:24,420 --> 00:55:27,040
+ the tree falls on damage to their property,
+
+806
+00:55:27,040 --> 00:55:30,020
+ and also, and I'm sure you would not be calm
+
+807
+00:55:30,020 --> 00:55:32,940
+ if your driveway was blocked for over 50 minutes,
+
+808
+00:55:32,940 --> 00:55:35,580
+ you gave the people time to take it off,
+
+809
+00:55:35,580 --> 00:55:36,660
+ and they weren't there.
+
+810
+00:55:36,660 --> 00:55:39,320
+ So it was a heat of the moment situation.
+
+811
+00:55:39,320 --> 00:55:41,820
+ Not only that, they damaged their property,
+
+812
+00:55:41,820 --> 00:55:43,900
+ and they had their equipment on their property.
+
+813
+00:55:43,900 --> 00:55:47,480
+ So let's be civil, calm down, and take a step back,
+
+814
+00:55:47,480 --> 00:55:50,160
+ and see what you would have done in that situation.
+
+815
+00:55:50,160 --> 00:55:52,720
+ This was going on for a long time.
+
+816
+00:55:52,720 --> 00:55:54,420
+ It wasn't just two minutes.
+
+817
+00:55:54,420 --> 00:55:58,220
+ So this is why you have to get the whole story to begin with.
+
+818
+00:55:58,720 --> 00:56:02,760
+ Then as far as the incident, you're saying it's this.
+
+819
+00:56:02,840 --> 00:56:07,400
+ People can make reports that aren't true, and being a police officer, you should know that.
+
+820
+00:56:07,400 --> 00:56:10,920
+ There are reports about police officers all the time that aren't true.
+
+821
+00:56:11,360 --> 00:56:18,400
+ So unless you get both sides of the story and from all the people involved, you really don't know what's going on.
+
+822
+00:56:18,780 --> 00:56:23,380
+ And for those who have mean things to say, they say it all the time on Facebook.
+
+823
+00:56:23,600 --> 00:56:26,340
+ I don't Facebook, there's been things said about me
+
+824
+00:56:26,340 --> 00:56:29,320
+ all the time, and to tell you the truth, it's okay.
+
+825
+00:56:29,320 --> 00:56:30,220
+ I don't care.
+
+826
+00:56:30,220 --> 00:56:32,620
+ You know what, I have a lot to do in my life.
+
+827
+00:56:32,620 --> 00:56:36,480
+ First of all, my job, my profession,
+
+828
+00:56:36,480 --> 00:56:39,680
+ the things that I am dedicated and committed to in the town,
+
+829
+00:56:39,680 --> 00:56:40,640
+ and my family.
+
+830
+00:56:40,640 --> 00:56:42,060
+ So you can keep on talking,
+
+831
+00:56:42,060 --> 00:56:44,180
+ saying whatever you want to say about me.
+
+832
+00:56:44,180 --> 00:56:45,740
+ It really doesn't matter.
+
+833
+00:56:45,740 --> 00:56:48,420
+ I just have to do what's right for everyone
+
+834
+00:56:48,420 --> 00:56:51,560
+ when I'm in this position, and that's what I try to do.
+
+835
+00:56:51,560 --> 00:56:53,920
+ So if you get unhinged when you see certain terms,
+
+836
+00:56:54,120 --> 00:56:56,380
+ I would say to think of yourself.
+
+837
+00:56:56,920 --> 00:56:58,980
+ Maybe take yoga.
+
+838
+00:56:59,360 --> 00:57:00,500
+ Maybe learn to meditate.
+
+839
+00:57:00,840 --> 00:57:02,080
+ Go for a walk in the woods.
+
+840
+00:57:02,080 --> 00:57:05,280
+ This is just ridiculous to get unhinged like this
+
+841
+00:57:05,280 --> 00:57:07,060
+ when people say certain things
+
+842
+00:57:07,060 --> 00:57:09,400
+ that you don't know anything about the situation.
+
+843
+00:57:09,980 --> 00:57:11,840
+ So that's what I'll say about that.
+
+844
+00:57:12,220 --> 00:57:15,460
+ Then I guess also what I did want to say about the state.
+
+845
+00:57:16,760 --> 00:57:18,360
+ So you talk about cost of living.
+
+846
+00:57:18,720 --> 00:57:26,440
+ Just so if everyone doesn't know, this last budget by the new governor is now over $60 billion.
+
+847
+00:57:27,640 --> 00:57:28,840
+ $60 billion.
+
+848
+00:57:29,560 --> 00:57:32,600
+ Does everyone's life get better here with all that?
+
+849
+00:57:33,020 --> 00:57:33,360
+ No.
+
+850
+00:57:33,680 --> 00:57:34,460
+ It's terrible.
+
+851
+00:57:34,880 --> 00:57:37,420
+ What are they doing with the money at the state level?
+
+852
+00:57:37,560 --> 00:57:39,420
+ I've talked about it multiple times.
+
+853
+00:57:39,420 --> 00:57:45,000
+ They get money from lottery, online gambling now, cannabis.
+
+854
+00:57:46,700 --> 00:57:51,100
+ It's just, and every gallon of gas that you buy is 50 cents, but over 60 billions.
+
+855
+00:57:51,100 --> 00:58:00,340
+ So you imagine, in the past eight years, when, from before Murphy, 36 billion was the budget to now over 60 billion dollars.
+
+856
+00:58:00,440 --> 00:58:05,740
+ So when people complain about taxes, you have to understand why, where that money is going.
+
+857
+00:58:05,940 --> 00:58:06,520
+ I don't know.
+
+858
+00:58:06,860 --> 00:58:12,580
+ So I would say, on St. Patrick's Day, I advise everyone to calm down, enjoy the day.
+
+859
+00:58:12,940 --> 00:58:14,580
+ May you hear the sound of laughter.
+
+860
+00:58:14,980 --> 00:58:21,940
+ May you know the love of friends and family, and may you share the joy of living, and may your blessings never end.
+
+861
+00:58:22,200 --> 00:58:23,920
+ Happy St. Patrick's Day, everybody.
+
+862
+00:58:24,760 --> 00:58:26,500
+ Council President, Mary Sohar.
+
+863
+00:58:26,680 --> 00:58:27,220
+ Point of order.
+
+864
+00:58:27,600 --> 00:58:30,760
+ I'm responding to that because I didn't mention about any police report.
+
+865
+00:58:30,820 --> 00:58:34,040
+ I strictly mentioned to the video, so once again, we're putting a spin on words.
+
+866
+00:58:34,500 --> 00:58:38,260
+ And if you watch the video, she was notified.
+
+867
+00:58:38,460 --> 00:58:42,760
+ She claims she was notified the night before about the tree removal, so I just want to clarify that.
+
+868
+00:58:43,160 --> 00:58:44,480
+ My comments are based on the video.
+
+869
+00:58:44,540 --> 00:58:45,800
+ and say anything you might need police support
+
+870
+00:58:45,800 --> 00:58:46,580
+ or anything about a police incident.
+
+871
+00:58:47,580 --> 00:58:48,340
+ Well, I can speak.
+
+872
+00:58:48,520 --> 00:58:49,320
+ If I'm going to be direct,
+
+873
+00:58:49,580 --> 00:58:50,540
+ my words are going to be twisted.
+
+874
+00:58:50,620 --> 00:58:51,440
+ I'm responding to it.
+
+875
+00:58:51,480 --> 00:58:53,040
+ Well, yeah, you're twisting my words.
+
+876
+00:58:53,120 --> 00:58:53,420
+ Whatever.
+
+877
+00:58:53,620 --> 00:58:54,440
+ Well, you guys will.
+
+878
+00:58:54,440 --> 00:58:54,940
+ Sure, I did.
+
+879
+00:58:55,100 --> 00:58:55,720
+ I can watch the audio.
+
+880
+00:58:55,780 --> 00:58:56,880
+ It's on the audio video.
+
+881
+00:58:57,040 --> 00:58:57,520
+ Enjoy it.
+
+882
+00:58:58,040 --> 00:58:59,940
+ Let's just, okay.
+
+883
+00:59:00,500 --> 00:59:02,480
+ You would remain calm if it was on your,
+
+884
+00:59:03,020 --> 00:59:05,320
+ enough, enough, enough, okay.
+
+885
+00:59:06,220 --> 00:59:10,280
+ With this, I'm going to just wish everyone
+
+886
+00:59:10,280 --> 00:59:12,820
+ a very happy St. Patrick's Day.
+
+887
+00:59:13,240 --> 00:59:15,420
+ Happy St. Joseph, by the way, too,
+
+888
+00:59:15,880 --> 00:59:17,920
+ and all the holidays that are coming up,
+
+889
+00:59:18,060 --> 00:59:19,680
+ Passover, Easter, et cetera.
+
+890
+00:59:20,020 --> 00:59:24,380
+ At the end of the day, hopefully everyone enjoys their holidays
+
+891
+00:59:24,380 --> 00:59:26,100
+ the way they practice.
+
+892
+00:59:26,620 --> 00:59:27,360
+ Have a good night.
+
+893
+00:59:28,100 --> 00:59:30,140
+ Motion to adjourn.
+
+894
+00:59:30,340 --> 00:59:30,540
+ Second.
+
+895
+00:59:30,960 --> 00:59:34,320
+ Dr. Anita Greenberg-Belli, seconded by Councilman Asatouli.
+
+896
+00:59:34,820 --> 00:59:35,380
+ Roll call.
+
+897
+00:59:35,720 --> 00:59:36,460
+ Councilman Asatouli.
+
+898
+00:59:36,460 --> 00:59:36,760
+ Yes.
+
+899
+00:59:37,200 --> 00:59:38,200
+ Councilman De Palma.
+
+900
+00:59:38,320 --> 00:59:38,520
+ Yes.
+
+901
+00:59:38,780 --> 00:59:39,760
+ Councilman Desai.
+
+902
+00:59:39,880 --> 00:59:40,160
+ Yes.
+
+903
+00:59:40,400 --> 00:59:41,380
+ Councilman Merwin.
+
+904
+00:59:41,600 --> 00:59:41,680
+ Yes.
+
+905
+00:59:41,880 --> 00:59:42,840
+ Councilman Paschetti.
+
+906
+00:59:43,020 --> 00:59:43,220
+ Yes.
+
+907
+00:59:43,240 --> 00:59:48,560
+ Councilman. Yes. Councilman Bond Staten. Yes. Council Vice President Dr. Greenberg-Belli.
+
+908
+00:59:50,240 --> 00:59:54,280
+ Council President. Council Vice President. Yes. Yes, Council President.
+
+909
+00:59:55,480 --> 00:59:57,480
+ Motion to adjourn at 8:26 p.m.
+
+910
+01:00:13,240 --> 01:00:41,160
+ Thank you.
+

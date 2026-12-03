@@ -1,0 +1,1410 @@
+load_backend: loaded BLAS backend from /opt/homebrew/Cellar/ggml/1.1.1/libexec/libggml-blas.so
+ggml_metal_device_init: tensor API disabled for pre-M5 and pre-A19 devices
+ggml_metal_library_init: using embedded metal library
+ggml_metal_library_compile_all: compiled 'fa_aux' library in 0.015 sec
+ggml_metal_library_compile_all: compiled 'fa_f16' library in 0.015 sec
+ggml_metal_library_compile_all: compiled 'fa_f32' library in 0.019 sec
+ggml_metal_library_compile_all: compiled 'fa_q4_0' library in 0.012 sec
+ggml_metal_library_compile_all: compiled 'fa_q4_1' library in 0.050 sec
+ggml_metal_library_compile_all: compiled 'fa_q5_0' library in 0.020 sec
+ggml_metal_library_compile_all: compiled 'fa_q5_1' library in 0.048 sec
+ggml_metal_library_compile_all: compiled 'fa_q8_0' library in 0.046 sec
+ggml_metal_library_compile_all: compiled 'fa_tensor' library in 0.010 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_f16' library in 0.026 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_f32' library in 0.074 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q4_0' library in 0.065 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q4_1' library in 0.054 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q5_0' library in 0.073 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q5_1' library in 0.069 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q8_0' library in 0.035 sec
+ggml_metal_library_compile_all: compiled 'mul_mv' library in 0.030 sec
+ggml_metal_library_compile_all: compiled 'mul_mv_mma' library in 0.060 sec
+ggml_metal_library_compile_all: compiled 'mul_mm' library in 0.045 sec
+ggml_metal_library_compile_all: compiled 'mul_mm_tensor' library in 0.073 sec
+ggml_metal_library_compile_all: compiled 'quantize' library in 0.038 sec
+ggml_metal_library_compile_all: compiled 'softmax' library in 0.010 sec
+ggml_metal_library_compile_all: compiled 'norm' library in 0.015 sec
+ggml_metal_library_compile_all: compiled 'unary' library in 0.011 sec
+ggml_metal_library_compile_all: compiled 'binbcast' library in 0.015 sec
+ggml_metal_library_compile_all: compiled 'reduce' library in 0.009 sec
+ggml_metal_library_compile_all: compiled 'tri' library in 0.011 sec
+ggml_metal_library_compile_all: compiled 'ssm' library in 0.041 sec
+ggml_metal_library_compile_all: compiled 'wkv' library in 0.065 sec
+ggml_metal_library_compile_all: compiled 'gated_delta_net' library in 0.026 sec
+ggml_metal_library_compile_all: compiled 'solve_tri' library in 0.025 sec
+ggml_metal_library_compile_all: compiled 'rope' library in 0.007 sec
+ggml_metal_library_compile_all: compiled 'conv' library in 0.020 sec
+ggml_metal_library_compile_all: compiled 'upscale' library in 0.004 sec
+ggml_metal_library_compile_all: compiled 'argsort' library in 0.002 sec
+ggml_metal_library_compile_all: compiled 'pool' library in 0.002 sec
+ggml_metal_library_compile_all: compiled 'misc' library in 0.002 sec
+ggml_metal_library_compile_all: loaded 37 libraries from embedded data in 0.074 sec (max single = 0.074 sec)
+ggml_metal_rsets_init: creating a residency set collection (keep_alive = 180 s)
+ggml_metal_device_init: GPU name:   MTL0 (Apple M2 Pro)
+ggml_metal_device_init: GPU family: MTLGPUFamilyApple8  (1008)
+ggml_metal_device_init: GPU family: MTLGPUFamilyMetal4  (5002)
+ggml_metal_device_init: simdgroup reduction   = true
+ggml_metal_device_init: simdgroup matrix mul. = true
+ggml_metal_device_init: has unified memory    = true
+ggml_metal_device_init: has bfloat            = true
+ggml_metal_device_init: has tensor            = false
+ggml_metal_device_init: use residency sets    = true
+ggml_metal_device_init: use shared buffers    = true
+ggml_metal_device_init: recommendedMaxWorkingSetSize  = 12713.12 MB
+load_backend: loaded MTL backend from /opt/homebrew/Cellar/ggml/1.1.1/libexec/libggml-metal.so
+load_backend: loaded CPU backend from /opt/homebrew/Cellar/ggml/1.1.1/libexec/libggml-cpu-apple_m2_m3.so
+whisper_init_from_file_with_params_no_state: loading model from 'models/ggml-large-v3-turbo.bin'
+whisper_init_with_params_no_state: use gpu    = 1
+whisper_init_with_params_no_state: flash attn = 1
+whisper_init_with_params_no_state: gpu_device = 0
+whisper_init_with_params_no_state: dtw        = 0
+whisper_init_with_params_no_state: devices    = 3
+whisper_init_with_params_no_state: backends   = 3
+whisper_model_load: loading model
+whisper_model_load: n_vocab       = 51866
+whisper_model_load: n_audio_ctx   = 1500
+whisper_model_load: n_audio_state = 1280
+whisper_model_load: n_audio_head  = 20
+whisper_model_load: n_audio_layer = 32
+whisper_model_load: n_text_ctx    = 448
+whisper_model_load: n_text_state  = 1280
+whisper_model_load: n_text_head   = 20
+whisper_model_load: n_text_layer  = 4
+whisper_model_load: n_mels        = 128
+whisper_model_load: ftype         = 1
+whisper_model_load: qntvr         = 0
+whisper_model_load: type          = 5 (large v3)
+whisper_model_load: adding 1609 extra tokens
+whisper_model_load: n_langs       = 100
+whisper_model_load:         MTL0 total size =  1623.92 MB
+whisper_model_load: model size    = 1623.92 MB
+whisper_backend_init_gpu: device 0: BLAS (type: 3)
+whisper_backend_init_gpu: device 1: MTL0 (type: 1)
+whisper_backend_init_gpu: found GPU device 1: MTL0 (type: 1, cnt: 0)
+whisper_backend_init_gpu: using MTL0 backend
+ggml_metal_init: allocating
+ggml_metal_init: found device: Apple M2 Pro
+ggml_metal_init: picking default device: Apple M2 Pro
+ggml_metal_init: use fusion         = true
+ggml_metal_init: use concurrency    = true
+ggml_metal_init: use graph optimize = true
+whisper_backend_init: using BLAS backend
+whisper_init_state: kv self size  =   10.49 MB
+whisper_init_state: kv cross size =   31.46 MB
+whisper_init_state: kv pad  size  =    7.86 MB
+whisper_init_state: compute buffer (conv)   =   37.69 MB
+whisper_init_state: compute buffer (encode) =   67.31 MB
+whisper_init_state: compute buffer (cross)  =   63.03 MB
+whisper_init_state: compute buffer (decode) =  100.04 MB
+read_audio_data: reading audio data from 'meetings/Old Bridge Township Council Meeting May 19th, 2026/work/audio.wav' ...
+read_audio_data: trying to decode with miniaudio
+
+system_info: n_threads = 8 / 10 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | 
+
+main: processing 'meetings/Old Bridge Township Council Meeting May 19th, 2026/work/audio.wav' (100368904 samples, 6273.1 sec), 8 threads, 1 processors, 5 beams + best of 5, lang = en, task = transcribe, timestamps = 1 ...
+
+
+[00:00:00.000 --> 00:00:29.980]   Thank you.
+[00:00:30.000 --> 00:00:59.980]   Thank you.
+[00:01:00.000 --> 00:01:29.980]   Thank you.
+[00:01:30.000 --> 00:01:37.620]   That's a great idea.
+[00:01:37.620 --> 00:01:39.480]   I'll vote for that.
+[00:02:00.000 --> 00:02:29.980]   Thank you.
+[00:02:30.000 --> 00:02:59.980]   Thank you.
+[00:03:00.000 --> 00:03:29.980]   Thank you.
+[00:03:30.000 --> 00:03:59.980]   Thank you.
+[00:04:00.000 --> 00:04:29.980]   Thank you.
+[00:04:30.000 --> 00:04:54.500]   Good evening and welcome to the Old Bridge Township May 19, 2026 Council Meeting.
+[00:04:54.500 --> 00:04:59.240]   Please rise for a Pledge of Allegiance and please remain standing for a moment of silence.
+[00:04:59.240 --> 00:05:11.000]   I pledge allegiance to the flag of the United States of America, and to the republic for which we stand, one nation, under God, indivisible, with liberty and justice for all.
+[00:05:11.680 --> 00:05:26.940]   As customary, we stand in the chamber to remember those who are protecting our freedoms, both here and abroad, for our first responders, for those who have made the ultimate sacrifice, and for everyone suffering around the world. A moment of silence, please.
+[00:05:29.240 --> 00:05:38.120]   your lord bless the servants in the ministry of public affairs
+[00:05:38.120 --> 00:05:41.880]   we serve you in this chamber give us quiet minds and hearts
+[00:05:41.880 --> 00:05:46.000]   that we may hear your voice help us to know when to speak
+[00:05:46.000 --> 00:05:49.760]   when to be silent give us strength to oppose the wrong
+[00:05:49.760 --> 00:05:53.040]   and uphold the right and grant that we have a good conscience
+[00:05:53.040 --> 00:05:57.180]   and that soul at peace with thee and with one another amen
+[00:05:59.240 --> 00:06:05.000]   Roll call, counsel present.
+[00:06:05.000 --> 00:06:06.000]   Please.
+[00:06:06.000 --> 00:06:07.000]   Councilman Assetulli.
+[00:06:07.000 --> 00:06:08.000]   Present.
+[00:06:08.000 --> 00:06:09.000]   Councilman De Palma.
+[00:06:09.000 --> 00:06:10.000]   Here.
+[00:06:10.000 --> 00:06:13.000]   Let the record reflect that Councilman Desai is absent.
+[00:06:13.000 --> 00:06:14.000]   Councilman Merwin.
+[00:06:14.000 --> 00:06:15.000]   Present.
+[00:06:15.000 --> 00:06:16.000]   Councilman Paskitti.
+[00:06:16.000 --> 00:06:17.000]   Here.
+[00:06:17.000 --> 00:06:20.880]   Let the record reflect that Councilman Rizzoli is absent.
+[00:06:20.880 --> 00:06:22.000]   Councilman Von Stetten.
+[00:06:22.000 --> 00:06:23.000]   Here.
+[00:06:23.000 --> 00:06:25.000]   Council Vice President Dr. Greenberg-Belli.
+[00:06:25.000 --> 00:06:26.000]   Present.
+[00:06:26.000 --> 00:06:27.000]   Council President Sohar.
+[00:06:27.000 --> 00:06:28.000]   Here.
+[00:06:28.000 --> 00:06:32.080]   this meeting is being held in conformance with the open public meetings act notice has been given to
+[00:06:32.080 --> 00:06:37.520]   the official newspapers of the township on january 8 2026 and has been posted in public places
+[00:06:37.520 --> 00:06:43.200]   next open public meeting of the township council will be held on tuesday june 9 2026 at 7 30 p.m
+[00:06:46.160 --> 00:06:50.640]   thank you and everyone welcome to the meeting uh we're going to begin this evening
+[00:06:50.640 --> 00:06:57.600]   with a um presentation of the open space tax referendum good evening open space
+[00:06:58.000 --> 00:07:10.000]   All of you.
+[00:07:10.000 --> 00:07:11.000]   Dale?
+[00:07:11.000 --> 00:07:19.000]   Thank you.
+[00:07:19.000 --> 00:07:23.000]   Thank you.
+[00:07:23.000 --> 00:07:24.000]   Good evening.
+[00:07:24.000 --> 00:07:25.000]   Hi.
+[00:07:25.000 --> 00:07:26.000]   Good evening.
+[00:07:26.000 --> 00:07:31.200]   is kathy and i'm the chair of the open space committee we are here tonight to request that
+[00:07:31.200 --> 00:07:37.520]   a referendum be placed on the november ballot to establish an open space tax fund for obridge
+[00:07:37.520 --> 00:07:40.000]   to help purchase and preserve land throughout our town
+[00:07:43.280 --> 00:07:48.000]   with new state affordability housing mandates placing increasing development pressure on
+[00:07:48.000 --> 00:07:52.560]   communities across new jersey we must do everything we can to preserve the remaining
+[00:07:53.200 --> 00:07:58.560]   land in oldridge once open space is lost to development it's gone forever you cannot create
+[00:07:58.560 --> 00:08:04.240]   more land new jersey was once known as the garden state as many residents are concerned
+[00:08:04.240 --> 00:08:07.760]   that over development is rapidly changing the character of our communities
+[00:08:12.400 --> 00:08:17.200]   creating this fund would also allow over to qualify for matching contributions and grants
+[00:08:17.200 --> 00:08:22.240]   from middlesex county and the state of new jersey currently oldridge residents already pay into
+[00:08:22.240 --> 00:08:30.000]   Middlesex County's open space fund through county taxes yet our town receives no benefit none because
+[00:08:30.000 --> 00:08:38.880]   we do not have our own dedication dedicated municipal open space fund in place residents
+[00:08:38.880 --> 00:08:44.400]   throughout town continue to express concerns about the amount of building and development
+[00:08:44.400 --> 00:08:53.120]   taking place including the open space committee establishing an open space tax fund would give
+[00:08:53.120 --> 00:09:02.800]   our community an important tool to to preserve land wherever opportunities arise and protect the
+[00:09:02.800 --> 00:09:11.680]   character and quality of life of our town for future generations the proposed tax would be
+[00:09:11.680 --> 00:09:22.800]   minimum, just $0.03 per 100 of assessed home value. For a home assessed at $350,000, which is higher
+[00:09:22.800 --> 00:09:32.960]   than many homes in town, the annual cost would be approximately $105 per year, about $0.26 per
+[00:09:32.960 --> 00:09:41.480]   quarter, or roughly $0.28 per day. I just want to mention that the average assessed value of a home
+[00:09:41.480 --> 00:09:50.300]   in Ulrich is at $158,100 for an annual cost of $47.43 or just $11.85 a quarter. That's only 12
+[00:09:50.300 --> 00:09:56.260]   cents a day. We believe preserving open space, protecting our environment, and maintaining the
+[00:09:56.260 --> 00:10:01.600]   character of Ulrich is well worth that cost. Tonight, we respectfully ask the council to vote
+[00:10:01.600 --> 00:10:06.320]   yes to place this referendum on the ballot in November and allow the residents of Ulrich the
+[00:10:06.320 --> 00:10:11.380]   opportunity to decide this important issue for themselves. Preserving our town is priceless.
+[00:10:11.480 --> 00:10:19.100]   thank you so much for your consideration and good night yeah thank you all for
+[00:10:19.100 --> 00:10:24.560]   the time that you spend attending the meetings and working so hard to put
+[00:10:24.560 --> 00:10:29.360]   together this presentation thank you very much it's a very important cause
+[00:10:29.360 --> 00:10:39.000]   thank you all I'd like to add something years ago we had placed this on the
+[00:10:39.000 --> 00:10:45.960]   ballot, and it went down heavily, and we had gotten lots of signatures. And I don't think people
+[00:10:45.960 --> 00:10:51.820]   realize that if we don't have our own open space trust fund, we're sending that money to the county,
+[00:10:51.880 --> 00:10:56.160]   we're not getting it back. Two cents of every dollar of your taxes goes to the county, and you're
+[00:10:56.160 --> 00:11:01.280]   never going to see it back. So without that, we cannot preserve land, because people are complaining
+[00:11:01.280 --> 00:11:06.260]   about all the building going on, and a lot of it is mandated by the state with this affordable
+[00:11:06.260 --> 00:11:12.220]   housing mandate and we want to try to save old bridge if we can as much as we can and if we put
+[00:11:12.220 --> 00:11:16.780]   this on the ballot i hope you'll consider voting for it because it's it's very minimal amount of
+[00:11:16.780 --> 00:11:20.800]   money but it's the only way we're going to be able to have any hope of preserving some of our open
+[00:11:20.800 --> 00:11:26.240]   space because otherwise there's no free money to do that because it's very very expensive to buy land
+[00:11:26.240 --> 00:11:43.880]   today collecting signatures and we got it on the ballot and it passed and then it was there under
+[00:11:43.880 --> 00:11:49.360]   bar cannon and for some reason it sunset it and they we tried to bring it back we went and got
+[00:11:49.360 --> 00:11:54.680]   enough signatures to get it back on the ballot but they didn't endorse it and just as the mayor said
+[00:11:54.680 --> 00:11:58.800]   just as the committee said, it doesn't make sense that we're spending money to
+[00:11:58.800 --> 00:12:03.260]   the county for an open space trust fund for the county that they're not buying
+[00:12:03.260 --> 00:12:07.280]   any land here. They're buying, we're buying land in other towns throughout the
+[00:12:07.280 --> 00:12:12.820]   county and we all want to preserve as much land as we can. So without, I want
+[00:12:12.820 --> 00:12:17.240]   everyone out here that understands this to really talk to your neighbors and
+[00:12:17.240 --> 00:12:21.840]   friends how important this is. Listen, we don't like another tax either, but in the
+[00:12:21.840 --> 00:12:27.600]   long run, preserving that land will save the taxpayers money. It will have no cost
+[00:12:27.600 --> 00:12:34.520]   on infrastructure, it will have no cost on EMTs, fire, police, schools, etc. It can go
+[00:12:34.520 --> 00:12:40.080]   on and on, road, sewer, water. So in the long run, you spend that money, it's like
+[00:12:40.080 --> 00:12:46.100]   a one-time deal. You buy that land and it's preserved into perpetuity. So I urge
+[00:12:46.100 --> 00:12:50.580]   everyone to understand that and please activate your friends and your neighbors
+[00:12:50.580 --> 00:12:52.420]   to vote in November.
+[00:12:52.740 --> 00:12:56.080]   And I hope the council, my team here,
+[00:12:56.200 --> 00:12:58.560]   that we understand the value of this
+[00:12:58.560 --> 00:13:00.940]   and we put this on the November ballot.
+[00:13:01.320 --> 00:13:01.820]   Thank you.
+[00:13:02.540 --> 00:13:05.040]   Anyone else wish to speak on this topic?
+[00:13:07.080 --> 00:13:08.180]   Yes, Mr. Prescott.
+[00:13:08.620 --> 00:13:10.160]   Yes, I'll be supporting this.
+[00:13:10.420 --> 00:13:11.660]   I think it's a good idea.
+[00:13:12.400 --> 00:13:14.680]   It's the only way we can get out of what we're in
+[00:13:14.680 --> 00:13:17.180]   is to preserve open space.
+[00:13:18.980 --> 00:13:29.320]   Would there be any type of restrictions on this, like we're only going to be buying private property or overage property or anything like that?
+[00:13:30.400 --> 00:13:32.960]   You can only buy property if people want to sell it.
+[00:13:33.340 --> 00:13:38.140]   So that's the land that we buy, the ones that are offered us to buy it.
+[00:13:39.240 --> 00:13:39.780]   Okay, thank you.
+[00:13:40.920 --> 00:13:46.760]   Okay, well, I agree, and I think that part of it, too, is the fact that it will be a referendum.
+[00:13:47.340 --> 00:13:50.980]   So it will be the people who will be speaking to us.
+[00:13:50.980 --> 00:13:57.740]   We are not just arbitrarily putting in something that is going to cost a few cents for each person.
+[00:13:57.860 --> 00:14:02.740]   We are asking you, the public, to support this as well.
+[00:14:02.940 --> 00:14:07.800]   So whatever the results come from that referendum will be what we go by.
+[00:14:07.940 --> 00:14:11.560]   So it is not something done just at a council level.
+[00:14:11.720 --> 00:14:20.540]   This is you, the people, helping us, hopefully, and helping each other come to, you know, help do this for the whole town and preserve.
+[00:14:21.120 --> 00:14:24.540]   Like she said, Anita said, we tried last time.
+[00:14:25.000 --> 00:14:26.600]   We had gotten quite a few signatures.
+[00:14:27.300 --> 00:14:29.380]   But unfortunately, people, and I get it.
+[00:14:29.460 --> 00:14:33.360]   You see it's an increase, and you're very troubled by it.
+[00:14:34.040 --> 00:14:38.040]   But this, I think, long term will be something well worth doing.
+[00:14:38.180 --> 00:14:39.740]   But again, it'll be up to the public.
+[00:14:40.140 --> 00:14:42.360]   So if you are in favor, which I hope you are,
+[00:14:42.680 --> 00:14:46.060]   you will then tell your friends and neighbors the same thing
+[00:14:46.060 --> 00:14:48.920]   since you come and you're involved in the sense of you're here,
+[00:14:49.220 --> 00:14:50.320]   you hear what goes on.
+[00:14:50.760 --> 00:14:52.100]   You can make your own decision,
+[00:14:52.100 --> 00:14:55.320]   but if you decide that this is something you can support,
+[00:14:55.480 --> 00:14:58.860]   that would be great, and we could do this just as a town.
+[00:14:59.340 --> 00:15:04.000]   That's the goal here, just for the town to be able to do something good
+[00:15:04.000 --> 00:15:07.280]   for everyone, period, no anywhere else.
+[00:15:07.840 --> 00:15:09.120]   Anybody else have a comment?
+[00:15:09.300 --> 00:15:09.980]   Mr. Atatua.
+[00:15:10.140 --> 00:15:15.580]   one thing real quick so what they do is they the the state is saying they're so compassionate
+[00:15:16.140 --> 00:15:23.500]   that it's affordable housing they should really say 20 affordable housing 80 is market value
+[00:15:23.500 --> 00:15:27.740]   so it's just fake news and that's why we're looking to preserve this town because all they
+[00:15:27.740 --> 00:15:30.620]   do is put a google map up and say you're going to build here and they don't care about the
+[00:15:30.620 --> 00:15:34.940]   infrastructure the roads the schools they're just telling you to do it this is our town
+[00:15:35.660 --> 00:15:43.340]   and we got to keep it ours so i'm definitely going to back it up a hundred percent
+[00:15:43.580 --> 00:15:44.620]   want a question to the
+[00:15:49.740 --> 00:15:53.340]   son there's something wrong with this microphone
+[00:15:53.980 --> 00:15:57.100]   people tell me they can't hear me i never hear i have that problem anywhere
+[00:15:59.420 --> 00:16:16.240]   If the referendum passes, who decides where the property is being bought from?
+[00:16:16.380 --> 00:16:17.780]   The committee or the council?
+[00:16:18.300 --> 00:16:22.600]   Well, you guys can probably speak better, but you have an open space advisory committee.
+[00:16:22.600 --> 00:16:31.680]   And typically, when advisory committees are in place, I think part of their function is to look at the township
+[00:16:31.680 --> 00:16:34.680]   and to see if areas that might be targeted for open space acquisition.
+[00:16:35.640 --> 00:16:43.540]   And then I think sometimes, not frequently, sometimes the township will get contacted and they ask the tenant to want to acquire it.
+[00:16:44.420 --> 00:16:50.440]   And then, so other times, it's just a matter of if there's pieces of property that, as elected officials,
+[00:16:50.440 --> 00:16:56.740]   So if you're all out in the community that you think might be a good piece to acquire, you can do it that way.
+[00:16:57.260 --> 00:16:58.940]   So there's multiple ways to do it.
+[00:17:01.160 --> 00:17:07.300]   Listen, in this day and age, you know, I think taxes, we're nuts.
+[00:17:08.040 --> 00:17:09.780]   But this isn't our, it's not our money.
+[00:17:10.560 --> 00:17:11.700]   Let them make the decision.
+[00:17:12.600 --> 00:17:13.760]   Let them make the decision.
+[00:17:14.260 --> 00:17:18.220]   This, you know, is on them and, you know, I'll be supporting it.
+[00:17:19.220 --> 00:17:22.200]   I don't know how successful we're going to be, but I support it.
+[00:17:23.720 --> 00:17:26.940]   It shouldn't matter that this would be across all party lines
+[00:17:26.940 --> 00:17:30.040]   because this is just preserving Ulbridge, you know,
+[00:17:30.080 --> 00:17:32.180]   and if we don't have the money, we can't do it.
+[00:17:32.220 --> 00:17:34.300]   So I think everyone should be on board for this.
+[00:17:34.360 --> 00:17:36.040]   I understand no one wants a tax increase,
+[00:17:36.040 --> 00:17:40.900]   but it's very minimal between $30 to $70 a year.
+[00:17:41.980 --> 00:17:44.800]   And if you could save land, it's definitely worth it.
+[00:17:44.800 --> 00:17:47.080]   Matching funds from the state and the county
+[00:17:47.080 --> 00:17:51.460]   because right now Councilwoman Sower said is we're paying the money in but
+[00:17:51.460 --> 00:17:55.280]   we're not getting it back so they're buying land all over so any little box
+[00:17:55.280 --> 00:17:58.900]   that we could preserve will be worth it
+[00:18:04.600 --> 00:18:08.920]   yeah I mean I think you typically we do and we did this before I don't know how
+[00:18:08.920 --> 00:18:14.480]   many years ago I had the resolution just a matter of I'm sorry I forgot what the
+[00:18:14.480 --> 00:18:18.500]   percentage, just let me know the tax. What was it? Three cents? Three cents per
+[00:18:18.500 --> 00:18:22.940]   hundred. And don't forget, the way the statute is, there's six or
+[00:18:22.940 --> 00:18:27.620]   seven different categories that the open space can be utilized for, not just
+[00:18:27.620 --> 00:18:35.060]   acquisition. Utilized for acquisition, maintenance, if you had long-term, if you
+[00:18:35.060 --> 00:18:40.040]   had debt in connection with acquisition, you can pay the debt service on that as
+[00:18:40.040 --> 00:18:47.000]   well. There's even they provided a Blue Acres provision a few years back that if
+[00:18:47.000 --> 00:18:50.600]   you had what you know properties on the water utilize that you're six or seven
+[00:18:50.600 --> 00:18:53.960]   off the top I had if I remember. So typically there's a ballot question it
+[00:18:53.960 --> 00:18:58.760]   says asking the voters to approve it the statute has the five or six different
+[00:18:58.760 --> 00:19:04.280]   purposes for which you can do it and then and assume it it it the other
+[00:19:04.280 --> 00:19:08.060]   question is right and I don't remember if last time if we had a sunset or not
+[00:19:08.060 --> 00:19:13.640]   provision. A lot of times, towns do have sunset provisions just because, I mean,
+[00:19:13.640 --> 00:19:17.240]   the idea of a tax, I guess they want to make sure it ends or not end. And then the
+[00:19:17.240 --> 00:19:21.380]   other thing, once, assume if it were to pass, one of the other steps you have to
+[00:19:21.380 --> 00:19:27.440]   do is annually, once you have the tax coming in, council then has to have a
+[00:19:27.440 --> 00:19:32.160]   public hearing for the allocation. So you would vote to see how you allocate the
+[00:19:32.160 --> 00:19:37.280]   funding once it's in your trust fund. Yeah, for the public. And then you would
+[00:19:37.280 --> 00:19:43.360]   just break it up and then again it depends on your depends on your what's
+[00:19:43.360 --> 00:19:49.380]   important now I mean the town does have open space already so you know with
+[00:19:49.380 --> 00:19:53.820]   respect to what you know acquisition would would be a primary target but to
+[00:19:53.820 --> 00:19:57.040]   the extent that you have existing open space you wouldn't be precluded from
+[00:19:57.040 --> 00:20:02.180]   using that for maintenance for those sites as well and/or improvements that's
+[00:20:02.180 --> 00:20:05.360]   the other thing we can do if you need to make improvements open space you can use
+[00:20:05.360 --> 00:20:09.620]   a tax for that as well so so I would based upon our ordinance what I would do
+[00:20:09.620 --> 00:20:16.580]   is take a vote for purposes of having my department draft a referendum question
+[00:20:16.580 --> 00:20:21.540]   to be placed on the November ballot and then I forgot the timing but it's
+[00:20:21.540 --> 00:20:30.920]   usually some time so I if madam president I would ask for that motion to
+[00:20:30.920 --> 00:20:35.360]   authorize the law department to proceed with drafting a ballot question
+[00:20:35.360 --> 00:20:42.140]   regarding open space for consideration by council by council vice president dr.
+[00:20:42.140 --> 00:20:55.580]   Greenberg that I like wait now it's we brought up all the property that's a bit
+[00:20:55.580 --> 00:21:01.740]   available in Old Bridge, would that change our numbers in the fair share?
+[00:21:02.920 --> 00:21:03.940]   Not this round, it will.
+[00:21:04.040 --> 00:21:04.620]   Not this round.
+[00:21:05.200 --> 00:21:06.080]   It could, yes.
+[00:21:06.520 --> 00:21:10.860]   One of the things that they consider, obviously, is deed-restricted properties.
+[00:21:11.400 --> 00:21:12.480]   So in future-
+[00:21:12.480 --> 00:21:14.960]   I mean, they wouldn't take it as a kind of circumvented way.
+[00:21:15.240 --> 00:21:18.800]   No, I mean, I think there's, look, there's always competing interests, right?
+[00:21:19.240 --> 00:21:21.740]   And obviously, you know, it's a legitimate concern.
+[00:21:22.400 --> 00:21:25.500]   You have your, you know, we're in the process of going through a fourth round plan.
+[00:21:25.580 --> 00:21:27.640]   So, you know, you're looking beyond that.
+[00:21:27.860 --> 00:21:32.560]   And it's not like it's not something that the town hasn't endeavored before.
+[00:21:32.800 --> 00:21:33.660]   So, they're continuing.
+[00:21:36.100 --> 00:21:38.460]   So, we had a motion by Council Vice President.
+[00:21:38.720 --> 00:21:39.600]   Who seconded?
+[00:21:40.900 --> 00:21:42.140]   Councilman Asatouli?
+[00:21:43.220 --> 00:21:43.740]   Roll call.
+[00:21:43.880 --> 00:21:44.920]   Councilman Asatouli?
+[00:21:45.060 --> 00:21:45.320]   Yes.
+[00:21:45.760 --> 00:21:46.740]   Councilman De Palma?
+[00:21:46.920 --> 00:21:47.120]   Yes.
+[00:21:47.460 --> 00:21:48.360]   Councilman Merwin?
+[00:21:48.480 --> 00:21:48.680]   Yes.
+[00:21:49.080 --> 00:21:50.080]   Councilman Paschetti?
+[00:21:50.300 --> 00:21:50.580]   Yes.
+[00:21:50.860 --> 00:21:51.860]   Councilman Von Stetten?
+[00:21:52.040 --> 00:21:52.340]   Yes.
+[00:21:52.480 --> 00:21:54.240]   Council Vice President Dr. Greenberg-Belli?
+[00:21:54.240 --> 00:21:55.060]   Yes, definitely.
+[00:21:55.440 --> 00:21:56.780]   And Council President, so are.
+[00:21:56.780 --> 00:21:57.400]   Yes, please.
+[00:21:57.540 --> 00:21:58.460]   Motion carries.
+[00:21:58.920 --> 00:21:59.640]   Thank you.
+[00:21:59.720 --> 00:22:04.140]   And thank you again, committee, for coming and all the support and all the hard work.
+[00:22:04.220 --> 00:22:05.160]   We appreciate it.
+[00:22:05.500 --> 00:22:06.720]   And I'm excited.
+[00:22:06.960 --> 00:22:10.840]   I think this is something we can do if we all work together, all of us.
+[00:22:11.020 --> 00:22:11.980]   So thank you again.
+[00:22:12.080 --> 00:22:12.900]   We appreciate it.
+[00:22:13.420 --> 00:22:15.760]   Okay, next will be our bill list.
+[00:22:17.000 --> 00:22:18.360]   Councilman Takama.
+[00:22:19.000 --> 00:22:21.860]   Bill list as of May 19, 2026.
+[00:22:22.640 --> 00:22:29.320]   Accounts payable, May 19, 2026, $28,073,578.29.
+[00:22:30.400 --> 00:22:36.640]   Payroll, May 8, 2026, $1,361,183.44.
+[00:22:37.640 --> 00:22:43.980]   And payroll overtime, May 8, 2026, $33,551.53.
+[00:22:44.400 --> 00:22:44.900]   And that is all.
+[00:22:45.160 --> 00:22:45.640]   Thank you.
+[00:22:45.760 --> 00:22:48.660]   Anna, can we have a break for the overtime, please?
+[00:22:48.960 --> 00:22:49.860]   Yes, thank you.
+[00:22:49.860 --> 00:22:52.960]   There was no major upticks in our May 8th payroll.
+[00:22:53.600 --> 00:23:04.460]   The sworn police overtime for that payroll was $21,048.22, deduct grants $3,472.42, deduct
+[00:23:04.460 --> 00:23:10.740]   ETO $6,566.16 for a total of $11,009.64.
+[00:23:11.280 --> 00:23:15.400]   We currently have three officers on light duty and two officers injured on duty.
+[00:23:15.860 --> 00:23:16.240]   Thank you.
+[00:23:16.400 --> 00:23:17.020]   Thank you, Anna.
+[00:23:17.300 --> 00:23:18.980]   Do I have a motion for the bill list?
+[00:23:19.400 --> 00:23:19.920]   Second.
+[00:23:20.540 --> 00:23:24.960]   Moved by Council Vice President Dr. Greenberg-Villay, second by Councilman Von Stetten.
+[00:23:25.480 --> 00:23:27.080]   Roll call, Councilman Asatouli.
+[00:23:27.240 --> 00:23:27.540]   Yes.
+[00:23:27.780 --> 00:23:28.740]   Councilman De Palma.
+[00:23:28.840 --> 00:23:29.120]   Yes.
+[00:23:29.560 --> 00:23:30.400]   Councilman Merwin.
+[00:23:31.320 --> 00:23:31.800]   Yes.
+[00:23:32.120 --> 00:23:33.080]   Councilman Paschetti.
+[00:23:33.340 --> 00:23:33.620]   Yes.
+[00:23:33.880 --> 00:23:34.840]   Councilman Von Stetten.
+[00:23:35.000 --> 00:23:35.280]   Yes.
+[00:23:35.500 --> 00:23:37.260]   Council Vice President Dr. Greenberg-Villay.
+[00:23:37.340 --> 00:23:37.600]   Yes.
+[00:23:37.760 --> 00:23:38.880]   Council President Sohar.
+[00:23:38.980 --> 00:23:39.240]   Yes.
+[00:23:39.340 --> 00:23:39.860]   Motion good.
+[00:23:40.300 --> 00:23:45.360]   Next will be ordinances for first reading, FR1, Ordinance of the Township of Old Bridge,
+[00:23:45.360 --> 00:23:53.980]   New Jersey amending chapter 273 of the township code entitled lunch wagons mobile do I have a
+[00:23:53.980 --> 00:24:04.740]   motion moved by council vice president second by councilman Asatouli local councilman Asatouli
+[00:24:04.740 --> 00:24:13.740]   yes councilman De Palma yes councilman Merwin yes councilman Paschetti no councilman Von Stetten
+[00:24:13.740 --> 00:24:21.020]   yes council vice president dr. Greenberg-Belli and council president Sohar yes public hearing set
+[00:24:21.020 --> 00:24:30.060]   for um sorry June 9th 2026 okay FR2 ordinance amending the code of the township of Oldbridge
+[00:24:30.060 --> 00:24:40.060]   specifically article 8 daycare program 160-30 fees for before and after school daycare program
+[00:24:40.060 --> 00:24:45.900]   do i have a motion moved by councilman von stetten second
+[00:24:47.980 --> 00:24:55.500]   councilman de palma roll call councilman asatouli yes councilman de palma councilman merwin yes
+[00:24:55.500 --> 00:25:01.100]   councilman paschetti yes councilman von stetten yes council vice president dr greenberg belly yes
+[00:25:01.100 --> 00:25:09.180]   and council president sohar yes public hearing set for june 9 2026. fr3 ordinance of the township
+[00:25:09.180 --> 00:25:18.100]   of Old Bridge, approving the financial agreement for BH Manzo Boulevard, Urban Renewal, LLC.
+[00:25:18.100 --> 00:25:19.100]   Do I have a motion?
+[00:25:19.100 --> 00:25:20.100]   Move it.
+[00:25:20.100 --> 00:25:23.700]   Moved by Council Vice President Dr. Greenberg-Belli, second.
+[00:25:23.700 --> 00:25:25.700]   Second by Councilman Asatouli.
+[00:25:25.700 --> 00:25:26.700]   Roll call.
+[00:25:26.700 --> 00:25:27.700]   Councilman Asatouli?
+[00:25:27.700 --> 00:25:28.700]   Yes.
+[00:25:28.700 --> 00:25:29.700]   Councilman De Palma?
+[00:25:29.700 --> 00:25:30.700]   Yes.
+[00:25:30.700 --> 00:25:31.700]   Councilman Merwin?
+[00:25:31.700 --> 00:25:32.700]   Yes.
+[00:25:32.700 --> 00:25:33.700]   Councilman Paschetti?
+[00:25:33.700 --> 00:25:34.700]   No.
+[00:25:34.700 --> 00:25:35.700]   Councilman Von Stetten?
+[00:25:35.700 --> 00:25:36.700]   Yes.
+[00:25:36.700 --> 00:25:37.700]   Council Vice President Dr. Greenberg-Belli?
+[00:25:37.700 --> 00:25:38.700]   Yes.
+[00:25:38.700 --> 00:25:44.040]   Council President Sohar. Yes. Public hearing set for June 9th, 2026. I'm going to be busy, huh?
+[00:25:44.280 --> 00:25:50.240]   Okay. FR4, Ordinance of the Township of Old Bridge in the County of Middlesex, New Jersey,
+[00:25:50.820 --> 00:26:02.540]   providing for a special emergency appropriation pursuant to NJSA.40A colon 4-53B in the amount
+[00:26:02.540 --> 00:26:10.160]   of $4 million for preparation of a complete program of re-evaluation of real property.
+[00:26:10.160 --> 00:26:11.420]   Do I have a motion?
+[00:26:11.420 --> 00:26:12.420]   Motion.
+[00:26:12.420 --> 00:26:13.420]   Second.
+[00:26:13.420 --> 00:26:16.920]   Moved by Councilman Asatouli, second by Councilman Von Stetton.
+[00:26:16.920 --> 00:26:17.920]   Roll call.
+[00:26:17.920 --> 00:26:18.920]   Councilman Asatouli?
+[00:26:18.920 --> 00:26:19.920]   Yes.
+[00:26:19.920 --> 00:26:20.920]   Councilman De Palma?
+[00:26:20.920 --> 00:26:21.920]   Yes.
+[00:26:21.920 --> 00:26:22.920]   Councilman Merwin?
+[00:26:22.920 --> 00:26:23.920]   Yes.
+[00:26:23.920 --> 00:26:24.920]   Councilman Paschetti?
+[00:26:24.920 --> 00:26:25.920]   Yes.
+[00:26:25.920 --> 00:26:26.920]   Councilman Von Stetton?
+[00:26:26.920 --> 00:26:27.920]   Yes.
+[00:26:27.920 --> 00:26:28.920]   Council Vice President Dr. Greenberg-Belli?
+[00:26:28.920 --> 00:26:29.920]   Yes.
+[00:26:29.920 --> 00:26:30.920]   Council President Sohar?
+[00:26:30.920 --> 00:26:31.920]   Yes.
+[00:26:31.920 --> 00:26:35.680]   - Public hearing set for June 9th, 2026.
+[00:26:35.680 --> 00:26:37.440]   - Next will be our consent agenda.
+[00:26:37.440 --> 00:26:39.000]   I'd like a motion and a second
+[00:26:39.000 --> 00:26:41.200]   and we'll go back for separations.
+[00:26:41.200 --> 00:26:42.500]   - Move it.
+[00:26:42.500 --> 00:26:44.960]   Moved by Council Vice President Dr. Greenberg-Belli,
+[00:26:44.960 --> 00:26:48.200]   second by Councilman Von Stetten.
+[00:26:48.200 --> 00:26:51.160]   Councilman Asatouli, any items for separation?
+[00:26:51.160 --> 00:26:52.300]   - Well, thank you, Kate.
+[00:26:52.300 --> 00:26:54.140]   - Councilman DePalma?
+[00:26:54.140 --> 00:26:55.100]   - C6.
+[00:26:55.100 --> 00:26:56.860]   - C6.
+[00:26:56.860 --> 00:26:57.980]   Councilman Merwin?
+[00:26:59.660 --> 00:27:00.880]   - C4, C5.
+[00:27:01.920 --> 00:27:04.920]   - Okay, Councilman Paskitti?
+[00:27:04.920 --> 00:27:05.680]   - C3.
+[00:27:08.600 --> 00:27:09.800]   - Councilman Von Stetten?
+[00:27:09.800 --> 00:27:10.800]   - None, thank you.
+[00:27:10.800 --> 00:27:13.040]   - Council Vice President Dr. Greenberg-Bellai?
+[00:27:13.040 --> 00:27:14.060]   - No, thank you.
+[00:27:14.060 --> 00:27:15.400]   - And Council President Sohar?
+[00:27:15.400 --> 00:27:16.420]   - No, thank you.
+[00:27:16.420 --> 00:27:18.680]   - Okay, we have a motion and a second
+[00:27:18.680 --> 00:27:23.360]   for the consent agenda with the removal of C3, C4,
+[00:27:23.360 --> 00:27:25.620]   C5, and C6.
+[00:27:25.620 --> 00:27:27.740]   Roll call, we already have one.
+[00:27:27.740 --> 00:27:28.800]   Councilman Asatouli?
+[00:27:28.800 --> 00:27:30.360]   - Councilman Asatouli?
+[00:27:30.360 --> 00:27:31.040]   - Yes.
+[00:27:31.040 --> 00:27:32.040]   - Councilman De Palma?
+[00:27:32.040 --> 00:27:33.040]   - Yes.
+[00:27:33.040 --> 00:27:34.040]   - Councilman Merwin?
+[00:27:34.040 --> 00:27:35.040]   - Yes.
+[00:27:35.040 --> 00:27:36.040]   - Councilman Paschetti?
+[00:27:36.040 --> 00:27:37.040]   - Yes.
+[00:27:37.040 --> 00:27:38.040]   - Councilman Von Stetten?
+[00:27:38.040 --> 00:27:39.040]   - Yes.
+[00:27:39.040 --> 00:27:40.040]   - Council Vice President Dr. Greenberg-Belli?
+[00:27:40.040 --> 00:27:41.040]   - Yes.
+[00:27:41.040 --> 00:27:42.040]   - And Council President Sohar?
+[00:27:42.040 --> 00:27:43.040]   - Yes.
+[00:27:43.040 --> 00:27:46.040]   Okay, next will be C3, Mr. Paschetti.
+[00:27:46.040 --> 00:27:53.040]   - Yes, I enjoy the GIS website that we have.
+[00:27:53.040 --> 00:27:59.040]   Unfortunately, it's very clunky, and it doesn't always work.
+[00:27:59.040 --> 00:28:07.040]   Is there some sort of quality control that we set?
+[00:28:07.340 --> 00:28:10.260]   Can anybody answer that on the GIS?
+[00:28:11.780 --> 00:28:14.080]   Yes, I'll have Nicole Shapiro.
+[00:28:14.800 --> 00:28:15.560]   Thank you.
+[00:28:15.760 --> 00:28:16.320]   Speak on that.
+[00:28:16.500 --> 00:28:16.920]   Thank you.
+[00:28:17.280 --> 00:28:18.660]   Good evening, Nicole.
+[00:28:24.420 --> 00:28:25.740]   Good evening, council.
+[00:28:25.740 --> 00:28:32.760]   the GIS that's on for tonight's council meeting for approval is apart from what's online that's
+[00:28:32.760 --> 00:28:40.920]   typically not GIS that's actually just our parcel layer that's created by our surveyors when they're
+[00:28:40.920 --> 00:28:46.700]   preparing the tax map we call it our rubber sheet that's how the lines come out for each property
+[00:28:46.700 --> 00:28:53.460]   the blocks and lots of the data that you see there is just a compilation and pulling source data from
+[00:28:53.460 --> 00:29:02.600]   our mod 4 tax system that along with the parcel data is just overlaid on top of an aerial imagery
+[00:29:02.600 --> 00:29:10.100]   truly it's not gis it's just an aerial mapping with some sort of information then gathered onto
+[00:29:10.100 --> 00:29:16.720]   it ignatius group is the one that had created that we were dealing with french imperillo on
+[00:29:16.720 --> 00:29:22.960]   the stormwater management component or the documentation for all our outfalls in town
+[00:29:22.960 --> 00:29:26.800]   that's associated with our stormwater permit with DEP.
+[00:29:27.400 --> 00:29:30.460]   So we started that process with them.
+[00:29:30.860 --> 00:29:33.160]   They created a watershed inventory map.
+[00:29:33.560 --> 00:29:35.100]   They had completed it for us,
+[00:29:35.200 --> 00:29:39.580]   and they geolocated every single one of our outfall structures.
+[00:29:40.100 --> 00:29:43.080]   That's great, but we could certainly expand on that.
+[00:29:43.580 --> 00:29:46.300]   We had, I don't know if you recall, a couple of years back,
+[00:29:46.300 --> 00:29:51.060]   we had gotten an NJDEP grant so that we could get a GPS unit
+[00:29:51.060 --> 00:29:55.660]   so we could locate any future outfalls in the future apart from this.
+[00:29:55.780 --> 00:29:58.860]   They had the big monumental task, and we're going to maintain that.
+[00:29:59.460 --> 00:30:02.420]   What they're going to do is they're going to teach us how to use that equipment.
+[00:30:03.380 --> 00:30:08.780]   We're going to host, then, a GIS system, which is going to be completely robust.
+[00:30:09.360 --> 00:30:13.900]   And what the goal is is to eventually take that as the first start.
+[00:30:14.040 --> 00:30:17.860]   For example, we now have located all our outfall structures.
+[00:30:17.860 --> 00:30:26.260]   but what's to say we can't develop a gis um data system that includes information for each of the
+[00:30:26.260 --> 00:30:31.460]   property for example you go to new york city department of buildings and you click on their
+[00:30:31.460 --> 00:30:36.220]   website and their gis information if you go directly to a property you could tell every
+[00:30:36.220 --> 00:30:42.260]   single permit that was applied for whether it's closed whether it's opened it sort of eliminates
+[00:30:42.260 --> 00:30:49.380]   the need for having all these Oprah's coming in right and then it then it takes a lot of the weight
+[00:30:49.380 --> 00:30:54.260]   off of our clerk's office and the departments from gathering all that information if we have
+[00:30:54.260 --> 00:31:00.580]   it in one central location this is just the start this is to help us with our ms4 permitting and
+[00:31:00.580 --> 00:31:07.300]   then in all these meetings with French and Perla we've had Ryan our IT manager in there along with
+[00:31:08.420 --> 00:31:14.740]   and involved in it just so we could see what we could use this going forward how can we then build
+[00:31:14.740 --> 00:31:21.220]   on this gis system that we're now establishing to then create this robust system where now we're
+[00:31:21.220 --> 00:31:27.460]   trying to eliminate all those over requests all right great thank you it seems like it's really
+[00:31:27.460 --> 00:31:32.340]   transparent it's like just like open it opens everything up kind of right
+[00:31:34.660 --> 00:31:40.820]   the the only way i mean we are transparent right but then you know everybody is really subject to
+[00:31:40.820 --> 00:31:45.380]   the 10-day period for us to go and dig and every single time we're stopping what we're doing and
+[00:31:45.380 --> 00:31:50.900]   we're digging for any of the information on these open requests it's nice to have one system where
+[00:31:50.900 --> 00:31:57.060]   we could locate everything and what's nice is a lot of the information especially from the past
+[00:31:57.060 --> 00:32:03.140]   is stored by block and lot on acu scan and so when we scan information we have it available to us by
+[00:32:03.140 --> 00:32:09.560]   block and lot it's a monumental task to have that then created as a date database
+[00:32:09.560 --> 00:32:15.460]   for GIS but we're looking to start somewhere Tom Summers our prior MIS
+[00:32:15.460 --> 00:32:20.840]   director had started the process with trying to go that route but but it only
+[00:32:20.840 --> 00:32:26.060]   went so far right he's not a software developer and he's not you know somebody
+[00:32:26.060 --> 00:32:30.140]   that could put that information together but he did go on our GIS and started
+[00:32:30.140 --> 00:32:36.500]   inputting addresses to help 9-1-1 he started to to open up that dialogue to
+[00:32:36.500 --> 00:32:54.200]   start that process yeah no other questions I'll move it I'll move it second
+[00:32:54.200 --> 00:32:58.960]   by Councilman Merwin, roll call, Councilman Asatouli.
+[00:32:58.960 --> 00:32:59.800]   - Yes.
+[00:32:59.800 --> 00:33:01.060]   - Councilman De Palma.
+[00:33:01.060 --> 00:33:01.900]   - Yes.
+[00:33:01.900 --> 00:33:03.260]   - Councilman Merwin.
+[00:33:03.260 --> 00:33:04.080]   - Yes.
+[00:33:04.080 --> 00:33:04.920]   - Councilman Paschetti.
+[00:33:04.920 --> 00:33:05.760]   - Yes.
+[00:33:05.760 --> 00:33:06.600]   - Councilman Von Stetten.
+[00:33:06.600 --> 00:33:07.440]   - Yes.
+[00:33:07.440 --> 00:33:08.280]   - Council Vice President Dr. Greenberg-Belli.
+[00:33:08.280 --> 00:33:09.120]   - Yes.
+[00:33:09.120 --> 00:33:09.960]   - And Council President Soho.
+[00:33:09.960 --> 00:33:10.780]   - Yes.
+[00:33:10.780 --> 00:33:11.620]   - Motion carries.
+[00:33:11.620 --> 00:33:15.460]   - Okay, next will be C-3, I'm sorry, C-4, Mr. Merwin.
+[00:33:15.460 --> 00:33:16.600]   - Yes.
+[00:33:16.600 --> 00:33:18.000]   - Nicole.
+[00:33:18.000 --> 00:33:20.600]   - Yep, Nicole, you left too soon.
+[00:33:20.600 --> 00:33:22.100]   - That's what I was trying to tell you.
+[00:33:24.200 --> 00:33:33.720]   this is the uh on down nicole i'm trying to save her a trip this is the ocean boulevard
+[00:33:33.720 --> 00:33:41.300]   phase two yeah um so we got what if we're awarded this we'll get what we'll have 1.7
+[00:33:41.300 --> 00:33:48.480]   i hope so right so what what is the plans of are we taking the concrete out or are you
+[00:33:48.480 --> 00:33:54.480]   look at her face so i i think you know fred the assistant townshipman and i had conversations
+[00:33:54.480 --> 00:33:58.560]   with it we were gung-ho in the first phase when i had submitted the application
+[00:33:58.560 --> 00:34:03.200]   i said we're taking out this concrete it's it's it's it's a nightmare it's going to be a nightmare
+[00:34:03.200 --> 00:34:07.880]   it's going to continually be a nightmare we we did have i think a grant application or something
+[00:34:07.880 --> 00:34:15.040]   going on on on ocean that we've done before um so i think it should be taken out because you know
+[00:34:15.040 --> 00:34:20.420]   you're mixing now blacktop with concrete and you know we're in the northeast so we freeze and we
+[00:34:20.420 --> 00:34:26.420]   thaw and you know there's problems there then i started to think about the utilities underneath
+[00:34:26.420 --> 00:34:32.940]   and i started to get concerns and fred started to get concerns and then what we did is on this
+[00:34:32.940 --> 00:34:41.920]   iteration we put in items for removal and items for um removing a small portion and repairing
+[00:34:41.920 --> 00:34:44.400]   and then putting a blacktop on top of it.
+[00:34:44.720 --> 00:34:47.400]   The purpose of that is to include the item.
+[00:34:47.800 --> 00:34:50.600]   If I don't include the item and I go back and I say,
+[00:34:50.600 --> 00:34:53.940]   okay, I want to remove the concrete
+[00:34:53.940 --> 00:34:55.900]   and that item isn't in this phase,
+[00:34:56.180 --> 00:34:57.920]   it's going to be non-participating.
+[00:34:58.360 --> 00:35:01.300]   So what I did was I put the two scenarios in there,
+[00:35:01.400 --> 00:35:04.280]   but I only included 40% removal
+[00:35:04.280 --> 00:35:06.420]   and then the rest just resurfacing
+[00:35:06.420 --> 00:35:10.220]   so that I have both those types of items in there.
+[00:35:10.740 --> 00:35:15.120]   And when we get out there, we can decide what we're really going to do.
+[00:35:15.180 --> 00:35:17.100]   We're probably going to need some course to see,
+[00:35:17.360 --> 00:35:20.820]   and we really need to have to locate where these utilities are.
+[00:35:21.000 --> 00:35:22.380]   Most of them are on the side.
+[00:35:22.800 --> 00:35:26.060]   Of course, in a concrete, but I think the sewers may be under the concrete.
+[00:35:26.620 --> 00:35:28.920]   The sewer is always in the center line of the roadway,
+[00:35:28.920 --> 00:35:31.300]   and so when you start ripping it up, you know,
+[00:35:31.380 --> 00:35:34.020]   I'm guessing on the depth of the concrete, too.
+[00:35:34.780 --> 00:35:39.920]   Pinder had done plans for this section where he only reconstructed
+[00:35:39.920 --> 00:35:42.160]   almost at the intersections
+[00:35:42.160 --> 00:35:44.200]   because those were the worst
+[00:35:44.200 --> 00:35:46.280]   parts and he guessed
+[00:35:46.280 --> 00:35:48.020]   at that time but when he was
+[00:35:48.020 --> 00:35:50.260]   reconstructed I don't know if he did
+[00:35:50.260 --> 00:35:52.180]   reconstruct because I don't
+[00:35:52.180 --> 00:35:53.620]   have somebody here that was
+[00:35:53.620 --> 00:35:56.140]   here at that time to tell me if he
+[00:35:56.140 --> 00:35:58.180]   truly reconstructed or did
+[00:35:58.180 --> 00:36:00.100]   he get there and say
+[00:36:00.100 --> 00:36:01.940]   forget it we're just going to resurface
+[00:36:01.940 --> 00:36:04.140]   we're going to mill out an X and put back
+[00:36:04.140 --> 00:36:06.160]   X so I just
+[00:36:06.160 --> 00:36:07.500]   measure something at the
+[00:36:07.500 --> 00:36:15.360]   Yeah, I mean, unfortunately, you're going to have to have some sort of expansion joints
+[00:36:15.360 --> 00:36:18.700]   every so often for contraction and expansion.
+[00:36:21.920 --> 00:36:23.420]   Ideally, I'd like to remove it.
+[00:36:23.880 --> 00:36:24.620]   I'm going to see.
+[00:36:25.300 --> 00:36:26.120]   We're going to get out there.
+[00:36:26.180 --> 00:36:26.840]   We're going to take a look.
+[00:36:26.920 --> 00:36:27.460]   We're going to see.
+[00:36:27.620 --> 00:36:31.860]   And then, really, those shoulders are very soft, so we're going to build them up a bit.
+[00:36:31.960 --> 00:36:33.140]   We're going to mill out what's there.
+[00:36:33.140 --> 00:36:37.460]   We're going to see what's underneath, and we're going to, you know, probably do it.
+[00:36:37.500 --> 00:36:42.600]   hefty shoulder on there too ideally I'd like to remove it I just don't know
+[00:36:42.600 --> 00:36:47.060]   what's there and and the plans that you know our prior assistant Township
+[00:36:47.060 --> 00:36:52.920]   engineer had prepared is very pictorial it doesn't show me that that he did
+[00:36:52.920 --> 00:37:04.680]   corings or he had information there you know we probably would know by fall but
+[00:37:04.680 --> 00:37:11.020]   We just had two interns start and I have somebody full-time starting on June 1st, and they're helping me with capital improvement projects
+[00:37:11.020 --> 00:37:17.800]   My goal is to try and start on the face one with our new hire and just carry that on
+[00:37:17.800 --> 00:37:19.800]   So what we do is you know
+[00:37:19.800 --> 00:37:26.300]   We put phase one and two in the same contract plans, but he has to do that first phase and those construction plans will take time
+[00:37:27.720 --> 00:37:29.720]   Yeah, we won't know until the fall
+[00:37:29.720 --> 00:37:35.340]   Listen, just the repairs that they've made since the last council meeting has made a difference.
+[00:37:35.440 --> 00:37:38.860]   Yeah, it's still tough, but it made a hell of a difference.
+[00:37:39.120 --> 00:37:42.460]   Yeah, DPW has been helping us out, you know, buying us time.
+[00:37:42.460 --> 00:37:49.400]   I mean, it's ideal for us to put both phases at the same time to get our bang for our buck and a better unit price on the tonnage.
+[00:37:50.240 --> 00:37:52.160]   It's a tough time to be buying asphalt.
+[00:37:53.780 --> 00:37:55.460]   We are going to get killed.
+[00:37:55.740 --> 00:38:00.600]   If you noticed, we have awarded some of our projects, but we haven't started.
+[00:38:01.180 --> 00:38:03.600]   For example, Princeton Road is a local aid project.
+[00:38:03.740 --> 00:38:07.240]   We have now delayed until the summer to see if the gas prices are getting better
+[00:38:07.240 --> 00:38:12.720]   because we bid it out and awarded it in December.
+[00:38:12.920 --> 00:38:18.000]   So we're holding out because we only put so much as a guess for fuel price
+[00:38:18.000 --> 00:38:20.020]   and asphalt adjustment for the index.
+[00:38:20.480 --> 00:38:24.000]   So if we do it now, we're going to get hit hard with an extra on that.
+[00:38:24.360 --> 00:38:27.200]   So if we wait a little bit to see if the gas prices come down,
+[00:38:27.340 --> 00:38:29.420]   historically in the summertime, they do go up.
+[00:38:29.880 --> 00:38:32.480]   But I'm hoping something happens, something shifts.
+[00:38:32.580 --> 00:38:36.120]   It can't go, I mean, I don't want to see it any higher than it is now.
+[00:38:37.240 --> 00:38:39.360]   So we're just trying to juggle that.
+[00:38:41.120 --> 00:38:46.660]   You've been focusing on this for a long time for the aid from the NJDOP.
+[00:38:47.040 --> 00:38:47.680]   When was that?
+[00:38:48.540 --> 00:38:49.940]   It was last year.
+[00:38:50.380 --> 00:38:51.360]   It's been a year.
+[00:38:51.540 --> 00:38:54.340]   Yeah, so we did it, but last year is,
+[00:38:54.360 --> 00:39:01.800]   fiscal year 26 this year is for fiscal year 27 but if i do it in the fall um contract plans and specs
+[00:39:01.800 --> 00:39:08.680]   we bid out we could um then award in 2027 and then have that all squared away yeah
+[00:39:09.480 --> 00:39:14.680]   same strategy we had done for throughout morton lane phase one and two phillips drive phase one
+[00:39:14.680 --> 00:39:19.080]   and two we just hold back until we're ready with something something a little bit bigger
+[00:39:21.000 --> 00:39:23.020]   How much did Throckmorton cost?
+[00:39:24.120 --> 00:39:25.040]   That's what I'm saying.
+[00:39:25.420 --> 00:39:27.520]   If we're only getting $1.7 million,
+[00:39:28.280 --> 00:39:30.160]   is that going to be enough to pay concrete out?
+[00:39:31.000 --> 00:39:32.400]   Oh, I think so, yeah.
+[00:39:32.660 --> 00:39:34.440]   But the Throckmorton cost is just for...
+[00:39:34.440 --> 00:39:35.920]   I hope DOT's not watching,
+[00:39:36.060 --> 00:39:37.860]   but we sort of pad the estimate
+[00:39:37.860 --> 00:39:39.520]   so that we know we have enough.
+[00:39:39.700 --> 00:39:40.780]   Yes, yeah.
+[00:39:41.280 --> 00:39:41.940]   No, it's enough.
+[00:39:51.000 --> 00:39:54.340]   No, no, no, no, no.
+[00:39:54.340 --> 00:39:55.340]   I don't think so.
+[00:40:00.800 --> 00:40:01.800]   I'll move it.
+[00:40:05.060 --> 00:40:06.480]   - Moved by Councilman Merwin,
+[00:40:06.480 --> 00:40:09.160]   second by Council Vice President Dr. Greenberg-Belli,
+[00:40:09.160 --> 00:40:10.780]   Councilman Assetulli.
+[00:40:10.780 --> 00:40:11.620]   - Yes.
+[00:40:11.620 --> 00:40:12.640]   - Councilman De Palma.
+[00:40:12.640 --> 00:40:13.480]   - Yes.
+[00:40:13.480 --> 00:40:14.320]   - Councilman Merwin.
+[00:40:14.320 --> 00:40:15.100]   - Yes.
+[00:40:15.100 --> 00:40:15.940]   - Councilman Paschetti.
+[00:40:15.940 --> 00:40:16.780]   - Yes.
+[00:40:16.780 --> 00:40:17.660]   - Councilman Von Stetten.
+[00:40:17.660 --> 00:40:18.500]   - Yes.
+[00:40:18.500 --> 00:40:20.160]   - Council Vice President Dr. Greenberg-Belli.
+[00:40:20.160 --> 00:40:21.000]   - Yes.
+[00:40:21.000 --> 00:40:36.520]   President Sohar. Phoenix Advisors LLC for financial advisor. They're raising at 15. What do they do?
+[00:40:39.880 --> 00:40:44.760]   So they assist us when we do all of our bonds and notes and stuff like that, but also they are
+[00:40:44.760 --> 00:40:48.760]   managing our financial agreements. So they send out the invoices for all that. They prepare all
+[00:40:48.760 --> 00:40:53.860]   those analysis for us so the jump shows those additional ones that we have gone
+[00:40:53.860 --> 00:41:05.380]   this year motion motion by councilman Merwin second by council vice president
+[00:41:05.380 --> 00:41:10.360]   Dr. Greenberg Belli roll call councilman Asatouli yes councilman De Palma yes
+[00:41:10.360 --> 00:41:15.700]   councilman Merwin yes councilman Paschetti yes councilman von Stetten yes
+[00:41:15.700 --> 00:41:22.700]   Council Vice President, Dr. Greenberg-Belli. Yes. And Council President, Sohar. Seven yeses.
+[00:41:22.700 --> 00:41:33.700]   The C6, Mr. De Palma. Yes. So I just wanted to separate this. I've gotten a number of calls from the folks that have noticed a lot of work going on at Vets Park.
+[00:41:33.700 --> 00:41:42.700]   So this is just additional work that's going on, right? This is fencing that will hopefully protect some of the new work that's happening down there.
+[00:41:42.700 --> 00:41:48.060]   You know, I just want to make sure that we're highlighting all parts of the town that we're doing work.
+[00:41:48.180 --> 00:41:50.620]   We talked about paving down in Ward 1.
+[00:41:50.760 --> 00:41:54.100]   We have recreation facilities out in Ward 6.
+[00:41:54.300 --> 00:41:56.540]   There's a number of things happening throughout town.
+[00:41:56.660 --> 00:42:02.100]   Just to make sure that folks are aware that we don't just focus on one or two different areas, right?
+[00:42:02.160 --> 00:42:03.780]   There's a lot of different areas that are happening.
+[00:42:04.000 --> 00:42:07.660]   That park has needed work for, Matt, a number of years.
+[00:42:07.820 --> 00:42:12.640]   We've done work in the past, and unfortunately, some bad things have happened.
+[00:42:12.700 --> 00:42:19.560]   there to the facility when we upgraded it, but now that we have put additional money
+[00:42:19.560 --> 00:42:24.840]   into it, this is further to protect and hopefully enhance that area and make it more usable
+[00:42:24.840 --> 00:42:26.000]   for all of our residents.
+[00:42:27.500 --> 00:42:29.880]   Anyone else have any more questions?
+[00:42:30.140 --> 00:42:30.520]   I'll move it.
+[00:42:31.160 --> 00:42:31.440]   Second.
+[00:42:31.980 --> 00:42:35.660]   Motion by Councilman De Palma, second by Councilman Merwin.
+[00:42:36.620 --> 00:42:37.140]   Roll call.
+[00:42:37.280 --> 00:42:38.300]   Councilman Asatouli?
+[00:42:38.380 --> 00:42:38.640]   Yes.
+[00:42:38.900 --> 00:42:39.880]   Councilman De Palma?
+[00:42:40.060 --> 00:42:40.320]   Yes.
+[00:42:40.660 --> 00:42:41.520]   Councilman Merwin?
+[00:42:41.520 --> 00:42:41.860]   Yes.
+[00:42:42.080 --> 00:42:43.020]   Councilman Paschetti.
+[00:42:43.160 --> 00:42:43.400]   Yes.
+[00:42:43.740 --> 00:42:44.760]   Councilman Von Stetten.
+[00:42:44.940 --> 00:42:45.220]   Yes.
+[00:42:45.420 --> 00:42:47.140]   Council Vice President Dr. Greenberg-Belli.
+[00:42:47.320 --> 00:42:47.600]   Yes.
+[00:42:47.740 --> 00:42:48.940]   Council President Sohar.
+[00:42:48.980 --> 00:42:49.200]   Yes.
+[00:42:49.340 --> 00:42:50.100]   Seven yeses.
+[00:42:51.000 --> 00:42:53.540]   Next will be report of our township clerk.
+[00:42:54.440 --> 00:43:01.100]   The only item I have, Council President, is to remind everyone to come and vote on June 2nd.
+[00:43:02.360 --> 00:43:04.820]   I was just going to ask you everything is in order.
+[00:43:04.920 --> 00:43:05.720]   Everything is in order.
+[00:43:05.920 --> 00:43:06.120]   We're good.
+[00:43:07.300 --> 00:43:10.080]   Polls open at 6 a.m. and close at 8 p.m.
+[00:43:10.600 --> 00:43:14.520]   If anybody has any questions on where they vote, you can always reach out to the clerk's
+[00:43:14.520 --> 00:43:18.740]   office, and we'll be more than happy to help you, direct you to the correct polling location.
+[00:43:19.780 --> 00:43:20.220]   Okay.
+[00:43:20.380 --> 00:43:21.400]   Thank you very much.
+[00:43:21.680 --> 00:43:22.780]   Report of the attorney.
+[00:43:23.500 --> 00:43:24.560]   Nothing for it, Madam President.
+[00:43:24.640 --> 00:43:25.020]   Thank you.
+[00:43:25.280 --> 00:43:25.680]   Okay.
+[00:43:26.520 --> 00:43:27.360]   Administrative report.
+[00:43:27.820 --> 00:43:28.500]   Thank you.
+[00:43:28.800 --> 00:43:29.340]   Bear with me.
+[00:43:29.380 --> 00:43:30.640]   It's a bit of a long one today.
+[00:43:31.780 --> 00:43:34.460]   Number one, annual Memorial Day Parade and Ceremony.
+[00:43:34.460 --> 00:43:38.840]   The Overwatch Township Memorial Day Parade will take place on Monday, May 25th at 9 a.m.
+[00:43:39.200 --> 00:43:41.900]   It will start at Memorial Elementary School on Eli Avenue
+[00:43:41.900 --> 00:43:44.980]   and will proceed down Lawrence Parkway towards the waterfront.
+[00:43:45.380 --> 00:43:48.880]   It will cross over Route 35 and continue around Shoreland Circle
+[00:43:48.880 --> 00:43:52.960]   and will conclude at Memorial Park in front of the Lawrence Harbor Fire Company
+[00:43:52.960 --> 00:43:54.840]   and Lawrence Harbor First Aid Building.
+[00:43:55.440 --> 00:44:00.800]   This year's Grand Marshal is Joseph Schaeferon, Private First Class U.S. Army.
+[00:44:00.800 --> 00:44:04.480]   For more information, please visit our website at oldbridge.com slash recreation
+[00:44:04.480 --> 00:44:08.780]   or call the Parks and Recreation Department at 732-721.
+[00:44:09.200 --> 00:44:14.380]   five six zero zero extension four nine nine nine i do want to add that it does look like we might
+[00:44:14.380 --> 00:44:19.580]   be getting rain on monday um if that is the case we do have some contingency plan to move at least
+[00:44:19.580 --> 00:44:24.500]   the ceremony indoors we can't move the parade indoor um but that will all be announced on our
+[00:44:24.500 --> 00:44:30.820]   social medias and things like that over the weekend if changes occur also while i'm at it i did not
+[00:44:30.820 --> 00:44:36.460]   add this we are having a um ceremony a re-playing ceremony on thursday morning here at our silver
+[00:44:36.460 --> 00:44:42.440]   lining center, so please stop by. I believe that the ceremony starts at 10 a.m., so if you're able
+[00:44:42.440 --> 00:44:47.280]   to come by, please stop by the senior center on Thursday morning for our wreath laying at our
+[00:44:47.280 --> 00:44:53.180]   memorial. Number two, Township Spray Park. Come cool off and make a splash. The Township Spray
+[00:44:53.180 --> 00:44:58.980]   Park at Cattrall Farm Park will open for the season on Friday, May 22, 2026. It will be open
+[00:44:58.980 --> 00:45:04.180]   daily through Labor Day from 10 a.m. to 7 p.m. For more information, please visit our website at
+[00:45:04.180 --> 00:45:12.780]   obridge.com recreation or call the parks and recreation department at 732-721-5600 extension
+[00:45:12.780 --> 00:45:18.660]   4999 i do want to put this out there because this happened to us unfortunately a couple times last
+[00:45:18.660 --> 00:45:24.160]   season if you get there at 10 and the water does not come on 99 sure that there was probably a
+[00:45:24.160 --> 00:45:29.360]   powder outage in the area and because of safety reasons it will not turn itself the system does
+[00:45:29.360 --> 00:45:34.700]   not turn itself back on. If that happens, call our recreation line. They'll come out right away.
+[00:45:35.080 --> 00:45:38.800]   95% of the time, we know there was an outage because it's on the same line as the township,
+[00:45:38.900 --> 00:45:43.240]   so we'll try to get there beforehand, but that's usually what happens. Please don't call the
+[00:45:43.240 --> 00:45:47.380]   police department. I know that happened a couple times last year. Just call recreation. We'll take
+[00:45:47.380 --> 00:45:53.840]   care of it. EMS Week. In recognition of EMS Week, the township would like to extend its sincere
+[00:45:53.840 --> 00:45:59.120]   appreciation and gratitude to all of our EMS professionals and volunteers for their
+[00:45:59.120 --> 00:46:04.500]   dedication, compassion, and commitment to serving the Old Bridge community. We are thankful for the
+[00:46:04.500 --> 00:46:10.840]   continued service of volunteer EMS members whose selfless efforts alongside paid EMS personnel play
+[00:46:10.840 --> 00:46:15.480]   a critical role in protecting the health and safety of our resident each and every day. Their
+[00:46:15.480 --> 00:46:20.260]   professionalism, sacrifice, and willingness to respond during emergencies do not go unnoticed
+[00:46:20.260 --> 00:46:27.020]   and we thank them for all they do for our township. At this time I'll be closing my report by providing
+[00:46:27.020 --> 00:46:31.180]   an update on current and upcoming projects a few things that have already been touched on by
+[00:46:31.180 --> 00:46:35.840]   councilman De Palma and councilman Merwin. At Veterans Park seven significant improvements
+[00:46:35.840 --> 00:46:41.420]   are underway to enhance recreational opportunities for our residents. The projects going on at Vets
+[00:46:41.420 --> 00:46:47.340]   Park include the renovation of new of our current baseball and softball fields as well as the
+[00:46:47.340 --> 00:46:51.860]   renovation of the existing tennis courts which will now include one tennis court and two pickleball
+[00:46:51.860 --> 00:46:57.640]   courts in response to requests from neighborhood residents. Additional upgrades include renovations
+[00:46:57.640 --> 00:47:02.520]   and fresh paint to the handball wall along with new fencing surrounding the tennis courts,
+[00:47:02.860 --> 00:47:07.080]   basketball courts, and handball area. This will keep some of the issues that we were having with
+[00:47:07.080 --> 00:47:13.520]   people taking ATVs and different things like that and even vehicles onto those courts. So putting
+[00:47:13.520 --> 00:47:18.720]   the fencing will hopefully deter all of that. If it doesn't, that means somebody went through the
+[00:47:18.720 --> 00:47:23.500]   fence, so that's a different issue. The township is also hopeful to move forward with paving
+[00:47:23.500 --> 00:47:29.020]   the entire parking lot later this fall. This project has been a truly collaborative effort
+[00:47:29.020 --> 00:47:33.420]   where our Department of Public Works employees assisting by removing old fencing and trimming
+[00:47:33.420 --> 00:47:39.460]   back dead tree branches while our Parks Department has completed restoration and painting work on the
+[00:47:39.460 --> 00:47:44.880]   handball wall. The Department of Public Works, as Councilman Merwin mentioned and Nicole Shapiro
+[00:47:44.880 --> 00:47:50.600]   mention is also continuing roadway rehab efforts on Ocean Boulevard. Milling and paving operations
+[00:47:50.600 --> 00:47:55.380]   on the one side of the roadway have been completed with work on the remaining set anticipated to be
+[00:47:55.380 --> 00:48:00.000]   finished within the next two weeks. As previously mentioned, we have received grant funding for
+[00:48:00.000 --> 00:48:03.980]   reconstruction of half of Ocean Boulevard and are currently applying for more funding for the
+[00:48:03.980 --> 00:48:08.880]   other half, as you saw this evening. The Township is pleased to announce that Old Bridge has been
+[00:48:08.880 --> 00:48:13.580]   awarded funding to the New Jersey Clean Communities Grant Program once again, part of a statewide
+[00:48:13.580 --> 00:48:18.320]   initiative supporting litter removal, beautification, and environmental cleanup efforts throughout New
+[00:48:18.320 --> 00:48:22.980]   Jersey. The grant funding will assist the township in continuing its community cleanup initiatives,
+[00:48:23.460 --> 00:48:29.220]   maintaining public spaces, support litter enforcement and education efforts, and help
+[00:48:29.220 --> 00:48:33.760]   keep Old Bridge clean and environmentally responsible. Old Bridge was awarded approximately
+[00:48:33.760 --> 00:48:39.880]   $146,000 through the program as part of the more than $25 million distributed statewide to all
+[00:48:39.880 --> 00:48:45.680]   municipalities. This was the third highest award in Middlesex County. The police department continues
+[00:48:45.680 --> 00:48:51.000]   to focus on public safety enhancements and community engagement initiatives. The department
+[00:48:51.000 --> 00:48:55.180]   is in the process of expanding and modernizing its vehicle fleet with the ordering of five new
+[00:48:55.180 --> 00:49:01.040]   vehicles, as you saw in tonight's consent agenda. Also, officers and staff are actively preparing
+[00:49:01.040 --> 00:49:07.080]   for this year's National Night Out event to be held in August. The township is also working,
+[00:49:07.080 --> 00:49:12.380]   as you may have seen when you came to the complex today, on the installation of our veteran banners
+[00:49:12.380 --> 00:49:17.380]   throughout the community to honor and recognize those who have served our country. Banners will
+[00:49:17.380 --> 00:49:23.160]   be displayed at the municipal complex, including along Pearl Harbor Way, where we honor those
+[00:49:23.160 --> 00:49:28.280]   killed in action, as well as Menino Park, Veterans Park, and Lawrence Harbor Park. As you know, we
+[00:49:28.280 --> 00:49:33.740]   started the program last year. We had about 25 banners last year. We have almost close to 80 now.
+[00:49:34.280 --> 00:49:36.660]   And because of that, we decided to expand out.
+[00:49:37.140 --> 00:49:40.800]   So we wanted to honor those killing actions right here in the complex
+[00:49:40.800 --> 00:49:44.780]   and then added some other new banners in the area.
+[00:49:44.960 --> 00:49:47.480]   And then what we did is if you had a banner last year,
+[00:49:47.640 --> 00:49:51.220]   we put you in the area where you potentially grew up, live, things like that.
+[00:49:51.340 --> 00:49:54.200]   So I think it's a nice touch if you're still in those areas,
+[00:49:54.200 --> 00:49:57.660]   you're able to go to Vets Park and see the banner of your loved ones and things like that.
+[00:49:57.740 --> 00:50:01.020]   So all of that will be completed before Memorial Day.
+[00:50:02.340 --> 00:50:15.400]   The township is proud to recognize our building department employee, James Mazur, for being named the 2026 Electrical Inspector of the Year by the Municipal Electrical Inspectors Association and the New Jersey Department of Community Affairs.
+[00:50:15.400 --> 00:50:26.980]   This prestigious statewide recognition highlights Mr. Mazur's professionalism, technical expertise, and dedication to ensuring public safety through court enforcement and inspections within the township of Ulbridge.
+[00:50:27.460 --> 00:50:29.340]   The administrations congratulate James
+[00:50:29.340 --> 00:50:30.640]   on this well-deserved honor
+[00:50:30.640 --> 00:50:32.260]   and thank him for his continued service
+[00:50:32.260 --> 00:50:34.020]   to the residents of Old Bridge.
+[00:50:34.020 --> 00:50:36.480]   And finally, as I mentioned in our last meeting,
+[00:50:36.480 --> 00:50:37.820]   the township is proud to partner
+[00:50:37.820 --> 00:50:39.420]   with the Old Bridge Township Public Schools
+[00:50:39.420 --> 00:50:42.640]   on the upcoming America 250 community celebration,
+[00:50:43.840 --> 00:50:46.120]   celebrating America's 250th birthday.
+[00:50:46.120 --> 00:50:49.220]   The event will take place on July 18, 2026
+[00:50:49.220 --> 00:50:52.080]   from 12:00 p.m. to 4:00 p.m. at Cottrell Farm Park
+[00:50:52.080 --> 00:50:54.840]   with a reindeer of July 19, 2026.
+[00:50:54.840 --> 00:50:57.140]   The celebration will feature patriotic artwork
+[00:50:57.140 --> 00:51:00.260]   from Obert Township students, colonial games,
+[00:51:00.260 --> 00:51:01.860]   an opportunity for attendees to sign
+[00:51:01.860 --> 00:51:03.440]   their own Declaration of Independence,
+[00:51:03.440 --> 00:51:06.560]   as well as food, music, and family-friendly activities
+[00:51:06.560 --> 00:51:07.880]   for the community.
+[00:51:07.880 --> 00:51:10.080]   Thank you for bearing with me through this long report.
+[00:51:10.080 --> 00:51:11.700]   I think that it's important to highlight
+[00:51:11.700 --> 00:51:13.240]   a lot of the things that we've had going on.
+[00:51:13.240 --> 00:51:14.940]   We're almost halfway through the year.
+[00:51:14.940 --> 00:51:16.400]   There's a lot more going.
+[00:51:16.400 --> 00:51:18.460]   Every single one of our departments are involved
+[00:51:18.460 --> 00:51:19.300]   in everything we do.
+[00:51:19.300 --> 00:51:21.560]   Our engineering department helps us put out
+[00:51:21.560 --> 00:51:23.340]   these big projects that we're doing.
+[00:51:23.340 --> 00:51:24.820]   Finance cuts the checks.
+[00:51:25.900 --> 00:51:27.600]   So it's really a big team effort,
+[00:51:27.600 --> 00:51:29.240]   but I wanted to highlight some of these things
+[00:51:29.240 --> 00:51:30.660]   and I'll continue to highlight more
+[00:51:30.660 --> 00:51:32.280]   as we do more throughout the summer.
+[00:51:32.280 --> 00:51:33.120]   Thank you.
+[00:51:55.900 --> 00:52:06.740]   Mr. De Palma is my father and then would be my older brother, so Eric's fine.
+[00:52:06.740 --> 00:52:07.740]   Not that old yet.
+[00:52:07.740 --> 00:52:14.260]   Anna, I know it's not on this report and the bridge on Route 516, I know we gave the update
+[00:52:14.260 --> 00:52:15.260]   last time.
+[00:52:15.260 --> 00:52:16.260]   Do you have an update for it now?
+[00:52:16.260 --> 00:52:20.320]   Yes, Nicole Shapiro has been in touch with Anthony from the county to get an update.
+[00:52:20.320 --> 00:52:25.580]   I believe he is hopeful that they will be concluding the project by Thursday and demobilizing
+[00:52:25.580 --> 00:52:29.840]   on friday weather permitting so far knock on wood the weather's been okay except that it's been hot
+[00:52:29.840 --> 00:52:34.260]   um but they seem to be on target with that deadline as you know they also did work on
+[00:52:34.260 --> 00:52:37.800]   control road and coordinated that with us i know it was a lot of stuff but we wanted to get all
+[00:52:37.800 --> 00:52:42.740]   these things done before the kids were off for the summer um and things like that so uh that
+[00:52:42.740 --> 00:52:48.780]   will be uh concluding this week as well and we'll be sending out a you know facebook posts and and
+[00:52:48.780 --> 00:52:52.160]   website posts to to alert people that it's been reopened
+[00:52:52.160 --> 00:53:06.560]   we appreciate there's so many great things that that everybody's attended thank you
+[00:53:11.440 --> 00:53:14.320]   okay can we have a motion to accept the administrator's report
+[00:53:15.040 --> 00:53:19.760]   okay council vice president dr greenberg belli second by councilman de palma
+[00:53:20.480 --> 00:53:26.960]   Roll call. Councilman Pastouli. Yes. Councilman De Palma. Yes. Councilman Merwin. Yes. Councilman
+[00:53:26.960 --> 00:53:31.600]   Paschetti. Yes. Councilman Von Stetten. Yes. Council Vice President Dr. Greenberg-Belli. Yes.
+[00:53:31.600 --> 00:53:38.640]   And Council President Sohar. Yes. Seven yeses. Okay. Next we will do um public comment on any
+[00:53:38.640 --> 00:53:44.080]   subject matter for a maximum period of three minutes. The public comment portion of our meeting
+[00:53:44.080 --> 00:53:48.320]   is to allow the public to bring to the council's attention their concerns and comments. This section
+[00:53:48.320 --> 00:53:51.980]   is open for any topic or items on the consent agenda
+[00:53:51.980 --> 00:53:55.760]   in accordance with NJSA 10:4-12a
+[00:53:55.760 --> 00:53:57.540]   and the Old Bridge Rules of Council.
+[00:53:57.900 --> 00:53:59.940]   The council asks the public to limit their comments
+[00:53:59.940 --> 00:54:01.180]   to three minutes or less.
+[00:54:01.520 --> 00:54:03.180]   Only one member of the public shall approach
+[00:54:03.180 --> 00:54:04.740]   to speak to council at a time.
+[00:54:05.160 --> 00:54:06.760]   The council will respect the public's time
+[00:54:06.760 --> 00:54:08.020]   by refraining from any comment
+[00:54:08.020 --> 00:54:10.160]   until the speaker has finished with their allotted time.
+[00:54:10.580 --> 00:54:12.880]   It should be further noted that the public comment portion
+[00:54:12.880 --> 00:54:14.280]   of our meeting is not structured
+[00:54:14.280 --> 00:54:15.920]   as a question and answer session.
+[00:54:16.300 --> 00:54:17.840]   If a member of the public has questions,
+[00:54:17.840 --> 00:54:21.760]   they seek answers to an appointment can be made with the corresponding department's office during
+[00:54:21.760 --> 00:54:25.840]   regular fitness hours the county clerk will regulate the time during the comment portion
+[00:54:25.840 --> 00:54:32.240]   of our meeting as you approach the microphone please state your name no addresses steve calagira
+[00:54:32.240 --> 00:54:38.560]   old bridge um nice job on the open space stuff i'm definitely going to support that i think
+[00:54:38.560 --> 00:54:44.080]   everybody should and you said maybe 90 bucks a year even at like two or 300 bucks a year that's
+[00:54:44.080 --> 00:54:50.440]   one of the few that I think that's like you look forward to paying. So on another
+[00:54:50.440 --> 00:54:54.340]   note, it's not so much a comment but just to see if you guys would have
+[00:54:54.340 --> 00:54:58.900]   interest in looking at this or whatever. There's a couple of municipalities that I
+[00:54:58.900 --> 00:55:03.760]   came across. One was Princeton, I forget the others. They had twin resolutions that
+[00:55:03.760 --> 00:55:08.020]   their councils passed. One was condemning and combating Islamophobia and the other
+[00:55:08.020 --> 00:55:13.540]   one was condemning and combating anti-semitism. So I drafted it, I took it
+[00:55:13.540 --> 00:55:19.120]   from those other townships it's you know legal for form and all of that so I think it'd be nice
+[00:55:19.120 --> 00:55:23.320]   to see something with nine co-sponsors everybody would like to see that but you know do what you
+[00:55:23.320 --> 00:55:36.880]   guys want with it take it for just take it copy it what good evening good evening good evening
+[00:55:36.880 --> 00:55:43.200]   respected members of council the mayor township officials thank you so very much for everything
+[00:55:43.200 --> 00:55:50.060]   that you do. My name is Freshta Tayyip, resident of Old Bridge. I am truly disheartened that there
+[00:55:50.060 --> 00:55:57.320]   was no moment of silence tonight for the fallen heroes named Amin, Mansour, and Nader of yesterday's
+[00:55:57.320 --> 00:56:03.200]   mass shooting tragedy in San Diego. For the innocent people whose lives were stolen in acts
+[00:56:03.200 --> 00:56:08.780]   of domestic terror. For the families left shattered by violence. For the communities forced to grieve
+[00:56:08.780 --> 00:56:10.640]   while also defending their humanity.
+[00:56:11.340 --> 00:56:14.820]   Yet somehow, when individuals who built careers on division
+[00:56:14.820 --> 00:56:19.840]   and inflammatory hate rhetoric pass away, such as Charlie Kirk,
+[00:56:20.320 --> 00:56:23.060]   entire council meetings are dedicated to honoring them.
+[00:56:23.620 --> 00:56:29.840]   That contradiction should force all of us to reflect on what and who we choose to value publicly.
+[00:56:30.020 --> 00:56:33.200]   Because rhetoric matters. Words matter.
+[00:56:33.740 --> 00:56:37.240]   The language that comes out of Washington does not stay in Washington.
+[00:56:37.880 --> 00:56:43.620]   It reaches our neighborhoods, our schools, our workplaces, and our houses of worship.
+[00:56:44.300 --> 00:56:47.980]   And what we are hearing from elected officials in this country is dangerous.
+[00:56:48.580 --> 00:56:50.920]   Representative Andrew Ogles declared,
+[00:56:51.440 --> 00:56:54.720]   Muslims don't belong in American society. Pluralism is a lie.
+[00:56:55.160 --> 00:57:00.560]   Representative Randy Fine said the choice between dogs and Muslims is not a difficult one,
+[00:57:00.560 --> 00:57:04.900]   while also calling for the deportation of all Muslims from the United States.
+[00:57:05.480 --> 00:57:07.520]   Senator Tommy Tuberville posted,
+[00:57:07.860 --> 00:57:10.580]   the enemy is inside the gates alongside imagery
+[00:57:10.580 --> 00:57:14.600]   connecting the September 11 attacks to Muslim New Yorkers.
+[00:57:14.940 --> 00:57:17.340]   This is not abstract political discourse.
+[00:57:17.340 --> 00:57:20.440]   This is the normalization of dehumanization.
+[00:57:21.000 --> 00:57:23.580]   Muslim Americans are being harassed at work,
+[00:57:24.200 --> 00:57:27.200]   threatened outside mosques, and targeted in schools.
+[00:57:27.740 --> 00:57:29.060]   Families are living with fear,
+[00:57:29.260 --> 00:57:30.960]   not because of anything they've done,
+[00:57:31.300 --> 00:57:33.840]   but because public figures have normalized suspicion
+[00:57:33.840 --> 00:57:39.540]   and hostility toward entire communities, and we cannot pretend these incidents exist in isolation.
+[00:57:40.260 --> 00:57:46.200]   The tragedy in San Diego was not random. It was the direct line between dehumanizing political
+[00:57:46.200 --> 00:57:52.660]   language and real-world violence. When people are constantly told that certain groups are dangerous,
+[00:57:53.220 --> 00:57:58.360]   un-American, or undeserving of belonging, eventually someone acts on the hatred.
+[00:57:58.360 --> 00:58:21.280]   This council has a choice today. It can choose to be explicit. Explicit that Old Bridge does not tolerate hate, intimidation, or religious bigotry. Explicit that Muslim residents belong here fully and equally. Explicit that every resident, regardless of race, religion, creed, orientation, or identity, deserves safety and dignity.
+[00:58:21.440 --> 00:58:23.900]   Because empty outrage is not enough.
+[00:58:24.120 --> 00:58:25.900]   Social media posts are not enough.
+[00:58:26.360 --> 00:58:28.060]   Generic condolences are easy.
+[00:58:28.420 --> 00:58:30.240]   But a formal statement of solidarity,
+[00:58:30.740 --> 00:58:34.100]   one that clearly rejects hate like the other towns around us have done
+[00:58:34.100 --> 00:58:37.620]   and how Steve has proposed and will give you a copy of,
+[00:58:37.920 --> 00:58:38.600]   Carrie Waite.
+[00:58:39.180 --> 00:58:40.580]   It tells residents...
+[00:58:40.580 --> 00:58:41.040]   Sorry.
+[00:58:41.500 --> 00:58:41.860]   That's okay.
+[00:58:42.120 --> 00:58:42.840]   Thank you so much.
+[00:58:43.300 --> 00:58:44.040]   Thank you for your time.
+[00:58:44.860 --> 00:58:45.900]   Madam Chair, please.
+[00:58:46.180 --> 00:58:46.420]   Yes.
+[00:58:47.060 --> 00:58:48.820]   We need to direct the clerk's office.
+[00:58:50.340 --> 00:58:55.700]   oh yeah definitely that's why I said to him to give them to us absolutely
+[00:59:02.940 --> 00:59:10.020]   good evening good evening my name is Patricia Silvestri I'm a resident of
+[00:59:10.020 --> 00:59:16.260]   Old Bridge last meeting this council passed a resolution in support of
+[00:59:16.260 --> 00:59:25.680]   Assembly Bill 4750. Tonight I want to talk about Senate Bill 1807 because I
+[00:59:25.680 --> 00:59:33.840]   think that it addresses something that A 4750 does not. A 4750 is a
+[00:59:33.840 --> 00:59:43.620]   one-time state appropriation to help absorb rising costs. S 1807 addresses
+[00:59:43.620 --> 00:59:50.040]   why the costs keep falling on us in the first place right now under New Jersey
+[00:59:50.040 --> 00:59:55.620]   law when a municipality approves a pilot agreement the school district gets
+[00:59:55.620 --> 01:00:03.620]   nothing not a dollar the town collects the revenue the developer the developer
+[01:00:03.620 --> 01:00:09.060]   gets the tax break and the school district and by extension every home
+[01:00:09.060 --> 01:00:15.060]   owner in Old Bridge picks up the tab this town has approved development deals
+[01:00:15.060 --> 01:00:21.480]   that cut our school district out of the revenue our school tax levy has gone up
+[01:00:21.480 --> 01:00:29.560]   nearly 20 percent in two years the two facts are not disconnected s 1807
+[01:00:29.560 --> 01:00:35.040]   requires municipalities to share pilot revenue with their school districts it
+[01:00:35.040 --> 01:00:40.500]   doesn't kill development it should it's just says that if a town makes a deal
+[01:00:40.500 --> 01:00:46.200]   that affects schools the schools should be a part of it I urge this council to
+[01:00:46.200 --> 01:00:54.660]   go on record in support of s 1 18 07 and I thank you
+[01:01:01.500 --> 01:01:08.040]   Hi, Jill DeCaro, Old Bridge, and I'm also the chairwoman of the Old Bridge
+[01:01:08.040 --> 01:01:12.460]   Democratic County Committee, and the reason that I say that is because back
+[01:01:12.460 --> 01:01:17.680]   at the April meeting, Councilman von Stenten, you mentioned me and said that
+[01:01:17.680 --> 01:01:24.940]   you had hoped that I would support the Assembly Bill 4750. This is a bill that
+[01:01:24.940 --> 01:01:30.180]   I looked it up, and so this is a bill that would appropriate up to 50 million
+[01:01:30.180 --> 01:01:35.560]   dollars to certain school districts facing significant tax levy increases
+[01:01:35.560 --> 01:01:41.800]   tied to health care costs. And from the perspective of an Old Bridge taxpayer, I
+[01:01:41.800 --> 01:01:47.480]   don't object to the intent of the bill at all. I understand the pressure that our
+[01:01:47.480 --> 01:01:52.260]   schools are under and I recognize that rising health care costs are a real
+[01:01:52.260 --> 01:01:58.740]   issue. But I just need a little bit of clarity. The bill states that the money
+[01:01:58.740 --> 01:02:07.400]   would come from the property tax release fund so my question is what impact does that have
+[01:02:07.400 --> 01:02:16.780]   elsewhere in the state budget and is this a sustainable solution or a one-time fix so um
+[01:02:16.780 --> 01:02:23.620]   I'd be happy to have that conversation with you after um until I better understand that I I can't
+[01:02:23.620 --> 01:02:29.920]   I fully and I fully support it but I am absolutely open to learning more but and
+[01:02:29.920 --> 01:02:34.900]   separately as has been mentioned just before me I'd like to talk about the
+[01:02:34.900 --> 01:02:41.380]   Senate bill 1807 which deals with the pilot agreements this bill requires the
+[01:02:41.380 --> 01:02:45.760]   municipalities entering certain pilot agreements to share a portion of the
+[01:02:45.760 --> 01:02:50.300]   revenue with the school district unless there's another agreement in place to
+[01:02:50.300 --> 01:02:56.860]   directly support school projects this is something i raised when i was serving on council because to
+[01:02:56.860 --> 01:03:03.660]   me it just simply makes sense it has worked in east brunswick woodbridge and south amboy to my
+[01:03:03.660 --> 01:03:08.060]   that i know off the top of my head so i know we can make it work here in old bridge
+[01:03:09.180 --> 01:03:15.420]   the bottom line is old bridge taxpayers receive one tax bill we don't experience municipal taxes
+[01:03:15.420 --> 01:03:20.780]   and school taxes as separate problems we experience them as one household burden
+[01:03:21.820 --> 01:03:33.340]   that's why i believe s 1807 deserves support and assembly 4750 and s senate 1807 are actually two
+[01:03:33.340 --> 01:03:38.540]   different bills and both actually can be considered on their own merits they're two completely
+[01:03:38.540 --> 01:03:45.920]   different bills um so but if we want to truly if we truly want pilot agreements to benefit the
+[01:03:45.920 --> 01:03:52.660]   whole community then our schools and our taxpayers i believe should be part of that conversation
+[01:03:52.660 --> 01:03:57.940]   thank you is there anyone else who wishes to be heard this evening
+[01:03:57.940 --> 01:04:27.920]   Good evening.
+[01:04:27.940 --> 01:04:57.920]   Thank you.
+[01:04:57.940 --> 01:05:06.460]   my name is crystal mercado I'm back again to continue the discussion about the before and
+[01:05:06.460 --> 01:05:11.020]   after care rates normally I have a speech plan but I really just wanted to come tonight and speak to
+[01:05:11.020 --> 01:05:15.160]   you guys from the heart the one thing I've learned from coming to these meetings is that you all
+[01:05:15.160 --> 01:05:21.640]   especially council vice president ask of the residents is don't go to Facebook come to you
+[01:05:21.640 --> 01:05:26.020]   guys who are the stakeholders for creating beneficial change for the residents in town
+[01:05:26.020 --> 01:05:29.740]   And I've really tried to prioritize that with this issue.
+[01:05:31.020 --> 01:05:41.160]   I want to first acknowledge that the new rates that were proposed to you tonight in the first reading are absolutely an improvement from where we were in August from when I first came to you.
+[01:05:41.640 --> 01:05:46.140]   But that 28% combination five-day rate is still so high.
+[01:05:46.140 --> 01:05:55.940]   And I understand that you guys are hesitant to rock the boat with the combination families for the possibility of enrollment changing.
+[01:05:56.020 --> 01:06:02.100]   but at the end of the day this current school year the five-day combination families are being
+[01:06:02.100 --> 01:06:07.180]   charged five dollars an hour. Next school year this proposed rate only brings it up to five dollars
+[01:06:07.180 --> 01:06:13.040]   and sixty cents an hour and the aftercare five-day rate is eight dollars an hour. The before care
+[01:06:13.040 --> 01:06:18.620]   five-day rate is seven dollars and fifty cents an hour. The discrepancy is just still really high
+[01:06:18.620 --> 01:06:23.300]   and I understand that we don't outsource our program and I know we have a wonderful program
+[01:06:23.300 --> 01:06:28.900]   and we will probably never be lower than our neighboring towns, but I feel like that five-day
+[01:06:28.900 --> 01:06:35.560]   combination rate is much lower than our neighboring towns. However many years this has been going on,
+[01:06:35.660 --> 01:06:40.940]   I think the council has just always said yes unknowingly that these rates were kind of arbitrary,
+[01:06:40.940 --> 01:06:47.940]   and now you should have the data that I'm sure your offices have provided you and I have provided
+[01:06:47.940 --> 01:06:55.060]   you with and I am just respectfully asking that on June 9th you vote no to these new rates and you
+[01:06:55.060 --> 01:07:01.840]   ask that they go back and just make some slight improvements so that these rates are more fair
+[01:07:01.840 --> 01:07:07.920]   and equitable for all the families involved because the before care and the after care
+[01:07:07.920 --> 01:07:14.340]   families over the past however many years have absolutely struggled financially when these
+[01:07:14.340 --> 01:07:20.480]   combination families have received a huge discount all this time thank you
+[01:07:20.480 --> 01:07:40.240]   hi uh dan ergo um first of all i find it funny that we're passing out anti-islamophobia or
+[01:07:40.240 --> 01:07:43.100]   anti-Semitism, we always seem to leave out Christians
+[01:07:43.100 --> 01:07:48.100]   who are the direction of attack so many times nowadays.
+[01:07:48.780 --> 01:07:51.100]   And since we wanna talk about political violence,
+[01:07:51.100 --> 01:07:52.980]   let's talk about political violence.
+[01:07:52.980 --> 01:07:56.300]   2025 was the most violent year for Democrats
+[01:07:56.300 --> 01:07:58.500]   in the United States in history.
+[01:07:58.500 --> 01:08:01.320]   We've seen shootings at ICE facilities.
+[01:08:01.320 --> 01:08:03.760]   We saw a father of two and a young man murdered
+[01:08:03.760 --> 01:08:05.240]   on a college campus.
+[01:08:05.240 --> 01:08:08.720]   And we've seen conservative political people
+[01:08:08.720 --> 01:08:10.580]   being attacked nonstop.
+[01:08:10.580 --> 01:08:13.820]   This YouGov poll, which came out last year,
+[01:08:13.820 --> 01:08:17.480]   discusses what Americans think about political violence.
+[01:08:17.480 --> 01:08:21.280]   It shows that 24% of very liberal people
+[01:08:21.280 --> 01:08:24.760]   believe that it is always or usually acceptable
+[01:08:24.760 --> 01:08:28.160]   to be happy when political figures are murdered,
+[01:08:28.160 --> 01:08:32.940]   whereas far-right extremists are at 7%.
+[01:08:32.940 --> 01:08:36.520]   We then see that, sorry.
+[01:08:38.720 --> 01:08:46.300]   So this is Americans who agree with the statement that political violence is never justified.
+[01:08:46.300 --> 01:08:55.140]   25% of very liberal political people say that it is justified, whereas far-right conservative
+[01:08:55.140 --> 01:08:57.340]   extremists are at 5%.
+[01:08:57.340 --> 01:09:03.140]   And we see this with growing numbers of younger liberal people of 18 to 29, that number's
+[01:09:03.140 --> 01:09:07.900]   at 19% think that political violence is sometimes okay.
+[01:09:07.900 --> 01:09:13.660]   We also see close to home our very own Congresswoman, Bonnie Watson-Coleman, who I'm glad is gone
+[01:09:13.660 --> 01:09:21.000]   in January, she wrote, "Two days after the latest assassination attempt on President Trump,
+[01:09:21.000 --> 01:09:24.200]   it's time to 'eliminate' President Trump."
+[01:09:24.200 --> 01:09:30.620]   We see this time and time again of left-wing radicals going after conservatives over political
+[01:09:30.620 --> 01:09:34.780]   means instead of sitting down and debating like Charlie Kirk did.
+[01:09:34.780 --> 01:09:35.780]   Thank you.
+[01:09:35.780 --> 01:09:40.820]   Is there anyone else who wishes to be heard this evening?
+[01:09:40.820 --> 01:09:46.780]   Okay, seeing no hands, I'll ask for a motion to close the public.
+[01:09:46.780 --> 01:09:51.740]   Moved by Council Vice President Dr. Greenberg-Fellai, second by Council Manasseh-Tuley.
+[01:09:51.740 --> 01:09:52.740]   All in favor?
+[01:09:52.740 --> 01:09:53.740]   Aye.
+[01:09:53.740 --> 01:09:54.740]   Any opposed?
+[01:09:54.740 --> 01:09:56.740]   Public comment portion is now closed.
+[01:09:56.740 --> 01:09:57.740]   Comments?
+[01:09:57.740 --> 01:09:58.740]   Council comment?
+[01:09:58.740 --> 01:09:59.740]   Council Manasseh-Tuley.
+[01:09:59.740 --> 01:10:00.740]   Yes.
+[01:10:00.740 --> 01:10:03.740]   I know this is something that we can all agree on.
+[01:10:03.740 --> 01:10:12.340]   This Memorial Day, we pause not just to remember, but to stand in awe of the men and women who
+[01:10:12.340 --> 01:10:20.060]   paid the ultimate price so that we could stand here tonight as free Americans.
+[01:10:20.060 --> 01:10:25.660]   They were sons and daughters, husbands and wives, mothers and fathers from towns just
+[01:10:25.660 --> 01:10:26.660]   like ours.
+[01:10:26.660 --> 01:10:31.600]   They left home knowing they may never return.
+[01:10:31.600 --> 01:10:38.700]   They stormed the beaches, cleared the minefields, patrolled hostile skies, and held the line
+[01:10:38.700 --> 01:10:47.100]   in distant deserts, all so that tyranny would not reach our shores and liberty would remain
+[01:10:47.100 --> 01:10:48.100]   our birthright.
+[01:10:48.100 --> 01:10:56.640]   They didn't sacrifice for a perfect country, they sacrificed for a country worth perfecting.
+[01:10:56.640 --> 01:10:58.960]   for the idea that every generation
+[01:10:58.960 --> 01:11:02.340]   would keep the flame of freedom burning brighter,
+[01:11:02.340 --> 01:11:06.020]   their courage wrote the greatest chapters of our history,
+[01:11:06.020 --> 01:11:09.140]   not with ink, but with their blood.
+[01:11:11.460 --> 01:11:15.220]   To the Gold Star families here and across this nation,
+[01:11:16.340 --> 01:11:18.400]   your loved ones did not die in vain.
+[01:11:20.100 --> 01:11:22.460]   Because of them, our children will still say
+[01:11:22.460 --> 01:11:23.620]   the Pledge of Allegiance.
+[01:11:24.480 --> 01:11:28.440]   our flags still fly, and we still have the sacred right
+[01:11:28.440 --> 01:11:33.440]   to gather, to speak, and disagree without fear.
+[01:11:35.180 --> 01:11:37.580]   We owe them more than gratitude.
+[01:11:37.580 --> 01:11:38.840]   We owe them memory.
+[01:11:39.880 --> 01:11:41.720]   We owe them action.
+[01:11:41.720 --> 01:11:46.380]   We owe them the promise that we will never take for granted
+[01:11:46.380 --> 01:11:48.720]   what they gave everything to protect.
+[01:11:49.540 --> 01:11:53.540]   So tonight, let us honor them the only way
+[01:11:53.540 --> 01:11:57.760]   that truly matters, by living as worthy heirs
+[01:11:57.760 --> 01:11:59.040]   of their sacrifice.
+[01:12:00.380 --> 01:12:04.500]   By loving this country, and I love this country,
+[01:12:04.500 --> 01:12:08.660]   defending its idols and teaching the next generation
+[01:12:08.660 --> 01:12:10.120]   what heroism looks like.
+[01:12:11.360 --> 01:12:16.360]   To every fallen hero in the Army, the Navy, the Air Force,
+[01:12:16.860 --> 01:12:20.840]   the Marines, the Coast Guard, and Space Force,
+[01:12:20.840 --> 01:12:25.020]   we say thank you, and we will never forget.
+[01:12:26.180 --> 01:12:28.660]   We will never stop being grateful,
+[01:12:28.660 --> 01:12:33.660]   and I promise you, we will carry your torch forward.
+[01:12:34.780 --> 01:12:38.960]   God bless our fallen, God bless our military,
+[01:12:38.960 --> 01:12:41.540]   and God bless the greatest country,
+[01:12:41.540 --> 01:12:43.980]   the United States of America.
+[01:12:45.420 --> 01:12:46.900]   I thank you all so much.
+[01:12:50.080 --> 01:12:51.240]   - Anselman De Palma.
+[01:12:53.480 --> 01:12:56.200]   - This past weekend, there's a lot of stuff going on
+[01:12:56.200 --> 01:12:59.920]   this weekend, this past weekend and throughout this week.
+[01:12:59.920 --> 01:13:04.920]   This weekend, big congratulations to all of our band students
+[01:13:04.960 --> 01:13:08.800]   and our choir and choruses
+[01:13:08.800 --> 01:13:12.880]   on a very successful music in the park.
+[01:13:12.880 --> 01:13:15.300]   So this past weekend on Saturday,
+[01:13:15.300 --> 01:13:18.500]   between Allentown as well as Middletown,
+[01:13:18.500 --> 01:13:22.640]   There were competitions for multiple schools
+[01:13:22.640 --> 01:13:23.580]   throughout the state.
+[01:13:24.580 --> 01:13:26.500]   Right after that, those students then spent the day
+[01:13:26.500 --> 01:13:28.560]   in Great Adventure, and then after that,
+[01:13:28.560 --> 01:13:31.980]   they were part of a ceremony to get awards.
+[01:13:32.940 --> 01:13:35.460]   Quite frankly, I think Old Bridge killed it.
+[01:13:35.460 --> 01:13:37.520]   You know, sitting there, seeing...
+[01:13:41.040 --> 01:13:43.260]   Being there and seeing Salk get
+[01:13:44.500 --> 01:13:47.840]   an awful number of awards, to be totally honest,
+[01:13:47.840 --> 01:13:51.460]   I think they called their name five or six times during their portion of the awards ceremony.
+[01:13:52.020 --> 01:14:02.460]   Old Bridge High School, you know, then we also had, this weekend we had the elementary playing at the Somerset Patriots as well.
+[01:14:05.660 --> 01:14:09.560]   I'm lucky in the fact that my children participate in a lot of these things so I get to see it.
+[01:14:09.640 --> 01:14:11.340]   I don't think a lot of our residents see it.
+[01:14:11.800 --> 01:14:14.040]   I think it's important that we start to talk about that.
+[01:14:15.280 --> 01:14:19.360]   look at what our schools, look at what our township provides for our students
+[01:14:19.360 --> 01:14:23.260]   and provides for our families here and highlight that more, right?
+[01:14:23.960 --> 01:14:27.760]   How many people knew that Music and Apostles even existed, right?
+[01:14:28.120 --> 01:14:32.280]   We only had a handful of students that were participating
+[01:14:32.280 --> 01:14:34.060]   with only a handful of parents there.
+[01:14:34.420 --> 01:14:37.540]   How great would it have been if we had more of our residents there
+[01:14:37.540 --> 01:14:38.560]   to support those students?
+[01:14:39.220 --> 01:14:41.600]   So I just think it's important that we start to highlight that
+[01:14:41.600 --> 01:14:46.420]   and ensure that folks really understand what not only the township does,
+[01:14:46.480 --> 01:14:48.100]   but what our schools are doing for our students.
+[01:14:48.880 --> 01:14:54.980]   And personally, I'd like to actually thank the Sandberg Music Director, Ms. Nee,
+[01:14:55.440 --> 01:14:57.140]   for all the work that she's done with my daughter.
+[01:14:57.140 --> 01:14:59.820]   I know sometimes she could be a little bit of a pain,
+[01:14:59.940 --> 01:15:05.580]   but making her be out there playing the trumpet, being part of this weekend was wonderful.
+[01:15:05.800 --> 01:15:08.600]   And I just wanted to personally thank her because it does affect my daughter.
+[01:15:10.360 --> 01:15:13.780]   Somerset Patriots all of the elementary schools were there. They were playing
+[01:15:14.260 --> 01:15:18.740]   Hand clap right before the game also great is the fact that it was military appreciation
+[01:15:19.420 --> 01:15:22.700]   So the kids you know had a ball be in there a little bit hot
+[01:15:22.700 --> 01:15:26.460]   I heard a lot of complaining from the from the little kids while we were there
+[01:15:26.460 --> 01:15:29.100]   But it was great to see all of those students out there
+[01:15:30.760 --> 01:15:33.280]   Also, while I was there I was speaking to another parent
+[01:15:34.180 --> 01:15:39.660]   Congratulations and call I'm gonna steal your your quote. So for the Old Bridge Thunder
+[01:15:40.360 --> 01:15:43.360]   on the third straight state championship this year,
+[01:15:43.360 --> 01:15:45.280]   so absolutely phenomenal.
+[01:15:45.280 --> 01:15:48.000]   I'm sure they'll be up in front of us in a couple weeks
+[01:15:49.100 --> 01:15:52.060]   getting a proclamation, so congratulations to them.
+[01:15:52.060 --> 01:15:54.580]   And then this week, big sports week,
+[01:15:54.580 --> 01:15:58.140]   it's the GMC throughout the county,
+[01:15:58.140 --> 01:16:01.720]   so good luck to all of our student athletes out there.
+[01:16:01.720 --> 01:16:05.420]   I think it's lacrosse, baseball, softball,
+[01:16:05.420 --> 01:16:08.920]   and volleyball, so good luck to all of those students.
+[01:16:08.920 --> 01:16:10.060]   Hopefully you guys bring it home,
+[01:16:10.060 --> 01:16:16.000]   And I know the track team in Salk did phenomenal as well the other day.
+[01:16:16.000 --> 01:16:20.740]   And then finally, just for Memorial Day, thank you to everyone who made the ultimate sacrifice.
+[01:16:20.740 --> 01:16:28.520]   Thank those families for allowing us to share your family members' memories on Memorial
+[01:16:28.520 --> 01:16:29.520]   Day.
+[01:16:29.520 --> 01:16:34.780]   And as you're going out, as you're celebrating this unofficial start of summer, although
+[01:16:34.780 --> 01:16:40.860]   i think it's going to rain and be 60 degrees unlike today but you know please be careful you
+[01:16:40.860 --> 01:16:45.500]   know just remember make sure you get home safely enjoy your enjoy the time with your friends and
+[01:16:45.500 --> 01:16:55.580]   family thank you councilman merwin yes this year we get to celebrate i think it's the 81st annual
+[01:16:55.580 --> 01:16:57.640]   Memorial Day parade in Lawrence Barber.
+[01:17:01.780 --> 01:17:05.260]   Whether it rains or shines, I'm going to be there.
+[01:17:06.120 --> 01:17:10.280]   And if it's raining, I'll be marching, just as I have in the past,
+[01:17:11.000 --> 01:17:16.920]   along with former Chief Verney of the South Aldridge Fire Company
+[01:17:16.920 --> 01:17:19.700]   who marched with me in the rain, Mayor Henry.
+[01:17:20.900 --> 01:17:24.620]   And so we will be there honoring those people died in the rain.
+[01:17:25.420 --> 01:17:31.100]   didn't matter we can honor them in the rain and uh i just wish everybody a
+[01:17:36.860 --> 01:17:44.460]   oh it's a memorial day i hope everybody has a you know it's just not a memorial weekend
+[01:17:44.460 --> 01:17:52.220]   but please enjoy your picnics and have a safe one thank you oh and i want to thank uh i want to
+[01:17:52.220 --> 01:17:58.620]   thank Anna for recognizing EMS week. I want to thank the police department for recognizing EMS
+[01:17:58.620 --> 01:18:04.700]   week. And I want to thank all of our EMS people in town for the wonderful job that they do year round.
+[01:18:13.180 --> 01:18:20.060]   Councilman Pascati. Thank you. Um, just to let everybody know, uh, for all registered voters,
+[01:18:20.060 --> 01:18:28.980]   As you got a sample ballot in the mail, it does show your polling place right on the front of that sample ballot.
+[01:18:32.480 --> 01:18:35.480]   And for Memorial Day, I mean, freedom is not free.
+[01:18:35.720 --> 01:18:37.240]   Many died for our freedoms.
+[01:18:37.940 --> 01:18:44.480]   We don't realize the freedoms that we have come from God, not from the government.
+[01:18:44.660 --> 01:18:50.680]   If our freedoms came from the government, if our constitutional rights came from government,
+[01:18:51.080 --> 01:18:52.680]   then the government can take them away.
+[01:18:53.860 --> 01:18:54.680]   I'll remember that.
+[01:18:56.940 --> 01:19:02.300]   The public is free to use their three minutes to have a moment of silence.
+[01:19:03.240 --> 01:19:07.880]   I mean, you could just, instead of attacking others, could have just asked for a moment of silence
+[01:19:07.880 --> 01:19:10.420]   and took your three minutes, and there you go.
+[01:19:10.800 --> 01:19:11.560]   You'd have it.
+[01:19:13.380 --> 01:19:17.560]   Some folks talked about hate, and yeah, there's hate.
+[01:19:18.000 --> 01:19:21.420]   There's hate for our president of the United States.
+[01:19:22.200 --> 01:19:30.400]   I just mentioned Donald J. Trump, and you get these really whacked out responses.
+[01:19:31.300 --> 01:19:34.860]   You know, I wear a Trump hat, and people make faces at you.
+[01:19:35.660 --> 01:19:41.120]   You know, it's just, there's a lot of hate, a lot of arrangement syndrome going around.
+[01:19:41.700 --> 01:20:08.880]   So, yeah, we need more love, love for one another, respect and honor, and we should listen to all of opinions so we can make a good choice because no one is perfect, no one has all the answers, and we should talk about our differences so we can come to good conclusions and make it govern properly.
+[01:20:08.880 --> 01:20:10.040]   Thank you.
+[01:20:11.700 --> 01:20:19.100]   Good evening. Thank you to those who spoke tonight and thanks Councilman De Palma for
+[01:20:19.100 --> 01:20:26.380]   stealing my thunder. I have a few other things to highlight though so that's okay. I just
+[01:20:26.380 --> 01:20:30.840]   want to congratulate the Obrich High School seniors who received awards for scholarship
+[01:20:30.840 --> 01:20:35.700]   night last night. I apologize for not being there because I was at another event but best
+[01:20:35.700 --> 01:20:40.440]   of luck to them in their future endeavors. I'm going to congratulate the OBSC Thunder
+[01:20:40.440 --> 01:20:46.060]   travel soccer team. They won their third state cup in a row. This year they won it in the highest
+[01:20:46.060 --> 01:20:50.820]   division in New Jersey soccer, which is the national division. So as a result of that,
+[01:20:50.880 --> 01:20:56.380]   they automatically go to the USU soccer national championships in Nashville, Tennessee in July.
+[01:20:56.920 --> 01:21:01.920]   So best of luck to them for that. Congratulations to the Jonas Salk middle school bands
+[01:21:01.920 --> 01:21:07.800]   for their numerous awards at the Six Flags competition. I'm going to thank band director
+[01:21:07.800 --> 01:21:14.520]   David Buckle over at Jonas Salk for his commitment to all of our students. I too have children in the
+[01:21:14.520 --> 01:21:21.440]   program, and he's done wonders over there, so kudos to him. And then finally, I attended the GMC
+[01:21:21.440 --> 01:21:25.840]   Middle School Track Championships yesterday, and I want to congratulate all the Sandberg and Salk
+[01:21:25.840 --> 01:21:31.000]   athletes that participated, and a special congratulations to the Salk Girls Track Team
+[01:21:31.000 --> 01:21:37.180]   for winning the Team GMC Championships. So a lot of good things are happening, so kudos to all them,
+[01:21:37.180 --> 01:21:44.120]   and I echo Councilman De Palma on we hope that the residents get more involved and see the good
+[01:21:44.120 --> 01:21:48.860]   things that are happening in this town. I want to wish everyone a safe Memorial Day weekend and just
+[01:21:48.860 --> 01:21:56.360]   remember why we celebrate it. Thank you. Council Vice President, Dr. Greenberg-Bella. Yes, there is
+[01:21:56.360 --> 01:22:01.860]   always so many things going on in Old Bridge and a lot of good things. You just have to pay attention
+[01:22:01.860 --> 01:22:07.380]   to good things and ignore the bad things and so i want to say first of all congratulations to the
+[01:22:07.380 --> 01:22:15.540]   old bridge pba local 127 for another successful event at palms plaza um thank you to alan um the
+[01:22:15.540 --> 01:22:20.980]   owner of palms plaza for always doing a terrific job and helping to make the night special and then
+[01:22:20.980 --> 01:22:27.300]   to the sponsor buy right at the marketplace for sponsoring the event the fundraiser assists the pba
+[01:22:27.300 --> 01:22:29.900]   to do many charitable events throughout the year.
+[01:22:31.100 --> 01:22:35.240]   Last night was Senior Awards Night at Old Bridge High School,
+[01:22:35.400 --> 01:22:36.920]   which is always a rewarding event,
+[01:22:37.200 --> 01:22:40.520]   witnessing so many deserving seniors receiving scholarships
+[01:22:40.520 --> 01:22:42.220]   as they embark on their future.
+[01:22:42.880 --> 01:22:44.780]   A big shout-out to Christopher Rund
+[01:22:44.780 --> 01:22:48.880]   on his acceptance to the United States Military Academy at West Point.
+[01:22:48.880 --> 01:22:51.520]   Yeah, man. Yeah, man. That was incredible.
+[01:22:52.620 --> 01:22:54.280]   It's an incredible honor.
+[01:22:54.940 --> 01:22:59.720]   Out of 15,000 applicants, only 1,200 get accepted.
+[01:22:59.720 --> 01:23:01.680]   I'm wishing all the seniors best wishes
+[01:23:01.680 --> 01:23:05.140]   in their future endeavors, much happiness and success,
+[01:23:05.140 --> 01:23:07.520]   and there will always be challenges along the way,
+[01:23:07.520 --> 01:23:09.180]   but never give up.
+[01:23:09.180 --> 01:23:12.020]   Also, I would like to congratulate all the kids
+[01:23:12.020 --> 01:23:15.540]   that participated in the Healthy Kids Running Series,
+[01:23:15.540 --> 01:23:19.220]   and a big thank you to Laura Alberti and Rocco Alberti
+[01:23:19.220 --> 01:23:21.120]   for organizing this program.
+[01:23:21.120 --> 01:23:23.660]   It's a five-week program which is so important
+[01:23:23.660 --> 01:23:26.700]   to get kids active, healthy, and competitive,
+[01:23:26.700 --> 01:23:29.620]   challenging them at different distances.
+[01:23:29.620 --> 01:23:33.520]   It was real nice to be at the ward ceremony again this year.
+[01:23:33.520 --> 01:23:37.220]   Also, I'd like to say that I always say up here
+[01:23:37.220 --> 01:23:39.360]   that every life is precious.
+[01:23:39.360 --> 01:23:43.040]   And I say that because every life is precious,
+[01:23:43.040 --> 01:23:45.620]   and there's no room for violence, but it seems--
+[01:23:45.620 --> 01:23:47.600]   I can give you the statistics on what's
+[01:23:47.600 --> 01:23:51.260]   going on throughout the whole country, Christians, Jews,
+[01:23:51.260 --> 01:23:52.200]   and Muslims.
+[01:23:52.200 --> 01:23:53.480]   and it's unacceptable,
+[01:23:53.480 --> 01:23:57.020]   and the verbiage that is used all the time is incredible.
+[01:23:57.020 --> 01:23:58.560]   And one thing I would like to say,
+[01:23:58.560 --> 01:24:01.840]   how wacky it is where someone murdered somebody
+[01:24:01.840 --> 01:24:04.120]   and you have people outside the courthouse cheering.
+[01:24:04.120 --> 01:24:08.260]   So that is what's going on in our country right now.
+[01:24:08.260 --> 01:24:09.820]   That is insane.
+[01:24:09.820 --> 01:24:12.840]   So also when you talk about the school funding,
+[01:24:12.840 --> 01:24:15.560]   I wish everyone would understand
+[01:24:15.560 --> 01:24:20.320]   that the municipality gets 16 cents out of every dollar,
+[01:24:20.320 --> 01:24:22.160]   where the school gets much more.
+[01:24:22.160 --> 01:24:26.220]   The problem is that this S2 funding,
+[01:24:26.220 --> 01:24:30.120]   it is not fair and it's damaged the school system
+[01:24:30.120 --> 01:24:32.860]   and affects every taxpayer in this town.
+[01:24:32.860 --> 01:24:35.100]   And that is the problem where it comes from.
+[01:24:35.100 --> 01:24:37.820]   It's not having what the assembly put forward
+[01:24:37.820 --> 01:24:39.500]   was to restore that funding.
+[01:24:39.500 --> 01:24:42.080]   Why are you choosing certain towns
+[01:24:42.080 --> 01:24:46.160]   to take money away from and why a town in this town
+[01:24:46.160 --> 01:24:49.840]   who has so much to educate and yet all our money
+[01:24:49.840 --> 01:24:53.800]   in this town, our tax dollars are going to other towns.
+[01:24:53.800 --> 01:24:56.200]   Listen, I want every kid to be educated
+[01:24:56.200 --> 01:24:59.120]   because with that, they have a brighter future
+[01:24:59.120 --> 01:25:00.440]   and they have it better.
+[01:25:00.440 --> 01:25:03.060]   But when you're pouring money in certain districts
+[01:25:03.060 --> 01:25:04.540]   and you're not getting results,
+[01:25:04.540 --> 01:25:06.500]   would you keep on giving your kid money
+[01:25:06.500 --> 01:25:08.740]   if they were bad and not doing things right?
+[01:25:08.740 --> 01:25:10.500]   Would you reward that really?
+[01:25:10.500 --> 01:25:12.080]   Well, this is what's happening.
+[01:25:12.080 --> 01:25:15.660]   And it's really not about the assembly or the Senate bill,
+[01:25:15.660 --> 01:25:18.560]   but you have to understand what each one of them are.
+[01:25:18.560 --> 01:25:22.320]   And one is just simply restoring the money that you took away for no reason.
+[01:25:22.820 --> 01:25:26.400]   And I say all the time, you're talking about gas and gas?
+[01:25:26.620 --> 01:25:33.260]   Do you know that every gallon of gas that any of us buy, 50 cents goes to the state for taxes?
+[01:25:33.700 --> 01:25:34.640]   That's outrageous.
+[01:25:35.080 --> 01:25:35.880]   That's outrageous.
+[01:25:36.520 --> 01:25:38.600]   So with that, we're at war now.
+[01:25:38.780 --> 01:25:48.500]   When you talk about a moment of silence for people, I want to talk about the moments of silence for over the 40,000 people in Iran that were slaughtered, too, that no one talks about.
+[01:25:48.560 --> 01:25:52.820]   I can talk about all these things that go on all the time so if you don't take
+[01:25:52.820 --> 01:25:56.720]   everything into consideration at a whole and you just pick out things you're
+[01:25:56.720 --> 01:26:00.020]   never going to have a solution to it there has to be discussions and there
+[01:26:00.020 --> 01:26:04.460]   has to be education and understanding how things are done so I really feel bad
+[01:26:04.460 --> 01:26:09.020]   for these schools I've been told like oh you don't give any solutions I've given
+[01:26:09.020 --> 01:26:13.580]   a lot of solutions about the school we all have the business administrator has
+[01:26:13.580 --> 01:26:18.080]   worked hand-in-hand with with this school talking about things but they got
+[01:26:18.080 --> 01:26:23.660]   us in such a deep hole year after year after year but it's not sustainable in
+[01:26:23.660 --> 01:26:28.400]   this town how is it right that the hard-working people in Old Bridge that
+[01:26:28.400 --> 01:26:32.600]   their money is getting sent to another district that is not performing
+[01:26:32.600 --> 01:26:37.760]   properly and yet more and more money is sending there I believe every kid should
+[01:26:37.760 --> 01:26:42.260]   should be having education and some kids do need more but there has to be
+[01:26:42.260 --> 01:26:48.900]   accountability on the rate of attendance in school is even a parameter. In some of these schools,
+[01:26:49.340 --> 01:26:55.700]   their attendance rate is horrible. So you have to look at everything. Just saying things is not
+[01:26:55.700 --> 01:27:00.820]   going to just answer things. You have to be well informed, so please do it and collect the
+[01:27:00.820 --> 01:27:06.880]   information. And that's why I say Facebook to me is Facebook. It's easy to post things there.
+[01:27:06.880 --> 01:27:11.940]   People can post things. Why people take it as gospel, I don't know. There are ways to get the
+[01:27:11.940 --> 01:27:17.960]   answers, and please do the research for that. But most of all, at this time of year, I hope everyone
+[01:27:17.960 --> 01:27:23.320]   takes a moment to reflect on those that made the ultimate sacrifice in this country. This is an
+[01:27:23.320 --> 01:27:29.420]   amazing country, and that is why everyone wants to come here and share this dream. And everyone has
+[01:27:29.420 --> 01:27:34.180]   a dream, but you got to make your dreams, too, and you got to work hard for your dreams. God bless
+[01:27:34.180 --> 01:27:45.180]   everybody. Council President Sohar. Yes, I just, as far as Memorial Day goes, we all feel the same
+[01:27:45.180 --> 01:27:50.500]   way. I think it's time to reflect and to be grateful. My dad was a veteran. My late husband
+[01:27:50.500 --> 01:27:57.880]   was a veteran. So we all know veterans, brothers, sisters, what have you. And at the end of the day,
+[01:27:57.960 --> 01:28:02.280]   I think we all are on the same page when it comes to that. We thank them for their service.
+[01:28:02.280 --> 01:28:07.260]   we hope the best for them keep them safe and we pray for them and thank them for
+[01:28:07.260 --> 01:28:12.420]   everything they've done for us as far as the schools the 2026 class oh my
+[01:28:12.420 --> 01:28:17.840]   goodness when they came out last night they were just amazing beautiful smiles
+[01:28:17.840 --> 01:28:23.360]   and happy so anxious to get on you know with life and you just look and you say
+[01:28:23.360 --> 01:28:27.860]   oh my goodness I want the best for each and every one of them they are so well
+[01:28:27.860 --> 01:28:32.900]   deserving. What a great class they are. The awards were amazing. The PTA did a
+[01:28:32.900 --> 01:28:37.700]   phenomenal job in fundraising. I mean, my goodness, the amount of money that they
+[01:28:37.700 --> 01:28:42.800]   helped raise to give these children these awards, you know, these scholarships
+[01:28:42.800 --> 01:28:47.840]   was fantastic. So my thanks to them too. That's a lot of work that they do. I know
+[01:28:47.840 --> 01:28:53.000]   I was in the pit years and years ago. It's a long time, but you never lose that,
+[01:28:53.000 --> 01:28:58.520]   how you feel for for what they do for us and to the children my goodness sky's
+[01:28:58.520 --> 01:29:03.080]   the limit so let's hope everyone gets their dreams to come true. I'm just one
+[01:29:03.080 --> 01:29:08.640]   thing and I know this is you know but I was told that I was evidently brought
+[01:29:08.640 --> 01:29:13.840]   to task for not knowing which official elected official does what and at what
+[01:29:13.840 --> 01:29:20.180]   capacity. I do. My thought on asking last week about having something done
+[01:29:20.180 --> 01:29:27.380]   unfedderally looked into was just that at this point insurance is run away but not just in you
+[01:29:27.380 --> 01:29:32.440]   know in New Jersey it's across the country everyone is being crushed by it and I really
+[01:29:32.440 --> 01:29:38.640]   think that Congress as well should take a good hard look at it and see if there's anything we
+[01:29:38.640 --> 01:29:44.880]   can do on that level and I do realize that who represents the state is the senator I mean I did
+[01:29:44.880 --> 01:29:52.080]   you know my history classes too but at the end of the day i just felt that it's time that all levels
+[01:29:52.080 --> 01:29:57.680]   come together and try to see what we can do to get a handle on this because everybody no matter
+[01:29:57.680 --> 01:30:03.280]   who you talk to the insurance costs and how how high are you anticipating it's just incredible
+[01:30:03.280 --> 01:30:08.080]   so that was my thought on that but everybody memorial day please try to come out there was an
+[01:30:08.080 --> 01:30:14.480]   older uh councilman who always said it never rains in lawrence harbor so hopefully he's gonna he's up
+[01:30:14.480 --> 01:30:18.980]   there and it's going to be the truth. So if you can come out and and and support
+[01:30:18.980 --> 01:30:22.640]   and have fun that would be great. Thank you very much everybody have a great
+[01:30:22.640 --> 01:30:25.440]   holiday weekend.
+[01:30:26.440 --> 01:30:32.040]   Motion. Second. Hold on. Enter executive session for matters of contract
+[01:30:32.040 --> 01:30:35.300]   negotiations and collection collective bargaining agreements for the Old Bridge
+[01:30:35.300 --> 01:30:41.680]   Crossing Guards Association. Motion. Councilman Assetulli. Second by Councilman
+[01:30:41.680 --> 01:30:58.020]   Councilman Von Stetten. Roll call. Councilman Asatouli. Yes. Councilman De Palma. Yes. Councilman Merwin. Yes. Councilman Paschetti. Yes. Councilman Von Stetten. Yes. Council Vice President Dr. Greenberg-Belli. Yes. And Council President Sauer. Yes. We will be returning back into open session.
+[01:31:11.680 --> 01:31:41.660]   Thank you.
+[01:31:41.680 --> 01:32:11.660]   Thank you.
+[01:32:11.680 --> 01:32:41.660]   Thank you.
+[01:32:41.680 --> 01:33:11.660]   Thank you.
+[01:33:11.680 --> 01:33:41.660]   Thank you.
+[01:33:41.680 --> 01:34:11.660]   Thank you.
+[01:34:11.680 --> 01:34:41.660]   Thank you.
+[01:34:41.680 --> 01:35:11.660]   Thank you.
+[01:35:11.680 --> 01:35:41.660]   Thank you.
+[01:35:41.680 --> 01:36:11.660]   Thank you.
+[01:36:11.680 --> 01:36:41.660]   Thank you.
+[01:36:41.680 --> 01:37:11.660]   Thank you.
+[01:37:11.680 --> 01:37:41.660]   Thank you.
+[01:37:41.680 --> 01:38:11.660]   Thank you.
+[01:38:11.680 --> 01:38:41.660]   Thank you.
+[01:38:41.680 --> 01:39:11.660]   Thank you.
+[01:39:11.680 --> 01:39:41.660]   Thank you.
+[01:39:41.680 --> 01:40:11.660]   Thank you.
+[01:40:11.680 --> 01:40:41.660]   Thank you.
+[01:40:41.680 --> 01:41:11.660]   Thank you.
+[01:41:11.680 --> 01:41:41.660]   Thank you.
+[01:41:41.680 --> 01:42:11.660]   Thank you.
+[01:42:11.680 --> 01:42:23.300]   okay i need a motion to re-enter open session moved by council vice president dr greenberg
+[01:42:23.300 --> 01:42:29.940]   bellai second by um councilman um he's done there councilman paschetti and remember me
+[01:42:29.940 --> 01:42:35.900]   from the housing authority councilman asadouli say that to the lawyer yes councilman depama
+[01:42:35.900 --> 01:42:44.700]   councilman merwin no i don't remember councilman yes councilman von stetten yes council vice
+[01:42:44.700 --> 01:42:51.260]   president dr greenberg bella and council president sohar we are now back in open session so we have
+[01:42:51.260 --> 01:42:57.980]   a we need a motion to accept the resolution ratifying the sidebar agreement with oldridge
+[01:42:57.980 --> 01:42:59.800]   - Crossing Guards Association?
+[01:42:59.800 --> 01:43:00.640]   - Move it.
+[01:43:00.640 --> 01:43:01.640]   - Second.
+[01:43:03.140 --> 01:43:04.940]   - Okay, who did that?
+[01:43:04.940 --> 01:43:07.240]   Motion by Councilman Paschetti.
+[01:43:07.240 --> 01:43:09.940]   Second, Councilman Von Stetten.
+[01:43:09.940 --> 01:43:11.620]   Roll call, Councilman Asatouli.
+[01:43:11.620 --> 01:43:12.460]   - Yes.
+[01:43:12.460 --> 01:43:13.300]   - Councilman De Palma.
+[01:43:13.300 --> 01:43:14.140]   - Yes.
+[01:43:14.140 --> 01:43:14.980]   - Councilman Merwin.
+[01:43:14.980 --> 01:43:15.900]   - Yes.
+[01:43:15.900 --> 01:43:16.740]   - Councilman Paschetti.
+[01:43:16.740 --> 01:43:17.580]   - Yes.
+[01:43:17.580 --> 01:43:18.420]   - Councilman Von Stetten.
+[01:43:18.420 --> 01:43:19.260]   - Yes.
+[01:43:19.260 --> 01:43:20.180]   - Council Vice President Dr. Greenberg, yes.
+[01:43:20.180 --> 01:43:21.320]   - And Council President Sohar.
+[01:43:21.320 --> 01:43:22.160]   - Yes.
+[01:43:22.160 --> 01:43:23.520]   - Seven yeses, motion carries.
+[01:43:26.520 --> 01:43:28.360]   Moved it by Councilman Merwin.
+[01:43:28.480 --> 01:43:29.080]   Can I get a second?
+[01:43:29.680 --> 01:43:30.800]   Councilman Pasquiti.
+[01:43:31.840 --> 01:43:32.440]   Roll call.
+[01:43:32.600 --> 01:43:33.740]   Councilman Asatouli.
+[01:43:35.020 --> 01:43:36.100]   Councilman De Palma.
+[01:43:36.680 --> 01:43:37.660]   Councilman Merwin.
+[01:43:38.820 --> 01:43:39.940]   Councilman Pasquiti.
+[01:43:40.860 --> 01:43:41.920]   Councilman Von Stetten.
+[01:43:41.920 --> 01:43:44.180]   Council Vice President Dr. Greenberg-Belli.
+[01:43:44.680 --> 01:43:45.900]   Council President Sohar.
+[01:43:46.380 --> 01:43:49.240]   Seven yeses. We're adjourned at 9.10 p.m.
+[01:43:56.520 --> 01:44:26.500]   Thank you.
+[01:44:26.520 --> 01:44:33.050]   Thank you.
+output_txt: saving output to 'meetings/Old Bridge Township Council Meeting May 19th, 2026/work/whisper.part.txt'
+output_srt: saving output to 'meetings/Old Bridge Township Council Meeting May 19th, 2026/work/whisper.part.srt'
+
+whisper_print_timings:     load time =   945.94 ms
+whisper_print_timings:     fallbacks =   1 p /   0 h
+whisper_print_timings:      mel time =  1958.38 ms
+whisper_print_timings:   sample time = 24323.63 ms / 97398 runs (     0.25 ms per run)
+whisper_print_timings:   encode time = 164044.05 ms /   226 runs (   725.86 ms per run)
+whisper_print_timings:   decode time =   969.72 ms /   261 runs (     3.72 ms per run)
+whisper_print_timings:   batchd time = 80665.75 ms / 96683 runs (     0.83 ms per run)
+whisper_print_timings:   prompt time =     0.00 ms /     1 runs (     0.00 ms per run)
+whisper_print_timings:    total time = 273474.16 ms
+ggml_metal_free: deallocating

@@ -22,16 +22,25 @@ Meetings marked *Draft* still have some speakers listed as "Speaker N".
 ## Meetings
 
 <!-- meetings:start -->
-7 meetings.
+16 meetings.
 
 | Date | Meeting | Length | Words | Public speakers | Status | Video |
 |---|---|---|---|---|---|---|
 | 2026-12-01 | [Council Meeting](transcripts/2026-12-01%20Council%20Meeting.md) | 2 h 50 min | 18,441 | 18 | Speakers named | [YouTube](https://www.youtube.com/watch?v=TKSYmgzY7I4) |
-| 2026-11-10 | [Council Meeting](transcripts/2026-11-10%20Council%20Meeting.md) | 1 h 12 min | 9,891 | 2 | Draft: speaker names to review | [YouTube](https://www.youtube.com/watch?v=zYWA-EnPLYc) |
-| 2026-10-20 | [Council Meeting](transcripts/2026-10-20%20Council%20Meeting.md) | 1 h 24 min | 12,475 | 0 | Draft: speaker names to review | [YouTube](https://www.youtube.com/watch?v=kikmgNeq8tw) |
-| 2026-10-06 | [Council Meeting](transcripts/2026-10-06%20Council%20Meeting.md) | 3 h 19 min | 30,100 | 4 | Draft: speaker names to review | [YouTube](https://www.youtube.com/watch?v=pS1jJjgtMfQ) |
-| 2026-09-15 | [Council Meeting](transcripts/2026-09-15%20Council%20Meeting.md) | 2 h 14 min | 18,492 | 1 | Draft: speaker names to review | [YouTube](https://www.youtube.com/watch?v=lhDp41pL1jQ) |
-| 2026-08-18 | [Council Meeting](transcripts/2026-08-18%20Council%20Meeting.md) | 3 h 26 min | 28,817 | 6 | Draft: speaker names to review | [YouTube](https://www.youtube.com/watch?v=WLcqxpw7RME) |
+| 2026-11-10 | [Council Meeting](transcripts/2026-11-10%20Council%20Meeting.md) | 1 h 12 min | 9,891 | 12 | Speakers named | [YouTube](https://www.youtube.com/watch?v=zYWA-EnPLYc) |
+| 2026-10-20 | [Council Meeting](transcripts/2026-10-20%20Council%20Meeting.md) | 1 h 24 min | 12,475 | 8 | Speakers named | [YouTube](https://www.youtube.com/watch?v=kikmgNeq8tw) |
+| 2026-10-06 | [Council Meeting](transcripts/2026-10-06%20Council%20Meeting.md) | 3 h 19 min | 30,100 | 14 | Speakers named | [YouTube](https://www.youtube.com/watch?v=pS1jJjgtMfQ) |
+| 2026-09-15 | [Council Meeting](transcripts/2026-09-15%20Council%20Meeting.md) | 2 h 14 min | 18,492 | 5 | Speakers named | [YouTube](https://www.youtube.com/watch?v=lhDp41pL1jQ) |
+| 2026-08-18 | [Council Meeting](transcripts/2026-08-18%20Council%20Meeting.md) | 3 h 26 min | 28,817 | 14 | Speakers named | [YouTube](https://www.youtube.com/watch?v=WLcqxpw7RME) |
+| 2026-07-21 | [Council Meeting](transcripts/2026-07-21%20Council%20Meeting.md) | 2 h 38 min | 24,282 | 10 | Speakers named | [YouTube](https://www.youtube.com/watch?v=wfF8HdELdHY) |
+| 2026-06-23 | [Council Meeting](transcripts/2026-06-23%20Council%20Meeting.md) | 2 h 28 min | 21,857 | 9 | Speakers named | [YouTube](https://www.youtube.com/watch?v=6PXUPbJtVXU) |
+| 2026-06-09 | [Council Meeting](transcripts/2026-06-09%20Council%20Meeting.md) | 3 h 38 min | 33,527 | 27 | Speakers named | [YouTube](https://www.youtube.com/watch?v=hfPp4RTJAtc) |
+| 2026-05-19 | [Council Meeting](transcripts/2026-05-19%20Council%20Meeting.md) | 1 h 43 min | 13,203 | 6 | Speakers named | [YouTube](https://www.youtube.com/watch?v=7Bs63XTm3f0) |
+| 2026-05-05 | [Council Meeting](transcripts/2026-05-05%20Council%20Meeting.md) | 0 h 42 min | 5,956 | 2 | Speakers named | [YouTube](https://www.youtube.com/watch?v=nNR8TKCojjk) |
+| 2026-04-28 | [Council Meeting](transcripts/2026-04-28%20Council%20Meeting.md) | 2 h 59 min | 12,824 | 7 | Speakers named | [YouTube](https://www.youtube.com/watch?v=8TM4OEgbmak) |
+| 2026-04-07 | [Council Meeting](transcripts/2026-04-07%20Council%20Meeting.md) | 1 h 48 min | 14,115 | 3 | Speakers named | [YouTube](https://www.youtube.com/watch?v=8BPUkte9G0o) |
+| 2026-03-17 | [Council Meeting](transcripts/2026-03-17%20Council%20Meeting.md) | 0 h 59 min | 8,045 | 3 | Speakers named | [YouTube](https://www.youtube.com/watch?v=9dlOqKxZM2g) |
+| 2026-02-24 | [Council Meeting](transcripts/2026-02-24%20Council%20Meeting.md) | 2 h 29 min | 21,322 | 4 | Speakers named | [YouTube](https://www.youtube.com/watch?v=svtY_JnR74E) |
 | 2025-03-25 | [Council Meeting](transcripts/2025-03-25%20Council%20Meeting.md) | 0 h 34 min | 4,270 | 1 | Speakers named | [YouTube](https://www.youtube.com/watch?v=BNYHqyvw7ok) |
 <!-- meetings:end -->
 

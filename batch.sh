@@ -31,8 +31,17 @@ while IFS='|' read -r ID TITLE; do
   fi
   log "[$N/$TOTAL] downloading audio: $TITLE"
   rm -f downloads/"$SAFE".*
-  if ! yt-dlp -q --no-warnings --no-playlist -f "bestaudio[ext=m4a]/bestaudio" \
-        -o "downloads/$SAFE.%(ext)s" "https://www.youtube.com/watch?v=$ID" >> "logs/$SAFE.log" 2>&1; then
+  # Retry with growing waits, so a dropped Wi-Fi connection doesn't fail the rest of the batch.
+  OK=""
+  for WAIT in 0 60 300 900; do
+    sleep "$WAIT"
+    if yt-dlp -q --no-warnings --no-playlist -f "bestaudio[ext=m4a]/bestaudio" \
+          -o "downloads/$SAFE.%(ext)s" "https://www.youtube.com/watch?v=$ID" >> "logs/$SAFE.log" 2>&1; then
+      OK=1; break
+    fi
+    log "[$N/$TOTAL] download problem, will retry: $TITLE"
+  done
+  if [ -z "$OK" ]; then
     FAILED=$((FAILED + 1)); log "[$N/$TOTAL] DOWNLOAD FAILED: $TITLE (see logs/$SAFE.log)"; continue
   fi
   FILE=$(ls downloads/"$SAFE".* 2>/dev/null | head -1)
