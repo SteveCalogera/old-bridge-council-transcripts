@@ -10,7 +10,7 @@ You don't have to watch them. **You can just ask.**
 
 The notebook reads the meetings for you, answers in plain English, and shows you exactly where in the meeting it found each answer.
 
-**You don't need to be good with computers.** If you can send an email, you can do this. You can't break anything, and nothing you type changes the notebook for anyone else.
+**You don't need to be good with computers.** If you can send an email, you can do this. You can't break anything, and nothing you type changes the notebook for anyone else. Your questions are your own: other people using the notebook don't see them.
 
 ---
 
@@ -93,11 +93,12 @@ The notebook is a powerful helper, but it's not perfect, and the people you shar
 
 ## Want your own copy?
 
-You can make a notebook of your own. That way you can add your own documents next to the meetings, such as news articles, the township budget or your own notes.
+If you'd like to add your own documents next to the meetings, such as news articles, the township budget or your own notes, you can make a copy of the notebook that's all yours.
 
-1. Go to the library's front page, **github.com/SteveCalogera/old-bridge-council-transcripts**. You don't need an account.
-2. Read [START HERE](START-HERE.md), which explains how to download the meeting files.
-3. In Gemini Notebook, click **Create new notebook**, then **Upload**, and add the files.
+1. Open the notebook and look for **Copy** or **Make a copy**. If you don't see it, ask the person who sent you the link.
+2. Add whatever you like to your copy. Nobody else sees it.
+
+One catch: **your copy doesn't get new meetings.** The shared notebook is kept up to date as new meetings are added. Your copy stays as it was the day you made it. For the newest meetings, use the shared notebook, or make a fresh copy.
 
 ## Found something? Spotted a mistake?
 
