@@ -31,11 +31,12 @@ Meetings marked *Draft* still have some speakers listed as "Speaker N".
 ## Meetings
 
 <!-- meetings:start -->
-38 meetings across 1 board.
+64 meetings across 2 boards.
 
 | Board | Meetings | From | To | Speakers named | |
 |---|---|---|---|---|---|
 | **Township Council** | 38 | 2025-01-07 | 2026-12-01 | 38 of 38 | [Meetings](transcripts/council/README.md) |
+| **Planning Board** | 26 | 2025-01-23 | 2026-11-12 | 26 of 26 | [Meetings](transcripts/planning-board/README.md) · [Applications](transcripts/planning-board/applications.md) |
 <!-- meetings:end -->
 
 ## What's in this repository

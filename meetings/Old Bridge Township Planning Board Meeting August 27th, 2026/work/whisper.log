@@ -1,0 +1,174 @@
+load_backend: loaded BLAS backend from /opt/homebrew/Cellar/ggml/1.1.1/libexec/libggml-blas.so
+ggml_metal_device_init: tensor API disabled for pre-M5 and pre-A19 devices
+ggml_metal_library_init: using embedded metal library
+ggml_metal_library_compile_all: compiled 'fa_aux' library in 0.001 sec
+ggml_metal_library_compile_all: compiled 'fa_f16' library in 0.003 sec
+ggml_metal_library_compile_all: compiled 'fa_f32' library in 0.001 sec
+ggml_metal_library_compile_all: compiled 'fa_q4_0' library in 0.002 sec
+ggml_metal_library_compile_all: compiled 'fa_q4_1' library in 0.003 sec
+ggml_metal_library_compile_all: compiled 'fa_q5_0' library in 0.002 sec
+ggml_metal_library_compile_all: compiled 'fa_q5_1' library in 0.007 sec
+ggml_metal_library_compile_all: compiled 'fa_q8_0' library in 0.015 sec
+ggml_metal_library_compile_all: compiled 'fa_tensor' library in 0.002 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_f16' library in 0.016 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_f32' library in 0.016 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q4_0' library in 0.014 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q4_1' library in 0.010 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q5_0' library in 0.009 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q5_1' library in 0.013 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q8_0' library in 0.012 sec
+ggml_metal_library_compile_all: compiled 'mul_mv' library in 0.004 sec
+ggml_metal_library_compile_all: compiled 'mul_mv_mma' library in 0.006 sec
+ggml_metal_library_compile_all: compiled 'mul_mm' library in 0.008 sec
+ggml_metal_library_compile_all: compiled 'mul_mm_tensor' library in 0.016 sec
+ggml_metal_library_compile_all: compiled 'quantize' library in 0.016 sec
+ggml_metal_library_compile_all: compiled 'softmax' library in 0.004 sec
+ggml_metal_library_compile_all: compiled 'norm' library in 0.010 sec
+ggml_metal_library_compile_all: compiled 'unary' library in 0.004 sec
+ggml_metal_library_compile_all: compiled 'binbcast' library in 0.004 sec
+ggml_metal_library_compile_all: compiled 'reduce' library in 0.003 sec
+ggml_metal_library_compile_all: compiled 'tri' library in 0.004 sec
+ggml_metal_library_compile_all: compiled 'ssm' library in 0.004 sec
+ggml_metal_library_compile_all: compiled 'wkv' library in 0.003 sec
+ggml_metal_library_compile_all: compiled 'gated_delta_net' library in 0.003 sec
+ggml_metal_library_compile_all: compiled 'solve_tri' library in 0.012 sec
+ggml_metal_library_compile_all: compiled 'rope' library in 0.012 sec
+ggml_metal_library_compile_all: compiled 'conv' library in 0.012 sec
+ggml_metal_library_compile_all: compiled 'upscale' library in 0.015 sec
+ggml_metal_library_compile_all: compiled 'argsort' library in 0.002 sec
+ggml_metal_library_compile_all: compiled 'pool' library in 0.002 sec
+ggml_metal_library_compile_all: compiled 'misc' library in 0.000 sec
+ggml_metal_library_compile_all: loaded 37 libraries from embedded data in 0.017 sec (max single = 0.016 sec)
+ggml_metal_rsets_init: creating a residency set collection (keep_alive = 180 s)
+ggml_metal_device_init: GPU name:   MTL0 (Apple M2 Pro)
+ggml_metal_device_init: GPU family: MTLGPUFamilyApple8  (1008)
+ggml_metal_device_init: GPU family: MTLGPUFamilyMetal4  (5002)
+ggml_metal_device_init: simdgroup reduction   = true
+ggml_metal_device_init: simdgroup matrix mul. = true
+ggml_metal_device_init: has unified memory    = true
+ggml_metal_device_init: has bfloat            = true
+ggml_metal_device_init: has tensor            = false
+ggml_metal_device_init: use residency sets    = true
+ggml_metal_device_init: use shared buffers    = true
+ggml_metal_device_init: recommendedMaxWorkingSetSize  = 12713.12 MB
+load_backend: loaded MTL backend from /opt/homebrew/Cellar/ggml/1.1.1/libexec/libggml-metal.so
+load_backend: loaded CPU backend from /opt/homebrew/Cellar/ggml/1.1.1/libexec/libggml-cpu-apple_m2_m3.so
+whisper_init_from_file_with_params_no_state: loading model from 'models/ggml-large-v3-turbo.bin'
+whisper_init_with_params_no_state: use gpu    = 1
+whisper_init_with_params_no_state: flash attn = 1
+whisper_init_with_params_no_state: gpu_device = 0
+whisper_init_with_params_no_state: dtw        = 0
+whisper_init_with_params_no_state: devices    = 3
+whisper_init_with_params_no_state: backends   = 3
+whisper_model_load: loading model
+whisper_model_load: n_vocab       = 51866
+whisper_model_load: n_audio_ctx   = 1500
+whisper_model_load: n_audio_state = 1280
+whisper_model_load: n_audio_head  = 20
+whisper_model_load: n_audio_layer = 32
+whisper_model_load: n_text_ctx    = 448
+whisper_model_load: n_text_state  = 1280
+whisper_model_load: n_text_head   = 20
+whisper_model_load: n_text_layer  = 4
+whisper_model_load: n_mels        = 128
+whisper_model_load: ftype         = 1
+whisper_model_load: qntvr         = 0
+whisper_model_load: type          = 5 (large v3)
+whisper_model_load: adding 1609 extra tokens
+whisper_model_load: n_langs       = 100
+whisper_model_load:         MTL0 total size =  1623.92 MB
+whisper_model_load: model size    = 1623.92 MB
+whisper_backend_init_gpu: device 0: BLAS (type: 3)
+whisper_backend_init_gpu: device 1: MTL0 (type: 1)
+whisper_backend_init_gpu: found GPU device 1: MTL0 (type: 1, cnt: 0)
+whisper_backend_init_gpu: using MTL0 backend
+ggml_metal_init: allocating
+ggml_metal_init: found device: Apple M2 Pro
+ggml_metal_init: picking default device: Apple M2 Pro
+ggml_metal_init: use fusion         = true
+ggml_metal_init: use concurrency    = true
+ggml_metal_init: use graph optimize = true
+whisper_backend_init: using BLAS backend
+whisper_init_state: kv self size  =   10.49 MB
+whisper_init_state: kv cross size =   31.46 MB
+whisper_init_state: kv pad  size  =    7.86 MB
+whisper_init_state: compute buffer (conv)   =   37.69 MB
+whisper_init_state: compute buffer (encode) =   67.31 MB
+whisper_init_state: compute buffer (cross)  =   63.03 MB
+whisper_init_state: compute buffer (decode) =  100.04 MB
+read_audio_data: reading audio data from 'meetings/Old Bridge Township Planning Board Meeting August 27th, 2026/work/audio.wav' ...
+read_audio_data: trying to decode with miniaudio
+
+system_info: n_threads = 8 / 10 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | 
+
+main: processing 'meetings/Old Bridge Township Planning Board Meeting August 27th, 2026/work/audio.wav' (10024705 samples, 626.5 sec), 8 threads, 1 processors, 5 beams + best of 5, lang = en, task = transcribe, timestamps = 1 ...
+
+
+[00:00:00.000 --> 00:00:29.980]   Thank you.
+[00:00:30.000 --> 00:00:59.980]   Thank you.
+[00:01:00.000 --> 00:01:29.980]   Thank you.
+[00:01:30.000 --> 00:01:59.980]   Thank you.
+[00:02:00.000 --> 00:02:29.980]   Thank you.
+[00:02:30.000 --> 00:02:59.980]   Thank you.
+[00:03:00.000 --> 00:03:29.980]   Thank you.
+[00:03:30.000 --> 00:03:59.980]   Thank you.
+[00:04:00.000 --> 00:04:15.840]   Good evening. It's 7:30. I'd like to call to order the August 27, 2026
+[00:04:15.840 --> 00:04:20.080]   Old Bridge Township Planning Board meeting. Please rise for the Pledge of Allegiance.
+[00:04:22.560 --> 00:04:28.960]   I pledge allegiance to the flag of the United States of America, and to the Republic for which it stands,
+[00:04:28.960 --> 00:04:34.720]   one nation, under God, indivisible, with liberty and justice for all.
+[00:04:38.480 --> 00:04:45.040]   Ms. Porcelli, can we please have a roll call? Certainly. Mr. De Palma? Here. Mr. Lenning? Here.
+[00:04:45.040 --> 00:04:55.200]   Mr. Talamo? Here. Ms. Cannon? Here. Mr. Renna? Absent. Mr. Petty? Here. Ms. Micella? Here. Mr. McIsaac?
+[00:04:56.720 --> 00:05:04.960]   absent mr brennan yeah mr ferrara yeah chairman lauer here okay can we swear in the officers
+[00:05:12.800 --> 00:05:21.920]   okay uh we're going right to the minutes of july 23rd 2026. make a motion second
+[00:05:25.280 --> 00:05:44.380]   That was Casey and Eric. Mr. De Palma? Yes. Mr. Lenning? Yes. Mr. Telemmo? Yes. Ms. Cannon? Yes. Mr. Petty? Yes. Ms. Micella? Yes. Mr. Brennan? Yes. Mr. Ferrara? Yes. Chairman Lauer? Yes.
+[00:05:44.380 --> 00:05:48.700]   Okay, before we get started, I have a couple of announcements.
+[00:05:49.200 --> 00:05:59.300]   Mrs. Porcelli is in for Daniel Hallahan, and Pat, Attorney Pat Varga is in for Joe Cerdilla.
+[00:05:59.300 --> 00:06:14.220]   Okay, the application 06-2026P Anita M. Seme Belek is being
+[00:06:14.220 --> 00:06:25.060]   adjourned and that will be at a special meeting on September 1st. Okay. The application for tonight
+[00:06:25.060 --> 00:06:36.600]   is 53-2024P HB Warehouse LLC major preliminary site plan with C variances. Good morning. Good evening.
+[00:06:36.600 --> 00:06:47.640]   good evening everybody larry calley on behalf of the applicant we appreciate the board being here
+[00:06:47.640 --> 00:06:53.800]   on a late summer and rainy night at that uh the applicant um we spoke with mr varga's office and
+[00:06:53.800 --> 00:06:58.520]   the applicant's engineer i know has been speaking with the board engineer we're in receipt of a
+[00:06:58.520 --> 00:07:04.040]   lengthy updated staff report from the township professionals uh we thought it prudent since
+[00:07:04.040 --> 00:07:08.280]   our continuation tonight would have started with civil engineering and then go to traffic engineering
+[00:07:08.280 --> 00:07:13.080]   and then progress from there that our engineers be able to dive into that report a little better
+[00:07:13.080 --> 00:07:17.240]   be able to speak with your consultants offline before we return to the board probably most
+[00:07:17.240 --> 00:07:22.440]   efficient for both sides of the table so tonight we're here to request that the matter be carried
+[00:07:23.000 --> 00:07:29.160]   i think we've already discussed a possible date in november for that possible carry so that is
+[00:07:29.160 --> 00:07:33.160]   the limit of our presentation and our appearance here this evening mr chairman again we appreciate
+[00:07:33.160 --> 00:07:37.400]   the board being here end of august it's tough to get a quorum you folks are here and that's
+[00:07:37.400 --> 00:07:41.960]   impressive and we thank you uh but we want to keep it efficient for everybody including the board so
+[00:07:41.960 --> 00:07:45.880]   with that we'll ask for the matter to be carried without further notice mr chairman to that date
+[00:07:45.880 --> 00:07:50.200]   certain and i want to presume the date i'll let the board announce it um and confirm it but i
+[00:07:50.200 --> 00:07:59.560]   believe november 12th maureen i'm tough yes thank you um okay thank you uh do we uh have a motion to
+[00:07:59.560 --> 00:08:04.200]   carry this to november 8th you said november 12th 12th without further notice
+[00:08:04.200 --> 00:08:08.600]   without further notice eighth is sooner i don't mind the eighth i'll make the motion
+[00:08:11.960 --> 00:08:14.280]   the second mr petty
+[00:08:16.760 --> 00:08:26.360]   mr depalma yes mr lenning yes mr telemo yes miss cannon yes mr petty yes miss missella yes
+[00:08:26.360 --> 00:08:33.240]   mr brennan yes mr ferrara yes chairman lauer yes thank you very much thank you mr kelly and
+[00:08:33.240 --> 00:08:38.920]   your professional staff everybody maureen pat they are all fantastic incredibly responsive every time
+[00:08:38.920 --> 00:08:43.800]   we communicate with your office so just so the board knows uh um we thank you for everything you
+[00:08:43.800 --> 00:08:50.620]   folks do well thank you very much have a good evening folks thank you
+[00:09:01.960 --> 00:09:09.980]   okay I need a motion to adjourn the meeting make the motion
+[00:09:14.760 --> 00:09:15.680]   - I'll second.
+[00:09:18.640 --> 00:09:19.480]   - Yeah.
+[00:09:25.560 --> 00:09:27.320]   - All in favor?
+[00:09:27.320 --> 00:09:28.180]   - All in favor.
+[00:09:28.180 --> 00:09:29.340]   - Aye.
+[00:09:31.340 --> 00:09:33.400]   - So just for those members, people in the public,
+[00:09:33.400 --> 00:09:34.240]   what happened?
+[00:09:43.800 --> 00:10:13.780]   Thank you.
+[00:10:13.800 --> 00:10:26.520]   Thank you.
+output_txt: saving output to 'meetings/Old Bridge Township Planning Board Meeting August 27th, 2026/work/whisper.part.txt'
+output_srt: saving output to 'meetings/Old Bridge Township Planning Board Meeting August 27th, 2026/work/whisper.part.srt'
+
+whisper_print_timings:     load time =   721.94 ms
+whisper_print_timings:     fallbacks =   0 p /   0 h
+whisper_print_timings:      mel time =   251.74 ms
+whisper_print_timings:   sample time =  1202.91 ms /  5029 runs (     0.24 ms per run)
+whisper_print_timings:   encode time = 15212.04 ms /    23 runs (   661.39 ms per run)
+whisper_print_timings:   decode time =   143.54 ms /    40 runs (     3.59 ms per run)
+whisper_print_timings:   batchd time =  4191.27 ms /  4943 runs (     0.85 ms per run)
+whisper_print_timings:   prompt time =     0.00 ms /     1 runs (     0.00 ms per run)
+whisper_print_timings:    total time = 21842.00 ms
+ggml_metal_free: deallocating

@@ -26,3 +26,15 @@ Speech recognition mishears names and places. When researching, search for every
 | Ticetown Road | Tice Town |
 | data center | data centre, datacenter |
 | Allison (auditor) | Ellison |
+| Taeb (Freshta) | Tayyib, Tayyip |
+| Lenning (Casey, Public Works; Planning Board secretary) | Public Works Director (Casey), Kasey, Acting Business Administrator (Mr. Lenning) |
+| Sordillo (Planning Board attorney) | Cedillo, Cerdillo, Cerdilla |
+| Agopian (Planning Board, 2025) | Hagopian |
+| Pedi | Petty |
+| Renna | Renner |
+| Darji (Rakesh, board engineer) | Darje |
+| Alfieri | Alferi |
+| Calley (Larry, attorney) | Kelly, Kali |
+| Clauser (Peter, attorney) | Clouser |
+| Linfanti | Linfonte |
+| Bhavsar | Bhaussar |

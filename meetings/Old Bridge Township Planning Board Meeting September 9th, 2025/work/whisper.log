@@ -1,0 +1,419 @@
+load_backend: loaded BLAS backend from /opt/homebrew/Cellar/ggml/1.1.1/libexec/libggml-blas.so
+ggml_metal_device_init: tensor API disabled for pre-M5 and pre-A19 devices
+ggml_metal_library_init: using embedded metal library
+ggml_metal_library_compile_all: compiled 'fa_aux' library in 0.018 sec
+ggml_metal_library_compile_all: compiled 'fa_f16' library in 0.053 sec
+ggml_metal_library_compile_all: compiled 'fa_f32' library in 0.063 sec
+ggml_metal_library_compile_all: compiled 'fa_q4_0' library in 0.017 sec
+ggml_metal_library_compile_all: compiled 'fa_q4_1' library in 0.056 sec
+ggml_metal_library_compile_all: compiled 'fa_q5_0' library in 0.019 sec
+ggml_metal_library_compile_all: compiled 'fa_q5_1' library in 0.054 sec
+ggml_metal_library_compile_all: compiled 'fa_q8_0' library in 0.061 sec
+ggml_metal_library_compile_all: compiled 'fa_tensor' library in 0.007 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_f16' library in 0.029 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_f32' library in 0.048 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q4_0' library in 0.016 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q4_1' library in 0.033 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q5_0' library in 0.060 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q5_1' library in 0.044 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q8_0' library in 0.047 sec
+ggml_metal_library_compile_all: compiled 'mul_mv' library in 0.024 sec
+ggml_metal_library_compile_all: compiled 'mul_mv_mma' library in 0.040 sec
+ggml_metal_library_compile_all: compiled 'mul_mm' library in 0.070 sec
+ggml_metal_library_compile_all: compiled 'mul_mm_tensor' library in 0.070 sec
+ggml_metal_library_compile_all: compiled 'quantize' library in 0.050 sec
+ggml_metal_library_compile_all: compiled 'softmax' library in 0.010 sec
+ggml_metal_library_compile_all: compiled 'norm' library in 0.010 sec
+ggml_metal_library_compile_all: compiled 'unary' library in 0.010 sec
+ggml_metal_library_compile_all: compiled 'binbcast' library in 0.023 sec
+ggml_metal_library_compile_all: compiled 'reduce' library in 0.011 sec
+ggml_metal_library_compile_all: compiled 'tri' library in 0.014 sec
+ggml_metal_library_compile_all: compiled 'ssm' library in 0.012 sec
+ggml_metal_library_compile_all: compiled 'wkv' library in 0.047 sec
+ggml_metal_library_compile_all: compiled 'gated_delta_net' library in 0.043 sec
+ggml_metal_library_compile_all: compiled 'solve_tri' library in 0.024 sec
+ggml_metal_library_compile_all: compiled 'rope' library in 0.014 sec
+ggml_metal_library_compile_all: compiled 'conv' library in 0.023 sec
+ggml_metal_library_compile_all: compiled 'upscale' library in 0.013 sec
+ggml_metal_library_compile_all: compiled 'argsort' library in 0.006 sec
+ggml_metal_library_compile_all: compiled 'pool' library in 0.010 sec
+ggml_metal_library_compile_all: compiled 'misc' library in 0.005 sec
+ggml_metal_library_compile_all: loaded 37 libraries from embedded data in 0.070 sec (max single = 0.070 sec)
+ggml_metal_rsets_init: creating a residency set collection (keep_alive = 180 s)
+ggml_metal_device_init: GPU name:   MTL0 (Apple M2 Pro)
+ggml_metal_device_init: GPU family: MTLGPUFamilyApple8  (1008)
+ggml_metal_device_init: GPU family: MTLGPUFamilyMetal4  (5002)
+ggml_metal_device_init: simdgroup reduction   = true
+ggml_metal_device_init: simdgroup matrix mul. = true
+ggml_metal_device_init: has unified memory    = true
+ggml_metal_device_init: has bfloat            = true
+ggml_metal_device_init: has tensor            = false
+ggml_metal_device_init: use residency sets    = true
+ggml_metal_device_init: use shared buffers    = true
+ggml_metal_device_init: recommendedMaxWorkingSetSize  = 12713.12 MB
+load_backend: loaded MTL backend from /opt/homebrew/Cellar/ggml/1.1.1/libexec/libggml-metal.so
+load_backend: loaded CPU backend from /opt/homebrew/Cellar/ggml/1.1.1/libexec/libggml-cpu-apple_m2_m3.so
+whisper_init_from_file_with_params_no_state: loading model from 'models/ggml-large-v3-turbo.bin'
+whisper_init_with_params_no_state: use gpu    = 1
+whisper_init_with_params_no_state: flash attn = 1
+whisper_init_with_params_no_state: gpu_device = 0
+whisper_init_with_params_no_state: dtw        = 0
+whisper_init_with_params_no_state: devices    = 3
+whisper_init_with_params_no_state: backends   = 3
+whisper_model_load: loading model
+whisper_model_load: n_vocab       = 51866
+whisper_model_load: n_audio_ctx   = 1500
+whisper_model_load: n_audio_state = 1280
+whisper_model_load: n_audio_head  = 20
+whisper_model_load: n_audio_layer = 32
+whisper_model_load: n_text_ctx    = 448
+whisper_model_load: n_text_state  = 1280
+whisper_model_load: n_text_head   = 20
+whisper_model_load: n_text_layer  = 4
+whisper_model_load: n_mels        = 128
+whisper_model_load: ftype         = 1
+whisper_model_load: qntvr         = 0
+whisper_model_load: type          = 5 (large v3)
+whisper_model_load: adding 1609 extra tokens
+whisper_model_load: n_langs       = 100
+whisper_model_load:         MTL0 total size =  1623.92 MB
+whisper_model_load: model size    = 1623.92 MB
+whisper_backend_init_gpu: device 0: BLAS (type: 3)
+whisper_backend_init_gpu: device 1: MTL0 (type: 1)
+whisper_backend_init_gpu: found GPU device 1: MTL0 (type: 1, cnt: 0)
+whisper_backend_init_gpu: using MTL0 backend
+ggml_metal_init: allocating
+ggml_metal_init: found device: Apple M2 Pro
+ggml_metal_init: picking default device: Apple M2 Pro
+ggml_metal_init: use fusion         = true
+ggml_metal_init: use concurrency    = true
+ggml_metal_init: use graph optimize = true
+whisper_backend_init: using BLAS backend
+whisper_init_state: kv self size  =   10.49 MB
+whisper_init_state: kv cross size =   31.46 MB
+whisper_init_state: kv pad  size  =    7.86 MB
+whisper_init_state: compute buffer (conv)   =   37.69 MB
+whisper_init_state: compute buffer (encode) =   67.31 MB
+whisper_init_state: compute buffer (cross)  =   63.03 MB
+whisper_init_state: compute buffer (decode) =  100.04 MB
+read_audio_data: reading audio data from 'meetings/Old Bridge Township Planning Board Meeting September 9th, 2025/work/audio.wav' ...
+read_audio_data: trying to decode with miniaudio
+
+system_info: n_threads = 8 / 10 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | 
+
+main: processing 'meetings/Old Bridge Township Planning Board Meeting September 9th, 2025/work/audio.wav' (23479275 samples, 1467.5 sec), 8 threads, 1 processors, 5 beams + best of 5, lang = en, task = transcribe, timestamps = 1 ...
+
+
+[00:00:00.000 --> 00:00:29.980]   Thank you.
+[00:00:30.000 --> 00:00:59.980]   Thank you.
+[00:01:00.000 --> 00:01:29.980]   Thank you.
+[00:01:30.000 --> 00:01:59.980]   Thank you.
+[00:02:00.000 --> 00:02:29.980]   Thank you.
+[00:02:30.000 --> 00:02:59.980]   Thank you.
+[00:03:00.000 --> 00:03:29.980]   Thank you.
+[00:03:30.000 --> 00:03:59.980]   Thank you.
+[00:04:00.000 --> 00:04:29.980]   Thank you.
+[00:04:30.000 --> 00:04:54.040]   It's 7:30. Good evening, everyone. I'd like to call the order the September 9, 2025 Old
+[00:04:54.040 --> 00:04:55.740]   Bridge Township Planning Board meeting.
+[00:04:56.420 --> 00:04:58.080]   Please rise for the Pledge of Allegiance.
+[00:05:01.460 --> 00:05:07.140]   The Pledge of Allegiance to the flag of the United States of America and to the republic
+[00:05:07.140 --> 00:05:13.360]   for which it stands, one nation, under God, indivisible, with liberty and justice for all.
+[00:05:18.220 --> 00:05:20.020]   Daniel, can we have a roll call, please?
+[00:05:20.480 --> 00:05:21.100]   Mr. DePalma?
+[00:05:22.340 --> 00:05:22.580]   Here.
+[00:05:22.940 --> 00:05:23.480]   Mr. Lenning?
+[00:05:23.620 --> 00:05:23.820]   Here.
+[00:05:24.040 --> 00:05:50.860]   Mr. Hagopian absent. Ms. Cannon. Mr. Renner. Here. Mr. Petty. Here. Ms. Macella. Here. Mr. McIsaac absent. Mr. Brennan. Here. Mr. Ferrara. Here. And Chairman Lauer. Here. Okay. First item on the agenda tonight is the minutes of the meeting are the minutes of the meeting for July 24th, 25. Can I get a motion to approve?
+[00:05:52.860 --> 00:05:54.120]   I'll move it.
+[00:05:54.320 --> 00:05:54.720]   I second.
+[00:05:57.020 --> 00:05:57.880]   Mr. De Palma?
+[00:05:58.200 --> 00:05:58.500]   Yes.
+[00:05:58.680 --> 00:05:59.160]   Mr. Lennon?
+[00:05:59.340 --> 00:05:59.560]   Yes.
+[00:05:59.780 --> 00:06:00.200]   Ms. Cannon?
+[00:06:00.580 --> 00:06:00.800]   Yes.
+[00:06:01.100 --> 00:06:01.600]   Mr. Renna?
+[00:06:01.820 --> 00:06:02.120]   Yes.
+[00:06:02.340 --> 00:06:02.880]   Mr. Petty?
+[00:06:03.100 --> 00:06:03.540]   Abstain.
+[00:06:04.600 --> 00:06:05.420]   Ms. Micella?
+[00:06:05.720 --> 00:06:06.020]   Yes.
+[00:06:06.720 --> 00:06:07.320]   Mr. Brennan?
+[00:06:07.700 --> 00:06:07.920]   Yes.
+[00:06:08.180 --> 00:06:08.780]   Mr. Ferrara?
+[00:06:09.060 --> 00:06:09.320]   Yes.
+[00:06:09.460 --> 00:06:10.040]   And Chairman Lauer?
+[00:06:10.540 --> 00:06:10.880]   Yes.
+[00:06:11.780 --> 00:06:15.880]   Next, the minutes for July 29, 2025.
+[00:06:17.080 --> 00:06:18.040]   Can I get a motion?
+[00:06:20.160 --> 00:06:20.840]   Move it.
+[00:06:21.880 --> 00:06:22.400]   Second.
+[00:06:22.860 --> 00:06:40.520]   Mr. De Palma? Yes. Mr. Lenning? Yes. Ms. Cannon? Yes. Mr. Renner? Yes. Mr. Petty? Yes. Ms. Macella? Abstain. Mr. Brennan? Yes. Mr. Ferrara? Yes. And Chairman Lauer? Yes. Okay. Next resolutions. There are none.
+[00:06:40.520 --> 00:06:55.420]   And the next item is an application 53-2024P, HB Warehousing, LLC, represented by Mr. Calley.
+[00:06:56.640 --> 00:06:57.700]   Good evening.
+[00:07:01.700 --> 00:07:03.160]   It has to be green if it's on.
+[00:07:07.440 --> 00:07:08.880]   There you go, green.
+[00:07:08.880 --> 00:07:11.340]   Mr. Chairman members
+[00:07:11.340 --> 00:07:14.040]   for the record Larry Calley on behalf of the applicant
+[00:07:14.040 --> 00:07:16.040]   HB Warehousing. I think we're going to be relatively
+[00:07:16.040 --> 00:07:18.160]   brief tonight Mr. Chairman. I appreciate you folks
+[00:07:18.160 --> 00:07:20.240]   being here. The issue is that
+[00:07:20.240 --> 00:07:21.920]   I know the applicant's engineer
+[00:07:21.920 --> 00:07:24.060]   and the board engineer are still working
+[00:07:24.060 --> 00:07:26.060]   through some design issues. We think it's prudent to
+[00:07:26.060 --> 00:07:28.100]   get through those before we appear before the board
+[00:07:28.100 --> 00:07:29.960]   on the full complement of the case on the merits.
+[00:07:30.520 --> 00:07:32.140]   I know your board planner is out
+[00:07:32.140 --> 00:07:34.220]   of the country at the moment and returning shortly
+[00:07:34.220 --> 00:07:36.160]   so the applicant is looking
+[00:07:36.160 --> 00:07:38.140]   to carry this to a new date
+[00:07:38.140 --> 00:07:44.220]   certain um i had an opportunity to speak to mr sordillo about the applicant's goal of getting in
+[00:07:44.220 --> 00:07:48.140]   as soon as possible this was an application that was deemed complete in march so they're looking
+[00:07:48.140 --> 00:07:54.380]   to get this on uh the docket as soon as reasonably possible we would be looking for a special i'm not
+[00:07:54.380 --> 00:07:58.860]   certain if we can negotiate those dates tonight i realize we'd have to re-notice if there was a
+[00:07:58.860 --> 00:08:03.740]   special and we are not carried to that date this evening that's fine uh and there's also the issue
+[00:08:03.740 --> 00:08:07.980]   that the engineers are going to work out about whether or not the major subdivision application
+[00:08:07.980 --> 00:08:11.740]   currently pending before the Board of Adjustment really should be before this
+[00:08:11.740 --> 00:08:15.120]   board on a jurisdictional basis and should be brought into the fold for an
+[00:08:15.120 --> 00:08:20.040]   efficiency purpose and be consolidated as a single application so I understand
+[00:08:20.040 --> 00:08:24.600]   the engineers are going to discuss the report that issued next week we'd be
+[00:08:24.600 --> 00:08:28.180]   looking for a carry at this moment to get to that date so we can clear those
+[00:08:28.180 --> 00:08:33.180]   items up before we get back before the board so yes mr. chairman I spoke with
+[00:08:33.180 --> 00:08:39.660]   Mr. Kelly earlier this afternoon about this application and the outstanding factors and
+[00:08:39.660 --> 00:08:45.820]   issues that we're dealing with and so the the request is that the application be adjourned
+[00:08:45.820 --> 00:08:50.860]   I believe that the next available meeting that would be on our regular schedule be
+[00:08:52.140 --> 00:08:56.780]   thought it was sorry our next available scheduled meeting that would be available would be the
+[00:08:56.780 --> 00:09:02.620]   December 2025 meeting however they are asking to see if we could find if there is a date that we
+[00:09:02.620 --> 00:09:03.980]   We could figure out to be a special meeting.
+[00:09:04.140 --> 00:09:08.220]   So at this time, we're just going to adjourn it to a date to be determined.
+[00:09:08.760 --> 00:09:12.000]   We will reach out separately, not here on this board today.
+[00:09:12.360 --> 00:09:19.360]   But the applicant will be re-noticing to everyone in the public as to when the new date will be set for this application.
+[00:09:19.820 --> 00:09:27.880]   Also, as a side note, just as seeing the number of members of the public here, we may need to find another location to be able to accommodate.
+[00:09:28.120 --> 00:09:32.280]   I don't know if we're technically in violation of the fire code or not right now, but we need to make sure that we're not.
+[00:09:32.620 --> 00:09:42.740]   So we want to make sure that everyone here is able to attend the meeting, able to, you know, do so reasonably and not have to sit, you know, and stand how everyone is today.
+[00:09:42.840 --> 00:09:45.180]   So we might need to find another location for that as well.
+[00:09:45.820 --> 00:09:52.180]   That will be, whatever the new location is, will be as part of the notice that you will get, just like you got for this application here.
+[00:09:52.340 --> 00:09:54.340]   So that will be part of it.
+[00:09:54.380 --> 00:09:58.940]   I just want to let everyone, because we do have a lot of members of the public here, we want to make sure that the board understands.
+[00:09:58.940 --> 00:10:04.500]   we want to hear all your concerns and all your input with regard to this application so you will
+[00:10:04.500 --> 00:10:09.220]   be advised when it is rescheduled and if it happens to not be in this location where that
+[00:10:09.220 --> 00:10:14.140]   will be as part of the new notice as well as the notice that is going to be scheduled as part or
+[00:10:14.140 --> 00:10:22.020]   set out as part of the planning boards required noticing if we do change locations so Mr. Chairman
+[00:10:22.020 --> 00:10:28.140]   that is the request on I support that request based upon what is you know the issues and speaking
+[00:10:28.140 --> 00:10:32.760]   with Vina as well as our engineer to give them a time to work out.
+[00:10:32.840 --> 00:10:35.380]   As you noticed, the report was quite robust,
+[00:10:35.460 --> 00:10:38.160]   so there's a lot of items that need to be discussed and worked out.
+[00:10:39.080 --> 00:10:45.820]   Okay, so we'll need a motion to move this forward to the next available meeting.
+[00:10:46.520 --> 00:10:47.580]   I'll make the motion.
+[00:10:48.280 --> 00:10:48.720]   I'll second.
+[00:10:51.340 --> 00:10:51.780]   Second.
+[00:10:53.980 --> 00:10:55.040]   Ms. Kahn, will you second?
+[00:10:57.460 --> 00:11:10.680]   Mr. De Palma? Yes. Mr. Lenning? Yes. Ms. Cannon? Yes. Mr. Renna? Yes. Mr. Petty? Yes. Ms. Micella? Yes. Mr. Brennan? Yes. Mr. Ferrara? Yes. And Chairman Lauer? Yes.
+[00:11:11.240 --> 00:11:24.100]   And Mr. Chairman, if I may, just members of the public, please understand this is, I know it's an inconvenience you guys all came out tonight, but we will, you will be renoticed and you will have an opportunity to address this application at the next meeting that is rescheduled.
+[00:11:24.100 --> 00:11:32.760]   just one thing so it does look like we are going to need a a bigger room so when vena is back and
+[00:11:32.760 --> 00:11:37.720]   we'll speak with the business minister as well we're going to have to find another suitable venue
+[00:11:37.720 --> 00:11:42.360]   for this because i would assume that if a fire inspector came in we have problems right right
+[00:11:42.360 --> 00:11:47.460]   and we want to make sure that you will all be we'll provide and i'll work with um uh danny as
+[00:11:47.460 --> 00:11:52.960]   well as vena to make sure that not just the minimum uh amount of notice is provided we'll
+[00:11:52.960 --> 00:11:57.120]   sure we put it on our website we'll get it out wherever that new location's going to be we'll
+[00:11:57.120 --> 00:12:02.080]   put it out as as as much as we can so that everybody has that information uh and knows
+[00:12:02.080 --> 00:12:05.120]   where the where the next next location is going to be where the beating will be
+[00:12:09.840 --> 00:12:13.840]   so mr chairman i think uh normally we just open it up to general public unless uh mr kelly has
+[00:12:13.840 --> 00:12:16.960]   anything to add no i just want to thank you all for your time this evening we appreciate it thank
+[00:12:16.960 --> 00:12:20.720]   you joe thank you danny for the accommodations and we'll be seeing you folks soon we'll be in touch
+[00:12:20.720 --> 00:12:24.560]   thank you okay have a good night everybody good night mr chairman i did see some hands up i know
+[00:12:24.560 --> 00:12:28.320]   we usually go to general public comments next so i don't know if you want to allow them to okay
+[00:12:32.800 --> 00:12:48.320]   could you do we have a mic for the public
+[00:12:50.720 --> 00:12:58.600]   So, good evening, chairperson, vice chairperson, planning board attorney, and respected planning
+[00:12:58.600 --> 00:13:04.380]   members. I understand it like, you know, they adjourned the meeting now. Do we still have
+[00:13:04.380 --> 00:13:09.080]   ability to raise our concern regarding the original application? I understand that application
+[00:13:09.080 --> 00:13:16.140]   was for the variance. However, we are objecting that application on entirely based on the
+[00:13:16.140 --> 00:13:21.760]   original submission. So do we have an ability to raise our concern on the original application?
+[00:13:22.360 --> 00:13:28.520]   Yes, you'll be able to make your objections to the application in total, meaning where the history
+[00:13:28.520 --> 00:13:33.320]   of it, where it came from, anything that is related to it. It has to be at the net. We can't hear it
+[00:13:33.320 --> 00:13:38.340]   now because the hearing on the application has been adjourned. This is just general public comment,
+[00:13:38.420 --> 00:13:43.700]   but you will be provided that opportunity when the hearing does go forward at the next meeting,
+[00:13:43.700 --> 00:13:44.900]   when it does get rescheduled.
+[00:13:45.640 --> 00:13:47.940]   Okay, I mean, I'm just kind of disappointed
+[00:13:47.940 --> 00:13:49.700]   because, you know, the large number of people
+[00:13:49.700 --> 00:13:53.080]   showed up today, and, you know,
+[00:13:53.140 --> 00:13:55.000]   this is the second reschedule, I would say.
+[00:13:55.520 --> 00:13:58.040]   I mean, original meeting was held on August 11th,
+[00:13:58.040 --> 00:14:00.260]   I believe so, and this is September 9th,
+[00:14:00.260 --> 00:14:01.900]   and large people are, like, you know,
+[00:14:01.940 --> 00:14:03.040]   objecting this construction.
+[00:14:03.720 --> 00:14:05.520]   So I want to make sure that, like, you know,
+[00:14:05.540 --> 00:14:07.700]   everyone can, you know, if you can just hear us out,
+[00:14:07.760 --> 00:14:08.380]   that would be great.
+[00:14:08.960 --> 00:14:11.960]   But we can't tonight, because if we let you speak,
+[00:14:12.140 --> 00:14:13.440]   put it this way, because even if we let you,
+[00:14:13.440 --> 00:14:16.780]   we let you speak tonight, it wouldn't be part of the record, it wouldn't be part of it,
+[00:14:16.840 --> 00:14:19.600]   so this board wouldn't be able to consider that when it makes its decision.
+[00:14:19.680 --> 00:14:24.880]   It can only hear it and consider it when it's part of the actual public hearing that's going to go forward.
+[00:14:25.320 --> 00:14:26.380]   That has been carried.
+[00:14:26.540 --> 00:14:30.180]   So even if we let you all have an opportunity and speak to the board tonight,
+[00:14:30.540 --> 00:14:34.220]   we wouldn't be able to consider it, and that couldn't be a basis to deny the application
+[00:14:34.220 --> 00:14:35.780]   if that's what the board would go toward.
+[00:14:35.780 --> 00:14:41.760]   It would have to be at the actual public hearing during the process that it's allowed under New Jersey law.
+[00:14:41.840 --> 00:14:43.780]   That's just what the municipal land use law requires.
+[00:14:43.960 --> 00:14:44.280]   Understood.
+[00:14:44.740 --> 00:14:51.840]   So do we have an ability to submit a petition in writing with the signature of all resident opposing this warehouse construction?
+[00:14:52.180 --> 00:14:56.020]   You can submit it, but it doesn't become any factual.
+[00:14:56.020 --> 00:15:01.320]   The fact that a petition has been signed and submitted, that fact alone can be considered by the board.
+[00:15:01.780 --> 00:15:08.900]   Any factual assertions or anything that's stated in there, objections, has to be done in person as part of the application
+[00:15:08.900 --> 00:15:12.760]   because the applicant has to have an opportunity to cross-examine you
+[00:15:12.760 --> 00:15:14.980]   or ask you questions about what you're presenting.
+[00:15:15.580 --> 00:15:18.060]   They don't always do that when it comes to the public's comments,
+[00:15:18.220 --> 00:15:19.800]   but they have to have that opportunity.
+[00:15:19.800 --> 00:15:24.200]   So we can't, meaning the board, can't just, if you submit something in writing
+[00:15:24.200 --> 00:15:28.440]   that has, you know, 10 pages of facts and basis for your objection,
+[00:15:28.700 --> 00:15:31.920]   we can't consider that unless you come here and testify to it.
+[00:15:32.020 --> 00:15:34.520]   If you come in and say, you know, at the next meeting and say,
+[00:15:34.580 --> 00:15:37.040]   here, we submitted this, this is what we submitted,
+[00:15:37.420 --> 00:15:41.960]   We stand by these factual assertions, and you don't have to even go through them all,
+[00:15:42.100 --> 00:15:45.640]   but as long as you're there at the meeting, this board then can consider it
+[00:15:45.640 --> 00:15:47.820]   because the applicant then has an opportunity to question you
+[00:15:47.820 --> 00:15:49.680]   about what you put in that piece of paper.
+[00:15:50.020 --> 00:15:52.360]   It's then an exhibit to the application.
+[00:15:52.520 --> 00:15:54.580]   So whom should we submit that application?
+[00:15:55.440 --> 00:15:56.040]   What's that? I'm sorry.
+[00:15:56.180 --> 00:15:57.460]   Whom should we submit that application?
+[00:15:57.600 --> 00:15:58.720]   Should it go to the planning board?
+[00:15:58.720 --> 00:16:03.160]   Yes, it should go through the planning board through Danny, the board secretary,
+[00:16:03.580 --> 00:16:06.960]   and then it gets distributed through all the board members as well as to the applicant.
+[00:16:07.120 --> 00:16:12.840]   But like I said, for it to be considered evidence as part of it, you do still have to come to the next meeting and testify towards it.
+[00:16:12.960 --> 00:16:13.860]   Understood. Thank you so much.
+[00:16:13.960 --> 00:16:14.280]   Absolutely.
+[00:16:17.480 --> 00:16:18.320]   Anyone else?
+[00:16:19.460 --> 00:16:20.460]   Please go to the mic.
+[00:16:24.460 --> 00:16:26.620]   Good evening, members of the planning board.
+[00:16:27.000 --> 00:16:36.160]   One request while determining the future date is to keep in mind that December is really vacation period.
+[00:16:36.280 --> 00:16:44.920]   So we would really appreciate if you could not schedule the meeting towards the last two weeks of December because most of us are on vacation and so would you be, I would imagine.
+[00:16:45.500 --> 00:16:51.520]   So if it could be first week of December or following year, I think we should be okay with that.
+[00:16:51.920 --> 00:16:59.500]   Yes, I can, Mr. Chairman, if I may, the regular scheduled meeting for the December of this board is December 11th.
+[00:16:59.720 --> 00:17:03.880]   So if there is no special meeting, it's going to be December 11th would be the next date.
+[00:17:04.060 --> 00:17:05.160]   But it hasn't been set yet.
+[00:17:05.220 --> 00:17:06.160]   You will get a re-notice.
+[00:17:06.240 --> 00:17:08.840]   It will be published on our website and published in the newspaper.
+[00:17:09.320 --> 00:17:12.180]   But that would be, to your point, it wouldn't be after December 11th.
+[00:17:12.180 --> 00:17:13.820]   If anything, it would be December 11th or earlier.
+[00:17:13.940 --> 00:17:14.220]   Wonderful.
+[00:17:14.440 --> 00:17:17.540]   And if it is December 11th, how far in advance are we going to get a notice?
+[00:17:17.660 --> 00:17:19.300]   Because we need to be prepared.
+[00:17:19.300 --> 00:17:22.080]   The minimum they have to provide is 10 days.
+[00:17:22.820 --> 00:17:26.100]   So at least you'll have 10 days prior to them.
+[00:17:26.160 --> 00:17:27.720]   So you'll at least get it by December 1st.
+[00:17:28.120 --> 00:17:30.900]   But if we know it ahead of time, because it's going to be a new location,
+[00:17:31.040 --> 00:17:34.540]   so the board has to provide notice if we're going to change location as well.
+[00:17:34.620 --> 00:17:35.200]   So you'll get that.
+[00:17:35.280 --> 00:17:37.240]   We'll post that as soon as we're able to.
+[00:17:37.240 --> 00:17:37.580]   Wonderful.
+[00:17:37.800 --> 00:17:38.320]   Appreciate it.
+[00:17:38.360 --> 00:17:38.940]   Thank you so much.
+[00:17:39.000 --> 00:17:39.200]   Yes.
+[00:17:40.460 --> 00:17:41.040]   Thank you.
+[00:17:42.520 --> 00:17:43.940]   Anyone else like this?
+[00:17:49.040 --> 00:17:49.680]   Good evening.
+[00:17:50.280 --> 00:17:50.580]   Good evening.
+[00:17:51.100 --> 00:17:57.340]   Just had a question regarding how many times are you going to be rescheduling this particular issue?
+[00:17:58.360 --> 00:18:00.500]   There wasn't any intention to reschedule.
+[00:18:00.720 --> 00:18:02.260]   This came up recently.
+[00:18:02.840 --> 00:18:06.360]   The prior meeting was, there was a cancellation of the meeting.
+[00:18:06.460 --> 00:18:08.940]   That's why that got rescheduled in August.
+[00:18:09.400 --> 00:18:12.000]   This one was at the applicant's request because they wanted to.
+[00:18:12.640 --> 00:18:16.120]   There is no intention to reschedule it after the next scheduling.
+[00:18:16.300 --> 00:18:18.700]   I can't guarantee nothing might happen.
+[00:18:18.940 --> 00:18:20.800]   I mean, you know, anything could happen.
+[00:18:20.920 --> 00:18:26.080]   But I know the applicant, based on my conversations with their attorney, wants to proceed.
+[00:18:26.560 --> 00:18:27.540]   They don't want to wait.
+[00:18:27.540 --> 00:18:30.900]   That's why they're asking for a special meeting instead of just waiting for the December meeting
+[00:18:30.900 --> 00:18:33.360]   because they want to get this application heard before the board.
+[00:18:33.760 --> 00:18:36.540]   So I doubt it would be rescheduled next.
+[00:18:36.940 --> 00:18:39.460]   I doubt it would be adjourned whenever it's rescheduled next.
+[00:18:40.060 --> 00:18:41.300]   Okay. All right.
+[00:18:46.380 --> 00:18:48.460]   Hi. I have one quick question.
+[00:18:49.460 --> 00:18:56.020]   So as you can see, a lot of people are here opposing this warehouse construction in its entirety, right?
+[00:18:56.540 --> 00:19:00.360]   So just wanted to tell you, like, nothing is set in stone right now.
+[00:19:00.360 --> 00:19:13.000]   We still will be having some opportunity to provide our point of view and appeal that, hey, you know what, we should get this thing denied in its entirety, right?
+[00:19:14.000 --> 00:19:15.840]   There's been no presentation to the board.
+[00:19:15.940 --> 00:19:21.160]   It's only been, I mean, the board has their submission documents, the same as you guys can get through Oprah and go into the board.
+[00:19:21.600 --> 00:19:22.900]   That's all that this board has had.
+[00:19:22.900 --> 00:19:27.360]   the professionals have had private meetings with their professionals to work out some of their
+[00:19:27.360 --> 00:19:32.700]   the board's professionals questions and concerns with regard to technical aspects of it so that
+[00:19:32.700 --> 00:19:37.660]   there is no the reason for that is so that when we have the application there's no dispute between
+[00:19:37.660 --> 00:19:41.280]   professionals as to what do you actually mean are you saying that's 12 feet or is that 13 feet
+[00:19:41.280 --> 00:19:45.420]   that that has been all right whatever you're proposing we know what it is at that point
+[00:19:45.420 --> 00:19:49.620]   but it's all for this board it's all fresh it's all new there's nothing's been predetermined
+[00:19:49.620 --> 00:19:50.400]   Nothing's been decided.
+[00:19:50.800 --> 00:19:55.720]   It's all going to be happening at that hearing that you'll be at, and we'll all hear it at the same time.
+[00:19:56.000 --> 00:19:56.120]   Okay.
+[00:19:56.320 --> 00:20:00.200]   Yeah, because as you can see, this is pretty big for all of us, families over here.
+[00:20:00.460 --> 00:20:04.340]   So I just want to make sure that everyone here knows that nothing is set in stone.
+[00:20:04.440 --> 00:20:10.220]   And if we show up here and then express our concerns, we can have this denied as well.
+[00:20:10.600 --> 00:20:11.000]   Absolutely.
+[00:20:11.200 --> 00:20:11.620]   Thank you.
+[00:20:12.840 --> 00:20:13.500]   Yes, sir.
+[00:20:16.440 --> 00:20:21.680]   See, I'm not talking in favor or opposing this application.
+[00:20:21.680 --> 00:20:30.080]   I just want to make sure from the chairman that applicant should re-notice the all neighbors.
+[00:20:31.380 --> 00:20:31.600]   Yes.
+[00:20:31.800 --> 00:20:37.560]   Because sometimes December is too far and people forget it's a holiday time.
+[00:20:38.180 --> 00:20:41.880]   So if they have a piece of paper in the mail, they will know.
+[00:20:42.540 --> 00:20:50.340]   So make sure they advertise proper and also send the personal notices to the neighbors.
+[00:20:50.580 --> 00:20:53.320]   They're going to do exactly every notice that they did originally,
+[00:20:53.520 --> 00:20:56.760]   they're going to have to do 100% again for the new meeting.
+[00:20:56.760 --> 00:21:01.320]   Yeah, because as a council person of this Old Bridge Township,
+[00:21:01.400 --> 00:21:05.220]   I cannot speak on application in favor or oppose it.
+[00:21:05.580 --> 00:21:06.060]   Thank you.
+[00:21:06.240 --> 00:21:06.600]   Absolutely.
+[00:21:06.780 --> 00:21:07.140]   Thank you.
+[00:21:08.080 --> 00:21:11.620]   Does anyone else have anything?
+[00:21:12.540 --> 00:21:17.540]   Seeing no hands, I closed the public portion.
+[00:21:17.540 --> 00:21:18.540]   That's it.
+[00:21:18.540 --> 00:21:19.540]   Okay.
+[00:21:19.540 --> 00:21:20.540]   Thank you all for coming.
+[00:21:20.540 --> 00:21:21.540]   Thank you.
+[00:21:21.540 --> 00:21:24.540]   We will definitely see you again soon.
+[00:21:24.540 --> 00:21:25.540]   Thank you.
+[00:21:25.540 --> 00:21:26.480]   Thank you.
+[00:21:50.320 --> 00:21:51.560]   Excuse me, guys.
+[00:21:51.800 --> 00:21:53.180]   Both those doors in the back open,
+[00:21:53.260 --> 00:21:55.400]   so please open both those doors to get out.
+[00:21:55.500 --> 00:21:56.340]   - Thank you.
+[00:22:00.380 --> 00:22:03.820]   - Somebody told me that it was a big consistency.
+[00:22:03.820 --> 00:22:04.660]   - Oh, is it locked?
+[00:22:04.660 --> 00:22:05.500]   Nevermind.
+[00:22:05.500 --> 00:22:06.740]   - People in that development,
+[00:22:06.740 --> 00:22:08.140]   and I'm not sure I believed them,
+[00:22:08.140 --> 00:22:09.320]   but now I do.
+[00:22:09.320 --> 00:22:10.160]   Yeah.
+[00:22:10.160 --> 00:22:10.980]   That's great.
+[00:22:10.980 --> 00:22:11.820]   - What, eh?
+[00:22:11.820 --> 00:22:12.980]   - He was so excited.
+[00:22:12.980 --> 00:22:14.740]   - I think it was going to get it.
+[00:22:14.740 --> 00:22:16.520]   - I mean, I'll go in line.
+[00:22:16.520 --> 00:22:17.640]   - Where is Vita?
+[00:22:17.640 --> 00:22:20.660]   - I think they said she's out of the country.
+[00:22:20.660 --> 00:22:21.980]   - Where is Vita?
+[00:22:21.980 --> 00:22:23.460]   - She's an Indian.
+[00:22:23.460 --> 00:22:24.240]   - She's an Indian.
+[00:22:24.240 --> 00:22:26.880]   - Why would they schedule a meeting without her meeting?
+[00:22:26.880 --> 00:22:30.060]   - I don't know, I don't know.
+[00:22:30.060 --> 00:22:32.540]   - Maybe she was taking a lot of heat, of course.
+[00:22:32.540 --> 00:22:34.500]   - Yeah, that I couldn't tell you.
+[00:22:54.240 --> 00:23:24.220]   Thank you.
+[00:23:24.240 --> 00:23:32.240]   to get a motion for adjournment please move it second all in favor aye aye aye
+[00:23:54.240 --> 00:24:24.220]   Thank you.
+[00:24:24.240 --> 00:24:27.450]   Thank you.
+output_txt: saving output to 'meetings/Old Bridge Township Planning Board Meeting September 9th, 2025/work/whisper.part.txt'
+output_srt: saving output to 'meetings/Old Bridge Township Planning Board Meeting September 9th, 2025/work/whisper.part.srt'
+
+whisper_print_timings:     load time =   785.40 ms
+whisper_print_timings:     fallbacks =   0 p /   0 h
+whisper_print_timings:      mel time =   563.30 ms
+whisper_print_timings:   sample time =  5782.00 ms / 22775 runs (     0.25 ms per run)
+whisper_print_timings:   encode time = 35914.82 ms /    53 runs (   677.64 ms per run)
+whisper_print_timings:   decode time =   217.46 ms /    59 runs (     3.69 ms per run)
+whisper_print_timings:   batchd time = 19437.91 ms / 22610 runs (     0.86 ms per run)
+whisper_print_timings:   prompt time =     0.00 ms /     1 runs (     0.00 ms per run)
+whisper_print_timings:    total time = 62895.16 ms
+ggml_metal_free: deallocating

@@ -1,0 +1,636 @@
+load_backend: loaded BLAS backend from /opt/homebrew/Cellar/ggml/1.1.1/libexec/libggml-blas.so
+ggml_metal_device_init: tensor API disabled for pre-M5 and pre-A19 devices
+ggml_metal_library_init: using embedded metal library
+ggml_metal_library_compile_all: compiled 'fa_aux' library in 0.063 sec
+ggml_metal_library_compile_all: compiled 'fa_f16' library in 0.055 sec
+ggml_metal_library_compile_all: compiled 'fa_f32' library in 0.057 sec
+ggml_metal_library_compile_all: compiled 'fa_q4_0' library in 0.015 sec
+ggml_metal_library_compile_all: compiled 'fa_q4_1' library in 0.062 sec
+ggml_metal_library_compile_all: compiled 'fa_q5_0' library in 0.063 sec
+ggml_metal_library_compile_all: compiled 'fa_q5_1' library in 0.049 sec
+ggml_metal_library_compile_all: compiled 'fa_q8_0' library in 0.012 sec
+ggml_metal_library_compile_all: compiled 'fa_tensor' library in 0.007 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_f16' library in 0.024 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_f32' library in 0.037 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q4_0' library in 0.036 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q4_1' library in 0.019 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q5_0' library in 0.061 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q5_1' library in 0.041 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q8_0' library in 0.053 sec
+ggml_metal_library_compile_all: compiled 'mul_mv' library in 0.067 sec
+ggml_metal_library_compile_all: compiled 'mul_mv_mma' library in 0.047 sec
+ggml_metal_library_compile_all: compiled 'mul_mm' library in 0.032 sec
+ggml_metal_library_compile_all: compiled 'mul_mm_tensor' library in 0.014 sec
+ggml_metal_library_compile_all: compiled 'quantize' library in 0.070 sec
+ggml_metal_library_compile_all: compiled 'softmax' library in 0.070 sec
+ggml_metal_library_compile_all: compiled 'norm' library in 0.068 sec
+ggml_metal_library_compile_all: compiled 'unary' library in 0.012 sec
+ggml_metal_library_compile_all: compiled 'binbcast' library in 0.010 sec
+ggml_metal_library_compile_all: compiled 'reduce' library in 0.068 sec
+ggml_metal_library_compile_all: compiled 'tri' library in 0.009 sec
+ggml_metal_library_compile_all: compiled 'ssm' library in 0.060 sec
+ggml_metal_library_compile_all: compiled 'wkv' library in 0.061 sec
+ggml_metal_library_compile_all: compiled 'gated_delta_net' library in 0.060 sec
+ggml_metal_library_compile_all: compiled 'solve_tri' library in 0.007 sec
+ggml_metal_library_compile_all: compiled 'rope' library in 0.030 sec
+ggml_metal_library_compile_all: compiled 'conv' library in 0.048 sec
+ggml_metal_library_compile_all: compiled 'upscale' library in 0.030 sec
+ggml_metal_library_compile_all: compiled 'argsort' library in 0.031 sec
+ggml_metal_library_compile_all: compiled 'pool' library in 0.056 sec
+ggml_metal_library_compile_all: compiled 'misc' library in 0.007 sec
+ggml_metal_library_compile_all: loaded 37 libraries from embedded data in 0.070 sec (max single = 0.070 sec)
+ggml_metal_rsets_init: creating a residency set collection (keep_alive = 180 s)
+ggml_metal_device_init: GPU name:   MTL0 (Apple M2 Pro)
+ggml_metal_device_init: GPU family: MTLGPUFamilyApple8  (1008)
+ggml_metal_device_init: GPU family: MTLGPUFamilyMetal4  (5002)
+ggml_metal_device_init: simdgroup reduction   = true
+ggml_metal_device_init: simdgroup matrix mul. = true
+ggml_metal_device_init: has unified memory    = true
+ggml_metal_device_init: has bfloat            = true
+ggml_metal_device_init: has tensor            = false
+ggml_metal_device_init: use residency sets    = true
+ggml_metal_device_init: use shared buffers    = true
+ggml_metal_device_init: recommendedMaxWorkingSetSize  = 12713.12 MB
+load_backend: loaded MTL backend from /opt/homebrew/Cellar/ggml/1.1.1/libexec/libggml-metal.so
+load_backend: loaded CPU backend from /opt/homebrew/Cellar/ggml/1.1.1/libexec/libggml-cpu-apple_m2_m3.so
+whisper_init_from_file_with_params_no_state: loading model from 'models/ggml-large-v3-turbo.bin'
+whisper_init_with_params_no_state: use gpu    = 1
+whisper_init_with_params_no_state: flash attn = 1
+whisper_init_with_params_no_state: gpu_device = 0
+whisper_init_with_params_no_state: dtw        = 0
+whisper_init_with_params_no_state: devices    = 3
+whisper_init_with_params_no_state: backends   = 3
+whisper_model_load: loading model
+whisper_model_load: n_vocab       = 51866
+whisper_model_load: n_audio_ctx   = 1500
+whisper_model_load: n_audio_state = 1280
+whisper_model_load: n_audio_head  = 20
+whisper_model_load: n_audio_layer = 32
+whisper_model_load: n_text_ctx    = 448
+whisper_model_load: n_text_state  = 1280
+whisper_model_load: n_text_head   = 20
+whisper_model_load: n_text_layer  = 4
+whisper_model_load: n_mels        = 128
+whisper_model_load: ftype         = 1
+whisper_model_load: qntvr         = 0
+whisper_model_load: type          = 5 (large v3)
+whisper_model_load: adding 1609 extra tokens
+whisper_model_load: n_langs       = 100
+whisper_model_load:         MTL0 total size =  1623.92 MB
+whisper_model_load: model size    = 1623.92 MB
+whisper_backend_init_gpu: device 0: BLAS (type: 3)
+whisper_backend_init_gpu: device 1: MTL0 (type: 1)
+whisper_backend_init_gpu: found GPU device 1: MTL0 (type: 1, cnt: 0)
+whisper_backend_init_gpu: using MTL0 backend
+ggml_metal_init: allocating
+ggml_metal_init: found device: Apple M2 Pro
+ggml_metal_init: picking default device: Apple M2 Pro
+ggml_metal_init: use fusion         = true
+ggml_metal_init: use concurrency    = true
+ggml_metal_init: use graph optimize = true
+whisper_backend_init: using BLAS backend
+whisper_init_state: kv self size  =   10.49 MB
+whisper_init_state: kv cross size =   31.46 MB
+whisper_init_state: kv pad  size  =    7.86 MB
+whisper_init_state: compute buffer (conv)   =   37.69 MB
+whisper_init_state: compute buffer (encode) =   67.31 MB
+whisper_init_state: compute buffer (cross)  =   63.03 MB
+whisper_init_state: compute buffer (decode) =  100.04 MB
+read_audio_data: reading audio data from 'meetings/Old Bridge Township Special Planning Board Meeting June 11th, 2026/work/audio.wav' ...
+read_audio_data: trying to decode with miniaudio
+
+system_info: n_threads = 8 / 10 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | 
+
+main: processing 'meetings/Old Bridge Township Special Planning Board Meeting June 11th, 2026/work/audio.wav' (41571149 samples, 2598.2 sec), 8 threads, 1 processors, 5 beams + best of 5, lang = en, task = transcribe, timestamps = 1 ...
+
+
+[00:00:00.000 --> 00:00:29.980]   Thank you.
+[00:00:30.000 --> 00:00:59.980]   Thank you.
+[00:01:00.000 --> 00:01:29.980]   Thank you.
+[00:01:30.000 --> 00:01:56.980]   Good evening.
+[00:01:56.980 --> 00:01:58.560]   It's 7.35.
+[00:01:59.400 --> 00:02:07.180]   I'd like to call the order the June 11, 2026 Old Bridge Township Special Planning Board meeting.
+[00:02:07.820 --> 00:02:08.960]   Please rise for the pledge.
+[00:02:12.520 --> 00:02:24.140]   I pledge allegiance to the flag of the United States of America and to the republic for which it stands, one nation, under God, indivisible, with liberty and justice for all.
+[00:02:28.020 --> 00:02:34.760]   Okay, Danny, could we have a roll call please? Mr. De Palma here. Mr. Lenning is absent. Mr. Talamo
+[00:02:35.420 --> 00:02:43.340]   It's cannon is absent. Mr. Renna is absent. Mr. Petty is absent. Miss Micella is absent. Mr. McIsaac. Yeah, Mr. Brennan
+[00:02:43.980 --> 00:02:45.980]   Mr. Ferrara is absent and chairman Lauer
+[00:02:46.560 --> 00:02:48.420]   here
+[00:02:48.420 --> 00:02:51.580]   Okay, swearing in you want to swear. Well, we don't have our
+[00:02:52.180 --> 00:02:55.780]   Our expert witnesses here yet. So hold off on that. Okay
+[00:02:58.020 --> 00:03:03.020]   - Okay, next item is the minutes of May 28, 2026.
+[00:03:06.140 --> 00:03:08.880]   Have any comments or corrections or?
+[00:03:10.080 --> 00:03:11.500]   - I'll move them.
+[00:03:11.500 --> 00:03:12.660]   - Second.
+[00:03:12.660 --> 00:03:13.500]   - Okay.
+[00:03:15.060 --> 00:03:15.980]   - Mr. De Palma?
+[00:03:15.980 --> 00:03:16.820]   - Yes.
+[00:03:16.820 --> 00:03:18.220]   - Mr. Talamo? - Yes.
+[00:03:18.220 --> 00:03:19.420]   - Mr. McIsaac? - Here.
+[00:03:19.420 --> 00:03:20.880]   - Mr. Brennan? - Here.
+[00:03:20.880 --> 00:03:24.080]   - Chairman Lauer? - Here.
+[00:03:24.080 --> 00:03:25.620]   - Yes. - Mr. Sordillo,
+[00:03:25.620 --> 00:03:27.660]   do you wanna swear me in if I'm gonna do
+[00:03:27.660 --> 00:03:31.140]   Testimony. Sure. Absolutely. Sorry.
+[00:03:32.640 --> 00:03:35.660]   Raise your right hand. Do you swear or affirm the testimony you're going to give this evening
+[00:03:35.660 --> 00:03:38.180]   is the truth, the whole truth, and nothing but the truth? Thank you.
+[00:03:39.780 --> 00:03:43.520]   Okay. The next item is consistency review. That's going to be moved
+[00:03:43.520 --> 00:03:49.080]   to the bottom. So the next application is 13-2026P
+[00:03:49.080 --> 00:03:53.160]   Elizabeth's NJ LLC. Major preliminary and
+[00:03:53.160 --> 00:03:57.320]   final site plan with a C variance. Good evening, Mr. Chair and members of the
+[00:03:57.320 --> 00:04:01.740]   board. Good evening. My name is Peter Clauser. I'm an attorney with the firm Heilbron Pape. I'm here on
+[00:04:01.740 --> 00:04:09.080]   behalf of your applicant Elizabeth NJ LLC. This is an application about a restaurant located on 516.
+[00:04:09.400 --> 00:04:13.540]   I'm pretty sure the board is familiar with the property and the location. It's been in a restaurant
+[00:04:13.540 --> 00:04:19.040]   in Old Bridge for a long, long time. Not this entity but it had a lot of different names. So your
+[00:04:19.040 --> 00:04:24.360]   applicant is here this evening. They're operating to operate a restaurant out of there which they can
+[00:04:24.360 --> 00:04:28.260]   do now, but they're going to put an addition onto the front of the building, make some improvements,
+[00:04:28.900 --> 00:04:33.900]   and that addition will consist of two stories with the second story being partially covered in a
+[00:04:33.900 --> 00:04:42.100]   seasonal use. And that's really the sum and substance of the application. Everything else
+[00:04:42.100 --> 00:04:48.060]   on the site is pretty much staying the same. So I have with me Eddie Sunday, who's a representative
+[00:04:48.060 --> 00:04:53.100]   of the applicant. I'll ask him to explain to the board who he is, and then I really just need Eddie
+[00:04:53.100 --> 00:04:56.940]   here to just tell you what we're doing because I can't say it it's got to be on the record that
+[00:04:56.940 --> 00:05:02.500]   we're doing this to to expand the restaurant and then there was a little bit of confusion with the
+[00:05:02.500 --> 00:05:06.720]   number of seats inside the restaurant and the parking and whether we needed a variance so Eddie's
+[00:05:06.720 --> 00:05:09.480]   going to put on the record what the number of seats are and I think you're going to find that
+[00:05:09.480 --> 00:05:15.980]   we don't need a variance for the parking that we are properly parked then I have I have four
+[00:05:15.980 --> 00:05:20.840]   witnesses after that that sounds like a lot but it's really quick we have Ron who's the engineer
+[00:05:20.840 --> 00:05:25.220]   obviously there's not a lot of engineering we have Bill Dorn who's the architect he's going to show
+[00:05:25.220 --> 00:05:30.120]   you the pretty design that he created to put here in Old Bridge and then we have Justin Taylor just
+[00:05:30.120 --> 00:05:35.360]   to nail down the traffic and circulation that we're really just doesn't create an impact onto 516
+[00:05:35.360 --> 00:05:40.340]   not to mention the fact that it's a county road we'll have to go to them to get their blessing
+[00:05:40.340 --> 00:05:45.280]   and then finally I have Allison because we do have bulk variance relief for a front yard setback
+[00:05:45.280 --> 00:05:48.840]   there's a couple of pre-existing conditions they're really related to the lot itself
+[00:05:48.840 --> 00:05:54.220]   and we're not changing those in any way shape or form but we are creating a front yard setback
+[00:05:54.220 --> 00:06:00.600]   again to a very busy 516 so I really don't think we're impinging on anyone so if I could I'd like
+[00:06:00.600 --> 00:06:05.060]   to start by having Eddie sworn just tell you who he is for the record and just tell him why tell
+[00:06:05.060 --> 00:06:08.580]   tell the board why we're here Eddie. Thank you would you please raise your right hand do you
+[00:06:08.580 --> 00:06:11.200]   swear or affirm the testimony you're going to give this evening is the truth the whole truth
+[00:06:11.200 --> 00:06:14.060]   and nothing but the truth. Yes I do. Thank you could you just state and spell your name for the
+[00:06:14.060 --> 00:06:20.340]   record. Yes, my name is Edwin Sunday, E-D-W-I-N, S-U-N-D-A-Y, like the day of the week. You can go
+[00:06:20.340 --> 00:06:25.780]   by Eddie or Ed, whichever you prefer. And Ed, if you just bring that microphone a little closer to
+[00:06:25.780 --> 00:06:30.300]   you to make sure we get everything on record, just share with the board your relationship to
+[00:06:30.300 --> 00:06:35.580]   the applicant. Yes, so I am the vice president of Death of Hospitality. Death of Hospitality is a
+[00:06:35.580 --> 00:06:40.500]   restaurant group that operates 618 Mezcal and Elizabeth's. I'm sure that you've all heard of
+[00:06:40.500 --> 00:06:45.040]   Mezcal as well. We've been in business for a little over a year here in Old Bridge, 618. We're going
+[00:06:45.040 --> 00:06:50.760]   on our 10-year anniversary this year in Freehold. Elizabeth's Italian, you know, formerly was
+[00:06:50.760 --> 00:06:55.260]   Grillstone. We took it over about nine months ago. We're currently in our invite-only friends and
+[00:06:55.260 --> 00:06:59.880]   family period of opening. We opened to the public officially on June 24th of this month. We're very
+[00:06:59.880 --> 00:07:07.880]   excited to welcome a new concept to the town of Old Bridge. So as you're listening to the testimony
+[00:07:07.880 --> 00:07:12.080]   from Eddie this evening. It's somebody who has a great deal of experience in the restaurant area
+[00:07:12.080 --> 00:07:15.540]   and even in operating in Old Bridge. I just think that's important for the board to know.
+[00:07:16.620 --> 00:07:20.840]   So just in a sort of a nutshell, tell us what we're doing here to the front of the building.
+[00:07:20.840 --> 00:07:28.160]   So as you can see, we have a rendering that Mr. Duran, our architect, provided for everyone to see.
+[00:07:29.000 --> 00:07:33.800]   Where the sign is located right now on this rendering is currently where the patio currently
+[00:07:33.800 --> 00:07:39.160]   exists we essentially want to enclose the patio and build an outdoor rooftop on the second floor
+[00:07:39.800 --> 00:07:45.560]   which peter has mentioned will be a seasonal use so we're essentially just covering the existing
+[00:07:45.560 --> 00:07:53.000]   patio and putting an additional story above it the size is going to remain relatively similar to
+[00:07:53.000 --> 00:07:58.120]   what it already is the changes aren't going to be too drastic it should be you know if all goes
+[00:07:58.120 --> 00:08:03.820]   well we expect to be open on it before the this time next year. Now the this you
+[00:08:03.820 --> 00:08:06.520]   mentioned the sign and one of the questions came up and we'll have Bill
+[00:08:06.520 --> 00:08:10.780]   speak to it but there is an existing sign out there for Elizabeth's that you
+[00:08:10.780 --> 00:08:15.220]   received approval for got a permit and installed. Yes proper permits were placed
+[00:08:15.220 --> 00:08:20.200]   through the building department the sign was installed four months ago roughly
+[00:08:20.200 --> 00:08:23.740]   the sign was installed building department came out did the inspections
+[00:08:23.740 --> 00:08:27.360]   they had to on it approved signed off on everything so that sign is gonna be the
+[00:08:27.360 --> 00:08:30.860]   same exact sign that we use in the future we're just going to be taking it
+[00:08:30.860 --> 00:08:34.860]   down and then putting it right back up into the new location. So there won't be
+[00:08:34.860 --> 00:08:38.040]   multiple facade signs I just wanted to make that clear that was one of the
+[00:08:38.040 --> 00:08:42.300]   comments in the report. Eddie let's clean up our seating so I'm just going to talk
+[00:08:42.300 --> 00:08:45.900]   about future tents. Should the board grant the application these are the number of
+[00:08:45.900 --> 00:08:51.000]   seats we're going to have in total for the facility and I know we have a little
+[00:08:51.000 --> 00:08:53.460]   bit of a cheat sheet here but I know you're pretty good and you're pretty well
+[00:08:53.460 --> 00:08:56.640]   prepared if you could just explain to the board what the number of seats will
+[00:08:56.640 --> 00:09:02.180]   be after we get all done yes so after everything is completed counting the second story seasonal
+[00:09:02.180 --> 00:09:09.400]   only patio uh we'll have approximately 250 seats uh 50 of those seats will be located upstairs and
+[00:09:09.400 --> 00:09:15.540]   will only be used for seasonal use uh throughout the calculations that we had for uh this meeting
+[00:09:15.540 --> 00:09:21.100]   uh 83 parking spaces were required for that we only have 15 bar seats so we only needed seven
+[00:09:21.100 --> 00:09:27.420]   a half more rounded up to eight so that's 91 total parking spaces we have 94 total so uh that should
+[00:09:27.420 --> 00:09:34.460]   suffice the board so that's the the we just wanted to clear that up i i spoke with danny about it um
+[00:09:34.460 --> 00:09:38.300]   just make sure that we have on the record that's the the type of seating that we have and the number
+[00:09:38.300 --> 00:09:43.260]   of seats uh number of parking stalls we need relative to your ordinance we have justin taylor
+[00:09:43.260 --> 00:09:48.940]   here who'll confirm that from an engineer's perspective um i don't have any other questions
+[00:09:48.940 --> 00:09:52.940]   for mr sunday he's available for the board if you should have any questions i don't really see any
+[00:09:52.940 --> 00:10:02.940]   public here that's all of us um but he's available eric just uh the parking so you have 94 currently
+[00:10:02.940 --> 00:10:08.380]   in that lot yes sir just on the rendering itself so there's a drive aisle that's going in front is
+[00:10:08.380 --> 00:10:16.380]   that going to be an addition made or that drive aisle already exists okay so parking currently
+[00:10:16.380 --> 00:10:21.260]   goes along the right hand side which you can see in the picture uh all the way behind the building
+[00:10:21.260 --> 00:10:25.420]   there are multiple lanes and actually goes that drive aisle actually exists in three different
+[00:10:25.420 --> 00:10:29.740]   spots where you see it right now directly behind the building and then an additional one all the
+[00:10:29.740 --> 00:10:36.700]   way towards the back of the lot and ron will show you a top down and this is uh the smallest
+[00:10:36.700 --> 00:10:41.260]   restaurant that we currently own and operate with the largest parking lot that we also have
+[00:10:41.260 --> 00:10:53.560]   So I just wanted to know that you can't just count your staff in the parking spots the your your township
+[00:10:53.560 --> 00:10:59.680]   calculation accounts for that in the is so it's it's it's one parking spot for three seats which
+[00:10:59.680 --> 00:11:04.240]   includes the the staff that's how the calculation works okay I just want to know if you needed more
+[00:11:04.240 --> 00:11:10.240]   spots like the staff no that's how it's built into your calculation okay that's fine any other
+[00:11:10.240 --> 00:11:22.960]   questions? Okay. The upstairs is seasonal only? Yes sir. Okay and how many seats did you say that
+[00:11:22.960 --> 00:11:31.980]   hold? 50. 50 okay. So without the 50 upstairs it's the 200 that will maintain and operate throughout
+[00:11:31.980 --> 00:11:37.560]   the full year and then just those 50 that'll be seasonal. Okay thank you. We'll open up to the
+[00:11:37.560 --> 00:11:43.260]   public and close it very quickly because there's no public. Thank you very much, Addy. If I could
+[00:11:43.260 --> 00:11:48.020]   get Ron to come on up here and share with you the top-down site plan so we can get a look at the
+[00:11:48.020 --> 00:11:53.340]   dimensions. You can go back and have a seat. Mr. Chairman, while he's coming up, can we, just for
+[00:11:53.340 --> 00:11:59.760]   the record, make note that Mr. Lenning has joined us as a member of the board as well as our planner
+[00:11:59.760 --> 00:12:05.440]   Veena Sawant has joined us. Veena, yeah, let me swear you in while we're waiting. Do you swear or
+[00:12:05.440 --> 00:12:09.140]   affirm the testimony you're going to give this evening. It's the truth, the whole truth, and nothing but the truth. Thank you.
+[00:12:14.940 --> 00:12:16.000]   I'm going to be the white.
+[00:12:18.320 --> 00:12:21.360]   So let's take you through the swearing in.
+[00:12:21.900 --> 00:12:25.720]   Yes. Please. Do you swear or affirm the testimony you're going to give
+[00:12:25.720 --> 00:12:29.640]   this evening? It's the truth, the whole truth, and nothing but the truth. Yes, I do. Could you please state and spell your name
+[00:12:29.640 --> 00:12:34.460]   for the record? Ronald J. Sadowski. S-A-D-O-W-S-K-I.
+[00:12:34.560 --> 00:12:35.000]   Thank you.
+[00:12:37.360 --> 00:12:39.180]   Ron, if you could share with the board
+[00:12:39.180 --> 00:12:41.320]   your credentials as a professional engineer
+[00:12:41.320 --> 00:12:43.260]   and confirm that they are still in place.
+[00:12:43.480 --> 00:12:47.720]   I have been licensed as a New Jersey professional engineer
+[00:12:47.720 --> 00:12:53.320]   since 1994, 32 years, and my standing is current.
+[00:12:54.080 --> 00:12:54.680]   You're accepted.
+[00:12:55.020 --> 00:12:55.560]   Thank you.
+[00:12:59.940 --> 00:13:01.900]   Just bear with me one second, Mr. Chair,
+[00:13:01.980 --> 00:13:02.860]   while I get this up here.
+[00:13:03.160 --> 00:13:05.760]   I'm used to your electronic technology here.
+[00:13:09.400 --> 00:13:10.480]   If you need that.
+[00:13:13.040 --> 00:13:15.780]   So let me sit down to him in front of a microphone.
+[00:13:16.100 --> 00:13:16.480]   OK.
+[00:13:16.480 --> 00:13:18.820]   Oh, I've got to run it all over.
+[00:13:19.520 --> 00:13:19.820]   OK.
+[00:13:21.180 --> 00:13:24.840]   Ron, I put up your site plan, which was submitted to the board.
+[00:13:24.980 --> 00:13:27.560]   So I don't think we need to mark it.
+[00:13:27.700 --> 00:13:29.120]   If you could just take the board through.
+[00:13:29.760 --> 00:13:30.520]   I'm sorry, Joe.
+[00:13:30.520 --> 00:13:31.560]   No, I was just going to say, I was going to agree.
+[00:13:31.740 --> 00:13:36.300]   it's a what was already submitted to the board no uh exhibit marking is needed so if you ignore my
+[00:13:36.300 --> 00:13:42.300]   chicken scratch those are my notes um if you could just uh identify the location of the board the zone
+[00:13:42.300 --> 00:13:47.580]   that we're in the existing conditions and what we're proposing yeah the uh the existing property
+[00:13:47.580 --> 00:13:53.260]   is in the community commercial zone it's an existing one-story restaurant with a bar
+[00:13:53.980 --> 00:14:04.620]   is surrounded by the r9 residential zone the af apartment zone and that's really it we have some
+[00:14:04.620 --> 00:14:10.860]   residential properties to the northwest of the site immediately to the west we have a car wash
+[00:14:10.860 --> 00:14:17.340]   and a kentucky fried chicken to the north and to the east of the property is heavily wooded
+[00:14:17.340 --> 00:14:26.060]   currently and then to the south across route 516 we have apartments to the southeast and a strip mall
+[00:14:26.060 --> 00:14:34.300]   to the southwest what we are proposing oh well currently we have 94 parking spaces on a paved
+[00:14:34.300 --> 00:14:41.260]   parking lot we have circulation through the through the property there's a one-way in front
+[00:14:41.260 --> 00:14:50.620]   of the building that there's one way in one way out that leads to a a parking area in the rear
+[00:14:50.620 --> 00:14:57.340]   of the of the property the site currently has landscaping along the perimeter and throughout
+[00:14:57.340 --> 00:15:08.060]   the interior islands of the parking lot and also there's site lighting that pole mounted lighting
+[00:15:08.060 --> 00:15:11.260]   that currently exists for all of the vehicle parking.
+[00:15:11.940 --> 00:15:19.180]   What we're proposing is in the front where there's a current patio, a paver patio, we're
+[00:15:19.180 --> 00:15:24.520]   proposing to make some improvements to that one-way drive aisle to widen it a little bit.
+[00:15:25.620 --> 00:15:35.720]   Also, we're adding concrete curbing along the front of the new addition, which is an
+[00:15:35.720 --> 00:15:43.920]   enclosed part of the restaurant with a second floor seasonal room. We're adding some wall-mounted
+[00:15:43.920 --> 00:15:51.440]   lights along the front of the building to illuminate the front of the building and that
+[00:15:51.440 --> 00:16:00.300]   drive aisle, but we are not proposing any changes to the parking lot, no changes to the parking lot
+[00:16:00.300 --> 00:16:06.860]   lighting no no changes to the landscaping and there's no increase in impervious coverage on
+[00:16:06.860 --> 00:16:13.900]   the property so there's no change in runoff to adjacent properties um the wall mounted lighting
+[00:16:13.900 --> 00:16:21.260]   that you uh stated will comply with the township's requirements for uh glow and and and uh your
+[00:16:21.260 --> 00:16:25.660]   lighting plan yeah the township has their standards for illumination and we will uh
+[00:16:25.660 --> 00:16:29.820]   we'll meet those standards all right you testified that you're not making any modifications to the
+[00:16:29.820 --> 00:16:34.380]   parking lot which is accurate and i understand that but there was a note in the report that we
+[00:16:34.380 --> 00:16:39.020]   probably should have two more ada parking spaces out there and we need to freshen some of the
+[00:16:39.660 --> 00:16:45.260]   according to the report we need to freshen some of the uh the um signage and and striping associated
+[00:16:45.260 --> 00:16:49.420]   with the parking lot we have no issue with that that's correct so we can provide those two extra
+[00:16:49.420 --> 00:16:54.060]   ada parking spots that's correct we'll meet all of the comments in the review letters and then you
+[00:16:54.060 --> 00:16:58.540]   got to my next question there were some technical comments and you have no issue with any of those
+[00:16:58.540 --> 00:16:59.140]   None at all.
+[00:16:59.520 --> 00:17:02.180]   Really very simple from an engineering perspective.
+[00:17:02.380 --> 00:17:07.020]   I think the biggest note is we're not changing the impervious coverage so we don't have to look at stormwater.
+[00:17:08.280 --> 00:17:12.880]   We have a couple of deficiencies that I just need to get on the record.
+[00:17:13.240 --> 00:17:18.380]   They're identified in your professional's report, Mr. Chair, dated June 8th.
+[00:17:18.380 --> 00:17:23.420]   Allison will obviously provide testimony, but if you could just take us through, if you have the list,
+[00:17:23.740 --> 00:17:29.340]   take us through the existing non-conformities and obviously the parking one we're going to take that
+[00:17:29.340 --> 00:17:34.940]   out and that's our new one yeah there's three existing non-conformities one the lot area where
+[00:17:34.940 --> 00:17:42.380]   three acres is required we have 1.928 acres and that's not changing so that's going to be a
+[00:17:42.380 --> 00:17:51.340]   continuation likewise the lot width 200 feet is required we have 160.16 that will remain
+[00:17:51.980 --> 00:18:02.540]   the minimum landscape area ratio 0.4 is required we have 0.32 80 percent of what's necessary
+[00:18:02.540 --> 00:18:10.140]   we're not going to be decreasing that it will remain 0.32 the one variant new variance that
+[00:18:10.140 --> 00:18:19.500]   the project will create is the front yard setback 75 feet is required we'll need a variance for the
+[00:18:19.500 --> 00:18:28.220]   enclosure of that front patio room which is now going to be 49.0 feet thank you mr chair i have
+[00:18:28.220 --> 00:18:33.100]   no further questions for ron he's available to the board and for any questions they may have
+[00:18:33.100 --> 00:18:41.100]   okay um vena so ron can you just reiterate on uh the parking variance because i didn't hear that i
+[00:18:41.100 --> 00:18:48.940]   missed that so 94 spaces are existing um i know there was communication with the staff that the
+[00:18:48.940 --> 00:18:54.220]   patio space will be limited so what would be the new proposed parking requirement
+[00:18:55.260 --> 00:18:59.340]   i could speak to that vena because it's on the record already so i feel comfortable
+[00:19:01.340 --> 00:19:05.420]   Eddie who's a representative of the applicant testified before you showed up that we'll have
+[00:19:05.420 --> 00:19:12.460]   250 table seats and we will have 15 bar seats for a total of 91 parking spaces that are required and
+[00:19:12.460 --> 00:19:17.180]   we have 94 so you don't need we don't need the variance for parking that's great so the only
+[00:19:17.180 --> 00:19:25.260]   variance that is required is the front yard yes okay okay and then I believe can we just look at
+[00:19:25.260 --> 00:19:28.680]   at our memo so that I make sure everything was addressed.
+[00:19:28.680 --> 00:19:35.580]   General comments, I think Eddie testified
+[00:19:35.580 --> 00:19:40.740]   to most of this under general comments.
+[00:19:40.740 --> 00:19:48.760]   And out of curiosity, when the construction is happening,
+[00:19:48.760 --> 00:19:50.060]   what happens to the restaurant?
+[00:19:50.060 --> 00:19:52.060]   The restaurant will be still open?
+[00:19:52.060 --> 00:19:53.560]   I would think so.
+[00:19:53.560 --> 00:19:55.040]   Is that right?
+[00:19:55.040 --> 00:19:57.480]   Yeah, and then Bill can speak to that.
+[00:19:57.600 --> 00:20:00.280]   So we can get that on a record from a professional, but the answer is yes.
+[00:20:00.560 --> 00:20:00.840]   Okay.
+[00:20:03.240 --> 00:20:04.260]   Traffic comments.
+[00:20:04.260 --> 00:20:12.260]   I think Ron said that you will work with us on the signage, the striping, the stop sign, stop bar, the crosswalks.
+[00:20:12.260 --> 00:20:12.640]   No problem with any of that.
+[00:20:12.760 --> 00:20:15.860]   We'll make all the signage current with the current standards.
+[00:20:16.260 --> 00:20:16.580]   Perfect.
+[00:20:17.360 --> 00:20:24.980]   So you'll submit compliance plans and work with ERI and myself to get over any of the pending comments right now?
+[00:20:24.980 --> 00:20:33.280]   correct yeah I don't have any further questions okay thank you Eric anybody to
+[00:20:33.280 --> 00:20:39.680]   my left okay thank you thank you step down I don't invite Bill Doran to come
+[00:20:39.680 --> 00:20:46.760]   up please Peter I have one question for you there's a trailer on the lot right
+[00:20:46.760 --> 00:20:51.300]   now will that stay remain it's it's planned to say it's storage for for the
+[00:20:51.300 --> 00:21:01.020]   restaurant. Danny? I think that the trailer that's on the site plan was from when Grillstone was
+[00:21:01.020 --> 00:21:08.200]   there. Okay. Do they need anything or that should be a part of the site plan? It doesn't need any
+[00:21:08.200 --> 00:21:15.360]   variances. No, I know that. But in terms of the use itself, it's like an outdoor storage area.
+[00:21:15.360 --> 00:21:19.080]   Accessory building. Yeah. Even if it came in through a zoning permit, we would do it
+[00:21:19.080 --> 00:21:23.180]   in-house. I don't think the board should grant any. I don't think the board
+[00:21:23.180 --> 00:21:27.040]   No, it's not a variance, but I think you should allow it through a zoning permit
+[00:21:27.040 --> 00:21:31.080]   so that we are covered. Okay. Fine, we'll make sure that they
+[00:21:31.080 --> 00:21:35.220]   fill out whatever paperwork they need for that. Yeah. That's fair. Okay. Thank you,
+[00:21:35.260 --> 00:21:39.260]   Ron. Bill, you know the routine. Let's get
+[00:21:39.260 --> 00:21:41.580]   you sworn and get your credentials on the record.
+[00:21:43.440 --> 00:21:47.220]   Do you swear or affirm the testimony you're going to give this evening is the truth, the whole truth
+[00:21:47.220 --> 00:21:53.160]   nothing but the truth. Please state your name and spell it for the record. William Doran, D-O-R-A-N.
+[00:21:53.820 --> 00:22:05.740]   I am a registered architect here in New Jersey since 1987. My license is current. I've testified
+[00:22:05.740 --> 00:22:10.440]   in front of this board and many other boards throughout the state. You're accepted. Thank you.
+[00:22:10.720 --> 00:22:14.780]   Thank you. I don't have a lot of questions for you, Bill. I just want you to share with the board
+[00:22:14.780 --> 00:22:26.300]   what you've created here. So as previously testified, we are going to enclose the existing
+[00:22:26.300 --> 00:22:34.900]   patio that's in front of the building right now. It'll have a glass storefront similar to the
+[00:22:34.900 --> 00:22:41.980]   existing front elevation of the building. We're also going to put a flat roof over that,
+[00:22:41.980 --> 00:22:48.520]   which will act as a second floor exterior seating area with a roof over that.
+[00:22:48.960 --> 00:22:54.840]   We're going to build a stair, internal stair, to get from the first floor to the second floor.
+[00:22:55.240 --> 00:23:00.900]   The second floor is small enough where it will not require ADA compliance,
+[00:23:01.120 --> 00:23:03.000]   so we don't need an elevator in the building.
+[00:23:03.560 --> 00:23:09.780]   The first floor does require ADA compliance, and the existing building does comply,
+[00:23:09.780 --> 00:23:11.880]   so this addition will comply as well.
+[00:23:11.980 --> 00:23:17.220]   And if we can just identify and mark that as an exhibit, because I don't believe that was submitted as part of the packet.
+[00:23:17.340 --> 00:23:21.980]   We're starting with A1. Today is June 11th.
+[00:23:24.880 --> 00:23:25.700]   With a date?
+[00:23:26.340 --> 00:23:27.540]   Yes, please.
+[00:23:40.580 --> 00:23:47.280]   So you indicated that the ADA compliance, which was in the report, is not an issue for the second floor.
+[00:23:47.720 --> 00:23:55.700]   And can you just, I'm sorry if you said this, can you just confirm from Eddie's testimony that the existing sign is a sign that will be relocated and there will only be one facade sign?
+[00:23:55.720 --> 00:23:56.480]   That's correct.
+[00:23:56.480 --> 00:24:15.400]   It's the, well, we try to get as close as possible, but the existing sign says Elizabeth's pretty much right where it does, but back further on the existing front facade, we're going to take that down and reinstall it on the front once the addition is completed.
+[00:24:16.420 --> 00:24:23.160]   And you kind of gave me a little bit of a high sign back there that you can confirm that during construction we'll keep our business going.
+[00:24:23.160 --> 00:24:26.680]   So we're going to try and maintain the business being open.
+[00:24:26.860 --> 00:24:27.900]   Most of the work is going to get done.
+[00:24:27.920 --> 00:24:30.400]   Well, all of the work is going to get done during the day.
+[00:24:30.740 --> 00:24:35.540]   The restaurant's not open for lunch, so there won't be too much overlap.
+[00:24:36.000 --> 00:24:36.760]   But we'll work.
+[00:24:37.240 --> 00:24:42.780]   Listen, we want to protect the health, safety, and welfare of the public, as well as anybody working there.
+[00:24:43.160 --> 00:24:48.520]   So we'll work with your building department to make sure that all safety guidelines are in place.
+[00:24:49.980 --> 00:24:52.020]   I have no further questions for Bill.
+[00:24:52.020 --> 00:24:58.820]   he's again available to the board for any questions you may have do you do you know what
+[00:24:58.820 --> 00:25:08.340]   is the approximately a start date for construction tomorrow i must say it's the building is very
+[00:25:08.340 --> 00:25:15.700]   tastefully done it looks very very nice he testified earlier um that they would hope to be done um with
+[00:25:15.700 --> 00:25:20.180]   the construction did you say the end of this time next year this time next year this time next year
+[00:25:20.180 --> 00:25:27.380]   okay it's it's it looks really good thank you i would say uh to answer your question uh as
+[00:25:27.380 --> 00:25:35.700]   quickly as possible so uh we've got to get through this uh um resolution building uh well we have to
+[00:25:35.700 --> 00:25:41.380]   do construction drawings building permits should the board act favorably i would suggest that you
+[00:25:41.380 --> 00:25:50.100]   submit the plans asap for compliance review um i wouldn't even say hold up for the resolution
+[00:25:50.100 --> 00:25:53.900]   to be in place so that we can speed up the process.
+[00:25:53.900 --> 00:25:54.860]   Thank you.
+[00:25:54.860 --> 00:25:58.300]   Did Matt tell you to say that?
+[00:25:58.300 --> 00:25:59.860]   I'm not his favorite.
+[00:25:59.860 --> 00:26:02.020]   Let me say that.
+[00:26:02.020 --> 00:26:02.940]   Thank you, Veena.
+[00:26:02.940 --> 00:26:05.320]   I'm kidding.
+[00:26:05.320 --> 00:26:10.780]   OK, any other questions on my left?
+[00:26:10.780 --> 00:26:11.780]   Sorry.
+[00:26:11.780 --> 00:26:13.340]   OK, thank you.
+[00:26:13.340 --> 00:26:16.180]   Step down.
+[00:26:16.180 --> 00:26:17.900]   Justin, if you could join us.
+[00:26:20.100 --> 00:26:25.160]   do you swear or affirm the testimony you're going to give this evening is the truth the whole truth
+[00:26:25.160 --> 00:26:28.780]   and nothing but the truth I do can you please state and spell your name for the record Justin
+[00:26:28.780 --> 00:26:36.520]   Taylor uh T-A-Y-L-O-R uh by way of background I'm a professional at the dynamic traffic I'm a
+[00:26:36.520 --> 00:26:39.580]   licensed engineer in the city of New Jersey as well as a certified professional traffic
+[00:26:39.580 --> 00:26:44.380]   operations engineer and I've testified at this board in the semi-recent past you're accepted
+[00:26:44.380 --> 00:26:49.800]   thank you Mr. Chair thanks so Justin if you could combining the traffic comments that were in the
+[00:26:49.800 --> 00:26:53.980]   report and your preparation if you could just share that with the board your study and your analysis
+[00:26:53.980 --> 00:27:00.160]   sure what we wanted to look at was what type of traffic is this going to increase over what's out
+[00:27:00.160 --> 00:27:07.240]   there today so from a traffic generation standpoint we don't typically include outdoor patio space it
+[00:27:07.240 --> 00:27:12.100]   just doesn't get built into the model that we use from ITE so to kind of belt and suspenders this
+[00:27:12.100 --> 00:27:17.180]   even though we know that there is seasonal seating in this outdoor area we included all of the
+[00:27:17.180 --> 00:27:24.380]   additional square footage that's associated with both floors of the proposed expansion we use the
+[00:27:24.380 --> 00:27:29.060]   IT numbers to generate the difference between what's out there today what will be there it's
+[00:27:29.060 --> 00:27:34.520]   a little over 2,000 square feet if you use both floors when we look at the data what it says is
+[00:27:34.520 --> 00:27:42.560]   it should generate anywhere between 10 and 25 more trips than what the existing restaurant does so
+[00:27:42.560 --> 00:27:45.100]   that falls well below the threshold of both the county
+[00:27:45.100 --> 00:27:48.320]   and the NJDOT of what's significant.
+[00:27:48.320 --> 00:27:51.140]   There was a comment in the board's professional review
+[00:27:51.140 --> 00:27:53.780]   letter, we used a land use code that's
+[00:27:53.780 --> 00:27:57.440]   more akin to, say, your Friday's, your Applebee's.
+[00:27:57.440 --> 00:27:59.740]   We call it a high turnover sit-down restaurant,
+[00:27:59.740 --> 00:28:02.860]   because that actually generates more at a higher rate
+[00:28:02.860 --> 00:28:05.080]   per square foot than the quality restaurant
+[00:28:05.080 --> 00:28:06.820]   that Elizabeth's really kind of is.
+[00:28:06.820 --> 00:28:08.620]   And that's more because--
+[00:28:08.620 --> 00:28:10.040]   not that I want them to do poorly,
+[00:28:10.040 --> 00:28:11.420]   but we get questions a lot of time
+[00:28:11.420 --> 00:28:15.420]   what happens in 10 years if this goes away and it goes to a different type of restaurant. So we
+[00:28:15.420 --> 00:28:20.440]   wanted to give you the the worst case scenario from a trip generation perspective. I think the
+[00:28:20.440 --> 00:28:23.540]   differential is going to be even a little bit lower than that and knowing the type of quality
+[00:28:23.540 --> 00:28:29.280]   of restaurant that we're proposing here. And to that end about what might happen in the future
+[00:28:29.280 --> 00:28:33.720]   there was a question of why did you study the AM peak hours if they're not doing breakfast and I
+[00:28:33.720 --> 00:28:37.580]   if you could just share that answer. That's pretty much the same answer. What we did is we looked at
+[00:28:37.580 --> 00:28:43.740]   IT numbers for both breakfast and and uh evening uh and Saturday during the middle of the day that
+[00:28:43.740 --> 00:28:47.900]   we see peaks just in case right we wanted to show the that comparison but as you heard we're not
+[00:28:47.900 --> 00:28:52.140]   doing breakfast we're not doing lunch here it's much more of a dinner and a Saturday type of thing
+[00:28:52.860 --> 00:28:57.340]   and you've had the opportunity to hear Mr. Sunday's testimony and in all of our preparation
+[00:28:57.340 --> 00:29:03.180]   meetings and you're comfortable with his testimony and and Ron's testimony regarding the the parking
+[00:29:03.180 --> 00:29:08.380]   absolutely I concur that the 250 seats and 15 bar seats translates into a parking requirement from
+[00:29:08.380 --> 00:29:15.340]   the ordinance of 91 spaces 90.8 to be exact and we have 94 so I think we're more than sufficiently
+[00:29:15.340 --> 00:29:21.340]   parked to accommodate the demand thank you Justin I have no further questions for Mr. Taylor okay
+[00:29:21.340 --> 00:29:29.100]   I don't have any questions for Justin and just the the chip generation went for the original
+[00:29:29.100 --> 00:29:35.040]   restaurant before this would be did you was it included the patio already because there's an
+[00:29:35.040 --> 00:29:42.140]   existing patio and Grillstone used it as a as a patio that folks had outside for so is the number
+[00:29:42.140 --> 00:29:47.600]   really that 25 or is it actually it would it be less because it's really just that so practically
+[00:29:47.600 --> 00:29:54.920]   it would be less from an ITE model you don't include the outdoor seating as part of the numbers
+[00:29:54.920 --> 00:29:59.960]   that we calculate so it didn't it isn't there in the original in the number that we have as a
+[00:29:59.960 --> 00:30:04.440]   baseline so the number is actually probably lower than what we project because i just remember one
+[00:30:04.440 --> 00:30:09.880]   grillstone that that would when they first opened up that outside was very crowded maybe not a night
+[00:30:09.880 --> 00:30:17.020]   like tonight it's a little warm out there but um typically it would be okay thank you okay to my
+[00:30:17.020 --> 00:30:23.600]   left any questions okay thank you very much thank you thank you i'll bring up our favorite witness
+[00:30:23.600 --> 00:30:53.580]   Allison. Okay. Hello. Hello. Would you raise your right hand. Do you swear or affirm the testimony you're going to give this evening is the truth, the whole truth and nothing but the truth? Yes, I do. And can you please state and spell your name for the record? Allison Coffin, C-O-F-F-I-N. I'm a licensed professional planner in the state of New Jersey and certified by the American Institute. Yes, you've been before the board many times. You're accepted. Thank you. Allison, thank you. If you could just take the board through the
+[00:30:53.580 --> 00:30:58.840]   prep you did and your analysis of the variance relief. To prepare for tonight I looked at the
+[00:30:58.840 --> 00:31:04.640]   plans I visited the site I read the professional review letters talked to the applicant. My job
+[00:31:04.640 --> 00:31:10.040]   tonight is to deal with one variance and that is that front yard setback variance. 75 feet is
+[00:31:10.040 --> 00:31:16.120]   required the new building will be at 49 feet. It's the addition proposed it's over an existing patio
+[00:31:16.120 --> 00:31:21.800]   area it's the most logical location on this developed undersized lot for this addition.
+[00:31:22.360 --> 00:31:29.320]   All of the other bulk standards in the zone are either met or are continued existing non-conforming conditions that are not changing.
+[00:31:30.040 --> 00:31:34.540]   So the variance that the applicant's asking for, this front yard setback, is a bulk or C variance.
+[00:31:34.840 --> 00:31:38.380]   There are two tests in the municipal land use law for this type of variance.
+[00:31:38.380 --> 00:31:40.460]   The first is the C1 standard.
+[00:31:40.620 --> 00:31:42.120]   That's a hardship variance.
+[00:31:42.760 --> 00:31:49.420]   And it's appropriate when a lot's unique shape, topographic conditions, or in this case, the results of pre-existing structures and features on the site,
+[00:31:49.700 --> 00:31:52.280]   create a situation where the strict application
+[00:31:52.280 --> 00:31:55.160]   of the ordinance would result in undue hardship.
+[00:31:55.160 --> 00:31:56.900]   The second standard, the C2,
+[00:31:56.900 --> 00:31:59.120]   sometimes called a flexible C variance,
+[00:31:59.120 --> 00:32:02.080]   is justified when the variance advances the purposes
+[00:32:02.080 --> 00:32:04.220]   of the municipal land use law
+[00:32:04.220 --> 00:32:06.800]   and the benefits substantially outweigh the detriments.
+[00:32:06.800 --> 00:32:08.360]   I think this is a variance situation
+[00:32:08.360 --> 00:32:09.420]   where the board could grant it
+[00:32:09.420 --> 00:32:11.520]   under either of these two standards.
+[00:32:11.520 --> 00:32:14.780]   So looking first at the C1 hardship standard,
+[00:32:14.780 --> 00:32:17.860]   in this instance, the best location for the addition
+[00:32:17.860 --> 00:32:20.480]   is dictated by the existing features on the site,
+[00:32:20.480 --> 00:32:22.360]   including the building location.
+[00:32:22.360 --> 00:32:24.760]   We have an undersized lot.
+[00:32:24.760 --> 00:32:26.980]   And we have the existing parking facilities
+[00:32:26.980 --> 00:32:30.520]   and an existing non-conforming landscape area ratio.
+[00:32:30.520 --> 00:32:32.800]   By proposing this addition at the front of the house--
+[00:32:32.800 --> 00:32:37.000]   over-- of the house-- of the restaurant over an existing
+[00:32:37.000 --> 00:32:41.960]   patio, we're not increasing the landscape area ratio.
+[00:32:41.960 --> 00:32:44.400]   We're not impacting the parking structure on the site.
+[00:32:44.400 --> 00:32:47.340]   So the existing site features do dictate
+[00:32:47.340 --> 00:32:50.720]   where the most logical location for the addition is.
+[00:32:50.720 --> 00:32:54.960]   Looking through the C2 lens, the development of this lot
+[00:32:54.960 --> 00:32:57.540]   advances the purposes of the municipal land use law
+[00:32:57.540 --> 00:32:59.580]   with the addition as it's proposed.
+[00:32:59.580 --> 00:33:03.020]   It advances purpose A by encouraging the appropriate use
+[00:33:03.020 --> 00:33:05.820]   or development of the land in a manner that
+[00:33:05.820 --> 00:33:08.760]   promotes public health, safety, and general welfare.
+[00:33:08.760 --> 00:33:10.800]   The application here expands a permitted use
+[00:33:10.800 --> 00:33:13.560]   in a commercial zone, which is designed exactly for this use.
+[00:33:13.560 --> 00:33:15.840]   And it encourages a more efficient use of land
+[00:33:15.840 --> 00:33:18.520]   by advancing building vertically over an existing
+[00:33:18.520 --> 00:33:21.800]   at-grade patio, making productive use of the site
+[00:33:21.800 --> 00:33:24.880]   footprint that is already disturbed and in use.
+[00:33:24.880 --> 00:33:27.180]   It's my opinion that there's no significant detriment
+[00:33:27.180 --> 00:33:28.800]   that results from this variance.
+[00:33:28.800 --> 00:33:31.060]   The proposed front yard setback maintains
+[00:33:31.060 --> 00:33:34.660]   a meaningful separation from Route 516 right of way.
+[00:33:34.660 --> 00:33:36.340]   The building doesn't crowd the streetscape.
+[00:33:36.340 --> 00:33:39.000]   In fact, it actually moves the activity a little bit further
+[00:33:39.000 --> 00:33:41.560]   back from the street because the patio currently
+[00:33:41.560 --> 00:33:43.400]   extends closer to the street than the proposed
+[00:33:43.400 --> 00:33:47.180]   addition, also encloses that activity on the ground floor.
+[00:33:47.180 --> 00:33:49.880]   There's no significant impact to light air and open space
+[00:33:49.880 --> 00:33:51.260]   for the adjacent properties.
+[00:33:51.260 --> 00:33:53.540]   The rear and side yards are unaffected.
+[00:33:53.540 --> 00:33:55.580]   The parking lot and circulation pattern
+[00:33:55.580 --> 00:33:58.560]   are mostly unchanged, and the amount of impervious coverage
+[00:33:58.560 --> 00:34:00.460]   is not increased.
+[00:34:00.460 --> 00:34:02.420]   The last test for a variance is whether or not
+[00:34:02.420 --> 00:34:05.680]   it is consistent with the intended purpose of your master
+[00:34:05.680 --> 00:34:07.300]   plan and development ordinance.
+[00:34:07.300 --> 00:34:09.980]   Here, we have a use that's permitted and appropriate.
+[00:34:09.980 --> 00:34:12.660]   The FAR, even with the addition, is well
+[00:34:12.660 --> 00:34:18.300]   below the maximum indicating that the intensity of the use is consistent with what the ordinance
+[00:34:18.300 --> 00:34:23.740]   anticipates and the approval would not substantially impair the intent and purpose of the master plan
+[00:34:23.740 --> 00:34:29.880]   and zoning ordinance because here we have a setback a 75 foot front yard setback is calibrated
+[00:34:29.880 --> 00:34:36.300]   to a three acre lot with an undersized lot the relief makes sense so again the subject site is
+[00:34:36.300 --> 00:34:42.000]   an appropriate location for the proposed expansion it's an established commercial property in the CC
+[00:34:42.000 --> 00:34:47.200]   zone on a major commercial corridor. It has access, parking, and infrastructure already in place.
+[00:34:47.640 --> 00:34:52.340]   The addition is compact. It's architecturally integrated with the existing building and
+[00:34:52.340 --> 00:34:57.680]   physically sensible. The location over the existing patio is the right planning answer for this site.
+[00:34:58.740 --> 00:35:03.760]   Thank you very much, Allison. Mr. Chair, I have no further questions for Allison. This is a bulk
+[00:35:03.760 --> 00:35:08.380]   variance for a front yard setback where we're not increasing any of the impervious coverage on a lot
+[00:35:08.380 --> 00:35:13.880]   in a commercial zone these are dream applications for me i'm watching someone invest in old bridge
+[00:35:13.880 --> 00:35:21.620]   and and improving uh the area so i i would if the board has any questions for uh allison
+[00:35:21.620 --> 00:35:30.980]   yeah um i actually don't have any questions and um allison is accurate on um the statement
+[00:35:30.980 --> 00:35:40.080]   that this lot area itself is it's an undersized lot so the 75 feet setback makes sense when it's
+[00:35:40.080 --> 00:35:48.420]   a larger lot in the past we have been looking at areas like we have tried to extinguish the cn zone
+[00:35:48.420 --> 00:35:54.900]   and convert it to edo1 zone cc zone is also one of the zones that is on my radar because
+[00:35:54.900 --> 00:36:03.160]   I don't believe there are, there aren't too many lots that are three acres within the CC zone.
+[00:36:03.560 --> 00:36:11.140]   So CC zone really needs to be re-evaluated and see if we can convert them into one of the EDO zones
+[00:36:11.140 --> 00:36:19.820]   because the three acre EDO zone is only along Route 9 and 18 because they are larger lots.
+[00:36:19.820 --> 00:36:24.280]   But on 516, we don't have those many larger lots.
+[00:36:24.640 --> 00:36:30.000]   And if you notice, the buildings to the west side of the restaurant,
+[00:36:30.000 --> 00:36:34.840]   I don't believe they comply with the 75-feet setback either.
+[00:36:35.440 --> 00:36:39.560]   So the proposed setback is consistent, I would say,
+[00:36:39.600 --> 00:36:40.940]   and I would support the variance.
+[00:36:42.740 --> 00:36:43.180]   Okay.
+[00:36:45.640 --> 00:36:47.520]   So I was just going to say the same thing.
+[00:36:47.640 --> 00:36:50.340]   When you bring it up, you're pretty much going to be in line with KFC
+[00:36:50.340 --> 00:36:53.960]   and where Lycosic Cafe is, right?
+[00:36:54.440 --> 00:36:57.300]   So it's going to be consistently like a line almost.
+[00:36:58.720 --> 00:36:59.320]   I'm not.
+[00:36:59.440 --> 00:37:00.000]   Close enough.
+[00:37:00.560 --> 00:37:07.440]   Yeah, we're all, but like just looking at an aerial, it looks like by pulling that building up,
+[00:37:07.440 --> 00:37:11.560]   it's actually coming up in line with the rest of the buildings on that stretch.
+[00:37:11.980 --> 00:37:12.100]   Okay.
+[00:37:12.380 --> 00:37:12.940]   Thank you.
+[00:37:13.360 --> 00:37:13.760]   Okay.
+[00:37:13.840 --> 00:37:16.000]   Any questions from my left?
+[00:37:17.100 --> 00:37:17.440]   Okay.
+[00:37:18.240 --> 00:37:18.720]   Thank you.
+[00:37:18.740 --> 00:37:19.100]   Thank you.
+[00:37:19.820 --> 00:37:24.320]   If we could, I think we have to do a token, open it up to the public and close it for the record.
+[00:37:24.440 --> 00:37:31.140]   we'll open up to the public and close it thank you mr. chair thank first of all on behalf of the
+[00:37:31.140 --> 00:37:34.420]   applicant and all the applicants professionals much appreciated to have a special meeting
+[00:37:34.420 --> 00:37:38.660]   um i know that you're volunteers and you're here on a night that normally wouldn't be so
+[00:37:38.660 --> 00:37:42.640]   it's greatly appreciated and i would ask you back favorably on an app on the application
+[00:37:42.640 --> 00:37:49.980]   okay mr cedillo uh thank you mr chairman uh a vote in favor of this application upon a motion
+[00:37:49.980 --> 00:37:54.360]   to approve would be granting the requested preliminary and final site plan application
+[00:37:54.360 --> 00:37:56.940]   with the one requested C variants.
+[00:37:56.940 --> 00:38:01.220]   There were no specific conditions discussed during the public hearing aside from the Board's
+[00:38:01.220 --> 00:38:05.260]   standard conditions, including compliance with the Board's professional reports.
+[00:38:05.260 --> 00:38:06.260]   Okay.
+[00:38:06.260 --> 00:38:07.260]   Thank you.
+[00:38:07.260 --> 00:38:09.480]   I have to agree with Veena.
+[00:38:09.480 --> 00:38:14.480]   It's a very handsome building, very attractive.
+[00:38:14.480 --> 00:38:18.760]   So we have a motion.
+[00:38:18.920 --> 00:38:19.580]   I'll get a motion.
+[00:38:19.960 --> 00:38:20.380]   I'll second.
+[00:38:25.260 --> 00:38:26.060]   Mr. De Palma?
+[00:38:26.240 --> 00:38:26.500]   Yes.
+[00:38:26.820 --> 00:38:27.480]   Mr. Lenning?
+[00:38:27.620 --> 00:38:27.860]   Yes.
+[00:38:27.960 --> 00:38:28.540]   Mr. Talamo?
+[00:38:28.740 --> 00:38:29.000]   Yes.
+[00:38:30.280 --> 00:38:31.220]   Mr. McIsaac?
+[00:38:31.400 --> 00:38:31.680]   Yes.
+[00:38:31.800 --> 00:38:32.300]   Mr. Brennan?
+[00:38:32.680 --> 00:38:32.980]   Yes.
+[00:38:33.080 --> 00:38:33.660]   Chairman Lauer?
+[00:38:34.100 --> 00:38:34.460]   Yes.
+[00:38:35.300 --> 00:38:36.900]   Thank you very much, everyone.
+[00:38:37.000 --> 00:38:37.480]   Have a good evening.
+[00:38:38.020 --> 00:38:38.680]   Thank you.
+[00:38:38.680 --> 00:38:39.140]   Thank you.
+[00:38:39.220 --> 00:38:39.660]   Good evening.
+[00:38:44.480 --> 00:39:13.380]   Thank you all very much.
+[00:39:13.380 --> 00:39:14.600]   Hope you have a wonderful rest of the night.
+[00:39:14.960 --> 00:39:15.540]   Good night.
+[00:39:15.760 --> 00:39:16.240]   Good night, gentlemen.
+[00:39:16.380 --> 00:39:16.800]   Thank you.
+[00:39:31.940 --> 00:39:40.740]   Okay, the next item now in line is a consistency review,
+[00:39:41.320 --> 00:39:43.580]   Trekdon Square redevelopment plan.
+[00:39:44.320 --> 00:39:44.560]   Mina?
+[00:39:45.140 --> 00:39:46.440]   Good evening, board members.
+[00:39:47.240 --> 00:39:54.180]   Actually, you've heard already about this plan when I presented the housing plan.
+[00:39:54.960 --> 00:40:02.880]   This redevelopment plan is one of our inclusionary sites for the housing plan.
+[00:40:02.880 --> 00:40:29.700]   It's the Old Bridge Landfill site, and we had an area investigation study done, I think, two years ago, and I think the timing was perfect that this site came about because the plan allows for creation of 450 dwelling units.
+[00:40:30.240 --> 00:40:35.200]   Half of them will be for sale and half of them will be rentals.
+[00:40:35.200 --> 00:40:41.120]   And the site will help us address 90 credits.
+[00:40:41.800 --> 00:40:46.420]   So 90 affordable units is what we get from this site.
+[00:40:46.800 --> 00:40:49.920]   We'll also get some rental bonus credits on the site.
+[00:40:50.440 --> 00:41:00.020]   But the plan is consistent with the housing element and fair share plan of the master plan,
+[00:41:00.020 --> 00:41:05.120]   which is an element of the master plan and we recently adopted it in March you
+[00:41:05.120 --> 00:41:10.400]   will see it'll come back in front of you for an amendment probably next month as
+[00:41:10.400 --> 00:41:16.780]   we finalize it with the courts but this site definitely is the one of the
+[00:41:16.780 --> 00:41:22.700]   inclusionary sites we want to have all the ordinances in place before we adopt
+[00:41:22.700 --> 00:41:27.140]   the housing plan so that's that's in front of you it's only here for master
+[00:41:27.140 --> 00:41:34.180]   plan consistency and it is my opinion that uh based on the recently adopted housing element
+[00:41:34.180 --> 00:41:44.580]   and fair share plan this plan is consistent okay thank you um we have any questions
+[00:41:46.820 --> 00:41:52.340]   okay mr chairman we i prepared a resolution as we normally do with these consistencies of you
+[00:41:52.340 --> 00:41:57.060]   so if the board's in favor of finding that it is consistent with the master plan i would just
+[00:41:57.060 --> 00:42:03.780]   just need a motion second in the roll call vote on the resolution okay thank you um can we get a
+[00:42:03.780 --> 00:42:16.300]   motion i'll make okay mr brennan mr lennon mr de palma yes mr lennon yes mr talama yes mr mcisaic
+[00:42:16.300 --> 00:42:23.620]   yes mr brennan yes and chairman lauer yes okay i need a motion for adjournment
+[00:42:23.620 --> 00:42:26.300]   No, we're not.
+[00:42:30.300 --> 00:42:31.620]   I'll make that motion.
+[00:42:32.880 --> 00:42:33.500]   Second.
+[00:42:34.920 --> 00:42:35.900]   All in favor?
+[00:42:36.280 --> 00:42:36.600]   Aye.
+[00:42:37.800 --> 00:42:38.440]   And adjourned.
+[00:42:53.620 --> 00:43:18.190]   Thank you.
+output_txt: saving output to 'meetings/Old Bridge Township Special Planning Board Meeting June 11th, 2026/work/whisper.part.txt'
+output_srt: saving output to 'meetings/Old Bridge Township Special Planning Board Meeting June 11th, 2026/work/whisper.part.srt'
+
+whisper_print_timings:     load time =  1104.84 ms
+whisper_print_timings:     fallbacks =   1 p /   5 h
+whisper_print_timings:      mel time =  1077.36 ms
+whisper_print_timings:   sample time = 11970.04 ms / 45771 runs (     0.26 ms per run)
+whisper_print_timings:   encode time = 63484.18 ms /    95 runs (   668.25 ms per run)
+whisper_print_timings:   decode time =   398.13 ms /   108 runs (     3.69 ms per run)
+whisper_print_timings:   batchd time = 38554.48 ms / 45471 runs (     0.85 ms per run)
+whisper_print_timings:   prompt time =     0.00 ms /     1 runs (     0.00 ms per run)
+whisper_print_timings:    total time = 116877.91 ms
+ggml_metal_free: deallocating

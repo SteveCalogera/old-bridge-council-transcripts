@@ -1,0 +1,1115 @@
+load_backend: loaded BLAS backend from /opt/homebrew/Cellar/ggml/1.1.1/libexec/libggml-blas.so
+ggml_metal_device_init: tensor API disabled for pre-M5 and pre-A19 devices
+ggml_metal_library_init: using embedded metal library
+ggml_metal_library_compile_all: compiled 'fa_aux' library in 0.033 sec
+ggml_metal_library_compile_all: compiled 'fa_f16' library in 0.032 sec
+ggml_metal_library_compile_all: compiled 'fa_f32' library in 0.013 sec
+ggml_metal_library_compile_all: compiled 'fa_q4_0' library in 0.041 sec
+ggml_metal_library_compile_all: compiled 'fa_q4_1' library in 0.042 sec
+ggml_metal_library_compile_all: compiled 'fa_q5_0' library in 0.012 sec
+ggml_metal_library_compile_all: compiled 'fa_q5_1' library in 0.035 sec
+ggml_metal_library_compile_all: compiled 'fa_q8_0' library in 0.070 sec
+ggml_metal_library_compile_all: compiled 'fa_tensor' library in 0.008 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_f16' library in 0.052 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_f32' library in 0.032 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q4_0' library in 0.039 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q4_1' library in 0.046 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q5_0' library in 0.018 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q5_1' library in 0.057 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q8_0' library in 0.061 sec
+ggml_metal_library_compile_all: compiled 'mul_mv' library in 0.022 sec
+ggml_metal_library_compile_all: compiled 'mul_mv_mma' library in 0.028 sec
+ggml_metal_library_compile_all: compiled 'mul_mm' library in 0.069 sec
+ggml_metal_library_compile_all: compiled 'mul_mm_tensor' library in 0.053 sec
+ggml_metal_library_compile_all: compiled 'quantize' library in 0.053 sec
+ggml_metal_library_compile_all: compiled 'softmax' library in 0.010 sec
+ggml_metal_library_compile_all: compiled 'norm' library in 0.010 sec
+ggml_metal_library_compile_all: compiled 'unary' library in 0.009 sec
+ggml_metal_library_compile_all: compiled 'binbcast' library in 0.009 sec
+ggml_metal_library_compile_all: compiled 'reduce' library in 0.046 sec
+ggml_metal_library_compile_all: compiled 'tri' library in 0.017 sec
+ggml_metal_library_compile_all: compiled 'ssm' library in 0.061 sec
+ggml_metal_library_compile_all: compiled 'wkv' library in 0.038 sec
+ggml_metal_library_compile_all: compiled 'gated_delta_net' library in 0.037 sec
+ggml_metal_library_compile_all: compiled 'solve_tri' library in 0.025 sec
+ggml_metal_library_compile_all: compiled 'rope' library in 0.025 sec
+ggml_metal_library_compile_all: compiled 'conv' library in 0.007 sec
+ggml_metal_library_compile_all: compiled 'upscale' library in 0.028 sec
+ggml_metal_library_compile_all: compiled 'argsort' library in 0.026 sec
+ggml_metal_library_compile_all: compiled 'pool' library in 0.021 sec
+ggml_metal_library_compile_all: compiled 'misc' library in 0.021 sec
+ggml_metal_library_compile_all: loaded 37 libraries from embedded data in 0.070 sec (max single = 0.070 sec)
+ggml_metal_rsets_init: creating a residency set collection (keep_alive = 180 s)
+ggml_metal_device_init: GPU name:   MTL0 (Apple M2 Pro)
+ggml_metal_device_init: GPU family: MTLGPUFamilyApple8  (1008)
+ggml_metal_device_init: GPU family: MTLGPUFamilyMetal4  (5002)
+ggml_metal_device_init: simdgroup reduction   = true
+ggml_metal_device_init: simdgroup matrix mul. = true
+ggml_metal_device_init: has unified memory    = true
+ggml_metal_device_init: has bfloat            = true
+ggml_metal_device_init: has tensor            = false
+ggml_metal_device_init: use residency sets    = true
+ggml_metal_device_init: use shared buffers    = true
+ggml_metal_device_init: recommendedMaxWorkingSetSize  = 12713.12 MB
+load_backend: loaded MTL backend from /opt/homebrew/Cellar/ggml/1.1.1/libexec/libggml-metal.so
+load_backend: loaded CPU backend from /opt/homebrew/Cellar/ggml/1.1.1/libexec/libggml-cpu-apple_m2_m3.so
+whisper_init_from_file_with_params_no_state: loading model from 'models/ggml-large-v3-turbo.bin'
+whisper_init_with_params_no_state: use gpu    = 1
+whisper_init_with_params_no_state: flash attn = 1
+whisper_init_with_params_no_state: gpu_device = 0
+whisper_init_with_params_no_state: dtw        = 0
+whisper_init_with_params_no_state: devices    = 3
+whisper_init_with_params_no_state: backends   = 3
+whisper_model_load: loading model
+whisper_model_load: n_vocab       = 51866
+whisper_model_load: n_audio_ctx   = 1500
+whisper_model_load: n_audio_state = 1280
+whisper_model_load: n_audio_head  = 20
+whisper_model_load: n_audio_layer = 32
+whisper_model_load: n_text_ctx    = 448
+whisper_model_load: n_text_state  = 1280
+whisper_model_load: n_text_head   = 20
+whisper_model_load: n_text_layer  = 4
+whisper_model_load: n_mels        = 128
+whisper_model_load: ftype         = 1
+whisper_model_load: qntvr         = 0
+whisper_model_load: type          = 5 (large v3)
+whisper_model_load: adding 1609 extra tokens
+whisper_model_load: n_langs       = 100
+whisper_model_load:         MTL0 total size =  1623.92 MB
+whisper_model_load: model size    = 1623.92 MB
+whisper_backend_init_gpu: device 0: BLAS (type: 3)
+whisper_backend_init_gpu: device 1: MTL0 (type: 1)
+whisper_backend_init_gpu: found GPU device 1: MTL0 (type: 1, cnt: 0)
+whisper_backend_init_gpu: using MTL0 backend
+ggml_metal_init: allocating
+ggml_metal_init: found device: Apple M2 Pro
+ggml_metal_init: picking default device: Apple M2 Pro
+ggml_metal_init: use fusion         = true
+ggml_metal_init: use concurrency    = true
+ggml_metal_init: use graph optimize = true
+whisper_backend_init: using BLAS backend
+whisper_init_state: kv self size  =   10.49 MB
+whisper_init_state: kv cross size =   31.46 MB
+whisper_init_state: kv pad  size  =    7.86 MB
+whisper_init_state: compute buffer (conv)   =   37.69 MB
+whisper_init_state: compute buffer (encode) =   67.31 MB
+whisper_init_state: compute buffer (cross)  =   63.03 MB
+whisper_init_state: compute buffer (decode) =  100.04 MB
+read_audio_data: reading audio data from 'meetings/Old Bridge Township Planning Board Meeting July 24th, 2025/work/audio.wav' ...
+read_audio_data: trying to decode with miniaudio
+
+system_info: n_threads = 8 / 10 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | 
+
+main: processing 'meetings/Old Bridge Township Planning Board Meeting July 24th, 2025/work/audio.wav' (66230370 samples, 4139.4 sec), 8 threads, 1 processors, 5 beams + best of 5, lang = en, task = transcribe, timestamps = 1 ...
+
+
+[00:00:00.000 --> 00:00:29.980]   Thank you.
+[00:00:30.000 --> 00:00:59.980]   Thank you.
+[00:01:00.000 --> 00:01:29.980]   Thank you.
+[00:01:30.000 --> 00:01:59.980]   Thank you.
+[00:02:00.000 --> 00:02:29.980]   Thank you.
+[00:02:30.000 --> 00:02:59.980]   Thank you.
+[00:03:00.000 --> 00:03:29.980]   Thank you.
+[00:03:30.000 --> 00:03:59.980]   Thank you.
+[00:04:00.000 --> 00:04:29.680]   it's 7 30 good evening everyone i'd like to call the order the old bridge township planning board
+[00:04:29.680 --> 00:04:32.720]   meeting for July 24, 2025.
+[00:04:32.720 --> 00:04:36.400]   Please rise for the Pledge of Allegiance.
+[00:04:36.400 --> 00:04:39.440]   I pledge allegiance to the flag of the United States
+[00:04:39.440 --> 00:04:42.840]   and America, and to the Republic for which it stands,
+[00:04:42.840 --> 00:04:46.680]   our nation, under God, indivisible, and liberty,
+[00:04:46.680 --> 00:04:51.080]   and the rest of all.
+[00:04:51.080 --> 00:04:53.640]   OK.
+[00:04:53.640 --> 00:04:55.560]   Daniel, can we have a roll call, please?
+[00:04:55.560 --> 00:04:57.000]   Mr. De Palma?
+[00:04:57.000 --> 00:04:57.880]   Here.
+[00:04:57.880 --> 00:04:58.640]   Mr. Lenning?
+[00:04:58.640 --> 00:04:59.240]   Here.
+[00:04:59.240 --> 00:05:01.000]   - Mr. Hagopian. - Here.
+[00:05:01.000 --> 00:05:02.220]   - Ms. Cannon is absent.
+[00:05:02.220 --> 00:05:03.800]   Mr. Renner. - Here.
+[00:05:03.800 --> 00:05:05.140]   - Mr. Petty. - Here.
+[00:05:05.140 --> 00:05:06.420]   - Ms. Macella. - Here.
+[00:05:06.420 --> 00:05:07.780]   - Mr. McIsaac. - Here.
+[00:05:07.780 --> 00:05:09.040]   - Mr. Brennan. - Here.
+[00:05:09.040 --> 00:05:10.380]   - Mr. Ferrara. - Here.
+[00:05:10.380 --> 00:05:12.820]   - And Chairman Lauer. - Here.
+[00:05:12.820 --> 00:05:15.160]   - Okay, next we'll have the swearing in
+[00:05:15.160 --> 00:05:16.920]   of our professionals.
+[00:05:16.920 --> 00:05:19.640]   - All right, if you would please raise your right hand.
+[00:05:19.640 --> 00:05:21.100]   Do you swear or affirm the testimony
+[00:05:21.100 --> 00:05:21.940]   you're going to give this evening?
+[00:05:21.940 --> 00:05:22.780]   Is the truth, the whole truth,
+[00:05:22.780 --> 00:05:23.620]   or nothing but the truth?
+[00:05:25.620 --> 00:05:28.940]   - Okay, we have minutes for approval.
+[00:05:28.940 --> 00:05:39.280]   Minutes of May 19, 2025, we have any questions or corrections, and if not, can we have a motion?
+[00:05:39.860 --> 00:05:40.640]   I'll move it.
+[00:05:41.300 --> 00:05:41.620]   Second.
+[00:05:46.060 --> 00:05:46.960]   Mr. De Palma?
+[00:05:47.280 --> 00:05:47.580]   Yes.
+[00:05:48.000 --> 00:05:48.560]   Mr. Lenning?
+[00:05:48.740 --> 00:05:48.960]   Yes.
+[00:05:49.280 --> 00:05:49.860]   Mr. Agopian?
+[00:05:50.080 --> 00:05:50.360]   Yes.
+[00:05:50.840 --> 00:05:51.360]   Mr. Renna?
+[00:05:51.600 --> 00:05:51.920]   Yes.
+[00:05:52.060 --> 00:05:52.720]   Mr. Petty?
+[00:05:52.980 --> 00:05:53.300]   Yes.
+[00:05:53.460 --> 00:05:54.020]   Mr. Masella?
+[00:05:54.260 --> 00:05:54.520]   Yes.
+[00:05:54.640 --> 00:05:55.320]   Mr. McIsaac?
+[00:05:55.460 --> 00:05:55.740]   Yes.
+[00:05:55.900 --> 00:05:56.440]   Mr. Brennan?
+[00:05:56.860 --> 00:05:57.160]   Yes.
+[00:05:57.260 --> 00:05:57.840]   Mr. Ferrara?
+[00:05:58.120 --> 00:05:58.380]   Yes.
+[00:05:58.440 --> 00:05:59.000]   And Chairman Lauer.
+[00:05:59.380 --> 00:05:59.680]   Yes.
+[00:06:00.360 --> 00:06:03.540]   Okay, next minutes of June 26, 2025.
+[00:06:04.540 --> 00:06:08.880]   Any corrections or deletions?
+[00:06:09.460 --> 00:06:09.780]   Okay.
+[00:06:10.500 --> 00:06:11.540]   Can I get a motion, please?
+[00:06:12.420 --> 00:06:12.800]   Move it.
+[00:06:12.980 --> 00:06:13.320]   I'll second.
+[00:06:15.180 --> 00:06:16.080]   Mr. De Palma?
+[00:06:16.560 --> 00:06:16.900]   Yes.
+[00:06:17.020 --> 00:06:17.500]   Mr. Lenning?
+[00:06:17.660 --> 00:06:17.900]   Yes.
+[00:06:18.140 --> 00:06:18.740]   Mr. Agopian?
+[00:06:18.900 --> 00:06:19.220]   Yes.
+[00:06:20.160 --> 00:06:20.900]   Mr. Renner?
+[00:06:21.140 --> 00:06:21.460]   Yes.
+[00:06:21.760 --> 00:06:22.340]   Mr. Petty?
+[00:06:22.520 --> 00:06:22.820]   Yes.
+[00:06:22.960 --> 00:06:23.500]   Ms. Masella?
+[00:06:23.640 --> 00:06:23.900]   Yes.
+[00:06:24.140 --> 00:06:24.840]   Mr. McIsaac?
+[00:06:24.940 --> 00:06:25.180]   Yes.
+[00:06:25.340 --> 00:06:25.860]   Mr. Brennan?
+[00:06:26.160 --> 00:06:26.460]   Yes.
+[00:06:26.580 --> 00:06:27.140]   Mr. Ferrara?
+[00:06:27.400 --> 00:06:27.660]   Yes.
+[00:06:27.800 --> 00:06:28.240]   Chairman Lauer?
+[00:06:28.440 --> 00:06:43.000]   Yes. Okay. We have resolutions. The first one is 13-2022P. MBM at Olbridge SPE Phase 1, LLC. Can I get a motion?
+[00:06:45.520 --> 00:06:47.400]   Move it. Second.
+[00:06:49.400 --> 00:06:58.200]   Mr. De Palma? Yes. Mr. Lenning? Yes. Mr. Agopian? Yes. Mr. Renna? Yes. Mr. Petty? Yes. Mr. Micella? Yes. Mr. McIsaac? Yes. Mr. Brennan?
+[00:06:58.440 --> 00:07:07.560]   yes mr ferrara yes and chairman lauer yes okay number two uh 12-2022p alferi at old bridge
+[00:07:11.240 --> 00:07:11.640]   second
+[00:07:14.200 --> 00:07:22.120]   mr depalma yes mr lenning yes mr agopian yes mr renna yes mr petty yes mr mcella yes mr mcisaac
+[00:07:22.120 --> 00:07:31.720]   yes mr brennan yes mr ferrara yes and chairman latler yes next 35-2024p old bridge regency
+[00:07:31.720 --> 00:07:39.720]   village llc and get a motion i'll move it thank you i'll second
+[00:07:42.680 --> 00:07:50.440]   mr de palma yes mr lenning yes mr agopian yes mr renner yes mr petty yes miss macella yes mr
+[00:07:50.440 --> 00:08:07.120]   Mr. McIsaac? Yes. Mr. Brennan? Yes. Mr. Ferrara? Yes. And Chairman Lauer? Yes. Okay, next we have a consistency review amended redevelopment plan for the intersection of Jake Brown Road and Highway 9 and the intersection of White Oak Lane and Jake Brown Road.
+[00:08:07.440 --> 00:08:15.420]   good evening board members actually this this has come to the board as a
+[00:08:15.420 --> 00:08:23.100]   formality there isn't any change to the plan the plan has been what it has been
+[00:08:23.100 --> 00:08:29.820]   for the past few years in fact even before the redevelopment plan was written
+[00:08:29.820 --> 00:08:38.040]   in this area was zoned as EDO so it was always a commercial property what
+[00:08:38.040 --> 00:08:43.740]   happened is in May as you know I was swamped with the housing plan and that
+[00:08:43.740 --> 00:08:48.360]   there was a stringent deadline that I had to meet but at the same time we were
+[00:08:48.360 --> 00:08:54.700]   amending the plan to include the cheesecake farm quick farm property what
+[00:08:54.700 --> 00:09:03.760]   happened is it was a typographic error that we missed a lot on the front page if you look at the
+[00:09:03.760 --> 00:09:10.420]   plan the rest of the plan it does include the property it talks about the users however it was
+[00:09:10.420 --> 00:09:19.360]   a typographic error that I caught later I am just trying to fix that typographic error the maps also
+[00:09:19.360 --> 00:09:24.340]   when we did the redevelopment study we had updated all the maps to include the
+[00:09:24.340 --> 00:09:30.340]   farm property but when it came to the plan there were one or two maps that
+[00:09:30.340 --> 00:09:35.320]   were not switched out so I'm just doing it because I want the plan to be perfect
+[00:09:35.320 --> 00:09:42.100]   especially when we revisit it in future but it's a typographic error that we are
+[00:09:42.100 --> 00:09:48.820]   fixing no change in the use or no change in the setbacks or anything to the plan
+[00:09:48.820 --> 00:09:56.360]   nothing else is changing the plan was adopted by the council in May and I caught it after it was
+[00:09:56.360 --> 00:10:04.140]   adopted so it's a formality but again the zone always was non-residential it was EDO it remains
+[00:10:04.140 --> 00:10:14.160]   EDO it's it's now going to be EDO2 based on the plan amendment in 2022 that remains so there are
+[00:10:14.160 --> 00:10:17.340]   no changes, and it is consistent with the master plan.
+[00:10:17.340 --> 00:10:19.380]   The whole redevelopment project started
+[00:10:19.380 --> 00:10:21.160]   because it was one of the recommendations
+[00:10:21.160 --> 00:10:24.960]   of the master plan when we amended it in 2021.
+[00:10:26.960 --> 00:10:28.020]   - Okay, thank you.
+[00:10:28.020 --> 00:10:30.960]   Any questions from the board, members?
+[00:10:33.300 --> 00:10:35.480]   Okay, I'll move it.
+[00:10:40.200 --> 00:10:41.200]   - Mr. De Palma?
+[00:10:41.200 --> 00:10:42.040]   - Yes.
+[00:10:42.040 --> 00:10:43.040]   - Mr. Lenning?
+[00:10:43.040 --> 00:10:43.820]   - Yes.
+[00:10:43.820 --> 00:10:44.660]   - Yes.
+[00:10:44.660 --> 00:10:45.480]   - Mr. Renna?
+[00:10:45.480 --> 00:10:46.320]   - Yes.
+[00:10:46.320 --> 00:10:47.160]   - Mr. Petty?
+[00:10:47.160 --> 00:10:47.940]   - Yes.
+[00:10:47.940 --> 00:10:48.780]   - Ms. Macella?
+[00:10:48.780 --> 00:10:49.620]   - Yes.
+[00:10:49.620 --> 00:10:50.460]   - Mr. McIsaac?
+[00:10:50.460 --> 00:10:51.300]   - Yes.
+[00:10:51.300 --> 00:10:52.340]   - Mr. Brennan?
+[00:10:52.340 --> 00:10:53.180]   - Yes.
+[00:10:53.180 --> 00:10:54.020]   - Mr. Ferrara?
+[00:10:54.020 --> 00:10:54.960]   - Yes.
+[00:10:54.960 --> 00:10:55.800]   - And Chairman Lauer?
+[00:10:55.800 --> 00:10:56.640]   - Yes.
+[00:11:00.380 --> 00:11:03.580]   - Chairman, if I may, I just want to interject
+[00:11:03.580 --> 00:11:05.520]   because I'm going to leave the meeting.
+[00:11:05.520 --> 00:11:09.080]   You should be receiving an email from my office tomorrow,
+[00:11:09.080 --> 00:11:10.700]   all of you.
+[00:11:10.700 --> 00:11:14.500]   We are severely backed with our public hearings.
+[00:11:14.500 --> 00:11:16.820]   We are booking into December now.
+[00:11:16.820 --> 00:11:21.160]   There are two projects that need immediate attention
+[00:11:21.160 --> 00:11:23.840]   and we're looking for a special meeting.
+[00:11:23.840 --> 00:11:27.040]   I really request because I tried reaching out
+[00:11:27.040 --> 00:11:29.960]   to our township attorney and Joe as well
+[00:11:29.960 --> 00:11:31.920]   as the zoning board attorney
+[00:11:31.920 --> 00:11:34.620]   because both boards are super swarmed.
+[00:11:34.620 --> 00:11:38.200]   I was trying to see if we could conduct virtual meetings
+[00:11:38.200 --> 00:11:40.980]   at least to ease some of the pressure.
+[00:11:40.980 --> 00:11:43.960]   However, our township attorney has said
+[00:11:43.960 --> 00:11:47.760]   that he would not support virtual meetings
+[00:11:47.760 --> 00:11:51.540]   because the law is kind of vague.
+[00:11:51.540 --> 00:11:53.960]   So we don't have too much of a choice
+[00:11:53.960 --> 00:11:57.020]   than to ask for special meeting.
+[00:11:57.020 --> 00:12:00.480]   There are two developers that are seeking
+[00:12:00.480 --> 00:12:02.380]   for a special meeting.
+[00:12:02.380 --> 00:12:07.380]   Please respond and Danny should be reaching out to you
+[00:12:07.940 --> 00:12:12.120]   tomorrow, please respond so that we can act accordingly.
+[00:12:12.120 --> 00:12:15.440]   Most of the developers that are coming in
+[00:12:15.440 --> 00:12:18.120]   are a bit frustrated, both on the zoning board
+[00:12:18.120 --> 00:12:19.640]   and the planning board side,
+[00:12:19.640 --> 00:12:22.500]   that the wait period is more than six months.
+[00:12:22.500 --> 00:12:25.420]   Typically, I try to schedule applications
+[00:12:25.420 --> 00:12:29.420]   within three months, but it's been next to impossible.
+[00:12:29.420 --> 00:12:32.840]   We have like piles of application in the planning office.
+[00:12:34.820 --> 00:12:37.060]   I'm short staffed, I couldn't have done it
+[00:12:37.060 --> 00:12:44.000]   without rakesh so thank you rakesh for helping me but uh please uh respond i really appreciate
+[00:12:44.000 --> 00:12:51.340]   okay vina now did we already established uh this this coming tuesday at a special meeting yes there
+[00:12:51.340 --> 00:12:58.040]   is a special meeting tuesday but there are two other applicators yes okay two more two more that
+[00:12:58.040 --> 00:13:05.900]   need to be heard um so we will send out some potential dates um joe i don't know if those
+[00:13:05.900 --> 00:13:10.660]   work out with you but maybe you can have someone cover it if you are not
+[00:13:10.660 --> 00:13:15.320]   available all right thank you so much it's a request from the administration
+[00:13:15.320 --> 00:13:20.780]   please respond okay thank you Vena thank you okay before we get to the next
+[00:13:20.780 --> 00:13:26.960]   application I just want to announce that Fairway Plaza LLC major preliminary and
+[00:13:26.960 --> 00:13:32.660]   final site plan with a c-variance has withdrawn so if anybody's here for that
+[00:13:32.660 --> 00:13:42.500]   good luck okay our next application is 59 days 2023 P that car properties LLC
+[00:13:42.500 --> 00:13:47.980]   amended major preliminary and final site plan with a C variance represented by
+[00:13:47.980 --> 00:14:03.820]   Walter Toto Esquire working okay my voice was loud and obnoxious enough to
+[00:14:03.820 --> 00:14:08.860]   record it all kidding aside now Walter Toto on behalf of Thacker Properties
+[00:14:08.860 --> 00:14:14.080]   good evening mr. chairman members of the board it's nice to see you all we did
+[00:14:14.080 --> 00:14:17.920]   submit an affidavit of service and publication for this application Joe
+[00:14:17.920 --> 00:14:29.860]   I trust everything's in order all right I'm glad you asked before she left
+[00:14:29.860 --> 00:14:35.260]   because I wasn't gonna give you that answer so the property we're talking
+[00:14:35.260 --> 00:14:46.420]   about is it's block 13,000 lot 6 it's 3649 route 9 this property was last
+[00:14:46.420 --> 00:14:52.460]   before this board in 2017 and we received a preliminary and final major
+[00:14:52.460 --> 00:14:57.460]   site plan approval I believe unanimously with bulk variance relief to construct
+[00:14:57.460 --> 00:15:04.180]   a 7,200 square foot office building the property is probably close to 100%
+[00:15:04.180 --> 00:15:10.880]   complete I think final inspections are in the are in the works so but no CEO has
+[00:15:10.880 --> 00:15:18.120]   been issued as of yet so the purpose of our being here in the application is
+[00:15:18.120 --> 00:15:22.520]   threefold with a fourth issue that's sort of ancillary but the three issues
+[00:15:22.520 --> 00:15:27.060]   that we seek to amend or the three conditions of the original resolution
+[00:15:27.060 --> 00:15:34.560]   include number one modifying the number of tenants that we testified to somewhat
+[00:15:34.560 --> 00:15:43.200]   ambiguously, at the first hearing in 2017, we had indicated that Mr. Thacker's accounting firm
+[00:15:43.200 --> 00:15:49.380]   would occupy one floor and there would be another tenant, another unnamed tenant, presumably in
+[00:15:49.380 --> 00:15:56.980]   office use. And our intention, I'm not sure, was to limit it to only two uses or two users,
+[00:15:56.980 --> 00:16:05.700]   I should say. So tonight I seek an amendment to allow a third tenant. Part of that also is to
+[00:16:05.700 --> 00:16:13.340]   expand the type of tenant. Again, we were approved for a general office use, but over the course of
+[00:16:13.340 --> 00:16:19.500]   the last year, marketing the property has certainly led us to believe that it may be close to
+[00:16:19.500 --> 00:16:25.880]   possible to lease to two tenants, let alone three office users. So we're seeking to add
+[00:16:25.880 --> 00:16:34.520]   the permission for medical use. The lion's share of the proposed tenants that have knocked on the
+[00:16:34.520 --> 00:16:40.700]   door, so to speak, and have dealt with the broker have been medical in nature. In fact, we had
+[00:16:40.700 --> 00:16:46.320]   a lease that was signed. It was subject to this board's approval, but they couldn't wait.
+[00:16:46.320 --> 00:16:54.320]   And admittedly, they didn't have a long timeline to wait, but we asked for, you know, a contingency to be heard by the board.
+[00:16:54.400 --> 00:16:58.440]   We knew we were coming here tonight, but the tenant eventually terminated.
+[00:16:58.440 --> 00:17:07.960]   But to that end, we believe strongly that medical will fill the building a lot more quickly than office.
+[00:17:08.200 --> 00:17:14.560]   And we have testimony to support the fact that the parking will be sufficient for a medical use.
+[00:17:15.740 --> 00:17:21.760]   The third change, it's not really a change, but we're seeking to add a generator to the property.
+[00:17:22.300 --> 00:17:24.060]   It's within the front yard setback.
+[00:17:25.000 --> 00:17:29.720]   The key here is that Mr. Thacker has a very busy accounting firm,
+[00:17:30.000 --> 00:17:36.540]   and during the crazy season, during tax season, if the electricity goes out and fails, it's a disaster,
+[00:17:37.220 --> 00:17:42.020]   and they need a generator, so that has been proposed for tonight as well.
+[00:17:42.020 --> 00:17:45.340]   The fourth issue is really ancillary to everything else.
+[00:17:45.760 --> 00:17:56.660]   It has to do with the fact that the elevator company, the elevator contractor that has been hired for this project has apparently vanished from the face of the earth.
+[00:17:57.340 --> 00:18:03.520]   Essex elevators out of East Orange, they have simply disappeared, and it's causing a lot of problems.
+[00:18:03.520 --> 00:18:11.440]   And what I'm hoping to have happen is for the board to weigh in on and allow for perhaps a temporary CO to be issued.
+[00:18:12.020 --> 00:18:17.620]   uh prior to the installation of the elevator and we would take every precaution to board
+[00:18:17.620 --> 00:18:21.780]   up that part of the of the building that where the elevator has not yet been installed
+[00:18:21.780 --> 00:18:25.380]   because we're now in the process of retaining a new elevator contractor
+[00:18:26.100 --> 00:18:31.940]   again it's a bit ancillary to what the board normally does but i wanted to voice that as well
+[00:18:31.940 --> 00:18:36.580]   so i have three witnesses i have jignesh thacker principal of thacker associates
+[00:18:36.580 --> 00:18:41.860]   have Bhaskar Halari who is our project engineer and I have Frank Miskovich who
+[00:18:41.860 --> 00:18:45.760]   will testify who was also an engineer will testify as to traffic and parking
+[00:18:45.760 --> 00:18:52.400]   and that's basically it so at this point I'd like to call up Mr. Thacker right
+[00:18:52.400 --> 00:18:54.980]   ahead. Jignesh.
+[00:18:59.460 --> 00:19:03.340]   All right let me if I can swear you in will you please raise your right hand do
+[00:19:03.340 --> 00:19:06.560]   you swear or affirm the testimony going to give this this evening is the
+[00:19:06.560 --> 00:19:09.560]   truth, the whole truth, and nothing but the truth? Yes. And just for the record, could you please
+[00:19:09.560 --> 00:19:10.840]   state and spell your name?
+[00:19:11.500 --> 00:19:12.260]   Jignesh Thacker.
+[00:19:12.640 --> 00:19:14.560]   K-I-G-N-E-S-H.
+[00:19:15.080 --> 00:19:15.760]   That's my name Thacker.
+[00:19:15.940 --> 00:19:17.940]   K-H-A-K-K-A-R.
+[00:19:18.300 --> 00:19:18.660]   Thank you.
+[00:19:19.700 --> 00:19:22.020]   Jignesh, what is your connection with Thacker
+[00:19:22.020 --> 00:19:23.580]   Properties, LLC, the applicant?
+[00:19:23.920 --> 00:19:25.960]   I'm one of the members in the LLC
+[00:19:25.960 --> 00:19:27.500]   that owns the property. Okay.
+[00:19:27.940 --> 00:19:30.060]   And what is your profession, and by whom
+[00:19:30.060 --> 00:19:31.580]   are you employed? I am a CPA.
+[00:19:31.840 --> 00:19:34.320]   I'm employed by Thacker Associates.
+[00:19:36.560 --> 00:19:40.380]   I'm a CPA in New Jersey and New York, and I'm employed by Thacker Associates.
+[00:19:41.780 --> 00:19:45.800]   The entity is TA Accounting and Tax LLC, doing business as Thacker Associates.
+[00:19:46.020 --> 00:19:48.500]   And how long has T&A Accounting been in business?
+[00:19:50.300 --> 00:19:53.100]   The practice has been in business since 1978.
+[00:19:53.100 --> 00:20:01.920]   I joined in 1997, and this particular entity has been in existence since 2013.
+[00:20:02.340 --> 00:20:04.100]   And where do you currently practice?
+[00:20:04.600 --> 00:20:05.320]   Addison, New Jersey.
+[00:20:05.740 --> 00:20:08.680]   And do you have a lease for the Edison site, or do you own that property as well?
+[00:20:08.680 --> 00:20:15.680]   So we had a lease for six years, which expired, and then we signed two 30-month leases, which
+[00:20:15.680 --> 00:20:18.420]   also expired, and we've been one-to-one for about a year.
+[00:20:18.600 --> 00:20:20.880]   So we're waiting for the building to get done.
+[00:20:21.460 --> 00:20:25.260]   And the intention is, of course, to move to Ulbridge and establish the accounting practice
+[00:20:25.260 --> 00:20:25.480]   here.
+[00:20:25.640 --> 00:20:26.140]   Correct, yeah.
+[00:20:26.420 --> 00:20:28.040]   What's the square footage of the Edison site?
+[00:20:31.060 --> 00:20:32.600]   Approximately 2,700, I think.
+[00:20:32.760 --> 00:20:33.220]   2,700?
+[00:20:33.660 --> 00:20:37.660]   And do you know how many parking spaces you were able to use at the Edison site?
+[00:20:38.780 --> 00:20:40.100]   We're not assigned any parking.
+[00:20:40.280 --> 00:20:42.420]   It's all general parking for anybody.
+[00:20:42.840 --> 00:20:45.300]   So, I mean, it's a big building.
+[00:20:45.420 --> 00:20:48.120]   It's like four floors, I think 40,000 square feet.
+[00:20:48.400 --> 00:20:49.840]   Okay, you occupy a portion.
+[00:20:50.040 --> 00:20:52.740]   Yeah, we occupy 6% of the building, I think.
+[00:20:52.960 --> 00:20:54.360]   Okay, and how many employees do you have?
+[00:20:55.700 --> 00:20:58.200]   So, in New Jersey, we have 12.
+[00:20:58.700 --> 00:21:02.140]   And then we have a satellite office in Tampa that has about seven.
+[00:21:02.700 --> 00:21:05.380]   And how many operate out of the Edison office?
+[00:21:06.060 --> 00:21:10.020]   So 12, but out of that, three people are permanently working from home.
+[00:21:11.360 --> 00:21:14.100]   Okay, so nine basically are in the Edison office.
+[00:21:14.100 --> 00:21:19.760]   Do you guys have a particular accounting niche or is it general accounting?
+[00:21:20.640 --> 00:21:21.420]   General accounting.
+[00:21:21.520 --> 00:21:22.060]   General accounting?
+[00:21:22.200 --> 00:21:22.380]   Okay.
+[00:21:23.340 --> 00:21:27.820]   As far as your clients, where do they hail from?
+[00:21:27.980 --> 00:21:28.680]   Are they local?
+[00:21:28.900 --> 00:21:29.560]   Are they national?
+[00:21:30.000 --> 00:21:30.720]   Describe that.
+[00:21:31.140 --> 00:21:34.460]   So we have basically small businesses that are our clients,
+[00:21:34.880 --> 00:21:38.260]   and it used to be that New York was our big state
+[00:21:38.260 --> 00:21:40.620]   because originally the practice was based out of New York,
+[00:21:40.860 --> 00:21:42.900]   but in the last five or six years,
+[00:21:43.160 --> 00:21:47.320]   we've actually, Massachusetts has surpassed New York
+[00:21:47.320 --> 00:21:49.520]   as our biggest state with clients.
+[00:21:50.400 --> 00:21:51.840]   So, okay, go ahead.
+[00:21:52.060 --> 00:21:52.220]   Yeah.
+[00:21:52.380 --> 00:21:52.540]   Yeah.
+[00:21:52.940 --> 00:21:55.420]   What percentage do you think are from New Jersey?
+[00:21:56.460 --> 00:21:57.080]   Very small.
+[00:21:59.180 --> 00:22:02.420]   If I had to guess, maybe 20.
+[00:22:02.780 --> 00:22:03.020]   Okay.
+[00:22:03.480 --> 00:22:07.240]   Trying to get a feel for how often clients visit the practice.
+[00:22:07.480 --> 00:22:08.160]   Is that common?
+[00:22:08.540 --> 00:22:09.900]   It's not common, actually.
+[00:22:10.000 --> 00:22:12.180]   Only when we call them in if we need to.
+[00:22:12.720 --> 00:22:15.300]   Those that are out of town, like Massachusetts or New York.
+[00:22:16.480 --> 00:22:21.700]   New Jersey clients and even clients who are within the, let's say, 15, 20-mile radius
+[00:22:21.700 --> 00:22:25.440]   will call and come in or walk in during tax season to drop off information,
+[00:22:25.580 --> 00:22:26.460]   but it's very rare now.
+[00:22:27.520 --> 00:22:28.180]   Uncommon, yeah.
+[00:22:28.180 --> 00:22:33.380]   it's mostly emails and uh mostly emails how many square feet do you intend to occupy
+[00:22:34.260 --> 00:22:40.660]   in the old bridge office the second floor which is 3600 3600 yeah that's gross
+[00:22:42.100 --> 00:22:47.620]   understood yes okay that would be the second floor so we're asking the board to amend the
+[00:22:47.620 --> 00:22:54.660]   prior resolution to allow office and medical on the first floor correct okay or perhaps all
+[00:22:54.660 --> 00:23:01.940]   medical on the first floor ideally ideally all right just explain why
+[00:23:01.940 --> 00:23:05.060]   you're proposing the generator
+[00:23:19.060 --> 00:23:24.360]   okay describe for the board your efforts at marketing the property
+[00:23:24.360 --> 00:23:29.560]   including hiring uh the broker and what's what's been going on since you hired the broker last last
+[00:23:29.560 --> 00:23:34.840]   year i mean the sign has been up since about a year um you know it took longer than what we had
+[00:23:34.840 --> 00:23:40.920]   expected to finish it up so but he's been getting a lot of inquiries that are medical in nature
+[00:23:40.920 --> 00:23:48.200]   and like walter said we had one lease that we could not really sign because he was not willing
+[00:23:48.200 --> 00:23:53.800]   to wait for us to finish and then he would have to then do his own work which would have taken
+[00:23:53.800 --> 00:23:59.800]   like three four months to you know before he can move in so that's basically what's been happening
+[00:23:59.800 --> 00:24:06.920]   but so assuming things go well with the inspections when do you intend to occupy an old bridge our
+[00:24:06.920 --> 00:24:16.360]   office yeah last year and it was last year no i understand that hopefully by september october is
+[00:24:16.360 --> 00:24:25.720]   what uh okay yeah okay mr chairman nothing further for mr thacker okay excuse me a minute
+[00:24:25.720 --> 00:24:32.840]   does the board have any questions of this uh no okay thank you thank you
+[00:24:39.800 --> 00:24:43.400]   okay we have to open it up to the public for any questions
+[00:24:44.520 --> 00:24:47.160]   see no public i close it thank you
+[00:24:59.880 --> 00:25:02.120]   this evening is truth the whole truth is nothing about the truth i do
+[00:25:03.960 --> 00:25:12.280]   sure my name is bhaskar halari that's h-a-l-a-r-i last name i'm professional engineer
+[00:25:12.280 --> 00:25:15.320]   work with concept engineering manalapan new jersey
+[00:25:17.640 --> 00:25:23.320]   oscar briefly give the board the benefit of your of your cv sure i've been i've been doing
+[00:25:23.320 --> 00:25:31.240]   the site planning sub design design since 1987. i obtained my pe license in 94. since i have
+[00:25:31.240 --> 00:25:36.840]   appeared on front of this board as well in the past multiple times mostly we practicing in
+[00:25:37.880 --> 00:25:43.160]   southern millsacks and northern monmouth county areas okay you're accepted thank you thank you
+[00:25:44.360 --> 00:25:49.160]   described for the board and briefly we're not we're not making any other improvements besides
+[00:25:49.160 --> 00:25:54.920]   the generator correct give the board the overview of all right so if you um they look at the plan
+[00:25:54.920 --> 00:26:03.400]   that's displayed on the uh screen here uh the site uh i think uh walter described it really well
+[00:26:03.400 --> 00:26:15.400]   So only thing we are trying to do is if you look on the front left hand side of the building there is a brown wall and that's actually an existing garbage dumpster area.
+[00:26:15.400 --> 00:26:21.400]   So what we're doing is we're putting the generator right behind it. You see that little green square and that is a generator.
+[00:26:21.400 --> 00:26:30.400]   So actually if you look at the site from the front you will never see the generator because it's going to be completely blocked by that dumpster area.
+[00:26:30.400 --> 00:26:33.740]   And the dumpster area is made out of a masonry block
+[00:26:33.740 --> 00:26:37.520]   that basically matches the pinnaces of the building.
+[00:26:37.520 --> 00:26:38.440]   - If I could just jump in,
+[00:26:38.440 --> 00:26:42.360]   is this a, this looks like a modified version of site plan
+[00:26:42.360 --> 00:26:44.040]   just to use ?
+[00:26:44.040 --> 00:26:45.980]   - Oh yes, yes, so yeah, thank you.
+[00:26:45.980 --> 00:26:48.180]   - Could you just like, just for recomputing purposes,
+[00:26:48.180 --> 00:26:50.600]   so I can draft the resolution,
+[00:26:50.600 --> 00:26:53.600]   what this document actually is, and how we .
+[00:26:53.600 --> 00:26:55.860]   - This is the plan that we had submitted to the board,
+[00:26:55.860 --> 00:26:58.280]   it's a variance and a site plan.
+[00:26:58.280 --> 00:27:03.240]   And we only have added the color to kind of identify the improvement on the property.
+[00:27:07.300 --> 00:27:12.900]   And that is the ideal spot to put a generator because in the back of the building, there is a steep slope.
+[00:27:13.020 --> 00:27:14.620]   So we couldn't put anything in the back.
+[00:27:15.080 --> 00:27:16.920]   On a lab side, there is a detention basin.
+[00:27:17.080 --> 00:27:18.120]   There is no space there.
+[00:27:18.820 --> 00:27:21.900]   So it seemed like that was an ideal location for a generator.
+[00:27:24.000 --> 00:27:30.720]   and the last item about the elevator in the sense that the second floor usable space is
+[00:27:30.720 --> 00:27:36.320]   less than three thousand square feet so by code you're not required to have an elevator but the
+[00:27:36.320 --> 00:27:42.000]   client wants to put it in we asked the building department and at that time they said that because
+[00:27:42.000 --> 00:27:48.000]   you submitted a plan to the board showing an elevator we cannot give you co without
+[00:27:48.000 --> 00:27:56.640]   more telling us that it's okay to do it so that is why we are asking quite honestly uh to see as
+[00:27:56.640 --> 00:28:02.480]   long as by the core we are not required to have it then the board is not uh requiring us to install
+[00:28:02.480 --> 00:28:09.120]   it obviously we want to install it as we just said but we need a temporary like six months or so
+[00:28:09.120 --> 00:28:14.000]   to get a tco while we get another elevator company to come and finish the installation
+[00:28:15.120 --> 00:28:20.560]   When we first submitted in 2017, the architectural plan did actually
+[00:28:22.400 --> 00:28:27.360]   posit or consider three tenants, two on the first floor and one on the second floor.
+[00:28:27.360 --> 00:28:32.640]   I wasn't present at the hearings, but there always been a discussion about the three tenants.
+[00:28:32.640 --> 00:28:37.840]   I think somehow during the hearing in a testimony something that misinterpreted.
+[00:28:37.840 --> 00:28:42.240]   And in fact, as far as utilities are concerned, is the first floor metered for two tenants?
+[00:28:42.240 --> 00:28:49.760]   Yes. Actually, the plan is, the architectural plan we submitted to the board also shows like two bathrooms and two entrance doors.
+[00:28:50.160 --> 00:28:52.140]   That is how the plan has been from the beginning.
+[00:28:52.300 --> 00:29:00.300]   The architect who was involved originally with the plans with the board when they got original approval is the same plan.
+[00:29:00.400 --> 00:29:02.880]   He told me that they're just following the same design.
+[00:29:04.200 --> 00:29:10.200]   And, Bhaskar, you reviewed Rakesh and Bina's report from July 23rd, 2025, correct?
+[00:29:10.360 --> 00:29:11.080]   Yes, I have.
+[00:29:11.080 --> 00:29:15.520]   Are there any issues with agreeing to any of the conditions within the report?
+[00:29:16.240 --> 00:29:17.720]   No, we don't have any issue.
+[00:29:18.000 --> 00:29:20.400]   There is a lot of item here which relates to the parking.
+[00:29:21.000 --> 00:29:23.640]   So Frank will testify to all of those items.
+[00:29:24.420 --> 00:29:26.500]   Mr. Chairman, nothing further for Mr. Hilari.
+[00:29:26.760 --> 00:29:27.080]   Okay.
+[00:29:27.660 --> 00:29:29.440]   I'd like to go to our professional.
+[00:29:30.800 --> 00:29:33.720]   Mr. Chairman, I don't really have any questions for the applicant's engineer.
+[00:29:34.420 --> 00:29:40.460]   With regard to the elevator issue, I think the only light I can shed on that is normally
+[00:29:40.460 --> 00:29:46.100]   that's not the purview of the board, either the planning board or zoning board, but I understand
+[00:29:46.100 --> 00:29:50.700]   what you're saying is that the construction office is indicating that, hey, the plans were
+[00:29:50.700 --> 00:29:56.960]   approved a certain way. It's kind of an odd thing. Right. Go ahead, Jeff. The chairman actually just
+[00:29:56.960 --> 00:30:00.660]   asked me that same question, is this something even the board can grant? And I think what the
+[00:30:00.660 --> 00:30:05.080]   board can do, if it's so inclined to do so, is just say that it's not opposed to it. In essence,
+[00:30:05.080 --> 00:30:09.120]   I mean, I come with the federal language in the resolution, but it would be that the board is not
+[00:30:09.120 --> 00:30:14.540]   opposed and has no restrictions against the construction office for granting those TCO before
+[00:30:14.540 --> 00:30:20.540]   the elevator is installed. But ultimately, as Rakesh said, it will be a construction department
+[00:30:20.540 --> 00:30:24.540]   final decision. So the construction department, even the board says we're okay with it, the
+[00:30:24.540 --> 00:30:29.060]   construction department says no, you have to build it. There's nothing we can do. We understand.
+[00:30:29.340 --> 00:30:34.460]   Actually, we wouldn't even ask for it to the board if the building department had not requested it.
+[00:30:34.460 --> 00:30:36.300]   There's no change to the plan.
+[00:30:36.420 --> 00:30:42.160]   It's a change to the timeline of the construction
+[00:30:42.160 --> 00:30:44.480]   or the implementation of the elevator.
+[00:30:54.540 --> 00:30:58.460]   Well, there is some relief that they need for the generator, though.
+[00:30:58.920 --> 00:30:59.040]   Yeah.
+[00:30:59.500 --> 00:30:59.860]   Thank you.
+[00:31:00.260 --> 00:31:02.100]   Could I ask a question?
+[00:31:02.840 --> 00:31:04.640]   Now, under construction and everything else,
+[00:31:04.740 --> 00:31:08.860]   under the plans, elevator was part of the plans,
+[00:31:09.020 --> 00:31:12.380]   so you do guys have the shaft, everything going in.
+[00:31:12.860 --> 00:31:14.960]   You just don't have the company that's going to come
+[00:31:14.960 --> 00:31:16.020]   and install the elevator.
+[00:31:16.160 --> 00:31:16.940]   Is that what I'm hearing?
+[00:31:17.440 --> 00:31:21.260]   Yeah, actually, the elevator, the hydraulics is installed.
+[00:31:21.360 --> 00:31:22.880]   The control panel is installed.
+[00:31:24.320 --> 00:31:27.220]   This company can come and three-day finish the elevator.
+[00:31:28.640 --> 00:31:31.640]   But they just completely have disappeared.
+[00:31:31.640 --> 00:31:35.500]   How long ago did you know that they were no longer in business?
+[00:31:35.880 --> 00:31:39.260]   We, for the last two months, we're trying to get in touch with them.
+[00:31:39.680 --> 00:31:41.400]   Our attorney had sent them the letter.
+[00:31:41.580 --> 00:31:43.560]   The letter came back undeliverable.
+[00:31:44.460 --> 00:31:47.040]   So at this point, we just think they're out of the business
+[00:31:47.040 --> 00:31:48.700]   because we can't get a hell of them.
+[00:31:49.240 --> 00:31:53.280]   And as I said, the only thing left to install is the elevator cabin
+[00:31:53.280 --> 00:31:56.220]   and a call button where you push the button so the elevator comes down.
+[00:31:56.320 --> 00:31:58.580]   But the hydraulic elevator is operational.
+[00:31:58.580 --> 00:32:00.120]   I understand that.
+[00:32:00.200 --> 00:32:02.480]   Have you tried to look for another company that could come into that?
+[00:32:02.480 --> 00:32:06.680]   We did. That's exactly, we've been, for the last one month, we met four companies.
+[00:32:07.640 --> 00:32:12.700]   And it seems to me these elevators installer have a proprietary controllers.
+[00:32:13.280 --> 00:32:16.260]   So no other company can use the other company's controller.
+[00:32:16.420 --> 00:32:19.120]   That's how they control the services of the elevator.
+[00:32:19.680 --> 00:32:25.200]   So everybody we talk to, they pretty much say they have to remove all their controllers and all that and redo their installation.
+[00:32:26.060 --> 00:32:30.680]   So, most of the guys are saying about eight weeks to do it,
+[00:32:31.480 --> 00:32:33.360]   but we get into contract and, you know,
+[00:32:33.460 --> 00:32:34.920]   the little bit delays or whatnot,
+[00:32:35.140 --> 00:32:38.700]   so we're just thinking six months is enough time to get this done.
+[00:32:39.520 --> 00:32:42.460]   But basically, we have lost that money from the previous company,
+[00:32:42.460 --> 00:32:43.240]   and we have to start.
+[00:32:43.860 --> 00:32:45.940]   You have to get a change of contract.
+[00:32:46.220 --> 00:32:47.040]   Yes, yes.
+[00:32:47.520 --> 00:32:52.820]   Yeah, and in general, just as a point of clarification,
+[00:32:53.880 --> 00:32:57.000]   the board doesn't really get into the details
+[00:32:57.000 --> 00:33:00.080]   of elevators and interior finishes.
+[00:33:00.080 --> 00:33:02.060]   We ask for architectural plans
+[00:33:03.660 --> 00:33:07.360]   so that we have an idea of the size, scale,
+[00:33:07.360 --> 00:33:09.860]   the aesthetics of the building and the like,
+[00:33:09.860 --> 00:33:11.380]   and none of that has changed.
+[00:33:11.380 --> 00:33:14.240]   I think this is, it's kind of, I guess,
+[00:33:14.240 --> 00:33:17.920]   maybe the construction office is being overly cautious,
+[00:33:17.920 --> 00:33:20.480]   if nothing else, and I hope they're not watching.
+[00:33:20.480 --> 00:33:25.480]   but I think the request is a valid request,
+[00:33:29.900 --> 00:33:34.900]   and I'm sure Joe can word it such that it basically states
+[00:33:34.900 --> 00:33:36.420]   that the board doesn't have an objection,
+[00:33:36.420 --> 00:33:40.460]   but ultimately all the requirements and responsibilities
+[00:33:40.460 --> 00:33:43.540]   and all that lies with the construction office
+[00:33:43.540 --> 00:33:46.240]   and the applicant, we're simply saying
+[00:33:46.240 --> 00:33:48.580]   we don't have any qualms with the timing
+[00:33:48.580 --> 00:33:56.860]   when the elevator gets put into commission yes thank you I'm done okay
+[00:33:56.860 --> 00:34:05.580]   anybody to my right as far as the emergency generator is that just for the
+[00:34:05.580 --> 00:34:09.440]   second floor or would that be an entire building generator it's gonna be common
+[00:34:09.440 --> 00:34:15.520]   area and second floor so it will have an elevator included in there and then
+[00:34:15.520 --> 00:34:21.760]   some emergency lighting type of thing even on a first floor okay it's not going to operate both
+[00:34:22.400 --> 00:34:27.200]   no it'd be very big generator yeah that's why i was asking i was just trying to figure out
+[00:34:27.200 --> 00:34:30.960]   and even on a second floor i don't think it's going to control our air conditioning and all
+[00:34:30.960 --> 00:34:36.960]   that very limited of that but remotely lighting and they have their server server yeah so that is
+[00:34:36.960 --> 00:34:41.600]   the main thing that uh yeah that we need to make sure there's enough power totally understand thank
+[00:34:41.600 --> 00:34:45.720]   - Thank you, Chairman, if I may just declare,
+[00:34:45.720 --> 00:34:47.500]   did you say the elevator is or isn't included
+[00:34:47.500 --> 00:34:49.040]   in the generator, the elevator?
+[00:34:49.040 --> 00:34:50.220]   - It is, it is, yes.
+[00:34:50.220 --> 00:34:53.620]   - I just wanted to make sure I hear it correctly.
+[00:34:53.620 --> 00:34:55.240]   - Okay, go ahead.
+[00:34:55.240 --> 00:34:56.320]   - Yes, just one quick question.
+[00:34:56.320 --> 00:34:58.620]   How many kilowatt is that generator?
+[00:34:58.620 --> 00:35:01.120]   - We don't have size depth, exactly.
+[00:35:01.120 --> 00:35:04.280]   We met our electricians and we came up with an idea
+[00:35:04.280 --> 00:35:08.320]   of what we want to do with it, and he's investigating that.
+[00:35:08.320 --> 00:35:13.320]   But the overall service for the second floor,
+[00:35:13.420 --> 00:35:15.900]   entire second floor with the elevator,
+[00:35:15.900 --> 00:35:20.380]   everything was like about 200 amps, so, yes.
+[00:35:24.920 --> 00:35:26.400]   - I never thought my expertise
+[00:35:26.400 --> 00:35:28.060]   would come in valuable at this meeting,
+[00:35:28.060 --> 00:35:29.800]   but I am an elevator engineer.
+[00:35:29.800 --> 00:35:34.280]   - Oh wow, you can come over and help us out.
+[00:35:34.280 --> 00:35:35.800]   - You got any business cards?
+[00:35:35.800 --> 00:35:37.600]   - We desperately need help.
+[00:35:37.600 --> 00:35:41.840]   The situation with your present elevator company is not unusual for that company.
+[00:35:42.200 --> 00:35:42.880]   I can't say that.
+[00:35:43.040 --> 00:35:43.800]   You know that company?
+[00:35:44.180 --> 00:35:44.500]   I do.
+[00:35:44.800 --> 00:35:45.180]   Oh, wow.
+[00:35:45.640 --> 00:35:46.120]   Enough said.
+[00:35:46.940 --> 00:35:47.420]   Interesting.
+[00:35:48.060 --> 00:35:49.240]   And legal advice, that's enough.
+[00:35:49.460 --> 00:35:51.040]   Yeah, no legal advice.
+[00:35:51.240 --> 00:35:52.760]   We would like to talk to you, though.
+[00:35:53.320 --> 00:35:54.560]   Well, that's up.
+[00:35:54.800 --> 00:35:55.940]   Not about that company.
+[00:35:56.320 --> 00:35:59.820]   Just get an idea about this elevator, how we can get it done quickly.
+[00:35:59.820 --> 00:36:01.560]   Maybe, you know, your expert can help us.
+[00:36:01.560 --> 00:36:05.060]   I think that eight weeks is a panacea.
+[00:36:05.580 --> 00:36:12.540]   You know, just ordering equipment because the present equipment cannot function with a new elevator company.
+[00:36:12.660 --> 00:36:14.040]   They all want to put their own equipment in.
+[00:36:14.260 --> 00:36:14.500]   Correct.
+[00:36:14.760 --> 00:36:19.840]   And the lead time for a lot of these companies is 12, 15 weeks, 16 weeks.
+[00:36:20.160 --> 00:36:20.380]   Yeah.
+[00:36:20.380 --> 00:36:28.680]   And then to have a construction crew there assigned to it, I think that, you know, you're looking at three, four months down the road at least just to get equipment.
+[00:36:29.200 --> 00:36:34.120]   So far, the couple of companies we talked to, one of those was TK Elevator, you know, Thyssen Krupp.
+[00:36:34.360 --> 00:36:34.500]   Yeah.
+[00:36:34.840 --> 00:36:39.120]   There's a reputable company, so they told us eight weeks, so we were hoping that's true.
+[00:36:39.300 --> 00:36:43.400]   Or maybe they have an elevator laying around because it's a standard-sized elevator or something.
+[00:36:43.540 --> 00:36:43.880]   I don't know.
+[00:36:44.080 --> 00:36:44.780]   They're all custom.
+[00:36:45.000 --> 00:36:45.380]   Custom?
+[00:36:45.460 --> 00:36:46.260]   Everyone is custom.
+[00:36:46.680 --> 00:36:51.360]   But in any case, most of the time, and I'm a state inspector also.
+[00:36:51.620 --> 00:36:52.000]   Oh, wow.
+[00:36:52.300 --> 00:36:58.060]   Most of the time, the state does not approve a building without the requirements for ADA.
+[00:36:59.760 --> 00:37:03.860]   And so you have a second floor, and you have 36-
+[00:37:03.860 --> 00:37:08.140]   No, actually, the effective, usable space is less than 3,000 square feet.
+[00:37:08.420 --> 00:37:09.420]   It's less than 3,000 square feet.
+[00:37:09.420 --> 00:37:09.980]   Less than 3,000.
+[00:37:10.020 --> 00:37:13.860]   That's why we know that we can buy the, we actually approached the building department.
+[00:37:14.200 --> 00:37:15.680]   They said, yeah, it looks okay.
+[00:37:15.760 --> 00:37:18.060]   You may not need it for your CO.
+[00:37:18.180 --> 00:37:20.500]   If you're under 3,000 square feet, you should be okay.
+[00:37:20.500 --> 00:37:25.260]   But they said we won't give you CO, except the board tells us that you are okay.
+[00:37:25.500 --> 00:37:28.920]   So that's why we, while we were coming, we just figured we asked the board, yes.
+[00:37:29.540 --> 00:37:36.600]   All right, well, and by code, you're required to have the elevator connected to the emergency
+[00:37:36.600 --> 00:37:37.600]   generator.
+[00:37:37.600 --> 00:37:38.600]   Yes.
+[00:37:38.600 --> 00:37:39.600]   That is a requirement.
+[00:37:39.600 --> 00:37:45.120]   Yeah, but right now, the other requirement was that you have to have an emergency call,
+[00:37:45.120 --> 00:37:49.900]   so there is a new system you have to put in for ADA-compliant people or something if you
+[00:37:49.900 --> 00:37:51.600]   don't have a generator.
+[00:37:51.600 --> 00:37:55.220]   So we put that system in already, so we got the building.
+[00:37:55.220 --> 00:37:57.060]   I'm not going to give you any advice.
+[00:37:57.060 --> 00:37:58.060]   Okay, that's fine.
+[00:37:58.060 --> 00:38:02.800]   that's that's not my place here to give advice but in any case like I said the
+[00:38:02.800 --> 00:38:07.680]   state looks at it no AD if you don't have an ADA compliant second floor and the
+[00:38:07.680 --> 00:38:11.440]   state would not approve it but this is the local government here so that's a
+[00:38:11.440 --> 00:38:16.000]   whole different situation understood thank you for your help okay any other
+[00:38:16.000 --> 00:38:29.700]   question? Okay. Excuse me. I'm going to let myself ask some questions. Originally, your approval,
+[00:38:30.100 --> 00:38:37.420]   were you on track with your parking? Maybe Rakesh, was he on track with his parking
+[00:38:37.420 --> 00:38:43.080]   for the size of the building originally? The size of the building, the parking requirement, yes.
+[00:38:43.080 --> 00:38:52.340]   36 required we proposed 36 right they met the parking for the for all office okay i i was i
+[00:38:52.340 --> 00:39:00.280]   made a little a little visit today and i counted 34 did i get did i miss a couple i don't know but
+[00:39:00.280 --> 00:39:10.300]   anyway my i'm what i'm getting to is you you you stated that you were gonna um occupy 3,600 square
+[00:39:10.300 --> 00:39:17.660]   feet on the second floor yes mr chairman yes yeah his office could be on second floor correct okay
+[00:39:17.660 --> 00:39:26.840]   and he has nine employees uh nine yes nine that are going to be at that okay um your medical do
+[00:39:26.840 --> 00:39:33.160]   you have uh somebody picked out yet for the medical no we did but that oh by the way so they
+[00:39:33.160 --> 00:39:37.840]   terminated the lease because it was subject to of course this board's approval otherwise they were
+[00:39:37.840 --> 00:39:42.520]   not permitted under the resolution so no we don't have anyone picked out yet
+[00:39:42.520 --> 00:39:45.820]   which makes it so if you don't know who you're going to use you don't know how
+[00:39:45.820 --> 00:39:52.360]   many employees they're gonna have am I correct that is true yeah I would say
+[00:39:52.360 --> 00:39:57.800]   that not to get cute here or mince words the parking is based on the square
+[00:39:57.800 --> 00:40:02.040]   footage right medical right one out of 150 of course as a practical matter the
+[00:40:02.040 --> 00:40:05.740]   employees come into play not necessarily to calculate the standard
+[00:40:05.740 --> 00:40:09.420]   which we're going to deviate from, potentially, with the board's approval.
+[00:40:11.220 --> 00:40:14.180]   Yeah, so that makes it difficult to calculate.
+[00:40:14.680 --> 00:40:18.200]   Well, because in the past, I don't know about the rest of the board members,
+[00:40:18.480 --> 00:40:26.220]   but we've had testimony that the ex-employees,
+[00:40:26.280 --> 00:40:29.400]   and it turned out about to be more employees than they said,
+[00:40:29.960 --> 00:40:33.720]   and then people are fighting for parking, crossing highways.
+[00:40:35.740 --> 00:40:43.120]   you know, to me, it would be helpful to know how many employees the medical would have.
+[00:40:43.220 --> 00:40:45.960]   Now, how many square feet would the medical be?
+[00:40:45.960 --> 00:40:54.480]   So the first floor is 3,600 square feet total, but all 3,600 is not usable in the sense
+[00:40:54.480 --> 00:40:58.200]   because we have two stairwells and elevator and common area and all that.
+[00:40:58.900 --> 00:41:04.140]   The parking, I don't mean to interject, but I think, well, I guess I do mean to interject.
+[00:41:05.700 --> 00:41:13.560]   The parking is based off of the gross square footage, and it's based off of the use of that space.
+[00:41:13.560 --> 00:41:24.160]   So gross square footage office is one space for every 200 square feet, and gross square footage of medical space is one parking space for every 150 square feet.
+[00:41:24.600 --> 00:41:33.260]   I think the applicant is proposing up to 3,600 square feet of medical on the first floor, and that would basically be 24 parking spaces.
+[00:41:34.080 --> 00:41:37.740]   and they're proposing the entire second floor
+[00:41:37.740 --> 00:41:40.040]   as 3,600 square foot of office,
+[00:41:40.600 --> 00:41:42.240]   and that would be 18 parking spaces.
+[00:41:42.780 --> 00:41:44.660]   So the total requirement for this space,
+[00:41:44.780 --> 00:41:46.920]   regardless of the number of employees and what have you,
+[00:41:47.400 --> 00:41:51.300]   is the 18 and 34 combined, which is 42.
+[00:41:51.820 --> 00:41:55.260]   So the actual 18 and 24, I apologize.
+[00:41:55.720 --> 00:41:55.980]   Thank you.
+[00:41:56.100 --> 00:41:57.020]   Thank you, Councilman.
+[00:41:58.500 --> 00:42:00.600]   18 and 24 combined, so it's 42.
+[00:42:01.440 --> 00:42:04.680]   In your opinion, you think they're sufficient?
+[00:42:04.780 --> 00:42:08.040]   So I'm going to wait for Mr. Miskiewicz's testimony,
+[00:42:08.200 --> 00:42:09.080]   and then I can agree to it.
+[00:42:09.360 --> 00:42:13.320]   But I'm sure he'll have some convincing testimony
+[00:42:13.320 --> 00:42:14.880]   to justify the variance.
+[00:42:14.880 --> 00:42:15.220]   That'd be good.
+[00:42:15.560 --> 00:42:15.760]   Yes.
+[00:42:16.640 --> 00:42:16.920]   Okay.
+[00:42:17.080 --> 00:42:19.320]   I have to open it up to the public.
+[00:42:20.240 --> 00:42:20.960]   So you know public.
+[00:42:21.320 --> 00:42:21.700]   Close it.
+[00:42:21.860 --> 00:42:22.340]   Thank you for...
+[00:42:22.340 --> 00:42:22.660]   Thank you, sir.
+[00:42:23.560 --> 00:42:23.760]   Frank?
+[00:42:28.640 --> 00:42:29.740]   Giving the best for last.
+[00:42:30.280 --> 00:42:30.940]   Sorry, guys.
+[00:42:31.440 --> 00:42:43.380]   You swear or affirm the testimony you're going to give this evening is the truth, the
+[00:42:43.380 --> 00:42:44.380]   whole truth, and nothing but the truth?
+[00:42:44.380 --> 00:42:45.380]   I do.
+[00:42:45.380 --> 00:42:46.380]   Can you please state your name and spell it for the record?
+[00:42:46.380 --> 00:42:47.380]   Sure.
+[00:42:47.380 --> 00:42:48.380]   It's Frank Miskovich.
+[00:42:48.380 --> 00:42:51.380]   It's spelled M-I-S-K-O-V-E as in Victor, I-C-H.
+[00:42:51.380 --> 00:42:58.380]   Frank, give the board the benefit of your CV, please.
+[00:42:58.380 --> 00:42:59.380]   Sure.
+[00:42:59.380 --> 00:43:01.140]   - Sure, I'm a licensed professional engineer
+[00:43:01.140 --> 00:43:02.440]   in the state of New Jersey.
+[00:43:02.440 --> 00:43:04.040]   My license is current.
+[00:43:04.040 --> 00:43:06.920]   I've been licensed for about 50 years now,
+[00:43:06.920 --> 00:43:09.600]   about 55 years experience in traffic engineering,
+[00:43:09.600 --> 00:43:12.140]   and I have testified before this board before.
+[00:43:13.420 --> 00:43:14.920]   I've represented a number of boards,
+[00:43:14.920 --> 00:43:16.080]   planning and zoning boards throughout
+[00:43:16.080 --> 00:43:17.700]   the state of New Jersey also.
+[00:43:17.700 --> 00:43:18.700]   - You're accepted.
+[00:43:18.700 --> 00:43:19.560]   - Thank you, Mr. Chairman.
+[00:43:19.560 --> 00:43:20.400]   - Thank you.
+[00:43:21.800 --> 00:43:23.860]   Well, I think there's been a lot of discussion already
+[00:43:23.860 --> 00:43:26.580]   on the parking, but let me first start that.
+[00:43:26.580 --> 00:43:29.380]   I was the traffic engineer on the original application
+[00:43:29.380 --> 00:43:37.140]   back in 2017 at that time we were looking at all general office for the entire building and there
+[00:43:37.140 --> 00:43:43.300]   was consideration for medical office in that building at that time we said no we cannot have
+[00:43:43.300 --> 00:43:48.660]   that entire building as medical office because we wouldn't have not enough parking we'd be way over
+[00:43:48.660 --> 00:43:55.300]   the parking requirement and at the time mr jignesh basically said look i'm going to move my office
+[00:43:55.300 --> 00:44:01.220]   upstairs i'm going to keep general office downstairs that was the thinking back in 2017
+[00:44:01.220 --> 00:44:10.020]   2019 prior to covet this architectural plans that were submitted to the board that that time showed
+[00:44:10.020 --> 00:44:15.940]   one tenant on the second floor and two tenant spaces on the first floor but there seems to
+[00:44:15.940 --> 00:44:21.620]   have been some mix-up either in the testimony or when the resolutions came back that your zoning
+[00:44:21.620 --> 00:44:23.320]   THE OFFICER A QUESTION, WELL, NO, YOU
+[00:44:23.320 --> 00:44:25.400]   REALLY NEED ONE TENANT ON THE SECOND
+[00:44:25.400 --> 00:44:28.260]   FLOOR AND AN ADDITIONAL TENANT ON THE
+[00:44:28.260 --> 00:44:29.260]   FIRST FLOOR.
+[00:44:29.260 --> 00:44:30.560]   SO WHAT WE'RE HERE TONIGHT IS THE
+[00:44:30.560 --> 00:44:32.660]   CLARIFICATION TO THE FACT THAT WE WANT
+[00:44:32.660 --> 00:44:34.540]   BASICALLY THREE TENANTS, ONE ON THE
+[00:44:34.540 --> 00:44:38.040]   SECOND, TWO ON THE FIRST.
+[00:44:38.040 --> 00:44:41.180]   THE QUESTION THAT WAS POSED ON THAT
+[00:44:41.180 --> 00:44:43.700]   PART OF IT IS THE FACT THAT YOUR TOWN
+[00:44:43.700 --> 00:44:46.980]   ORDINANCE DOES NOT MENTION OR REQUIRE
+[00:44:46.980 --> 00:44:49.920]   ANY NUMBER OF TENANTS IN THE BUILDING.
+[00:44:49.920 --> 00:44:51.880]   It's based on gross square footage.
+[00:44:51.880 --> 00:44:54.300]   So you could have one tenant, you can have 10 tenants.
+[00:44:54.300 --> 00:44:57.180]   There's no variation on that part.
+[00:44:57.180 --> 00:44:58.940]   While we're talking about that part of it,
+[00:44:58.940 --> 00:45:00.560]   this is the same with medical office.
+[00:45:00.560 --> 00:45:03.340]   It's one per 150 gross square feet,
+[00:45:03.340 --> 00:45:06.180]   but it doesn't mention anything about the number of tenants
+[00:45:06.180 --> 00:45:07.920]   that could be in the building.
+[00:45:07.920 --> 00:45:10.440]   That's consistent with the Institute of Transportation
+[00:45:10.440 --> 00:45:13.200]   Engineers data on parking data and everything.
+[00:45:13.200 --> 00:45:15.720]   They don't mention anything about the number of tenants
+[00:45:15.720 --> 00:45:17.880]   in their descriptions and all the data
+[00:45:17.880 --> 00:45:19.480]   that they've collected.
+[00:45:19.480 --> 00:45:23.240]   so we're back on just basing everything on square footage.
+[00:45:23.240 --> 00:45:25.620]   That 7,200-square-foot building,
+[00:45:25.620 --> 00:45:28.680]   air guard is a number of tenants, requires 36 spaces,
+[00:45:28.680 --> 00:45:30.660]   and that's what we have.
+[00:45:30.660 --> 00:45:32.300]   I did not count what's out there,
+[00:45:32.300 --> 00:45:33.620]   but that's what was approved for,
+[00:45:33.620 --> 00:45:35.740]   and I would suggest, I would believe that
+[00:45:35.740 --> 00:45:38.340]   that's what has been constructed, 36 spaces.
+[00:45:39.200 --> 00:45:41.980]   And so that, to me, I'm sorry, go ahead.
+[00:45:41.980 --> 00:45:45.600]   - You're right, I forgot the two handicapped, you're right.
+[00:45:45.600 --> 00:45:49.020]   I counted 34, and I counted the two handicapped.
+[00:45:49.020 --> 00:45:50.980]   I didn't add them together, sorry.
+[00:45:51.280 --> 00:45:52.760]   Well, let me confuse it a little more.
+[00:45:53.860 --> 00:45:57.760]   So let me just back up, just talk about office.
+[00:45:57.880 --> 00:46:00.900]   We're looking to at least have three tenants in the building.
+[00:46:01.120 --> 00:46:03.660]   That's the first question that we're being asked for.
+[00:46:04.040 --> 00:46:07.640]   The second part is whether we can have medical office on the first floor,
+[00:46:07.640 --> 00:46:11.980]   whether it's one tenant or two tenants, total of 3,600 square feet.
+[00:46:12.540 --> 00:46:15.840]   If I look at the parking requirement just for that first floor,
+[00:46:15.920 --> 00:46:21.420]   I NEED 24 SPACES BY ORDINANCE, AND I NEED THE 18 ON THE SECOND FLOOR, SO I NEED 42 PARKING
+[00:46:21.420 --> 00:46:22.420]   SPACES.
+[00:46:22.420 --> 00:46:27.900]   I HAVE 36, SO I HAVE A VARIANCE OF SIX SPACES THAT WE'RE SEEKING.
+[00:46:27.900 --> 00:46:33.920]   YOUR PLANNER IN HIS REPORT MENTIONS THAT WE'RE PROPOSING MAKE-READY ELECTRICAL CHARGING STATIONS
+[00:46:33.920 --> 00:46:40.280]   ON HERE, WHICH WE GET A CREDIT ON BOTH EITHER FEDERAL OR STATE LAW OR EVEN TOWNSHIP REQUIREMENTS.
+[00:46:40.280 --> 00:46:44.500]   So we basically get a credit, I believe there's four spaces.
+[00:46:44.500 --> 00:46:50.680]   So we would have technically, on paper, 38 spaces required and we have 36.
+[00:46:50.680 --> 00:46:53.560]   So technically that's a two-space variance.
+[00:46:53.560 --> 00:46:58.480]   Or if you compare it to your 42 that's required, it's now four spaces.
+[00:46:58.480 --> 00:47:02.280]   But I'm going to go one step further, I'm going to say we have 36 physical spaces, is
+[00:47:02.280 --> 00:47:07.740]   that adequate to support both the office and the medical office?
+[00:47:07.740 --> 00:47:11.880]   I'VE DONE IS LOOKED AT PEAK PARKING DEMANDS BASED UPON THE INSTITUTE OF TRANSPORTATION
+[00:47:11.880 --> 00:47:17.660]   ENGINEER'S DATA, WHERE WE LOOK AT THE AVERAGE RATE, WHAT WE CALL THE 85th PERCENTILE RATE,
+[00:47:17.660 --> 00:47:21.200]   WHICH MEANS 85% OF THE TIME YOU CAN BE AT THAT NUMBER EVEN LESS.
+[00:47:21.200 --> 00:47:24.460]   SO VERY SELVEN WE WOULD BE GOING OVER.
+[00:47:24.460 --> 00:47:34.380]   AND WHEN I LOOK AT THAT NUMBER, I'M LOOKING AT AN AVERAGE OF 20 SPACES BEING OCCUPIED,
+[00:47:34.380 --> 00:47:37.260]   AND THAT 85th PERCENTILE IS 25 SPACES.
+[00:47:37.260 --> 00:47:41.240]   So basically, you're saying the majority of the time, we're going to be 25 occupied spaces
+[00:47:41.240 --> 00:47:43.940]   or less based upon those two uses.
+[00:47:44.100 --> 00:47:46.140]   We have 36, so we're okay there.
+[00:47:46.940 --> 00:47:48.960]   But that is also a static requirement.
+[00:47:49.400 --> 00:47:52.020]   That is 24 hours a day, that parking requirement.
+[00:47:52.580 --> 00:47:57.420]   I think you have to look at time-of-day variations because on the weekends, obviously, you don't
+[00:47:57.420 --> 00:47:58.080]   have office.
+[00:47:58.540 --> 00:48:00.060]   The majority of the office is closed.
+[00:48:00.340 --> 00:48:01.300]   You might have some medical.
+[00:48:02.240 --> 00:48:03.820]   The office is closed at night.
+[00:48:03.880 --> 00:48:05.100]   You might have some medical at night.
+[00:48:05.100 --> 00:48:07.160]   So it's going to vary throughout the day.
+[00:48:07.260 --> 00:48:14.360]   And in my report, I did a time-a-day distribution of the amount of parking that would be there.
+[00:48:15.000 --> 00:48:26.720]   And really, it's during that 10 a.m. to maybe 3 p.m. time period that I'm around 22 to 25 parking spaces being occupied based upon the available studies.
+[00:48:27.120 --> 00:48:33.380]   So I believe we do have enough for that based upon 36 spaces.
+[00:48:34.080 --> 00:48:41.520]   On a side note, as the applicant has indicated, he has nine employees in his office that would be there at any particular time.
+[00:48:42.300 --> 00:48:45.740]   And the original application was prior to COVID.
+[00:48:45.960 --> 00:48:50.000]   And since then, we've seen a lot more remote working from home in a lot of offices.
+[00:48:50.480 --> 00:48:56.520]   And even the medical industry has gotten into telecommunicating with the doctors.
+[00:48:56.940 --> 00:48:58.640]   So there's some variations there.
+[00:48:58.820 --> 00:49:01.640]   And you're right, it would depend on which doctors come in there.
+[00:49:01.640 --> 00:49:05.980]   Some are more demanding than others, but we have to look at the gross square footage.
+[00:49:10.120 --> 00:49:11.620]   He has nine employees.
+[00:49:11.900 --> 00:49:16.220]   So if I took the 36 spaces and I took his nine employees out, that they're all day long.
+[00:49:16.780 --> 00:49:22.560]   I'm left with 27 spaces, which actually meets your 24-space parking requirement for the medical office.
+[00:49:23.060 --> 00:49:29.060]   So on a practical matter with him there, we're okay with parking more than enough.
+[00:49:31.640 --> 00:49:40.640]   But also, although it's based on gross forage, as was pointed out, if you look at the architectural
+[00:49:40.640 --> 00:49:46.140]   plan for the first floor, tenant one has some common space with stairwells on the back
+[00:49:46.140 --> 00:49:47.140]   corner.
+[00:49:47.140 --> 00:49:51.640]   Tenant two, almost 25 percent of the area is taken up by stairwells and elevators.
+[00:49:51.640 --> 00:49:56.640]   So if you were to kind of consider what the net office space is, it's maybe about 25 to
+[00:49:56.640 --> 00:50:02.100]   30% less than what that gross is, which then would reduce actual parking demand because
+[00:50:02.100 --> 00:50:04.680]   obviously it's usable areas a lot less.
+[00:50:04.680 --> 00:50:11.440]   So the number of doctors or examination rooms might be kind of restricted a little bit.
+[00:50:11.440 --> 00:50:17.980]   But having just kind of on the side, we're still going on base on gross square footage.
+[00:50:17.980 --> 00:50:23.640]   The other part of this, we had to get a DOT permit for the driveways in this use.
+[00:50:23.640 --> 00:50:29.020]   The DOT limits the amount of traffic that can be increased because of a change in use.
+[00:50:29.020 --> 00:50:33.820]   So we looked at the change in use going from office to office and medical.
+[00:50:33.820 --> 00:50:38.160]   We're still well under the thresholds that would trigger a new access permit.
+[00:50:38.160 --> 00:50:45.940]   So we're fine with the DOT permits for the driveway as they now stand.
+[00:50:45.940 --> 00:50:49.940]   Basically, that's it, and I'm open for questions.
+[00:50:49.940 --> 00:50:53.580]   Rakesh, would you like to comment?
+[00:50:54.360 --> 00:50:54.920]   Thank you, Mr. Chairman.
+[00:50:56.920 --> 00:50:58.980]   Our review memo was dated July 18th.
+[00:50:59.040 --> 00:51:05.220]   I think Mr. Miskovich really provided all the testimony that we had requested in our memo.
+[00:51:06.420 --> 00:51:14.880]   With regard to the parking variance, I think the testimony that Mr. Miskovich provided,
+[00:51:14.880 --> 00:51:22.740]   And I think it's valid testimony and it's something that I can definitely support.
+[00:51:23.340 --> 00:51:27.680]   We have seen, I know COVID is an excuse for a lot of things or a reason for a lot of things,
+[00:51:27.800 --> 00:51:30.500]   but it's just, it did change a lot of things.
+[00:51:31.000 --> 00:51:37.120]   So from a viability standpoint, there is a lower demand for just general office.
+[00:51:37.120 --> 00:51:43.020]   So to make this project viable, I see the applicant's point in requesting the medical space use.
+[00:51:44.240 --> 00:51:51.760]   And then also just the parking demand is different now than it was when this application was
+[00:51:51.760 --> 00:51:54.160]   approved in 2016.
+[00:51:54.160 --> 00:51:57.180]   The demand is a little lower for general office.
+[00:51:57.180 --> 00:52:01.640]   I know in my office we have a few folks that work remotely and all that, so there are less
+[00:52:01.640 --> 00:52:06.840]   cars parked in our parking lot than there were six, seven years ago.
+[00:52:06.840 --> 00:52:10.880]   It's a very plausible and viable or valid testimony.
+[00:52:10.880 --> 00:52:17.400]   An amount of spaces, essentially, with the two make-ready spaces, the applicant is providing
+[00:52:17.400 --> 00:52:20.160]   38 spaces on paper, basically.
+[00:52:20.160 --> 00:52:24.820]   There are 36 spaces, but with the two credit that they get for the two EV spaces, it's
+[00:52:24.820 --> 00:52:26.420]   38, where 42 is required.
+[00:52:27.020 --> 00:52:32.060]   So from a deviation standpoint, we're not talking about a gross deviation from the requirement.
+[00:52:32.660 --> 00:52:34.300]   So I would support the testimony.
+[00:52:34.440 --> 00:52:37.580]   I don't have any questions for Mr. Miskovich, but I'm happy to answer any questions the
+[00:52:37.580 --> 00:52:38.120]   board may have.
+[00:52:38.480 --> 00:52:38.680]   Okay.
+[00:52:38.980 --> 00:52:39.360]   Thank you.
+[00:52:40.880 --> 00:52:41.600]   Anybody to my right?
+[00:52:42.560 --> 00:52:44.340]   No, that's the only comment.
+[00:52:44.460 --> 00:52:45.160]   I tend to agree.
+[00:52:46.120 --> 00:52:54.020]   And I think of testimony of, first testimony that you actually have four or so people that work remotely to begin with.
+[00:52:54.420 --> 00:53:00.580]   And I would tend to agree that I go in just to pick up my stuff from my accountant.
+[00:53:00.860 --> 00:53:03.760]   He gives me my bad news with the check I have to write to him every year.
+[00:53:04.960 --> 00:53:08.900]   But I know there's not a lot of sitting down and walking through it.
+[00:53:09.180 --> 00:53:14.360]   So, I mean, even though there may be a little bit of excess for the first floor,
+[00:53:14.440 --> 00:53:17.440]   the second floor will probably make up for that with folks working remotely
+[00:53:17.440 --> 00:53:21.560]   and accounting firms also not working a full year
+[00:53:21.560 --> 00:53:26.600]   because once accounting season I feel like all accountants escape to Aruba
+[00:53:26.600 --> 00:53:29.660]   or the Bahamas post that season.
+[00:53:29.900 --> 00:53:32.020]   He's laughing because he knows I'm right.
+[00:53:32.920 --> 00:53:34.260]   No, I have nothing else.
+[00:53:35.620 --> 00:53:43.260]   Just a typical commercial EV position gives you two positions.
+[00:53:44.720 --> 00:53:48.040]   So why wouldn't you consider two and get the benefit of eight?
+[00:53:48.260 --> 00:53:49.180]   We do have two.
+[00:53:49.500 --> 00:53:51.400]   So we're getting the credit for four.
+[00:53:52.220 --> 00:53:56.760]   And that's where it gets confusing as technical versus physical.
+[00:53:58.220 --> 00:53:58.780]   Okay.
+[00:53:59.060 --> 00:54:02.000]   Anybody to my left have a question or a comment of this witness?
+[00:54:03.980 --> 00:54:04.540]   Go ahead.
+[00:54:04.540 --> 00:54:09.340]   I would just like to say we've all been to that building that there's no parking.
+[00:54:09.520 --> 00:54:10.360]   That's the worst thing.
+[00:54:11.020 --> 00:54:16.320]   So if it is approved, I would really choose wisely what tenant you put in there
+[00:54:16.320 --> 00:54:17.900]   because you don't want to jam yourself up.
+[00:54:18.200 --> 00:54:19.620]   You want to leave growth for yourself.
+[00:54:20.140 --> 00:54:22.200]   You currently have nine employees that come to the office.
+[00:54:22.620 --> 00:54:25.160]   As you grow, you're going to need additional spots for that.
+[00:54:25.260 --> 00:54:29.040]   So I think the tenant choice is what's really important here.
+[00:54:29.340 --> 00:54:33.240]   If you had, like, an urgent care, there's a lot of people coming in.
+[00:54:33.240 --> 00:54:37.560]   you know there's 10 people in the waiting room for that so you kind of really think think about that
+[00:54:37.560 --> 00:54:43.960]   one that's all i have yeah absolutely i agree with casey also the choice of your tenant is going to
+[00:54:43.960 --> 00:54:51.400]   be very crucial to to the parking in that building because i've seen parking lots and yes we've all
+[00:54:51.400 --> 00:54:57.800]   been to urgent care and you circle circle circle until you find a spot and with nine employees
+[00:54:57.800 --> 00:55:05.760]   upstairs and with only 36 spots doesn't leave you much for two medical facilities yeah it doesn't
+[00:55:05.760 --> 00:55:09.960]   and i think we'd have to police that in the lease and if it's being violated i know it gets a little
+[00:55:09.960 --> 00:55:14.540]   it gets a little hard because your two tenants downstairs that are going to have medical
+[00:55:14.540 --> 00:55:21.740]   buildings or medical how many employees are they going to have five six each that's 12 and the nine
+[00:55:21.740 --> 00:55:28.340]   upstairs that's 21 yeah it doesn't leave much yeah it's only a threshold question for whoever
+[00:55:28.340 --> 00:55:39.040]   we market this thing anybody else mr chairman yes apologize if i may two things that i did forget
+[00:55:39.040 --> 00:55:45.600]   um one thing is we did ask where the ev spaces will be located do we do we know where they are
+[00:55:45.600 --> 00:55:57.540]   So they will be located on a right-hand side of the building as you see where the ADA spot is on the front.
+[00:55:58.160 --> 00:56:01.560]   So one space that right next to ADA that's around the corner.
+[00:56:01.560 --> 00:56:07.240]   So those two spots, we have a conduit there in that island area, landscape island area.
+[00:56:07.320 --> 00:56:11.160]   Not in the front, in the front of the building where the ADA spot is, to the right side.
+[00:56:11.660 --> 00:56:12.080]   To the right.
+[00:56:12.480 --> 00:56:13.540]   No, don't come down.
+[00:56:14.380 --> 00:56:15.540]   Right, so that, okay.
+[00:56:18.480 --> 00:56:19.620]   Yes, okay.
+[00:56:19.980 --> 00:56:21.460]   On the left side of the traffic arrow
+[00:56:21.460 --> 00:56:23.860]   and the first ADA parking on the right side.
+[00:56:23.980 --> 00:56:26.820]   So those two spaces can be served by the...
+[00:56:26.820 --> 00:56:27.080]   Perfect.
+[00:56:27.320 --> 00:56:27.620]   Yes.
+[00:56:28.120 --> 00:56:29.280]   Okay, thank you.
+[00:56:29.980 --> 00:56:31.540]   There was a question about building height as well.
+[00:56:32.460 --> 00:56:33.800]   Yeah, I wasn't going to let that go
+[00:56:33.800 --> 00:56:34.760]   because it's an existing building,
+[00:56:34.900 --> 00:56:36.160]   but if you can tell us, sure.
+[00:56:36.380 --> 00:56:37.540]   I believe it's 30 feet.
+[00:56:37.700 --> 00:56:37.880]   Okay.
+[00:56:37.940 --> 00:56:38.460]   That's correct?
+[00:56:38.820 --> 00:56:39.460]   Yeah, 30 feet.
+[00:56:39.560 --> 00:56:39.820]   Perfect.
+[00:56:40.200 --> 00:56:42.780]   And last thing, because Veena's not here
+[00:56:42.780 --> 00:56:44.040]   and she might be watching from home,
+[00:56:44.200 --> 00:56:46.280]   so I just want to make sure I cover it.
+[00:56:46.280 --> 00:56:49.820]   The APKIN does require relief, as it was mentioned earlier,
+[00:56:49.820 --> 00:56:54.220]   for the generator location.
+[00:56:54.220 --> 00:56:56.540]   Specifically, it's section 250-50.
+[00:56:56.540 --> 00:56:59.720]   All detached accessory structures are to be located
+[00:56:59.720 --> 00:57:02.200]   to the rear or the front line of the building,
+[00:57:02.200 --> 00:57:04.300]   of the principal building, and if located in the side yard,
+[00:57:04.300 --> 00:57:06.880]   shall conform to the side yard requirements
+[00:57:06.880 --> 00:57:08.220]   that would otherwise be applicable.
+[00:57:08.220 --> 00:57:11.380]   The APKIN is actually proposing the generator
+[00:57:11.380 --> 00:57:13.800]   to be forward of the building,
+[00:57:13.800 --> 00:57:17.560]   but it's behind the existing trash enclosure.
+[00:57:17.560 --> 00:57:23.760]   So the enclosure is already in a location that requires relief.
+[00:57:23.760 --> 00:57:26.920]   Presumably that relief was granted at the time of approval.
+[00:57:26.920 --> 00:57:30.920]   So this is the same relief that was granted for the enclosure,
+[00:57:30.920 --> 00:57:32.580]   but just a little bit further back.
+[00:57:32.580 --> 00:57:35.260]   And I do agree with the location of it
+[00:57:35.260 --> 00:57:37.480]   being the least conspicuous location.
+[00:57:37.480 --> 00:57:40.800]   It's hidden behind the trash enclosure.
+[00:57:40.800 --> 00:57:43.780]   The APKIN's testimony is that it's not a very large generator,
+[00:57:43.960 --> 00:57:46.080]   so it will be effectively hidden behind that enclosure.
+[00:57:47.380 --> 00:57:56.840]   And the benefit that the APKIN has of having the use of the backup power supply,
+[00:57:56.840 --> 00:58:00.840]   I believe, does outweigh any detriment.
+[00:58:01.460 --> 00:58:05.440]   And from an aesthetic standpoint, it is located where it actually causes the least amount of detriment.
+[00:58:06.540 --> 00:58:07.540]   Okay, thank you.
+[00:58:08.400 --> 00:58:09.900]   Are we finished over here?
+[00:58:10.240 --> 00:58:17.220]   Is there parameters on the footprint of that generator?
+[00:58:17.420 --> 00:58:19.480]   Because they mentioned that it's not being spec'd out yet?
+[00:58:19.720 --> 00:58:20.600]   Is this just a rendition?
+[00:58:20.960 --> 00:58:25.620]   So they've given a size, but I imagine the testimony will be that it's a generic size,
+[00:58:25.700 --> 00:58:26.940]   but it will be no bigger than that.
+[00:58:27.080 --> 00:58:27.620]   Correct, yes.
+[00:58:28.300 --> 00:58:33.700]   So we did look into certain generators, and we picked that dimension based on that,
+[00:58:33.760 --> 00:58:35.180]   that it will fit within that area.
+[00:58:35.400 --> 00:58:37.640]   Can you just tell us the size of the box?
+[00:58:37.640 --> 00:58:38.880]   So four by eight.
+[00:58:38.880 --> 00:58:43.440]   four by eight so the generator i imagine will be significantly smaller than four by eight but
+[00:58:43.440 --> 00:58:48.240]   i would expect but i drew it a little bigger just in case to cover you know any possibilities
+[00:58:48.880 --> 00:58:52.000]   thank you what would be the power of the generator
+[00:58:56.880 --> 00:59:01.360]   yes it would be natural gas it'd be natural gas natural gas yes
+[00:59:07.120 --> 00:59:10.320]   Actually, the building currently doesn't have any gas service
+[00:59:10.320 --> 00:59:14.220]   because the entire HVC system is operated by heat, sorry, electric.
+[00:59:14.980 --> 00:59:18.920]   So we have not approached the gas company, but we will approach them.
+[00:59:19.440 --> 00:59:22.640]   So it's possible that you don't have gas enough to run a generator?
+[00:59:22.860 --> 00:59:27.140]   No, if we're getting a new service, we should be able to get the size of the service we need.
+[00:59:27.240 --> 00:59:31.360]   I don't think, it's not like we have ran the service already, which could be undersized.
+[00:59:31.820 --> 00:59:34.520]   We'll be running the service exclusively for the generator.
+[00:59:35.400 --> 00:59:40.640]   I hope you're not going to be surprised when the gas company says that they need a bigger wine coming to your building.
+[00:59:41.220 --> 00:59:42.100]   I understand that.
+[00:59:42.100 --> 00:59:42.700]   That's up to you.
+[00:59:42.860 --> 00:59:44.980]   Yes, we have to accept that, yes.
+[00:59:46.560 --> 00:59:47.840]   Okay, anybody else?
+[00:59:48.680 --> 00:59:51.940]   I just want to say that I agree with my board members.
+[00:59:51.940 --> 01:00:00.240]   You've got to be selective in your medical to control the parking with the number of employees.
+[01:00:01.120 --> 01:00:03.900]   I apologize for saying you only had 34.
+[01:00:04.020 --> 01:00:08.920]   I did go out, and I did count the two handicapped ones, too, but I forgot them.
+[01:00:09.740 --> 01:00:16.780]   But what I did notice today in my little field trip, and I know I need new glasses, okay?
+[01:00:17.080 --> 01:00:25.660]   But when you get to Route 9 and your stop sign's there, your no-left hand-turned sign is upside down.
+[01:00:26.780 --> 01:00:28.080]   It's upside down.
+[01:00:28.300 --> 01:00:31.120]   I'm looking at it and I'm saying, where am I going?
+[01:00:31.580 --> 01:00:37.340]   Yeah, let me, I don't know, this was mischief by some people who are driving, walking through the property.
+[01:00:37.460 --> 01:00:38.980]   I don't know, they're coming from the back.
+[01:00:39.600 --> 01:00:44.140]   And when we installed the sign, there was a bolt there that kept the sign straight.
+[01:00:44.240 --> 01:00:45.820]   But they took the top bolt off.
+[01:00:46.620 --> 01:00:47.820]   And then now, now they have a...
+[01:00:47.820 --> 01:00:48.800]   Oh, so it just fell down.
+[01:00:48.820 --> 01:00:49.060]   Yeah.
+[01:00:49.300 --> 01:00:49.720]   Oh, okay.
+[01:00:49.820 --> 01:00:50.660]   The top bolt out.
+[01:00:50.680 --> 01:00:51.680]   I wasn't looking for bolts.
+[01:00:51.760 --> 01:00:52.660]   I just wanted to go home.
+[01:00:52.660 --> 01:00:55.020]   So, so, no, so we, we, we saw that.
+[01:00:55.140 --> 01:00:58.840]   So I, we told somebody to get the bolt and put it back in.
+[01:00:59.020 --> 01:01:03.420]   but it is somebody had done a mischief basically some young kids yeah i didn't know where they go
+[01:01:03.420 --> 01:01:12.060]   left or right no no i understand okay okay you guys definitely get that fixed sooner than later
+[01:01:12.060 --> 01:01:16.460]   we don't want to especially on a state highway we don't want to direct anybody okay i'd like
+[01:01:16.460 --> 01:01:22.220]   to open it to the public any comments in no hands close the public comments
+[01:01:25.260 --> 01:01:31.140]   Okay. Mr. Chairman, thank you. A vote in favor of this application would be to grant the amended
+[01:01:31.140 --> 01:01:37.280]   preliminary final major site plan approval with the variance relief requested. And as was stated
+[01:01:37.280 --> 01:01:43.200]   through the testimony as well as the presentation by Mr. Cotto, that really is the approval that's
+[01:01:43.200 --> 01:01:52.020]   being sought in connection with this amended approval is to clarify the limitation of only
+[01:01:52.020 --> 01:01:57.700]   two tenants permitted at the site to allow that the second tenant on the first floor as was
+[01:01:57.700 --> 01:02:02.880]   originally the testimony is that it was originally intended but somehow got lost along the way
+[01:02:02.880 --> 01:02:09.000]   to allow the type of tenant being the medical use being located in the first floor to add a
+[01:02:09.000 --> 01:02:14.280]   generator to the site subject to the testimony and the variance is required and the last being that
+[01:02:14.280 --> 01:02:21.560]   the board would not be opposed to a temporary CO being issued prior to the final installation of
+[01:02:21.560 --> 01:02:26.120]   elevator but all final approval and authority is left with the construction official as to whether
+[01:02:26.120 --> 01:02:33.640]   that is a grant or not question can we separate those items the temporary certificate of occupancy
+[01:02:34.760 --> 01:02:40.040]   and the site approval and all the other approved for the generator sure so you you want you're
+[01:02:40.040 --> 01:02:46.440]   asking if we can vote just on the issue with the elevator separate the that was yeah take a note
+[01:02:46.440 --> 01:02:51.800]   yeah yeah as long as the chairman you're okay with that yeah so then my summary goes to up to
+[01:02:51.800 --> 01:02:57.540]   the point of the temporary um uh the objection or standing with regard to the issuance of the
+[01:02:57.540 --> 01:03:02.740]   temporary ceo with regard in connection with the installation of the elevator uh so uh a vote on
+[01:03:02.740 --> 01:03:10.160]   that we'll take a second vote on that separately okay uh can we have a motion to move this forward
+[01:03:10.160 --> 01:03:21.800]   move it second mr. De Palma yes mr. Lenning yes mr. Agopian yes mr. Renner yes mr. Petty
+[01:03:21.800 --> 01:03:30.780]   yes mr. Macella yes mr. McIsaac yes mr. Brennan yes mr. Ferrara yes and chairman Lauer yes thank
+[01:03:30.780 --> 01:03:36.540]   you and then the as was questioned by the board member I will hold a second vote on whether the
+[01:03:36.540 --> 01:03:40.820]   board is in favor of as part of this approval I'm not going to do a second
+[01:03:40.820 --> 01:03:47.700]   separate resolution if it's okay if granted or denied that the depending on
+[01:03:47.700 --> 01:03:52.380]   the vote of the board but whether or not the board will make a statement and it's
+[01:03:52.380 --> 01:03:56.400]   in its to the excuse me to the construction officials part of this
+[01:03:56.400 --> 01:04:01.920]   approval that it has no objection to the elevator being or the issuance of a
+[01:04:01.920 --> 01:04:09.120]   temporary co prior to the elevator being finally installed and completed thank you thank you
+[01:04:09.120 --> 01:04:15.760]   joe can i can i say something oh sure go ahead um since the since the elevator service is the
+[01:04:15.760 --> 01:04:23.760]   second floor only so it could be possible to make part of this is the tco would be for the first
+[01:04:23.760 --> 01:04:33.680]   floor only and not the second floor well again wouldn't that be up to the I mean I just want to
+[01:04:33.680 --> 01:04:41.380]   make sure that that those are under the purview of the building department not under here I just
+[01:04:41.380 --> 01:04:46.600]   want to make sure that we're all on the same page Joe that well that's what anything we do that is
+[01:04:46.600 --> 01:04:51.260]   the separation that that distinction really won't come into play because ultimately the decision is
+[01:04:51.260 --> 01:04:56.540]   left with a construction department. So in either instance, you know, it's just going to be whether
+[01:04:56.540 --> 01:05:04.640]   the construction department grants it or not. So, but if we want, if the board wants to condition
+[01:05:04.640 --> 01:05:11.620]   its non-objection, I guess we could do so. But ultimately, you know, whether that condition gets
+[01:05:11.620 --> 01:05:15.860]   enforced or not, that still would be outside of our purview because it's a condition on something
+[01:05:15.860 --> 01:05:20.020]   that's not within this board's jurisdiction. Is that, I know I'm saying a lot of words. I'm trying
+[01:05:20.020 --> 01:05:23.620]   make it make sense because it's a little confusing simple english what does that mean a yes vote
+[01:05:24.580 --> 01:05:31.140]   uh well no i know it depends on you know a favorable vote of yes yes vote would be to
+[01:05:31.140 --> 01:05:37.060]   that the there's no objection to this board with the construction official granting the tco um
+[01:05:38.900 --> 01:05:41.780]   if they still approve it whether it's for the first floor or the second floor that's still
+[01:05:41.780 --> 01:05:48.100]   that's going to be the absolute discretion of the construction department are we all clear on that
+[01:05:48.660 --> 01:05:59.100]   think so I hope so okay do you have a question no the construction could still
+[01:05:59.100 --> 01:06:02.220]   say yes but it's sounding from the testimony was provided the construction
+[01:06:02.220 --> 01:06:05.520]   department was hesitant on doing that they wanted to hear what the opinion of
+[01:06:05.520 --> 01:06:09.100]   the board was that's what I understand from the test right correct yes say no
+[01:06:09.100 --> 01:06:14.340]   there needs to be something substantial no we could see this board that this is
+[01:06:14.340 --> 01:06:18.120]   really that's why it's kind of confusing this vote the second vote now is
+[01:06:18.120 --> 01:06:20.880]   is outside of the jurisdiction of this board.
+[01:06:20.880 --> 01:06:23.360]   The construction department was just hesitant
+[01:06:23.360 --> 01:06:26.980]   on granting a TCO without knowing what this board felt
+[01:06:26.980 --> 01:06:30.260]   based upon the terms of the prior approval.
+[01:06:30.260 --> 01:06:32.460]   So what this board will say is either,
+[01:06:32.460 --> 01:06:33.780]   yes, we're comfortable with it,
+[01:06:33.780 --> 01:06:35.500]   or no, we're not comfortable with it,
+[01:06:35.500 --> 01:06:37.240]   but ultimately the final jurisdiction,
+[01:06:37.240 --> 01:06:40.200]   the final say is left to the construction department.
+[01:06:40.200 --> 01:06:41.620]   So it's really just more of a sentiment.
+[01:06:41.620 --> 01:06:46.240]   It's like a non-binding referendum or resolution, you know, vote.
+[01:06:46.240 --> 01:06:48.440]   Okay, are we all happy now?
+[01:06:50.760 --> 01:06:51.600]   I'll move it.
+[01:06:51.880 --> 01:06:52.400]   I'll move it.
+[01:06:52.500 --> 01:06:53.660]   Okay, it's been moved.
+[01:06:53.780 --> 01:06:54.300]   I'll second.
+[01:06:56.860 --> 01:06:57.680]   Mr. De Palma?
+[01:06:57.960 --> 01:06:58.280]   Yes.
+[01:06:58.660 --> 01:06:59.200]   Mr. Lenning?
+[01:06:59.320 --> 01:06:59.540]   Yes.
+[01:06:59.880 --> 01:07:00.460]   Mr. Agopian?
+[01:07:00.680 --> 01:07:00.980]   Yes.
+[01:07:01.320 --> 01:07:01.940]   Mr. Renner?
+[01:07:02.480 --> 01:07:02.880]   Yes.
+[01:07:03.120 --> 01:07:03.700]   Mr. Petty?
+[01:07:04.600 --> 01:07:05.420]   Yes, I hope.
+[01:07:08.160 --> 01:07:09.000]   Ms. Masella?
+[01:07:09.260 --> 01:07:09.560]   Yes.
+[01:07:09.760 --> 01:07:10.480]   Mr. McIsaac?
+[01:07:10.600 --> 01:07:10.860]   Yes.
+[01:07:11.040 --> 01:07:11.600]   Mr. Brennan?
+[01:07:11.800 --> 01:07:12.080]   Yes.
+[01:07:12.220 --> 01:07:12.840]   Mr. Ferrara?
+[01:07:13.080 --> 01:07:13.340]   Yes.
+[01:07:13.520 --> 01:07:13.980]   Herman Lauer?
+[01:07:14.380 --> 01:07:14.700]   Yes.
+[01:07:15.500 --> 01:07:16.160]   Good luck.
+[01:07:16.240 --> 01:07:17.580]   Thank you for your time this evening.
+[01:07:17.720 --> 01:07:18.420]   We appreciate it.
+[01:07:18.500 --> 01:07:19.460]   Enjoy the rest of your summer.
+[01:07:19.800 --> 01:07:20.640]   You guys made me work today.
+[01:07:21.080 --> 01:07:21.360]   Yeah.
+[01:07:27.840 --> 01:07:36.400]   Now, Joe, did I give you an objection to the telecommunications thing?
+[01:07:37.240 --> 01:07:38.260]   She said they were telling you.
+[01:07:38.340 --> 01:07:38.840]   Did she be mute?
+[01:07:38.900 --> 01:07:39.060]   No.
+[01:07:41.820 --> 01:07:42.300]   Good.
+[01:07:42.640 --> 01:07:45.400]   I like Zoom.
+[01:07:46.240 --> 01:07:59.020]   okay uh we'll open up to general public comments
+[01:07:59.020 --> 01:08:09.200]   uh seeing none i'll close that portion uh can i get a uh motion to adjourn move it
+[01:08:09.200 --> 01:08:12.080]   Second. All in favor? Aye.
+[01:08:39.200 --> 01:08:59.390]   Thank you.
+output_txt: saving output to 'meetings/Old Bridge Township Planning Board Meeting July 24th, 2025/work/whisper.part.txt'
+output_srt: saving output to 'meetings/Old Bridge Township Planning Board Meeting July 24th, 2025/work/whisper.part.srt'
+
+whisper_print_timings:     load time =   776.57 ms
+whisper_print_timings:     fallbacks =   0 p /   0 h
+whisper_print_timings:      mel time =  1295.15 ms
+whisper_print_timings:   sample time = 110961.76 ms / 72715 runs (     1.53 ms per run)
+whisper_print_timings:   encode time = 304217.88 ms /   151 runs (  2014.69 ms per run)
+whisper_print_timings:   decode time =  2734.18 ms /   233 runs (    11.73 ms per run)
+whisper_print_timings:   batchd time = 189825.80 ms / 72180 runs (     2.63 ms per run)
+whisper_print_timings:   prompt time =     0.00 ms /     1 runs (     0.00 ms per run)
+whisper_print_timings:    total time = 611051.44 ms
+ggml_metal_free: deallocating

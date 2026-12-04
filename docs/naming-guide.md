@@ -50,6 +50,15 @@ Spell names the way they are said or spelled for the record. Where the transcrip
 - The board attorney swears in witnesses ("raise your right hand… state your name and spell your last name"). The spelled name is the authoritative spelling.
 - The same professionals (applicants' attorneys, engineers, planners, traffic experts) appear across many hearings. Name them consistently every time.
 - Board members vote by roll call at the end of each application.
+- **Check every pre-filled name.** Voice memory learned mostly from Council meetings. At Planning and Zoning it has mislabelled residents as council members (Merwin and DeCaro speaking as residents) and applicants' professionals as "(public comment)". The automatic "my name is" rule makes them public commenters, so relabel them as "applicant's attorney", "applicant's engineer" and so on.
+- Board consultants who are named only by first name or surname: `Planning Board Engineer (Ryan)`, `Planning Board Traffic Engineer (Mr. Tetreault)`.
+
+### Planning Board strings (learned December 2026)
+
+Planning Board Chairman Edward Lauer · Planning Board Vice Chair Barbara Cannon · Planning Board Member Daniel Renna / Joseph Pedi / Tina Masella / Keith McIsaac / Edward Ferrara / Gary Agopian (2025) · Councilman Erik DePalma · Mayor Debbie Walker · Public Works Director (Casey) · Planning Board Attorney Joseph Sordillo (heard as "Cedillo"; substitutes: Planning Board Attorney Pat Varga, Planning Board Attorney (Mr. DeFazio)) · Zoning Officer Daniel Holihan and Recording Secretary Maureen Porcelli (they call the roll) · Planning Board Engineer Rakesh Darji · Planning Board Landscape Architect (Tim) · Township Planner (Veena)
+
+- Public Works Director (Casey) is Casey Lenning, the board's Secretary officer. Keep this string: it links his voice to Council meetings.
+- Recurring applicants' professionals: Peter Clauser, Kenneth Pape, Frank Petrino, Larry Calley, Lawrence Sachs and Matthew Posada (attorneys); Allison Coffin (planner); Frank Miskovich and Justin Taylor (traffic engineers); Scott Turner and Josh Seewald (engineers); Michael Testa (architect). Use the `, applicant's <role>` form.
 
 ## Council
 

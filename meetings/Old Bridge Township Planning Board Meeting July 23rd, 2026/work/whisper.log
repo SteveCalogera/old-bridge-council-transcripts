@@ -1,0 +1,423 @@
+load_backend: loaded BLAS backend from /opt/homebrew/Cellar/ggml/1.1.1/libexec/libggml-blas.so
+ggml_metal_device_init: tensor API disabled for pre-M5 and pre-A19 devices
+ggml_metal_library_init: using embedded metal library
+ggml_metal_library_compile_all: compiled 'fa_aux' library in 0.001 sec
+ggml_metal_library_compile_all: compiled 'fa_f16' library in 0.012 sec
+ggml_metal_library_compile_all: compiled 'fa_f32' library in 0.002 sec
+ggml_metal_library_compile_all: compiled 'fa_q4_0' library in 0.003 sec
+ggml_metal_library_compile_all: compiled 'fa_q4_1' library in 0.004 sec
+ggml_metal_library_compile_all: compiled 'fa_q5_0' library in 0.005 sec
+ggml_metal_library_compile_all: compiled 'fa_q5_1' library in 0.004 sec
+ggml_metal_library_compile_all: compiled 'fa_q8_0' library in 0.015 sec
+ggml_metal_library_compile_all: compiled 'fa_tensor' library in 0.006 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_f16' library in 0.004 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_f32' library in 0.016 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q4_0' library in 0.013 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q4_1' library in 0.012 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q5_0' library in 0.016 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q5_1' library in 0.014 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q8_0' library in 0.001 sec
+ggml_metal_library_compile_all: compiled 'mul_mv' library in 0.005 sec
+ggml_metal_library_compile_all: compiled 'mul_mv_mma' library in 0.010 sec
+ggml_metal_library_compile_all: compiled 'mul_mm' library in 0.008 sec
+ggml_metal_library_compile_all: compiled 'mul_mm_tensor' library in 0.006 sec
+ggml_metal_library_compile_all: compiled 'quantize' library in 0.010 sec
+ggml_metal_library_compile_all: compiled 'softmax' library in 0.010 sec
+ggml_metal_library_compile_all: compiled 'norm' library in 0.010 sec
+ggml_metal_library_compile_all: compiled 'unary' library in 0.006 sec
+ggml_metal_library_compile_all: compiled 'binbcast' library in 0.006 sec
+ggml_metal_library_compile_all: compiled 'reduce' library in 0.006 sec
+ggml_metal_library_compile_all: compiled 'tri' library in 0.006 sec
+ggml_metal_library_compile_all: compiled 'ssm' library in 0.005 sec
+ggml_metal_library_compile_all: compiled 'wkv' library in 0.006 sec
+ggml_metal_library_compile_all: compiled 'gated_delta_net' library in 0.005 sec
+ggml_metal_library_compile_all: compiled 'solve_tri' library in 0.006 sec
+ggml_metal_library_compile_all: compiled 'rope' library in 0.005 sec
+ggml_metal_library_compile_all: compiled 'conv' library in 0.005 sec
+ggml_metal_library_compile_all: compiled 'upscale' library in 0.005 sec
+ggml_metal_library_compile_all: compiled 'argsort' library in 0.005 sec
+ggml_metal_library_compile_all: compiled 'pool' library in 0.005 sec
+ggml_metal_library_compile_all: compiled 'misc' library in 0.005 sec
+ggml_metal_library_compile_all: loaded 37 libraries from embedded data in 0.017 sec (max single = 0.016 sec)
+ggml_metal_rsets_init: creating a residency set collection (keep_alive = 180 s)
+ggml_metal_device_init: GPU name:   MTL0 (Apple M2 Pro)
+ggml_metal_device_init: GPU family: MTLGPUFamilyApple8  (1008)
+ggml_metal_device_init: GPU family: MTLGPUFamilyMetal4  (5002)
+ggml_metal_device_init: simdgroup reduction   = true
+ggml_metal_device_init: simdgroup matrix mul. = true
+ggml_metal_device_init: has unified memory    = true
+ggml_metal_device_init: has bfloat            = true
+ggml_metal_device_init: has tensor            = false
+ggml_metal_device_init: use residency sets    = true
+ggml_metal_device_init: use shared buffers    = true
+ggml_metal_device_init: recommendedMaxWorkingSetSize  = 12713.12 MB
+load_backend: loaded MTL backend from /opt/homebrew/Cellar/ggml/1.1.1/libexec/libggml-metal.so
+load_backend: loaded CPU backend from /opt/homebrew/Cellar/ggml/1.1.1/libexec/libggml-cpu-apple_m2_m3.so
+whisper_init_from_file_with_params_no_state: loading model from 'models/ggml-large-v3-turbo.bin'
+whisper_init_with_params_no_state: use gpu    = 1
+whisper_init_with_params_no_state: flash attn = 1
+whisper_init_with_params_no_state: gpu_device = 0
+whisper_init_with_params_no_state: dtw        = 0
+whisper_init_with_params_no_state: devices    = 3
+whisper_init_with_params_no_state: backends   = 3
+whisper_model_load: loading model
+whisper_model_load: n_vocab       = 51866
+whisper_model_load: n_audio_ctx   = 1500
+whisper_model_load: n_audio_state = 1280
+whisper_model_load: n_audio_head  = 20
+whisper_model_load: n_audio_layer = 32
+whisper_model_load: n_text_ctx    = 448
+whisper_model_load: n_text_state  = 1280
+whisper_model_load: n_text_head   = 20
+whisper_model_load: n_text_layer  = 4
+whisper_model_load: n_mels        = 128
+whisper_model_load: ftype         = 1
+whisper_model_load: qntvr         = 0
+whisper_model_load: type          = 5 (large v3)
+whisper_model_load: adding 1609 extra tokens
+whisper_model_load: n_langs       = 100
+whisper_model_load:         MTL0 total size =  1623.92 MB
+whisper_model_load: model size    = 1623.92 MB
+whisper_backend_init_gpu: device 0: BLAS (type: 3)
+whisper_backend_init_gpu: device 1: MTL0 (type: 1)
+whisper_backend_init_gpu: found GPU device 1: MTL0 (type: 1, cnt: 0)
+whisper_backend_init_gpu: using MTL0 backend
+ggml_metal_init: allocating
+ggml_metal_init: found device: Apple M2 Pro
+ggml_metal_init: picking default device: Apple M2 Pro
+ggml_metal_init: use fusion         = true
+ggml_metal_init: use concurrency    = true
+ggml_metal_init: use graph optimize = true
+whisper_backend_init: using BLAS backend
+whisper_init_state: kv self size  =   10.49 MB
+whisper_init_state: kv cross size =   31.46 MB
+whisper_init_state: kv pad  size  =    7.86 MB
+whisper_init_state: compute buffer (conv)   =   37.69 MB
+whisper_init_state: compute buffer (encode) =   67.31 MB
+whisper_init_state: compute buffer (cross)  =   63.03 MB
+whisper_init_state: compute buffer (decode) =  100.04 MB
+read_audio_data: reading audio data from 'meetings/Old Bridge Township Planning Board Meeting July 23rd, 2026/work/audio.wav' ...
+read_audio_data: trying to decode with miniaudio
+
+system_info: n_threads = 8 / 10 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | 
+
+main: processing 'meetings/Old Bridge Township Planning Board Meeting July 23rd, 2026/work/audio.wav' (27831624 samples, 1739.5 sec), 8 threads, 1 processors, 5 beams + best of 5, lang = en, task = transcribe, timestamps = 1 ...
+
+
+[00:00:00.000 --> 00:00:29.980]   Thank you.
+[00:00:30.000 --> 00:00:59.980]   Thank you.
+[00:01:00.000 --> 00:01:29.980]   Thank you.
+[00:01:30.000 --> 00:01:59.980]   Thank you.
+[00:02:00.000 --> 00:02:29.980]   Thank you.
+[00:02:30.000 --> 00:02:58.000]   good evening at 7 30. i'd like to call to order the old bridge township planning board meeting
+[00:02:58.000 --> 00:03:03.180]   For July 23, 2026, please rise for the Pledge of Allegiance.
+[00:03:04.860 --> 00:03:11.720]   I pledge allegiance to the flag of the United States of America and to the republic for which it stands,
+[00:03:12.160 --> 00:03:17.040]   one nation, under God, indivisible, with liberty and justice for all.
+[00:03:21.620 --> 00:03:23.900]   Daniel, can we please have a roll call?
+[00:03:25.000 --> 00:03:25.600]   Mr. De Palma?
+[00:03:26.100 --> 00:03:26.320]   Here.
+[00:03:26.960 --> 00:03:28.340]   Mr. Lenning is absent.
+[00:03:28.460 --> 00:03:29.000]   Mr. Talamo?
+[00:03:29.580 --> 00:03:29.920]   Here.
+[00:03:30.420 --> 00:03:31.600]   Ms. Cannon is absent.
+[00:03:31.720 --> 00:03:32.300]   Mr. Brenna?
+[00:03:32.740 --> 00:03:33.020]   Here.
+[00:03:33.200 --> 00:03:33.760]   Mr. Petty?
+[00:03:34.020 --> 00:03:34.260]   Here.
+[00:03:34.440 --> 00:03:35.020]   Ms. Masella?
+[00:03:35.320 --> 00:03:35.540]   Here.
+[00:03:35.720 --> 00:03:36.420]   Mr. McIsaac?
+[00:03:36.560 --> 00:03:36.780]   Here.
+[00:03:36.960 --> 00:03:37.520]   Mr. Brennan?
+[00:03:37.740 --> 00:03:38.000]   Here.
+[00:03:38.220 --> 00:03:38.840]   Mr. Ferrara?
+[00:03:39.080 --> 00:03:39.320]   Here.
+[00:03:39.480 --> 00:03:40.140]   And Chairman Lauer?
+[00:03:40.480 --> 00:03:40.720]   Here.
+[00:03:42.200 --> 00:03:42.600]   Okay.
+[00:03:43.180 --> 00:03:44.620]   Swear or name of the...
+[00:03:44.620 --> 00:03:44.920]   Yes.
+[00:03:50.920 --> 00:03:55.120]   Do you swear or affirm the testimony or give the truth, the whole truth, and nothing but the truth?
+[00:03:55.920 --> 00:03:56.200]   Thank you.
+[00:03:56.960 --> 00:04:07.440]   okay thank you um first on agenda resolutions a resolution 13 20 25 p 95 wesley road peter simi
+[00:04:08.160 --> 00:04:16.400]   second extension of time for minor subdivision approval do i have a motion move it second
+[00:04:19.120 --> 00:04:26.400]   mr de palma yes mr talama yes mr renner yes mr petty yes miss macella yes mr mcilla yes mr
+[00:04:26.400 --> 00:04:31.120]   Mr. McIsaac? Yes. Mr. Brennan? Yes. Mr. Ferraro? Yes. Chairman Lauer? Yes.
+[00:04:32.080 --> 00:04:46.640]   Our next resolution is 13-2026P Elizabeth, NJ LLC. Move it. Second. Mr. De Palma? Yes. Mr.
+[00:04:46.640 --> 00:04:55.440]   Talamo? Yes. Mr. Renner? Yes. Mr. Petty? Yes. Ms. Micella? Yes. Mr. McIsaac? Yes. Mr. Brennan? Yes. Mr.
+[00:04:55.440 --> 00:05:05.200]   Mr. Ferrara? Yes. Chairman Lauer? Yes. Okay, next, the minutes of June 25, 2026.
+[00:05:05.200 --> 00:05:14.480]   Move it. Second. Mr. De Palma? Yes. Mr. Lennon? Err. Mr. Talamo? Yes. Mr. Renner?
+[00:05:14.480 --> 00:05:24.840]   Abstain. Mr. Petty? Abstain. Ms. Micella? Yes. Mr. McIsaac? Yes. Mr. Brennan? Yes. Mr. Ferrara? Yes.
+[00:05:24.840 --> 00:05:36.860]   chairman lauer yes okay on the applications 48-2025 p 3059 e-town llc a major preliminary
+[00:05:36.860 --> 00:05:45.700]   and final site plan is being adjourned to be september 24th yes um mr chairman if i can just
+[00:05:45.700 --> 00:05:50.860]   make a official announcement uh this application if you're anyone here from the public on this
+[00:05:50.860 --> 00:05:55.860]   application for application number 48-2025P 3059 E-Town LLC.
+[00:05:58.840 --> 00:06:01.780]   That application is being adjourned without further notice
+[00:06:01.780 --> 00:06:04.380]   to the Planning Board's regular meeting
+[00:06:04.380 --> 00:06:06.940]   of September 24th, 2026.
+[00:06:06.940 --> 00:06:09.280]   So this is your notice to come to that meeting
+[00:06:09.280 --> 00:06:13.680]   if you wish to address or comment on that application.
+[00:06:13.680 --> 00:06:14.960]   - Thank you, Mr. Cedillo.
+[00:06:14.960 --> 00:06:19.760]   Okay, next application, we're gonna jump out of order here.
+[00:06:20.860 --> 00:06:25.760]   We're going to go to application 01-2026P,
+[00:06:26.400 --> 00:06:28.460]   Homes on Back, LLC,
+[00:06:29.740 --> 00:06:31.400]   a minor subdivision
+[00:06:31.400 --> 00:06:36.440]   represented by Lawrence Sachs, Esquire.
+[00:06:40.380 --> 00:06:42.040]   Good evening, Mr. Chairman.
+[00:06:42.280 --> 00:06:42.840]   Good evening.
+[00:06:43.380 --> 00:06:44.180]   It's on, okay.
+[00:06:44.660 --> 00:06:45.820]   Good evening, Mr. Chairman.
+[00:06:46.260 --> 00:06:47.200]   Members of the board,
+[00:06:47.300 --> 00:06:49.280]   Lawrence Sachs on behalf of the applicant.
+[00:06:49.920 --> 00:06:51.960]   Homes on the Back, LLC.
+[00:06:52.740 --> 00:07:00.360]   This property is located at 79 Park Avenue, over by Route 18 and 516 in that neighborhood.
+[00:07:01.040 --> 00:07:06.140]   It's Block 26030, Lot 5.11.
+[00:07:06.880 --> 00:07:12.740]   We're here this evening requesting a minor subdivision of an existing parcel there.
+[00:07:12.740 --> 00:07:15.660]   The property is located in your R7 zone.
+[00:07:16.420 --> 00:07:23.640]   This is an application that will not require any variances whatsoever, so it'll be a fully conforming subdivision.
+[00:07:24.380 --> 00:07:31.040]   I'm going to acknowledge that I received the report of July 23rd, 2026 from Ms. Sawant,
+[00:07:31.500 --> 00:07:34.040]   and I don't believe we have any issues with that.
+[00:07:34.600 --> 00:07:40.320]   We'll go over it real quickly, and I also received a report from Mr. Lavallo, your Forrester,
+[00:07:40.940 --> 00:07:44.120]   And again, he's made some recommendations
+[00:07:44.120 --> 00:07:47.580]   and some requests which we don't have any issues with either.
+[00:07:47.580 --> 00:07:50.280]   But I do have one witness, Mr. Chairman,
+[00:07:50.280 --> 00:07:52.880]   Mr. Dan Parker from Parker Engineering.
+[00:07:52.880 --> 00:07:54.460]   He did prepare the plans.
+[00:07:54.460 --> 00:07:55.880]   So if we can have him sworn in,
+[00:07:55.880 --> 00:07:59.200]   he'll briefly describe what's being proposed.
+[00:07:59.200 --> 00:08:00.900]   - Absolutely, would you please raise your right hand.
+[00:08:00.900 --> 00:08:02.500]   Do you swear or affirm the testimony
+[00:08:02.500 --> 00:08:04.160]   you're going to give this evening is the truth,
+[00:08:04.160 --> 00:08:05.940]   the whole truth and nothing but the truth?
+[00:08:05.940 --> 00:08:08.300]   Can you state your name and spell it for the record?
+[00:08:08.300 --> 00:08:09.200]   I'm sorry.
+[00:08:09.200 --> 00:08:12.480]   Daniel Parker, D-A-N-I-E-L, P-A-R-K-E.
+[00:08:13.580 --> 00:08:19.380]   And Mr. Parker, if you can, just give the board the benefit of your educational background and professional experience.
+[00:08:19.500 --> 00:08:27.500]   I have a geosciences degree from Penn State, and I've been a professional land surveyor since 1993, the state of New Jersey.
+[00:08:27.800 --> 00:08:29.120]   And your license is in good standing?
+[00:08:29.240 --> 00:08:29.460]   Yes.
+[00:08:29.620 --> 00:08:32.380]   And you've testified before planning boards and zoning boards in the past?
+[00:08:32.520 --> 00:08:33.020]   Yes, I have.
+[00:08:33.180 --> 00:08:33.460]   Okay.
+[00:08:33.720 --> 00:08:34.420]   You're accepted.
+[00:08:34.860 --> 00:08:35.160]   Thank you.
+[00:08:35.200 --> 00:08:40.300]   Thank you. And Mr. Parker, you actually did prepare this particular plan, so if you want
+[00:08:40.300 --> 00:08:43.000]   to just guide the board through exactly what's being proposed.
+[00:08:43.000 --> 00:08:49.840]   Yeah. What we're proposing is an existing single lot to be divided into two lots, two
+[00:08:49.840 --> 00:08:58.580]   conforming lots. It's in an established residential area, single family dwelling, and the current
+[00:08:58.580 --> 00:09:04.800]   use of our lot, it appears to be like a contractor's yard or a parking lot of some kind. There's
+[00:09:04.800 --> 00:09:10.320]   only a garage on it there's no dwelling on it at this time and what we're proposing is to divide it
+[00:09:10.320 --> 00:09:19.840]   into two lots and proposed two conforming homes on the new lots. All right and in terms of the
+[00:09:19.840 --> 00:09:26.080]   zoning requirements for this particular district the minimum lot area is 7500 square feet both of
+[00:09:26.080 --> 00:09:32.960]   the lots will have 7500 square feet? Yes. All right and the minimum lot width is 70 feet and both
+[00:09:32.960 --> 00:09:42.800]   lots will have 75 feet of uh width correct and in terms of uh minimum front yard setback 25 feet
+[00:09:42.800 --> 00:09:48.400]   is required you'll conform with those requirements yes uh the minimum side yard setback is 10 feet
+[00:09:48.400 --> 00:09:55.600]   you'll have that for both for all of the uh all of both lots correct 10 on one 25 total okay and
+[00:09:55.600 --> 00:10:01.200]   in fact just there was a i think an error may be on the plans just a scrivener's error but
+[00:10:01.200 --> 00:10:06.640]   uh i think we had indicated that it was 10 and 10. it will have to be 12 and a half feet and 12
+[00:10:06.640 --> 00:10:12.480]   and a half feet and this way it'll combine it'll satisfy the 25 foot combined side yard setback
+[00:10:12.480 --> 00:10:18.960]   minimum um in terms of the rear yard setback 25 feet is required and we'll comply with that as
+[00:10:18.960 --> 00:10:27.040]   well yes all right and um in terms of uh the out landscape area ratio and the minimum floria ratio
+[00:10:27.840 --> 00:10:31.840]   the house that's proposed to be built here will comply with that as well correct so we will not
+[00:10:31.840 --> 00:10:40.880]   seek any additional relief for that okay um and in terms of the report from uh ms sawant uh there's
+[00:10:40.880 --> 00:10:47.040]   a couple recommendations let me just go over them real quickly with you um first of all we're going
+[00:10:47.040 --> 00:10:54.720]   to file this subdivision by deed i assume yes okay uh secondly i think that uh there's a record
+[00:10:54.720 --> 00:11:02.080]   there's a request that uh the meets and bounds be uh revised uh carried out to the second interval
+[00:11:02.080 --> 00:11:07.200]   uh you can comply with that as well yes uh the bearings to be provided for the proposed
+[00:11:07.200 --> 00:11:14.080]   subdivision line you can comply with that yes all right uh zoning schedule on sheet two of three
+[00:11:14.080 --> 00:11:21.920]   you'll revise that to indicate what the appropriate does combine yes all right um and uh i can indicate
+[00:11:21.920 --> 00:11:27.840]   for the record uh that we will comply with whatever the pavement repair detail and concrete
+[00:11:27.840 --> 00:11:33.280]   driveway apron detail and we'll make sure that that's on the plan uh we'll apply for a road
+[00:11:33.280 --> 00:11:40.880]   opening permit we'll provide you with a grading plan a soil plan uh you'll also mr parker can you
+[00:11:40.880 --> 00:11:45.040]   add the dimensions of the proposed driveway onto these uh yes yes okay
+[00:11:47.600 --> 00:11:51.920]   uh Mr. Chairman I don't have any other concerns regarding Ms. Sawant's report
+[00:11:51.920 --> 00:12:00.880]   and as to Mr. Lavallo's report um he's requested obviously that we comply with any tree removal
+[00:12:00.880 --> 00:12:05.680]   permit uh there's very few trees on this site it's pretty a pretty open lot but uh
+[00:12:05.680 --> 00:12:13.520]   whatever Mr. Lavallo is uh concerned about we'll uh we'll address in his memo so um anything else
+[00:12:13.520 --> 00:12:43.200]   Mr. Parker? Uh, no. Okay. Mr. Chairman, I don't have anything else. Okay. Uh, Vina? Uh, I don't know if I missed that, but with the floor area ratio, do you agree that you will comply with the zone standards and the house will be built within? Because if not, you'll have to go to the zoning board for a D4. Um, I think. And then there was one inconsistency between the architectural plan and the grading plan with the, uh, patio versus
+[00:12:43.200 --> 00:12:51.180]   deck, I believe the architecturals show a centrally located deck area and I just
+[00:12:51.180 --> 00:12:54.960]   want you to testify whether it's a patio or a deck that you're proposing. I believe
+[00:12:54.960 --> 00:12:59.480]   it's a deck that's being proposed, a small deck. Okay, perfect. The deck complies
+[00:12:59.480 --> 00:13:04.140]   with the setback requirements so no variance will be required for that and
+[00:13:04.140 --> 00:13:10.140]   that's pretty much it. I think you have agreed to comply with every of the other
+[00:13:10.140 --> 00:13:15.720]   comments that was in here so should the board act favorably you will have to
+[00:13:15.720 --> 00:13:20.160]   submit the plans to my office for compliance review and we'll take it from
+[00:13:20.160 --> 00:13:31.500]   there. That's acceptable. I have no further questions. Thank you. Eric? The the
+[00:13:31.500 --> 00:13:37.500]   adjacent property on Austin Avenue right behind you guys the subdivision are you
+[00:13:37.500 --> 00:13:42.460]   doing the exact same subdivision you're going to kind of split it yeah it's I pretty much and I
+[00:13:42.460 --> 00:13:46.460]   actually observed that when I went out it's pretty much a mirror image of that okay so we're just
+[00:13:46.460 --> 00:13:50.540]   cutting it in half and it's really going to mirror those two houses that are right behind them okay
+[00:13:51.500 --> 00:13:53.100]   that's a lot okay thank you
+[00:13:55.820 --> 00:13:58.060]   any questions to my left
+[00:14:00.620 --> 00:14:05.660]   okay uh I do have one question that I know it's out of our jurisdiction but I
+[00:14:05.660 --> 00:14:10.860]   I noticed on the plan that you have two services tied into one.
+[00:14:12.780 --> 00:14:17.800]   I didn't think that was correct.
+[00:14:17.800 --> 00:14:22.800]   I mean, I know it's under the OBMUAs, but...
+[00:14:22.800 --> 00:14:26.800]   I mean, we'll comply with whatever they require us to do.
+[00:14:27.280 --> 00:14:27.640]   Okay.
+[00:14:27.940 --> 00:14:33.660]   You know, sometimes what we've done in the past is like a regular dwelling service
+[00:14:33.660 --> 00:14:36.620]   to the point where it goes into the sewer
+[00:14:36.620 --> 00:14:38.880]   and then in that area have like a larger pipe
+[00:14:38.880 --> 00:14:42.980]   to compensate for the, you know, the two dwellings.
+[00:14:43.220 --> 00:14:44.880]   But we'll comply with whatever they require.
+[00:14:44.960 --> 00:14:45.740]   Okay, thank you.
+[00:14:46.400 --> 00:14:48.960]   Okay, I'd like to open it up to the public.
+[00:14:51.080 --> 00:14:54.580]   So you know, Hamza, I'd close the public portion.
+[00:14:57.880 --> 00:14:58.860]   Thank you, Mr. Chairman.
+[00:14:58.860 --> 00:15:01.420]   Yes, a vote in favor of this application
+[00:15:01.420 --> 00:15:03.220]   would be granting the subdivision application
+[00:15:03.220 --> 00:15:07.200]   as presented, and the only conditions
+[00:15:07.200 --> 00:15:08.520]   would be the standard conditions,
+[00:15:08.700 --> 00:15:15.120]   including the compliance with the conservation officer's report
+[00:15:15.120 --> 00:15:18.140]   and the planner and engineer's report
+[00:15:18.140 --> 00:15:19.720]   as was testified before the board.
+[00:15:20.560 --> 00:15:21.440]   Okay, thank you.
+[00:15:22.580 --> 00:15:24.400]   Do I have a motion?
+[00:15:26.300 --> 00:15:27.040]   Move it.
+[00:15:27.860 --> 00:15:28.260]   Second.
+[00:15:33.220 --> 00:15:52.220]   Mr. De Palma? Yes. Mr. Talamo? Yes. Mr. Renner? Yes. Mr. Petty? Yes. Ms. Macella? Yes. Mr. McIsaac? Yes. Mr. Brennan? Yes. Mr. Ferrara? Yes. And Chairman Lauer? Yes. Mr. Chairman, always a pleasure. Thank you. Thank you. Good evening.
+[00:16:03.220 --> 00:16:20.640]   Okay, next on the agenda is 60-2025P, 135 Michelle Avenue, a minor subdivision with a C variance, represented by Dante Alferi.
+[00:16:21.320 --> 00:16:25.560]   Good evening, Chairman, members of the board, Dante Alferi on behalf of the applicant.
+[00:16:28.380 --> 00:16:32.540]   We are here with regards to 1, 3, and 5, Michelle.
+[00:16:33.160 --> 00:16:40.580]   It's block 4185, lots 31, 32, 33, and lot 20.12.
+[00:16:41.480 --> 00:16:44.440]   Just a little background as it relates to this application.
+[00:16:45.120 --> 00:16:50.500]   My clients, they purchased the rear property many years ago together.
+[00:16:51.400 --> 00:16:54.040]   These are existing single-family home lots,
+[00:16:54.300 --> 00:16:59.000]   and there's this vacant lot in the back that my clients purchased.
+[00:16:59.400 --> 00:17:03.440]   One of my clients last year sold their lot,
+[00:17:03.660 --> 00:17:07.000]   and through the process they said, well, we have to chop up this back lot
+[00:17:07.000 --> 00:17:10.920]   so we can connect it with our existing lots.
+[00:17:11.180 --> 00:17:12.780]   So that's what brings us here tonight.
+[00:17:12.960 --> 00:17:18.240]   What we're looking to do is simply adjust the lot lines from the three existing lots
+[00:17:18.240 --> 00:17:24.880]   and then that back lot to now just be three existing lots with that back lot removed
+[00:17:25.600 --> 00:17:30.640]   i do have one individual to provide testimony tonight mr heiser who is a licensed surveyor and
+[00:17:30.640 --> 00:17:40.000]   planner we did receive this swan's review letter dated july 22nd 20 26 and we have no issue with
+[00:17:40.000 --> 00:17:45.840]   complying with any of her comments or recommendations without further ado i'll have mr heiser sworn in
+[00:17:45.840 --> 00:17:50.560]   and just testify. Thank you. Raise your right hand. Do you swear or affirm the testimony
+[00:17:50.560 --> 00:17:52.960]   you're going to give this evening is the truth, the whole truth, and nothing but the truth?
+[00:17:52.960 --> 00:17:55.280]   Yes, I do. Could you please just state your name and spell it for the record?
+[00:17:55.280 --> 00:18:03.360]   Mr. Bruce Heiser, D-R-U-C-E-H-E-U-S-E-R. Thank you. Mr. Heiser, can you please provide your
+[00:18:03.360 --> 00:18:07.680]   credentials for the board? Sure. I've been a licensed land surveyor in New Jersey since 1991,
+[00:18:07.680 --> 00:18:13.120]   a licensed professional planner since 1992, bachelor of science degree in civil engineering
+[00:18:13.120 --> 00:18:17.040]   from New Jersey Institute of Technology. Your licenses are current? Yes, they are.
+[00:18:17.040 --> 00:18:20.240]   You've presented in front of planning and zoning boards? Yes.
+[00:18:21.520 --> 00:18:25.680]   They're accepted. Thank you. Thank you. So, Mr. Heiser, you heard my introduction.
+[00:18:25.680 --> 00:18:30.320]   If you could just orient the board to the site itself and to describe what the existing lot
+[00:18:30.320 --> 00:18:34.880]   lines are and what we're proposing today. Okay. Well, there's three houses,
+[00:18:34.880 --> 00:18:38.800]   house number one, number three, and number five, and they're all fronting on Michelle Avenue.
+[00:18:40.800 --> 00:18:47.180]   Basically, we're going to extend the property lines back towards Steamboat Landing Road, but not quite to it.
+[00:18:47.760 --> 00:18:54.300]   And the current backyards are all fenced in so that each lot will get the property behind it.
+[00:18:54.880 --> 00:19:00.140]   And the roadway that you noted, Steamboat, is that a paper road or is that an existing road?
+[00:19:00.140 --> 00:19:01.480]   The portion back there is a paper street.
+[00:19:01.660 --> 00:19:04.040]   It's unopened and unimproved, basically.
+[00:19:04.260 --> 00:19:05.520]   And what's behind that?
+[00:19:06.240 --> 00:19:07.260]   Cheesequake State Park.
+[00:19:07.580 --> 00:19:07.760]   Okay.
+[00:19:08.760 --> 00:19:12.680]   And I already noted, but you've reviewed Ms. Swann's letter.
+[00:19:12.900 --> 00:19:15.580]   Were there any conditions or comments in there that you had any issue with?
+[00:19:15.800 --> 00:19:21.380]   No, we can make all the required changes as indicated in the report.
+[00:19:21.380 --> 00:19:26.020]   And we're going to propose to perfect the subdivision via deed.
+[00:19:33.200 --> 00:19:34.760]   Nothing further at this time.
+[00:19:35.320 --> 00:19:35.540]   Okay.
+[00:19:36.080 --> 00:19:36.480]   Vina?
+[00:19:37.420 --> 00:19:53.100]   So, board members, you will notice that there are a couple of bulk variances that are triggered with this subdivision, but they are technical in nature.
+[00:19:53.100 --> 00:20:01.700]   they are existing conditions. The reason, and actually I have spent so much time on this
+[00:20:01.700 --> 00:20:10.300]   application, Dante is aware, only because there is a tiny strip, a one foot strip of land behind
+[00:20:10.300 --> 00:20:20.200]   the back lot. And it took us a long time to figure out what that strip was. There was so much back
+[00:20:20.200 --> 00:20:27.400]   and forth. But guess what? That strip of land belongs to the neighboring lot, which is owned by
+[00:20:27.400 --> 00:20:37.180]   NJDP, and it's on the state's Green Acres program. And what the state did is when they subdivided,
+[00:20:37.180 --> 00:20:46.440]   so this, there's lot 20, which abuts these three parcels, 20.12, which abuts these three parcels,
+[00:20:46.940 --> 00:20:50.560]   And then on to the left is lot 20.11.
+[00:20:51.160 --> 00:20:57.420]   This entire thing, 20.11, 20.12, were part of one lot, lot 20,
+[00:20:57.420 --> 00:21:03.420]   which was taken over at some point by NJDP,
+[00:21:04.120 --> 00:21:07.900]   handed over to Green Acres, and is on their state Rossi.
+[00:21:08.220 --> 00:21:10.800]   But when they did so, they subdivided it.
+[00:21:11.280 --> 00:21:14.700]   20.12 was sold to these three owners,
+[00:21:15.180 --> 00:21:19.020]   but they probably wanted to have access
+[00:21:19.020 --> 00:21:21.080]   to the Green Acres parcel,
+[00:21:21.600 --> 00:21:25.240]   so they left the one-foot strip
+[00:21:25.240 --> 00:21:29.000]   in between the right-of-way and this land
+[00:21:29.000 --> 00:21:31.460]   because more than often,
+[00:21:31.720 --> 00:21:34.380]   if the township decides to vacate the roadway,
+[00:21:34.380 --> 00:21:37.260]   then that would be offered to these owners
+[00:21:37.260 --> 00:21:40.440]   and DEP would not have access to their parcel.
+[00:21:40.920 --> 00:21:43.600]   So to avoid that, they kept the one foot strip.
+[00:21:44.100 --> 00:21:50.820]   But boy, it took me so long to figure that out because there was a monument placed on
+[00:21:50.820 --> 00:21:55.500]   that small juncture where the strip meets the parent lot.
+[00:21:55.780 --> 00:21:58.500]   And it was very hard to figure that out.
+[00:21:58.580 --> 00:21:59.540]   We went through deeds.
+[00:21:59.680 --> 00:22:02.000]   I went through Husser's office.
+[00:22:02.000 --> 00:22:06.800]   It took me much more time than what I thought anticipated.
+[00:22:07.240 --> 00:22:10.100]   But long story short, I just wanted to give you a brief background.
+[00:22:10.920 --> 00:22:16.220]   Although there are a bunch of variances, those variances are all existing conditions.
+[00:22:16.720 --> 00:22:18.400]   There is nothing new proposed.
+[00:22:18.860 --> 00:22:24.760]   They have been using the backyards because it was in common ownership, so nothing really changes.
+[00:22:25.620 --> 00:22:29.920]   And, Dante, you agreed to meet with any conditions.
+[00:22:30.340 --> 00:22:34.500]   I think most of them, bulk variances, are facts, right?
+[00:22:34.800 --> 00:22:35.280]   Correct.
+[00:22:37.140 --> 00:22:43.580]   you will have the map file based on map filing law right you're filing it by deed
+[00:22:43.580 --> 00:22:49.520]   we're gonna file via deed but I would still need a plat with yes with the
+[00:22:49.520 --> 00:22:57.820]   notes and all with the deeds yeah and I think everything else is just a minor
+[00:22:57.820 --> 00:23:05.180]   clarification on your plans so Vina just for the record as the borrower planner
+[00:23:05.180 --> 00:23:09.020]   you find that there's justification to grant these variances based on the background and
+[00:23:09.020 --> 00:23:14.000]   explanation that you just provided? Yes, that is true. Thank you. It does not have any detriment
+[00:23:14.000 --> 00:23:23.440]   to the public, no negative impacts. I think there's one request that that juncture where
+[00:23:23.440 --> 00:23:29.340]   you have the monument which covers that opening between the sliver, we just want a zoomed in image
+[00:23:29.340 --> 00:23:35.160]   so that it clarifies because none of the older deeds have that information. We have no objection.
+[00:23:35.180 --> 00:23:42.000]   action. I don't have any further questions. Okay, thank you. You'd have to submit it for compliance
+[00:23:42.000 --> 00:23:50.880]   review and then we take it from there. Yes. Eric? So the only I guess question or comment I have is
+[00:23:50.880 --> 00:23:56.160]   so in essence what we're doing is we're taking that back lot that is shared between the three
+[00:23:56.160 --> 00:24:02.160]   cutting it into thirds and really just making the existing three lots larger for everybody else. So
+[00:24:02.160 --> 00:24:09.520]   nothing no new buildings no new nothing it's literally just now from a from a deep perspective
+[00:24:09.520 --> 00:24:19.040]   lot one is 20 feet uh wider lot two is 15. lot three is 10. that's correct okay all right thank
+[00:24:19.040 --> 00:24:28.080]   you no the only question i have it appears the center lot the there's a structure that's beyond
+[00:24:28.080 --> 00:24:35.280]   the line already so am I looking at this accurately yes so so the third
+[00:24:35.280 --> 00:24:38.640]   there's the three existing single-family lives and then there's the common
+[00:24:38.640 --> 00:24:43.680]   ownership lot in the back so they were using it as their own space anyway we're
+[00:24:43.680 --> 00:24:47.580]   just removing that imaginary line now it's essentially what it is so they put
+[00:24:47.580 --> 00:24:53.820]   up a structure in that lot which is they they've owned that lot I guess that goes
+[00:24:53.820 --> 00:24:57.000]   the same for the lot on the right side yeah and they all owned it and cut the
+[00:24:57.000 --> 00:25:00.180]   back lot was owned in common ownership and what triggered this whole
+[00:25:00.180 --> 00:25:04.000]   application was one of the end that one of the property owners were selling so
+[00:25:04.000 --> 00:25:09.720]   this was their opportunity to clean it up all right thank you for that okay
+[00:25:09.720 --> 00:25:17.520]   thank you any questions from my left go ahead I just like to say that the that
+[00:25:17.520 --> 00:25:24.540]   was a no-man's land back there pretty much and the young lady who bought it
+[00:25:24.540 --> 00:25:31.100]   uh cleaned it up uh got a dumpster and cleaned that whole area up and has become a a nice area
+[00:25:31.100 --> 00:25:37.580]   now as part of that park so i think she did a great job she's sitting right there
+[00:25:52.540 --> 00:25:58.620]   okay thank you any other question well i'd just like to go on record to say that uh
+[00:25:59.340 --> 00:26:07.020]   i hope that steamboat landing never gets vacated uh because uh i believe it's the only even though
+[00:26:07.020 --> 00:26:14.700]   it's blocked off it's still the only public access to tidal water in the whole township so
+[00:26:15.740 --> 00:26:25.660]   that's just my little comment okay you can still walk there that's right uh okay let me open up
+[00:26:25.660 --> 00:26:35.340]   to the public you know hands i close the public uh thank you mr chairman yes a vote in favor of
+[00:26:35.340 --> 00:26:40.460]   this application will be granting the uh minor subdivision application as presented by the
+[00:26:40.460 --> 00:26:46.940]   applicant as well as granting the variances that are identified in the planners report
+[00:26:46.940 --> 00:26:54.460]   and then to testify to in support of by our board planner and the there was no other specific
+[00:26:54.460 --> 00:26:58.380]   conditions of approval other than our standard conditions of approval including compliance with
+[00:26:58.380 --> 00:27:06.940]   the board's professionals reports okay thank you mr cedillo okay we're looking for a motion
+[00:27:08.140 --> 00:27:09.980]   i'll make the motion okay thank you
+[00:27:14.060 --> 00:27:22.540]   mr balmer yes mr talamo yes mr renner yes mr petty yes miss macella yes mr mcisaac yes
+[00:27:22.540 --> 00:27:29.660]   mr brennan yes mr ferrara yes and chairman lauer yes thank you chairman thank you appreciate your
+[00:27:29.660 --> 00:27:30.500]   your time tonight.
+[00:27:30.500 --> 00:27:31.320]   - Good evening.
+[00:27:31.320 --> 00:27:32.160]   - Good evening.
+[00:27:35.000 --> 00:27:39.000]   - Okay, if there's no further business,
+[00:27:39.000 --> 00:27:41.880]   we're looking for a motion to adjourn.
+[00:27:41.880 --> 00:27:42.700]   - I'll move it.
+[00:27:43.740 --> 00:27:44.580]   - Second.
+[00:27:46.320 --> 00:27:47.320]   - All in favor?
+[00:27:47.320 --> 00:27:48.480]   - Aye. - Aye.
+[00:27:59.660 --> 00:28:29.640]   Thank you.
+[00:28:29.660 --> 00:28:59.420]   Thank you.
+output_txt: saving output to 'meetings/Old Bridge Township Planning Board Meeting July 23rd, 2026/work/whisper.part.txt'
+output_srt: saving output to 'meetings/Old Bridge Township Planning Board Meeting July 23rd, 2026/work/whisper.part.srt'
+
+whisper_print_timings:     load time =   520.08 ms
+whisper_print_timings:     fallbacks =   0 p /   0 h
+whisper_print_timings:      mel time =   578.52 ms
+whisper_print_timings:   sample time =  6620.96 ms / 25832 runs (     0.26 ms per run)
+whisper_print_timings:   encode time = 42365.33 ms /    63 runs (   672.47 ms per run)
+whisper_print_timings:   decode time =   277.70 ms /    73 runs (     3.80 ms per run)
+whisper_print_timings:   batchd time = 21345.94 ms / 25633 runs (     0.83 ms per run)
+whisper_print_timings:   prompt time =     0.00 ms /     1 runs (     0.00 ms per run)
+whisper_print_timings:    total time = 71932.66 ms
+ggml_metal_free: deallocating

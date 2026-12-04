@@ -1,0 +1,2597 @@
+[
+ {
+  "start": 245.07,
+  "end": 257.21,
+  "speaker": 1
+ },
+ {
+  "start": 247.74,
+  "end": 250.03,
+  "speaker": 1
+ },
+ {
+  "start": 250.03,
+  "end": 251.3,
+  "speaker": 1
+ },
+ {
+  "start": 257.21,
+  "end": 260.97,
+  "speaker": 1
+ },
+ {
+  "start": 269.04,
+  "end": 271.5,
+  "speaker": 2
+ },
+ {
+  "start": 272.7,
+  "end": 275.97,
+  "speaker": 3
+ },
+ {
+  "start": 275.97,
+  "end": 277.07,
+  "speaker": 2
+ },
+ {
+  "start": 277.35,
+  "end": 285.52,
+  "speaker": 3
+ },
+ {
+  "start": 278.38,
+  "end": 278.87,
+  "speaker": 2
+ },
+ {
+  "start": 280.54,
+  "end": 283.97,
+  "speaker": 3
+ },
+ {
+  "start": 283.97,
+  "end": 284.43,
+  "speaker": 2
+ },
+ {
+  "start": 285.52,
+  "end": 286.48,
+  "speaker": 2
+ },
+ {
+  "start": 286.48,
+  "end": 287.58,
+  "speaker": 3
+ },
+ {
+  "start": 288.86,
+  "end": 289.34,
+  "speaker": 3
+ },
+ {
+  "start": 290.4,
+  "end": 301.59,
+  "speaker": 4
+ },
+ {
+  "start": 304.25,
+  "end": 308.17,
+  "speaker": 5
+ },
+ {
+  "start": 309.05,
+  "end": 310.8,
+  "speaker": 6
+ },
+ {
+  "start": 314.33,
+  "end": 315.66,
+  "speaker": 7
+ },
+ {
+  "start": 321.63,
+  "end": 323.29,
+  "speaker": 4
+ },
+ {
+  "start": 324.54,
+  "end": 340.64,
+  "speaker": 8
+ },
+ {
+  "start": 344.8,
+  "end": 345.75,
+  "speaker": 4
+ },
+ {
+  "start": 346.41,
+  "end": 350.96,
+  "speaker": 9
+ },
+ {
+  "start": 350.96,
+  "end": 353.28,
+  "speaker": 9
+ },
+ {
+  "start": 354.37,
+  "end": 360.46,
+  "speaker": 9
+ },
+ {
+  "start": 360.46,
+  "end": 361.43,
+  "speaker": 3
+ },
+ {
+  "start": 362.79,
+  "end": 370.64,
+  "speaker": 4
+ },
+ {
+  "start": 373.98,
+  "end": 381.96,
+  "speaker": 9
+ },
+ {
+  "start": 381.96,
+  "end": 383.06,
+  "speaker": 9
+ },
+ {
+  "start": 383.67,
+  "end": 387.99,
+  "speaker": 9
+ },
+ {
+  "start": 387.99,
+  "end": 392.04,
+  "speaker": 9
+ },
+ {
+  "start": 392.04,
+  "end": 412.81,
+  "speaker": 3
+ },
+ {
+  "start": 415.75,
+  "end": 421.96,
+  "speaker": 10
+ },
+ {
+  "start": 417.03,
+  "end": 423.0,
+  "speaker": 10
+ },
+ {
+  "start": 425.77,
+  "end": 465.48,
+  "speaker": 3
+ },
+ {
+  "start": 466.05,
+  "end": 466.52,
+  "speaker": 3
+ },
+ {
+  "start": 467.11,
+  "end": 488.46,
+  "speaker": 3
+ },
+ {
+  "start": 490.05,
+  "end": 500.27,
+  "speaker": 3
+ },
+ {
+  "start": 500.83,
+  "end": 506.03,
+  "speaker": 3
+ },
+ {
+  "start": 506.58,
+  "end": 508.71,
+  "speaker": 3
+ },
+ {
+  "start": 509.4,
+  "end": 510.62,
+  "speaker": 3
+ },
+ {
+  "start": 511.21,
+  "end": 556.74,
+  "speaker": 3
+ },
+ {
+  "start": 557.7,
+  "end": 567.22,
+  "speaker": 3
+ },
+ {
+  "start": 568.26,
+  "end": 571.32,
+  "speaker": 3
+ },
+ {
+  "start": 572.03,
+  "end": 605.32,
+  "speaker": 3
+ },
+ {
+  "start": 605.94,
+  "end": 610.84,
+  "speaker": 3
+ },
+ {
+  "start": 611.94,
+  "end": 630.8,
+  "speaker": 3
+ },
+ {
+  "start": 631.48,
+  "end": 642.7,
+  "speaker": 3
+ },
+ {
+  "start": 643.9,
+  "end": 664.75,
+  "speaker": 3
+ },
+ {
+  "start": 665.48,
+  "end": 686.51,
+  "speaker": 3
+ },
+ {
+  "start": 687.23,
+  "end": 700.83,
+  "speaker": 3
+ },
+ {
+  "start": 701.46,
+  "end": 723.24,
+  "speaker": 3
+ },
+ {
+  "start": 723.95,
+  "end": 730.47,
+  "speaker": 3
+ },
+ {
+  "start": 731.44,
+  "end": 746.94,
+  "speaker": 3
+ },
+ {
+  "start": 747.66,
+  "end": 773.9,
+  "speaker": 3
+ },
+ {
+  "start": 774.51,
+  "end": 789.29,
+  "speaker": 3
+ },
+ {
+  "start": 790.02,
+  "end": 795.87,
+  "speaker": 3
+ },
+ {
+  "start": 796.48,
+  "end": 799.92,
+  "speaker": 3
+ },
+ {
+  "start": 800.5,
+  "end": 850.33,
+  "speaker": 3
+ },
+ {
+  "start": 850.87,
+  "end": 888.97,
+  "speaker": 3
+ },
+ {
+  "start": 890.05,
+  "end": 910.74,
+  "speaker": 3
+ },
+ {
+  "start": 911.57,
+  "end": 914.93,
+  "speaker": 3
+ },
+ {
+  "start": 915.45,
+  "end": 926.25,
+  "speaker": 3
+ },
+ {
+  "start": 926.81,
+  "end": 933.27,
+  "speaker": 3
+ },
+ {
+  "start": 934.08,
+  "end": 938.97,
+  "speaker": 3
+ },
+ {
+  "start": 939.5,
+  "end": 942.26,
+  "speaker": 3
+ },
+ {
+  "start": 943.19,
+  "end": 1015.43,
+  "speaker": 3
+ },
+ {
+  "start": 1016.02,
+  "end": 1062.97,
+  "speaker": 3
+ },
+ {
+  "start": 1063.51,
+  "end": 1078.63,
+  "speaker": 3
+ },
+ {
+  "start": 1082.49,
+  "end": 1084.76,
+  "speaker": 3
+ },
+ {
+  "start": 1099.05,
+  "end": 1102.22,
+  "speaker": 3
+ },
+ {
+  "start": 1106.76,
+  "end": 1143.53,
+  "speaker": 3
+ },
+ {
+  "start": 1144.05,
+  "end": 1185.5,
+  "speaker": 3
+ },
+ {
+  "start": 1186.6,
+  "end": 1245.78,
+  "speaker": 3
+ },
+ {
+  "start": 1246.35,
+  "end": 1262.28,
+  "speaker": 3
+ },
+ {
+  "start": 1263.66,
+  "end": 1284.84,
+  "speaker": 3
+ },
+ {
+  "start": 1285.74,
+  "end": 1291.44,
+  "speaker": 3
+ },
+ {
+  "start": 1292.03,
+  "end": 1330.52,
+  "speaker": 3
+ },
+ {
+  "start": 1331.03,
+  "end": 1337.46,
+  "speaker": 3
+ },
+ {
+  "start": 1350.5,
+  "end": 1353.03,
+  "speaker": 3
+ },
+ {
+  "start": 1353.03,
+  "end": 1362.23,
+  "speaker": 3
+ },
+ {
+  "start": 1363.89,
+  "end": 1366.43,
+  "speaker": 3
+ },
+ {
+  "start": 1367.7,
+  "end": 1374.06,
+  "speaker": 3
+ },
+ {
+  "start": 1375.85,
+  "end": 1415.86,
+  "speaker": 3
+ },
+ {
+  "start": 1416.81,
+  "end": 1446.42,
+  "speaker": 3
+ },
+ {
+  "start": 1446.94,
+  "end": 1454.84,
+  "speaker": 3
+ },
+ {
+  "start": 1455.36,
+  "end": 1522.05,
+  "speaker": 3
+ },
+ {
+  "start": 1522.75,
+  "end": 1528.01,
+  "speaker": 3
+ },
+ {
+  "start": 1528.72,
+  "end": 1570.89,
+  "speaker": 3
+ },
+ {
+  "start": 1571.55,
+  "end": 1581.57,
+  "speaker": 3
+ },
+ {
+  "start": 1582.33,
+  "end": 1601.43,
+  "speaker": 3
+ },
+ {
+  "start": 1602.04,
+  "end": 1684.86,
+  "speaker": 3
+ },
+ {
+  "start": 1685.71,
+  "end": 1703.38,
+  "speaker": 3
+ },
+ {
+  "start": 1703.88,
+  "end": 1714.29,
+  "speaker": 3
+ },
+ {
+  "start": 1715.07,
+  "end": 1737.85,
+  "speaker": 3
+ },
+ {
+  "start": 1738.46,
+  "end": 1780.73,
+  "speaker": 3
+ },
+ {
+  "start": 1781.64,
+  "end": 1832.67,
+  "speaker": 3
+ },
+ {
+  "start": 1833.18,
+  "end": 1845.01,
+  "speaker": 3
+ },
+ {
+  "start": 1847.25,
+  "end": 1934.82,
+  "speaker": 3
+ },
+ {
+  "start": 1936.45,
+  "end": 1954.48,
+  "speaker": 3
+ },
+ {
+  "start": 1956.52,
+  "end": 1956.96,
+  "speaker": 3
+ },
+ {
+  "start": 1957.6,
+  "end": 1960.28,
+  "speaker": 3
+ },
+ {
+  "start": 1960.96,
+  "end": 1970.44,
+  "speaker": 3
+ },
+ {
+  "start": 1970.95,
+  "end": 1981.16,
+  "speaker": 3
+ },
+ {
+  "start": 1981.73,
+  "end": 1985.04,
+  "speaker": 3
+ },
+ {
+  "start": 1985.66,
+  "end": 2009.35,
+  "speaker": 3
+ },
+ {
+  "start": 2009.94,
+  "end": 2044.67,
+  "speaker": 3
+ },
+ {
+  "start": 2045.23,
+  "end": 2057.72,
+  "speaker": 3
+ },
+ {
+  "start": 2058.39,
+  "end": 2133.3,
+  "speaker": 3
+ },
+ {
+  "start": 2133.93,
+  "end": 2166.0,
+  "speaker": 3
+ },
+ {
+  "start": 2166.65,
+  "end": 2241.03,
+  "speaker": 3
+ },
+ {
+  "start": 2241.86,
+  "end": 2307.3,
+  "speaker": 3
+ },
+ {
+  "start": 2307.86,
+  "end": 2347.97,
+  "speaker": 3
+ },
+ {
+  "start": 2348.51,
+  "end": 2355.92,
+  "speaker": 3
+ },
+ {
+  "start": 2356.66,
+  "end": 2371.34,
+  "speaker": 3
+ },
+ {
+  "start": 2372.15,
+  "end": 2420.72,
+  "speaker": 3
+ },
+ {
+  "start": 2422.15,
+  "end": 2429.46,
+  "speaker": 9
+ },
+ {
+  "start": 2428.68,
+  "end": 2472.98,
+  "speaker": 9
+ },
+ {
+  "start": 2435.58,
+  "end": 2436.68,
+  "speaker": 9
+ },
+ {
+  "start": 2443.24,
+  "end": 2443.78,
+  "speaker": 9
+ },
+ {
+  "start": 2473.65,
+  "end": 2511.15,
+  "speaker": 9
+ },
+ {
+  "start": 2482.53,
+  "end": 2483.73,
+  "speaker": 9
+ },
+ {
+  "start": 2486.41,
+  "end": 2486.92,
+  "speaker": 9
+ },
+ {
+  "start": 2493.31,
+  "end": 2493.99,
+  "speaker": 9
+ },
+ {
+  "start": 2493.53,
+  "end": 2493.97,
+  "speaker": 9
+ },
+ {
+  "start": 2498.58,
+  "end": 2499.29,
+  "speaker": 9
+ },
+ {
+  "start": 2507.96,
+  "end": 2508.52,
+  "speaker": 9
+ },
+ {
+  "start": 2511.6,
+  "end": 2574.06,
+  "speaker": 3
+ },
+ {
+  "start": 2576.13,
+  "end": 2578.16,
+  "speaker": 11
+ },
+ {
+  "start": 2576.35,
+  "end": 2578.7,
+  "speaker": 11
+ },
+ {
+  "start": 2579.29,
+  "end": 2580.74,
+  "speaker": 4
+ },
+ {
+  "start": 2580.74,
+  "end": 2581.11,
+  "speaker": 4
+ },
+ {
+  "start": 2581.77,
+  "end": 2583.15,
+  "speaker": 12
+ },
+ {
+  "start": 2583.93,
+  "end": 2586.18,
+  "speaker": 12
+ },
+ {
+  "start": 2587.49,
+  "end": 2591.36,
+  "speaker": 12
+ },
+ {
+  "start": 2592.23,
+  "end": 2603.35,
+  "speaker": 12
+ },
+ {
+  "start": 2603.79,
+  "end": 2614.19,
+  "speaker": 3
+ },
+ {
+  "start": 2615.0,
+  "end": 2616.58,
+  "speaker": 3
+ },
+ {
+  "start": 2617.12,
+  "end": 2635.97,
+  "speaker": 3
+ },
+ {
+  "start": 2632.85,
+  "end": 2634.32,
+  "speaker": 12
+ },
+ {
+  "start": 2635.35,
+  "end": 2643.42,
+  "speaker": 12
+ },
+ {
+  "start": 2637.0,
+  "end": 2637.41,
+  "speaker": 12
+ },
+ {
+  "start": 2642.88,
+  "end": 2659.01,
+  "speaker": 12
+ },
+ {
+  "start": 2659.75,
+  "end": 2668.88,
+  "speaker": 12
+ },
+ {
+  "start": 2669.72,
+  "end": 2670.75,
+  "speaker": 12
+ },
+ {
+  "start": 2671.33,
+  "end": 2673.71,
+  "speaker": 12
+ },
+ {
+  "start": 2673.96,
+  "end": 2674.55,
+  "speaker": 12
+ },
+ {
+  "start": 2674.84,
+  "end": 2690.97,
+  "speaker": 12
+ },
+ {
+  "start": 2690.97,
+  "end": 2693.52,
+  "speaker": 12
+ },
+ {
+  "start": 2694.65,
+  "end": 2701.28,
+  "speaker": 12
+ },
+ {
+  "start": 2701.28,
+  "end": 2702.53,
+  "speaker": 3
+ },
+ {
+  "start": 2703.24,
+  "end": 2720.3,
+  "speaker": 12
+ },
+ {
+  "start": 2720.3,
+  "end": 2729.12,
+  "speaker": 12
+ },
+ {
+  "start": 2722.64,
+  "end": 2723.08,
+  "speaker": 12
+ },
+ {
+  "start": 2729.82,
+  "end": 2730.93,
+  "speaker": 12
+ },
+ {
+  "start": 2731.71,
+  "end": 2743.23,
+  "speaker": 12
+ },
+ {
+  "start": 2744.01,
+  "end": 2744.41,
+  "speaker": 12
+ },
+ {
+  "start": 2745.12,
+  "end": 2746.44,
+  "speaker": 12
+ },
+ {
+  "start": 2747.18,
+  "end": 2748.83,
+  "speaker": 12
+ },
+ {
+  "start": 2748.83,
+  "end": 2749.19,
+  "speaker": 12
+ },
+ {
+  "start": 2750.23,
+  "end": 2755.97,
+  "speaker": 12
+ },
+ {
+  "start": 2755.97,
+  "end": 2757.17,
+  "speaker": 12
+ },
+ {
+  "start": 2758.96,
+  "end": 2787.33,
+  "speaker": 12
+ },
+ {
+  "start": 2788.84,
+  "end": 2795.54,
+  "speaker": 12
+ },
+ {
+  "start": 2796.1,
+  "end": 2802.51,
+  "speaker": 12
+ },
+ {
+  "start": 2802.02,
+  "end": 2803.22,
+  "speaker": 12
+ },
+ {
+  "start": 2804.39,
+  "end": 2809.97,
+  "speaker": 12
+ },
+ {
+  "start": 2809.52,
+  "end": 2820.03,
+  "speaker": 12
+ },
+ {
+  "start": 2820.03,
+  "end": 2828.97,
+  "speaker": 12
+ },
+ {
+  "start": 2829.48,
+  "end": 2838.73,
+  "speaker": 12
+ },
+ {
+  "start": 2840.13,
+  "end": 2851.03,
+  "speaker": 12
+ },
+ {
+  "start": 2851.03,
+  "end": 2858.62,
+  "speaker": 12
+ },
+ {
+  "start": 2860.11,
+  "end": 2862.3,
+  "speaker": 12
+ },
+ {
+  "start": 2865.86,
+  "end": 2871.97,
+  "speaker": 4
+ },
+ {
+  "start": 2871.68,
+  "end": 2872.14,
+  "speaker": 4
+ },
+ {
+  "start": 2871.72,
+  "end": 2872.41,
+  "speaker": 4
+ },
+ {
+  "start": 2874.94,
+  "end": 2875.33,
+  "speaker": 13
+ },
+ {
+  "start": 2876.64,
+  "end": 2881.27,
+  "speaker": 13
+ },
+ {
+  "start": 2881.77,
+  "end": 2883.14,
+  "speaker": 13
+ },
+ {
+  "start": 2883.5,
+  "end": 2884.49,
+  "speaker": 12
+ },
+ {
+  "start": 2884.22,
+  "end": 2888.22,
+  "speaker": 13
+ },
+ {
+  "start": 2888.22,
+  "end": 2899.97,
+  "speaker": 12
+ },
+ {
+  "start": 2899.97,
+  "end": 2902.99,
+  "speaker": 12
+ },
+ {
+  "start": 2903.85,
+  "end": 2906.11,
+  "speaker": 12
+ },
+ {
+  "start": 2907.17,
+  "end": 2909.94,
+  "speaker": 12
+ },
+ {
+  "start": 2912.1,
+  "end": 2927.89,
+  "speaker": 12
+ },
+ {
+  "start": 2928.03,
+  "end": 2928.45,
+  "speaker": 12
+ },
+ {
+  "start": 2930.02,
+  "end": 2936.97,
+  "speaker": 12
+ },
+ {
+  "start": 2936.97,
+  "end": 2938.96,
+  "speaker": 12
+ },
+ {
+  "start": 2938.83,
+  "end": 2939.55,
+  "speaker": 12
+ },
+ {
+  "start": 2940.09,
+  "end": 2940.52,
+  "speaker": 12
+ },
+ {
+  "start": 2943.15,
+  "end": 2947.72,
+  "speaker": 12
+ },
+ {
+  "start": 2949.17,
+  "end": 2949.97,
+  "speaker": 12
+ },
+ {
+  "start": 2949.97,
+  "end": 2962.77,
+  "speaker": 12
+ },
+ {
+  "start": 2963.85,
+  "end": 2966.62,
+  "speaker": 12
+ },
+ {
+  "start": 2967.9,
+  "end": 2969.29,
+  "speaker": 14
+ },
+ {
+  "start": 2971.84,
+  "end": 2972.33,
+  "speaker": 14
+ },
+ {
+  "start": 2974.6,
+  "end": 2979.97,
+  "speaker": 12
+ },
+ {
+  "start": 2979.97,
+  "end": 3010.56,
+  "speaker": 12
+ },
+ {
+  "start": 3011.12,
+  "end": 3015.86,
+  "speaker": 12
+ },
+ {
+  "start": 3016.71,
+  "end": 3027.88,
+  "speaker": 12
+ },
+ {
+  "start": 3030.7,
+  "end": 3035.27,
+  "speaker": 12
+ },
+ {
+  "start": 3036.0,
+  "end": 3036.79,
+  "speaker": 12
+ },
+ {
+  "start": 3036.79,
+  "end": 3042.96,
+  "speaker": 12
+ },
+ {
+  "start": 3042.96,
+  "end": 3045.16,
+  "speaker": 12
+ },
+ {
+  "start": 3046.17,
+  "end": 3050.07,
+  "speaker": 12
+ },
+ {
+  "start": 3050.83,
+  "end": 3063.38,
+  "speaker": 12
+ },
+ {
+  "start": 3064.28,
+  "end": 3077.0,
+  "speaker": 12
+ },
+ {
+  "start": 3078.08,
+  "end": 3080.93,
+  "speaker": 12
+ },
+ {
+  "start": 3080.51,
+  "end": 3092.59,
+  "speaker": 12
+ },
+ {
+  "start": 3092.71,
+  "end": 3097.03,
+  "speaker": 12
+ },
+ {
+  "start": 3097.03,
+  "end": 3115.97,
+  "speaker": 12
+ },
+ {
+  "start": 3115.97,
+  "end": 3119.41,
+  "speaker": 12
+ },
+ {
+  "start": 3120.07,
+  "end": 3121.38,
+  "speaker": 12
+ },
+ {
+  "start": 3123.75,
+  "end": 3125.23,
+  "speaker": 4
+ },
+ {
+  "start": 3127.2,
+  "end": 3127.53,
+  "speaker": 4
+ },
+ {
+  "start": 3129.36,
+  "end": 3157.34,
+  "speaker": 15
+ },
+ {
+  "start": 3158.49,
+  "end": 3166.47,
+  "speaker": 15
+ },
+ {
+  "start": 3167.33,
+  "end": 3199.85,
+  "speaker": 15
+ },
+ {
+  "start": 3200.49,
+  "end": 3222.7,
+  "speaker": 15
+ },
+ {
+  "start": 3200.73,
+  "end": 3201.15,
+  "speaker": 15
+ },
+ {
+  "start": 3225.01,
+  "end": 3226.5,
+  "speaker": 4
+ },
+ {
+  "start": 3227.85,
+  "end": 3231.12,
+  "speaker": 4
+ },
+ {
+  "start": 3232.4,
+  "end": 3235.04,
+  "speaker": 4
+ },
+ {
+  "start": 3235.04,
+  "end": 3239.41,
+  "speaker": 4
+ },
+ {
+  "start": 3240.57,
+  "end": 3244.94,
+  "speaker": 3
+ },
+ {
+  "start": 3244.71,
+  "end": 3246.19,
+  "speaker": 3
+ },
+ {
+  "start": 3245.97,
+  "end": 3246.78,
+  "speaker": 16
+ },
+ {
+  "start": 3246.19,
+  "end": 3253.97,
+  "speaker": 9
+ },
+ {
+  "start": 3248.89,
+  "end": 3249.48,
+  "speaker": 9
+ },
+ {
+  "start": 3251.42,
+  "end": 3280.18,
+  "speaker": 3
+ },
+ {
+  "start": 3280.9,
+  "end": 3286.2,
+  "speaker": 3
+ },
+ {
+  "start": 3286.86,
+  "end": 3318.58,
+  "speaker": 3
+ },
+ {
+  "start": 3319.65,
+  "end": 3357.04,
+  "speaker": 3
+ },
+ {
+  "start": 3357.55,
+  "end": 3412.93,
+  "speaker": 3
+ },
+ {
+  "start": 3413.69,
+  "end": 3426.97,
+  "speaker": 4
+ },
+ {
+  "start": 3428.12,
+  "end": 3431.7,
+  "speaker": 4
+ },
+ {
+  "start": 3432.79,
+  "end": 3445.37,
+  "speaker": 4
+ },
+ {
+  "start": 3445.72,
+  "end": 3446.77,
+  "speaker": 3
+ },
+ {
+  "start": 3446.99,
+  "end": 3450.16,
+  "speaker": 4
+ },
+ {
+  "start": 3450.95,
+  "end": 3455.39,
+  "speaker": 4
+ },
+ {
+  "start": 3454.97,
+  "end": 3525.76,
+  "speaker": 3
+ },
+ {
+  "start": 3526.43,
+  "end": 3543.9,
+  "speaker": 3
+ },
+ {
+  "start": 3543.22,
+  "end": 3555.51,
+  "speaker": 4
+ },
+ {
+  "start": 3556.05,
+  "end": 3557.74,
+  "speaker": 4
+ },
+ {
+  "start": 3558.41,
+  "end": 3559.85,
+  "speaker": 4
+ },
+ {
+  "start": 3560.79,
+  "end": 3572.47,
+  "speaker": 4
+ },
+ {
+  "start": 3573.23,
+  "end": 3627.33,
+  "speaker": 3
+ },
+ {
+  "start": 3627.87,
+  "end": 3629.15,
+  "speaker": 17
+ },
+ {
+  "start": 3628.61,
+  "end": 3671.96,
+  "speaker": 3
+ },
+ {
+  "start": 3631.6,
+  "end": 3631.9,
+  "speaker": 17
+ },
+ {
+  "start": 3671.96,
+  "end": 3672.42,
+  "speaker": 4
+ },
+ {
+  "start": 3672.42,
+  "end": 3682.24,
+  "speaker": 4
+ },
+ {
+  "start": 3683.27,
+  "end": 3690.93,
+  "speaker": 4
+ },
+ {
+  "start": 3688.42,
+  "end": 3688.74,
+  "speaker": 4
+ },
+ {
+  "start": 3690.93,
+  "end": 3706.07,
+  "speaker": 3
+ },
+ {
+  "start": 3706.62,
+  "end": 3735.04,
+  "speaker": 3
+ },
+ {
+  "start": 3735.92,
+  "end": 3749.61,
+  "speaker": 4
+ },
+ {
+  "start": 3750.52,
+  "end": 3759.65,
+  "speaker": 4
+ },
+ {
+  "start": 3757.72,
+  "end": 3758.03,
+  "speaker": 4
+ },
+ {
+  "start": 3758.79,
+  "end": 3759.16,
+  "speaker": 4
+ },
+ {
+  "start": 3759.16,
+  "end": 3759.48,
+  "speaker": 9
+ },
+ {
+  "start": 3760.03,
+  "end": 3766.55,
+  "speaker": 9
+ },
+ {
+  "start": 3767.43,
+  "end": 3773.97,
+  "speaker": 9
+ },
+ {
+  "start": 3773.97,
+  "end": 3785.03,
+  "speaker": 9
+ },
+ {
+  "start": 3785.03,
+  "end": 3799.89,
+  "speaker": 9
+ },
+ {
+  "start": 3790.16,
+  "end": 3790.73,
+  "speaker": 9
+ },
+ {
+  "start": 3801.06,
+  "end": 3840.16,
+  "speaker": 9
+ },
+ {
+  "start": 3841.15,
+  "end": 3841.96,
+  "speaker": 4
+ },
+ {
+  "start": 3842.08,
+  "end": 3855.34,
+  "speaker": 13
+ },
+ {
+  "start": 3842.81,
+  "end": 3844.43,
+  "speaker": 4
+ },
+ {
+  "start": 3856.04,
+  "end": 3858.21,
+  "speaker": 13
+ },
+ {
+  "start": 3858.94,
+  "end": 3878.87,
+  "speaker": 9
+ },
+ {
+  "start": 3863.55,
+  "end": 3863.9,
+  "speaker": 9
+ },
+ {
+  "start": 3867.51,
+  "end": 3867.83,
+  "speaker": 9
+ },
+ {
+  "start": 3875.56,
+  "end": 3875.97,
+  "speaker": 9
+ },
+ {
+  "start": 3880.61,
+  "end": 3886.31,
+  "speaker": 13
+ },
+ {
+  "start": 3885.43,
+  "end": 3886.33,
+  "speaker": 18
+ },
+ {
+  "start": 3885.97,
+  "end": 3896.97,
+  "speaker": 9
+ },
+ {
+  "start": 3896.97,
+  "end": 3903.27,
+  "speaker": 9
+ },
+ {
+  "start": 3905.94,
+  "end": 3913.82,
+  "speaker": 4
+ },
+ {
+  "start": 3916.55,
+  "end": 3917.97,
+  "speaker": 4
+ },
+ {
+  "start": 3917.97,
+  "end": 3918.47,
+  "speaker": 4
+ },
+ {
+  "start": 3918.47,
+  "end": 3919.42,
+  "speaker": 4
+ },
+ {
+  "start": 3919.42,
+  "end": 3920.73,
+  "speaker": 19
+ },
+ {
+  "start": 3922.2,
+  "end": 3924.97,
+  "speaker": 4
+ },
+ {
+  "start": 3924.72,
+  "end": 3932.97,
+  "speaker": 9
+ },
+ {
+  "start": 3932.97,
+  "end": 3955.97,
+  "speaker": 9
+ },
+ {
+  "start": 3944.73,
+  "end": 3945.2,
+  "speaker": 9
+ },
+ {
+  "start": 3951.41,
+  "end": 3951.72,
+  "speaker": 9
+ },
+ {
+  "start": 3954.4,
+  "end": 3954.92,
+  "speaker": 9
+ },
+ {
+  "start": 3955.97,
+  "end": 3958.16,
+  "speaker": 9
+ },
+ {
+  "start": 3959.14,
+  "end": 3961.37,
+  "speaker": 4
+ },
+ {
+  "start": 3962.11,
+  "end": 3963.48,
+  "speaker": 12
+ },
+ {
+  "start": 3964.17,
+  "end": 3965.34,
+  "speaker": 15
+ },
+ {
+  "start": 3965.62,
+  "end": 3966.43,
+  "speaker": 20
+ },
+ {
+  "start": 3968.49,
+  "end": 3974.26,
+  "speaker": 8
+ },
+ {
+  "start": 3974.94,
+  "end": 3976.3,
+  "speaker": 13
+ },
+ {
+  "start": 3977.06,
+  "end": 3985.55,
+  "speaker": 8
+ },
+ {
+  "start": 3986.18,
+  "end": 3987.8,
+  "speaker": 4
+ },
+ {
+  "start": 3990.97,
+  "end": 3991.27,
+  "speaker": 4
+ },
+ {
+  "start": 3991.51,
+  "end": 3993.79,
+  "speaker": 4
+ },
+ {
+  "start": 3996.03,
+  "end": 4002.97,
+  "speaker": 9
+ },
+ {
+  "start": 4002.97,
+  "end": 4003.64,
+  "speaker": 4
+ },
+ {
+  "start": 4004.76,
+  "end": 4005.89,
+  "speaker": 4
+ },
+ {
+  "start": 4005.73,
+  "end": 4006.92,
+  "speaker": 9
+ },
+ {
+  "start": 4006.88,
+  "end": 4016.97,
+  "speaker": 4
+ },
+ {
+  "start": 4019.54,
+  "end": 4019.88,
+  "speaker": 19
+ },
+ {
+  "start": 4020.74,
+  "end": 4021.85,
+  "speaker": 19
+ },
+ {
+  "start": 4021.85,
+  "end": 4023.81,
+  "speaker": 19
+ },
+ {
+  "start": 4024.65,
+  "end": 4035.86,
+  "speaker": 8
+ },
+ {
+  "start": 4028.28,
+  "end": 4028.63,
+  "speaker": 8
+ },
+ {
+  "start": 4029.04,
+  "end": 4029.65,
+  "speaker": 8
+ },
+ {
+  "start": 4029.27,
+  "end": 4029.73,
+  "speaker": 8
+ },
+ {
+  "start": 4036.16,
+  "end": 4040.06,
+  "speaker": 4
+ },
+ {
+  "start": 4039.82,
+  "end": 4040.48,
+  "speaker": 4
+ },
+ {
+  "start": 4300.68,
+  "end": 4311.04,
+  "speaker": 4
+ },
+ {
+  "start": 4311.04,
+  "end": 4317.89,
+  "speaker": 4
+ },
+ {
+  "start": 4317.38,
+  "end": 4380.7,
+  "speaker": 21
+ },
+ {
+  "start": 4381.29,
+  "end": 4435.96,
+  "speaker": 21
+ },
+ {
+  "start": 4436.62,
+  "end": 4500.1,
+  "speaker": 21
+ },
+ {
+  "start": 4501.18,
+  "end": 4537.33,
+  "speaker": 22
+ },
+ {
+  "start": 4537.85,
+  "end": 4549.09,
+  "speaker": 22
+ },
+ {
+  "start": 4549.09,
+  "end": 4562.02,
+  "speaker": 9
+ },
+ {
+  "start": 4551.81,
+  "end": 4552.42,
+  "speaker": 9
+ },
+ {
+  "start": 4561.73,
+  "end": 4567.94,
+  "speaker": 22
+ },
+ {
+  "start": 4564.42,
+  "end": 4565.39,
+  "speaker": 23
+ },
+ {
+  "start": 4567.18,
+  "end": 4573.97,
+  "speaker": 9
+ },
+ {
+  "start": 4578.03,
+  "end": 4578.98,
+  "speaker": 2
+ },
+ {
+  "start": 4586.0,
+  "end": 4587.04,
+  "speaker": 24
+ },
+ {
+  "start": 4589.12,
+  "end": 4591.06,
+  "speaker": 9
+ },
+ {
+  "start": 4595.72,
+  "end": 4597.44,
+  "speaker": 9
+ },
+ {
+  "start": 4597.2,
+  "end": 4601.66,
+  "speaker": 9
+ },
+ {
+  "start": 4601.66,
+  "end": 4602.54,
+  "speaker": 23
+ },
+ {
+  "start": 4602.2,
+  "end": 4607.97,
+  "speaker": 9
+ },
+ {
+  "start": 4607.16,
+  "end": 4609.45,
+  "speaker": 22
+ },
+ {
+  "start": 4611.19,
+  "end": 4612.04,
+  "speaker": 22
+ },
+ {
+  "start": 4612.04,
+  "end": 4693.71,
+  "speaker": 22
+ },
+ {
+  "start": 4694.42,
+  "end": 4698.49,
+  "speaker": 22
+ },
+ {
+  "start": 4699.03,
+  "end": 4783.74,
+  "speaker": 22
+ },
+ {
+  "start": 4784.46,
+  "end": 4791.94,
+  "speaker": 22
+ },
+ {
+  "start": 4791.94,
+  "end": 4792.87,
+  "speaker": 22
+ },
+ {
+  "start": 4799.84,
+  "end": 4812.14,
+  "speaker": 22
+ },
+ {
+  "start": 4812.73,
+  "end": 4823.09,
+  "speaker": 22
+ },
+ {
+  "start": 4823.72,
+  "end": 4870.38,
+  "speaker": 22
+ },
+ {
+  "start": 4872.79,
+  "end": 4873.36,
+  "speaker": 21
+ },
+ {
+  "start": 4875.1,
+  "end": 4877.45,
+  "speaker": 21
+ },
+ {
+  "start": 4877.45,
+  "end": 4882.0,
+  "speaker": 21
+ },
+ {
+  "start": 4881.63,
+  "end": 4885.43,
+  "speaker": 4
+ },
+ {
+  "start": 4887.67,
+  "end": 4911.38,
+  "speaker": 25
+ },
+ {
+  "start": 4912.01,
+  "end": 4914.67,
+  "speaker": 4
+ },
+ {
+  "start": 4916.02,
+  "end": 4922.54,
+  "speaker": 26
+ },
+ {
+  "start": 4923.46,
+  "end": 4986.26,
+  "speaker": 22
+ },
+ {
+  "start": 4986.75,
+  "end": 4989.46,
+  "speaker": 4
+ },
+ {
+  "start": 4989.46,
+  "end": 4990.93,
+  "speaker": 4
+ },
+ {
+  "start": 4991.52,
+  "end": 4991.88,
+  "speaker": 4
+ },
+ {
+  "start": 4991.62,
+  "end": 4999.86,
+  "speaker": 14
+ },
+ {
+  "start": 5001.87,
+  "end": 5003.05,
+  "speaker": 21
+ },
+ {
+  "start": 5003.05,
+  "end": 5003.6,
+  "speaker": 21
+ },
+ {
+  "start": 5006.73,
+  "end": 5007.6,
+  "speaker": 20
+ },
+ {
+  "start": 5009.26,
+  "end": 5010.15,
+  "speaker": 27
+ },
+ {
+  "start": 5010.98,
+  "end": 5012.02,
+  "speaker": 4
+ },
+ {
+  "start": 5012.02,
+  "end": 5015.25,
+  "speaker": 4
+ },
+ {
+  "start": 5016.28,
+  "end": 5020.93,
+  "speaker": 4
+ },
+ {
+  "start": 5022.25,
+  "end": 5029.98,
+  "speaker": 4
+ },
+ {
+  "start": 5030.6,
+  "end": 5031.97,
+  "speaker": 4
+ },
+ {
+  "start": 5031.97,
+  "end": 5033.71,
+  "speaker": 4
+ },
+ {
+  "start": 5034.55,
+  "end": 5037.37,
+  "speaker": 4
+ },
+ {
+  "start": 5037.96,
+  "end": 5039.97,
+  "speaker": 21
+ },
+ {
+  "start": 5039.97,
+  "end": 5046.8,
+  "speaker": 21
+ },
+ {
+  "start": 5046.4,
+  "end": 5051.04,
+  "speaker": 9
+ },
+ {
+  "start": 5049.82,
+  "end": 5050.97,
+  "speaker": 21
+ },
+ {
+  "start": 5051.04,
+  "end": 5052.56,
+  "speaker": 21
+ },
+ {
+  "start": 5053.25,
+  "end": 5056.27,
+  "speaker": 4
+ },
+ {
+  "start": 5055.61,
+  "end": 5060.1,
+  "speaker": 21
+ },
+ {
+  "start": 5058.67,
+  "end": 5059.32,
+  "speaker": 21
+ },
+ {
+  "start": 5066.14,
+  "end": 5074.85,
+  "speaker": 21
+ },
+ {
+  "start": 5075.14,
+  "end": 5093.45,
+  "speaker": 28
+ },
+ {
+  "start": 5086.19,
+  "end": 5086.54,
+  "speaker": 28
+ },
+ {
+  "start": 5094.9,
+  "end": 5095.66,
+  "speaker": 4
+ },
+ {
+  "start": 5096.28,
+  "end": 5097.07,
+  "speaker": 4
+ },
+ {
+  "start": 5098.75,
+  "end": 5101.58,
+  "speaker": 4
+ },
+ {
+  "start": 5101.48,
+  "end": 5107.67,
+  "speaker": 25
+ },
+ {
+  "start": 5103.12,
+  "end": 5104.03,
+  "speaker": 29
+ },
+ {
+  "start": 5104.03,
+  "end": 5104.6,
+  "speaker": 25
+ },
+ {
+  "start": 5104.6,
+  "end": 5105.04,
+  "speaker": 25
+ },
+ {
+  "start": 5105.04,
+  "end": 5105.36,
+  "speaker": 25
+ },
+ {
+  "start": 5105.88,
+  "end": 5106.71,
+  "speaker": 30
+ },
+ {
+  "start": 5108.26,
+  "end": 5108.68,
+  "speaker": 25
+ },
+ {
+  "start": 5109.61,
+  "end": 5111.23,
+  "speaker": 25
+ },
+ {
+  "start": 5112.84,
+  "end": 5113.63,
+  "speaker": 12
+ },
+ {
+  "start": 5114.29,
+  "end": 5116.29,
+  "speaker": 12
+ },
+ {
+  "start": 5117.0,
+  "end": 5158.58,
+  "speaker": 12
+ },
+ {
+  "start": 5159.63,
+  "end": 5160.2,
+  "speaker": 12
+ },
+ {
+  "start": 5160.51,
+  "end": 5169.99,
+  "speaker": 12
+ },
+ {
+  "start": 5171.05,
+  "end": 5185.84,
+  "speaker": 12
+ },
+ {
+  "start": 5186.56,
+  "end": 5188.18,
+  "speaker": 4
+ },
+ {
+  "start": 5189.11,
+  "end": 5189.58,
+  "speaker": 11
+ },
+ {
+  "start": 5189.58,
+  "end": 5190.85,
+  "speaker": 11
+ },
+ {
+  "start": 5191.37,
+  "end": 5191.9,
+  "speaker": 11
+ },
+ {
+  "start": 5193.03,
+  "end": 5199.08,
+  "speaker": 13
+ },
+ {
+  "start": 5197.46,
+  "end": 5198.19,
+  "speaker": 13
+ },
+ {
+  "start": 5199.73,
+  "end": 5200.4,
+  "speaker": 4
+ },
+ {
+  "start": 5200.6,
+  "end": 5205.02,
+  "speaker": 4
+ },
+ {
+  "start": 5205.02,
+  "end": 5206.71,
+  "speaker": 4
+ },
+ {
+  "start": 5207.67,
+  "end": 5208.6,
+  "speaker": 4
+ },
+ {
+  "start": 5209.26,
+  "end": 5211.15,
+  "speaker": 4
+ },
+ {
+  "start": 5212.47,
+  "end": 5218.03,
+  "speaker": 21
+ },
+ {
+  "start": 5218.03,
+  "end": 5239.36,
+  "speaker": 21
+ },
+ {
+  "start": 5240.92,
+  "end": 5245.17,
+  "speaker": 4
+ },
+ {
+  "start": 5245.41,
+  "end": 5247.5,
+  "speaker": 31
+ },
+ {
+  "start": 5246.87,
+  "end": 5247.46,
+  "speaker": 31
+ },
+ {
+  "start": 5255.65,
+  "end": 5256.88,
+  "speaker": 8
+ },
+ {
+  "start": 5258.89,
+  "end": 5261.42,
+  "speaker": 8
+ },
+ {
+  "start": 5261.99,
+  "end": 5269.32,
+  "speaker": 8
+ },
+ {
+  "start": 5264.19,
+  "end": 5264.61,
+  "speaker": 8
+ },
+ {
+  "start": 5269.86,
+  "end": 5272.78,
+  "speaker": 21
+ },
+ {
+  "start": 5270.63,
+  "end": 5271.0,
+  "speaker": 21
+ },
+ {
+  "start": 5276.69,
+  "end": 5283.29,
+  "speaker": 4
+ },
+ {
+  "start": 5283.29,
+  "end": 5285.3,
+  "speaker": 9
+ },
+ {
+  "start": 5285.77,
+  "end": 5286.09,
+  "speaker": 9
+ },
+ {
+  "start": 5286.09,
+  "end": 5286.48,
+  "speaker": 9
+ },
+ {
+  "start": 5286.97,
+  "end": 5290.02,
+  "speaker": 9
+ },
+ {
+  "start": 5290.02,
+  "end": 5310.69,
+  "speaker": 9
+ },
+ {
+  "start": 5311.2,
+  "end": 5350.47,
+  "speaker": 9
+ },
+ {
+  "start": 5351.46,
+  "end": 5362.97,
+  "speaker": 4
+ },
+ {
+  "start": 5362.97,
+  "end": 5366.18,
+  "speaker": 4
+ },
+ {
+  "start": 5367.24,
+  "end": 5398.04,
+  "speaker": 32
+ },
+ {
+  "start": 5398.87,
+  "end": 5428.7,
+  "speaker": 32
+ },
+ {
+  "start": 5428.7,
+  "end": 5430.07,
+  "speaker": 33
+ },
+ {
+  "start": 5429.93,
+  "end": 5446.39,
+  "speaker": 32
+ },
+ {
+  "start": 5446.39,
+  "end": 5453.96,
+  "speaker": 9
+ },
+ {
+  "start": 5453.96,
+  "end": 5454.66,
+  "speaker": 34
+ },
+ {
+  "start": 5454.66,
+  "end": 5459.25,
+  "speaker": 34
+ },
+ {
+  "start": 5461.15,
+  "end": 5465.67,
+  "speaker": 32
+ },
+ {
+  "start": 5466.08,
+  "end": 5482.97,
+  "speaker": 34
+ },
+ {
+  "start": 5482.97,
+  "end": 5488.14,
+  "speaker": 34
+ },
+ {
+  "start": 5488.64,
+  "end": 5492.08,
+  "speaker": 32
+ },
+ {
+  "start": 5492.03,
+  "end": 5492.51,
+  "speaker": 32
+ },
+ {
+  "start": 5492.64,
+  "end": 5504.91,
+  "speaker": 32
+ },
+ {
+  "start": 5498.9,
+  "end": 5499.21,
+  "speaker": 32
+ },
+ {
+  "start": 5504.88,
+  "end": 5510.58,
+  "speaker": 8
+ },
+ {
+  "start": 5517.35,
+  "end": 5526.05,
+  "speaker": 35
+ },
+ {
+  "start": 5524.67,
+  "end": 5525.41,
+  "speaker": 35
+ },
+ {
+  "start": 5527.69,
+  "end": 5532.36,
+  "speaker": 32
+ },
+ {
+  "start": 5536.67,
+  "end": 5537.63,
+  "speaker": 32
+ },
+ {
+  "start": 5540.5,
+  "end": 5543.62,
+  "speaker": 9
+ },
+ {
+  "start": 5544.58,
+  "end": 5546.44,
+  "speaker": 32
+ },
+ {
+  "start": 5551.45,
+  "end": 5553.04,
+  "speaker": 34
+ },
+ {
+  "start": 5553.04,
+  "end": 5567.97,
+  "speaker": 34
+ },
+ {
+  "start": 5567.97,
+  "end": 5573.49,
+  "speaker": 34
+ },
+ {
+  "start": 5574.47,
+  "end": 5583.24,
+  "speaker": 32
+ },
+ {
+  "start": 5583.24,
+  "end": 5585.47,
+  "speaker": 4
+ },
+ {
+  "start": 5588.42,
+  "end": 5590.55,
+  "speaker": 25
+ },
+ {
+  "start": 5591.02,
+  "end": 5591.75,
+  "speaker": 36
+ },
+ {
+  "start": 5591.95,
+  "end": 5592.83,
+  "speaker": 36
+ },
+ {
+  "start": 5593.5,
+  "end": 5596.73,
+  "speaker": 12
+ },
+ {
+  "start": 5597.65,
+  "end": 5598.75,
+  "speaker": 4
+ },
+ {
+  "start": 5600.81,
+  "end": 5602.45,
+  "speaker": 4
+ },
+ {
+  "start": 5602.97,
+  "end": 5606.95,
+  "speaker": 4
+ },
+ {
+  "start": 5607.85,
+  "end": 5611.19,
+  "speaker": 32
+ },
+ {
+  "start": 5610.82,
+  "end": 5620.23,
+  "speaker": 4
+ },
+ {
+  "start": 5620.77,
+  "end": 5621.41,
+  "speaker": 4
+ },
+ {
+  "start": 5621.41,
+  "end": 5621.85,
+  "speaker": 4
+ },
+ {
+  "start": 5621.85,
+  "end": 5626.12,
+  "speaker": 4
+ },
+ {
+  "start": 5626.14,
+  "end": 5632.27,
+  "speaker": 9
+ },
+ {
+  "start": 5629.29,
+  "end": 5630.63,
+  "speaker": 4
+ },
+ {
+  "start": 5630.63,
+  "end": 5642.86,
+  "speaker": 32
+ },
+ {
+  "start": 5632.27,
+  "end": 5633.09,
+  "speaker": 4
+ },
+ {
+  "start": 5635.03,
+  "end": 5635.39,
+  "speaker": 32
+ },
+ {
+  "start": 5642.73,
+  "end": 5655.7,
+  "speaker": 32
+ },
+ {
+  "start": 5645.41,
+  "end": 5646.22,
+  "speaker": 32
+ },
+ {
+  "start": 5657.14,
+  "end": 5657.8,
+  "speaker": 37
+ },
+ {
+  "start": 5657.49,
+  "end": 5658.91,
+  "speaker": 37
+ },
+ {
+  "start": 5658.71,
+  "end": 5662.94,
+  "speaker": 32
+ },
+ {
+  "start": 5662.03,
+  "end": 5664.36,
+  "speaker": 32
+ },
+ {
+  "start": 5666.34,
+  "end": 5676.54,
+  "speaker": 9
+ },
+ {
+  "start": 5679.11,
+  "end": 5682.99,
+  "speaker": 32
+ },
+ {
+  "start": 5684.76,
+  "end": 5685.08,
+  "speaker": 9
+ },
+ {
+  "start": 5685.08,
+  "end": 5686.03,
+  "speaker": 9
+ },
+ {
+  "start": 5686.03,
+  "end": 5692.21,
+  "speaker": 9
+ },
+ {
+  "start": 5690.18,
+  "end": 5690.74,
+  "speaker": 9
+ },
+ {
+  "start": 5692.21,
+  "end": 5704.62,
+  "speaker": 28
+ },
+ {
+  "start": 5700.54,
+  "end": 5700.96,
+  "speaker": 28
+ },
+ {
+  "start": 5700.96,
+  "end": 5701.33,
+  "speaker": 28
+ },
+ {
+  "start": 5704.62,
+  "end": 5708.64,
+  "speaker": 32
+ },
+ {
+  "start": 5708.32,
+  "end": 5711.8,
+  "speaker": 32
+ },
+ {
+  "start": 5710.77,
+  "end": 5748.89,
+  "speaker": 28
+ },
+ {
+  "start": 5749.39,
+  "end": 5753.88,
+  "speaker": 28
+ },
+ {
+  "start": 5754.46,
+  "end": 5766.52,
+  "speaker": 28
+ },
+ {
+  "start": 5767.08,
+  "end": 5808.19,
+  "speaker": 28
+ },
+ {
+  "start": 5808.73,
+  "end": 5809.98,
+  "speaker": 32
+ },
+ {
+  "start": 5809.98,
+  "end": 5810.97,
+  "speaker": 38
+ },
+ {
+  "start": 5810.97,
+  "end": 5812.02,
+  "speaker": 38
+ },
+ {
+  "start": 5812.98,
+  "end": 5816.57,
+  "speaker": 4
+ },
+ {
+  "start": 5816.71,
+  "end": 5817.27,
+  "speaker": 4
+ },
+ {
+  "start": 5819.21,
+  "end": 5819.86,
+  "speaker": 4
+ },
+ {
+  "start": 5821.47,
+  "end": 5821.99,
+  "speaker": 4
+ },
+ {
+  "start": 5821.48,
+  "end": 5821.82,
+  "speaker": 4
+ },
+ {
+  "start": 5822.58,
+  "end": 5823.48,
+  "speaker": 4
+ },
+ {
+  "start": 5825.13,
+  "end": 5828.07,
+  "speaker": 4
+ },
+ {
+  "start": 5829.57,
+  "end": 5831.96,
+  "speaker": 4
+ },
+ {
+  "start": 5831.96,
+  "end": 5833.7,
+  "speaker": 4
+ },
+ {
+  "start": 5833.7,
+  "end": 5837.97,
+  "speaker": 4
+ },
+ {
+  "start": 5834.71,
+  "end": 5835.02,
+  "speaker": 4
+ },
+ {
+  "start": 5838.8,
+  "end": 5840.28,
+  "speaker": 4
+ },
+ {
+  "start": 5840.47,
+  "end": 5841.11,
+  "speaker": 4
+ },
+ {
+  "start": 5841.5,
+  "end": 5841.87,
+  "speaker": 4
+ },
+ {
+  "start": 5846.14,
+  "end": 5857.31,
+  "speaker": 8
+ },
+ {
+  "start": 5852.18,
+  "end": 5852.57,
+  "speaker": 8
+ },
+ {
+  "start": 5857.71,
+  "end": 5858.14,
+  "speaker": 4
+ },
+ {
+  "start": 5859.06,
+  "end": 5860.82,
+  "speaker": 4
+ },
+ {
+  "start": 5864.95,
+  "end": 5866.27,
+  "speaker": 4
+ },
+ {
+  "start": 5865.04,
+  "end": 5867.77,
+  "speaker": 4
+ },
+ {
+  "start": 5867.03,
+  "end": 5871.33,
+  "speaker": 9
+ },
+ {
+  "start": 5870.86,
+  "end": 5877.39,
+  "speaker": 9
+ },
+ {
+  "start": 5872.56,
+  "end": 5873.02,
+  "speaker": 9
+ },
+ {
+  "start": 5877.86,
+  "end": 5884.7,
+  "speaker": 4
+ },
+ {
+  "start": 5884.93,
+  "end": 5885.56,
+  "speaker": 8
+ },
+ {
+  "start": 5887.09,
+  "end": 5889.17,
+  "speaker": 8
+ }
+]
