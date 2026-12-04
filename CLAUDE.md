@@ -3,7 +3,7 @@
 Steve (an Old Bridge resident, not technical) uses this folder to research Old Bridge Township public meetings: Council, Planning Board, Zoning Board and others. Talk to him in plain language and run any commands yourself; never hand him shell commands.
 
 - To **add meetings** ("do the Zoning Board for 2025", "catch up all boards"), follow `docs/process.md` step by step.
-- To **answer research questions**, follow the rules below.
+- To **answer research questions**, follow the rules below and the `meeting-research` skill (`.claude/skills/meeting-research/SKILL.md`), which uses `scripts/search.py` to search every board with spelling variants.
 
 ## Research rules: accuracy first
 
