@@ -162,7 +162,7 @@ Then run `./transcribe.sh --rename "meetings/Old Bridge Township Council Meeting
 - just before, Speaker 1: "…That's it. Anyone else on the left?"
   - **[00:51:35]** "I just want to say I get a lot of compliments from people about the summer program that you run, and I really appreciate it. I know that the families feel very confident in everything that you're doing, the length the time that you provide, not only just the trips, but also all the fun activities th"
 
-## Speaker 54: Freshta Tayyib (public comment)
+## Speaker 54: Freshta Taeb (public comment)
 3.0 min of speech, 1 paragraphs, first at 01:49:12. Name source: names.json.
 
 - just before, Speaker 8: "…- Good evening."

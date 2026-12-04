@@ -14,11 +14,12 @@
  "\\bmayor former mayor henry\\b": "mayor, former Mayor Henry",
  "\\bPeschetti\\b": "Paskitti",
  "\\bOBTEM\\b": "OBTEMS",
- "^[\u00bb> ]+": "",
+ "^[»> ]+": "",
  "\\b[Aa](?:s{1,2}|c{1,2}|z{1,2})[aei]t{1,2}o?u?l{1,2}i\\b": "Accettulli",
  "\\b[Gg]reenberg[- ](?:[BbVv]el+[aeiy]+|[Bb]ell-[Ee]ye|[Vv]il+ay)\\b": "Greenberg-Belli",
  "\\b[BbVv]on ?[Ss]t?e?t{1,2}[aei]n\\b": "Von Stetten",
  "\\bDeCara\\b": "DeCaro",
  "\\bCouncilman DeCaro\\b": "Councilwoman DeCaro",
- "\\bDePama\\b": "DePalma"
+ "\\bDePama\\b": "DePalma",
+ "\\b[Tt]ayy[iy][bp]\\b": "Taeb"
 }

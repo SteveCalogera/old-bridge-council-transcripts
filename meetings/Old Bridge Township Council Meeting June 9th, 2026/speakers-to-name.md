@@ -255,11 +255,11 @@ Then run `./transcribe.sh --rename "meetings/Old Bridge Township Council Meeting
 - just before, Speaker 12: "… now they started it with towns all over. And actually, Old Bridge is one of the first towns that they're doing it with."
   - **[00:35:53]** "I believe our last reval was in the early 90s."
 
-## Speaker 29: Freshta Tayyib (public comment)
+## Speaker 29: Freshta Taeb (public comment)
 1.3 min of speech, 1 paragraphs, first at 02:46:41. Name source: names.json.
 
 - just before, Speaker 106: "…it comes to protecting public land your community you're against it okay sure all right thank you i conclude happy pride"
-  - **[02:46:41]** "old bridge resident fresh to tayyib good evening respected members of the city council mayor and township administrators, I'm here to follow up on the discussion from the last meeting where a resolution was brought forward for an anti-Islamophobia anti-semitism resolution but unfortunately there was"
+  - **[02:46:41]** "old bridge resident fresh to Taeb good evening respected members of the city council mayor and township administrators, I'm here to follow up on the discussion from the last meeting where a resolution was brought forward for an anti-Islamophobia anti-semitism resolution but unfortunately there was n"
 
 ## Speaker 99: Natalie (public comment)
 1.2 min of speech, 1 paragraphs, first at 02:30:42. Name source: names.json.

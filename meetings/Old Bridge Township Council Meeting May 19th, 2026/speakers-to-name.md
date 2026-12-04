@@ -75,11 +75,11 @@ Then run `./transcribe.sh --rename "meetings/Old Bridge Township Council Meeting
 - just before, Speaker 20: "…I mean, they wouldn't take it as a kind of circumvented way."
   - **[00:21:15]** "No, I mean, I think there's, look, there's always competing interests, right? And obviously, you know, it's a legitimate concern. You have your, you know, we're in the process of going through a fourth round plan. So, you know, you're looking beyond that. And it's not like it's not something that th"
 
-## Speaker 32: Freshta Tayyib (public comment)
+## Speaker 32: Freshta Taeb (public comment)
 3.2 min of speech, 1 paragraphs, first at 00:55:36. Name source: names.json.
 
 - just before, Speaker 31: "… but you know do what you guys want with it take it for just take it copy it what good evening good evening good evening"
-  - **[00:55:36]** "respected members of council the mayor township officials thank you so very much for everything that you do. My name is Freshta Tayyip, resident of Old Bridge. I am truly disheartened that there was no moment of silence tonight for the fallen heroes named Amin, Mansour, and Nader of yesterday's mass"
+  - **[00:55:36]** "respected members of council the mayor township officials thank you so very much for everything that you do. My name is Freshta Taeb, resident of Old Bridge. I am truly disheartened that there was no moment of silence tonight for the fallen heroes named Amin, Mansour, and Nader of yesterday's mass s"
 
 ## Speaker 11: Councilman Anthony Paskitti
 2.9 min of speech, 5 paragraphs, first at 00:05:29. Name source: names.json.

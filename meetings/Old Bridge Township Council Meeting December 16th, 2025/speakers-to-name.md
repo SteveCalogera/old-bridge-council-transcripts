@@ -113,7 +113,7 @@ Then run `./transcribe.sh --rename "meetings/Old Bridge Township Council Meeting
 - just before, Speaker 7: "…n favor? All right. Any opposed? We're now closed to public comment portion. Council member comments. Councilman asks..."
   - **[00:55:49]** "Yes, thank you. First, I want to say congratulations to Robert for 37 years of service. Thank you so much for serving the town. Also, I want to say something about Casey Lenning. During the snowstorm, Casey, I reached out to you, right, and there was a situation where some older people couldn't get "
 
-## Speaker 22: Freshta Tayyib (public comment)
+## Speaker 22: Freshta Taeb (public comment)
 1.7 min of speech, 1 paragraphs, first at 00:42:33. Name source: names.json.
 
 - just before, Speaker 21: "…n and i hope that in the not too distant future you will return to the town council and help old bridge thrive thank you"
