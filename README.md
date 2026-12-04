@@ -1,7 +1,9 @@
-# Old Bridge Township: Public Meeting Transcripts
+# Old Bridge Township: Public Meetings Library
 
-Full transcripts of Old Bridge Township (NJ) public meetings, with each paragraph labelled by speaker:
-the Township Council, the Planning Board and the Zoning Board of Adjustment, filed by board in `transcripts/`.
+Old Bridge Township (NJ) public meetings in one place, filed by board in `boards/`:
+- **Transcripts** of the Township Council, Planning Board and Zoning Board of Adjustment meetings, each paragraph labelled by speaker.
+- **The township's official records** (minutes, and in time agendas and Summaries of Action), converted to searchable text, beside the transcript of the same meeting.
+
 **Click any timestamp in a transcript to open the YouTube video at that exact moment**, so you can check any quote against the recording.
 
 > **New here? Read [START HERE: a beginner's guide](START-HERE.md).** It covers finding a meeting, reading and searching transcripts, downloading them, and asking Claude, ChatGPT or Google NotebookLM about them, on free or paid accounts.
@@ -15,38 +17,39 @@ the Township Council, the Planning Board and the Zoning Board of Adjustment, fil
   - *"How did each council member vote on the Humana agreement?"*
   - *"Trace application 11-2025P from first hearing to decision"*
 
-  Claude searches every board's transcripts and answers with quotes and timestamps. It says plainly when something isn't found. The rules it follows are in [CLAUDE.md](CLAUDE.md).
-- **Planning and Zoning applications.** Each of these boards has an application index listing every application number mentioned and the moment it came up. The links are in the table below.
+  Claude searches every board's transcripts and official records and answers with quotes, timestamps and page links. It says plainly when something isn't found. The rules it follows are in [CLAUDE.md](CLAUDE.md).
+- **Each board's page** (links in the table below) lists every meeting with its transcript, minutes and video side by side. A blank cell means that record isn't available.
+- **Council votes.** [boards/council/votes.md](boards/council/votes.md) lists every roll-call vote recorded in the minutes, with split votes in bold and a link to the page.
+- **Planning and Zoning applications.** Each of these boards has an application index listing every application number mentioned and the moment it came up.
 - **Search on GitHub.** Press `/` on this page, or use the search box, and choose "In this repository".
   To look within a single meeting, open it and use your browser's find (⌘F).
   Names are sometimes misheard; [config/aliases.md](config/aliases.md) lists known misspellings worth searching too.
-- **Anywhere else.** Every transcript is a plain text file (Markdown). Download the repository as a zip (green **Code** button → **Download ZIP**) and open the files in any app.
+- **Anywhere else.** Every transcript and record is a plain text file (Markdown). Download the repository as a zip (green **Code** button → **Download ZIP**) and open the files in any app.
 
 ## Accuracy
 
 The transcripts were made automatically: speech recognition (Whisper), then speakers separated by voice.
 Names come from remembered voices, the roll call, sworn testimony, and people introducing themselves.
 **Treat them as a strong research draft, not an official record.** Check exact quotes, numbers and votes against the video before using them.
-Official outcomes are in the township's minutes and resolutions on oldbridge.com.
-Meetings marked *Draft* still have some speakers listed as "Speaker N".
+Official outcomes are in the township's minutes, resolutions and Summaries of Action. The library's copies are converted to text, mostly from scans read by text recognition, so names and numbers can be misread: every page heading links to that page of the township's PDF to check against.
 
 ## Meetings
 
 <!-- meetings:start -->
-77 meetings across 3 boards.
+81 meetings across 3 boards.
 
-| Board | Meetings | From | To | Speakers named | |
-|---|---|---|---|---|---|
-| **Township Council** | 38 | 2025-01-07 | 2026-12-01 | 38 of 38 | [Meetings](transcripts/council/README.md) |
-| **Planning Board** | 26 | 2025-01-23 | 2026-11-12 | 26 of 26 | [Meetings](transcripts/planning-board/README.md) · [Applications](transcripts/planning-board/applications.md) |
-| **Zoning Board of Adjustment** | 13 | 2026-05-07 | 2026-12-03 | 13 of 13 | [Meetings](transcripts/zoning-board/README.md) · [Applications](transcripts/zoning-board/applications.md) |
+| Board | Meetings | From | To | Transcripts | Minutes | Other records | |
+|---|---|---|---|---|---|---|---|
+| **Township Council** | 42 | 2025-01-07 | 2026-12-01 | 38 | 18 | 0 | [Open](boards/council/README.md) · [Votes](boards/council/votes.md) |
+| **Planning Board** | 26 | 2025-01-23 | 2026-11-12 | 26 | 0 | 0 | [Open](boards/planning-board/README.md) · [Applications](boards/planning-board/applications.md) |
+| **Zoning Board of Adjustment** | 13 | 2026-05-07 | 2026-12-03 | 13 | 0 | 0 | [Open](boards/zoning-board/README.md) · [Applications](boards/zoning-board/applications.md) |
 <!-- meetings:end -->
 
 ## What's in this repository
 
 | Folder | Contents |
 |---|---|
-| `transcripts/<board>/` | **The library.** One file per meeting, named by date, plus each board's meeting list and (Planning, Zoning) application index |
+| `boards/<board>/` | **The library.** A folder per year; every record of a meeting side by side (`2026-06-23 Council Meeting - Transcript.md`, `… - Minutes.md`). Plus each board's meeting list, the Council's vote table, and the Planning and Zoning application indexes |
 | `meetings/` | Working files for each meeting (speaker names, raw speech-recognition output) |
 | `scripts/`, `*.sh`, `config/` | The tool that makes the transcripts. See [docs/how-the-tool-works.md](docs/how-the-tool-works.md); adding a board or date range: [docs/process.md](docs/process.md) |
 

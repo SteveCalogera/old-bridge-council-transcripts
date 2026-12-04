@@ -1,4 +1,4 @@
-"""Search every meeting transcript, with spelling variants, and show where each hit is.
+"""Search every meeting transcript (or every official record), with spelling variants, and show where each hit is.
 
   python scripts/search.py TERM [TERM ...] [options]
 
@@ -17,6 +17,9 @@ Options:
   --full          print whole paragraphs instead of a snippet around the match
   --counts        only a table of hits per meeting
   --max N         print at most N hits per meeting (default 20; the count is always complete)
+  --records       search the township's official records (minutes, agendas, Summaries of Action)
+                  instead of the transcripts; each hit links to the page of the township's PDF.
+                  A "paragraph" is then a whole page, so --all means "on the same page".
 
 To check a quote before reporting it, search for its exact words with --exact: a quote that is
 not found is not in the transcripts.
@@ -31,7 +34,8 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-LIB = ROOT / "transcripts"
+LIB = ROOT / "boards"
+PAGE_RE = re.compile(r"^## \[Page (\d+)\]\(([^)]*)\)")
 ALIASES = ROOT / "config" / "aliases.md"
 PARA_RE = re.compile(r"^\*\*\[(\d\d:\d\d:\d\d)\](?:\(([^)]*)\))? (.+?):\*\* (.*)$")
 
@@ -90,6 +94,7 @@ def main():
     ap.add_argument("--full", action="store_true")
     ap.add_argument("--counts", action="store_true")
     ap.add_argument("--max", type=int, default=20)
+    ap.add_argument("--records", action="store_true")
     ap.add_argument("-h", "--help", action="store_true")
     a = ap.parse_args()
     if a.help or not (a.terms or a.speaker):
@@ -101,8 +106,11 @@ def main():
     musts = [re.compile(re.escape(t), re.I) for t in a.all]
     lo, hi = date_bound(a.lo, False), date_bound(a.hi, True)
 
-    files = sorted((f for f in LIB.glob("*/20*.md") if not a.board or f.parent.name in a.board),
-                   key=lambda f: (f.name[:10], f.parent.name))
+    pattern = "*/20??/20*.md" if a.records else "*/20??/20* - Transcript.md"
+    files = sorted((f for f in LIB.glob(pattern)
+                    if (not a.board or f.parent.parent.name in a.board)
+                    and (not a.records or not f.name.endswith(" - Transcript.md"))),
+                   key=lambda f: (f.name[:10], f.parent.parent.name, f.name))
     files = [f for f in files if (not lo or f.name[:10] >= lo) and (not hi or f.name[:10] <= hi)]
     if not files:
         sys.exit("No meetings match those boards and dates.")
@@ -112,10 +120,22 @@ def main():
         paras = []
         raw = f.read_text(encoding="utf-8")
         draft = "Status: Draft" in raw[:2000]
-        for line in raw.splitlines():
-            m = PARA_RE.match(line)
-            if m:
-                paras.append(m.groups())
+        if a.records:                       # one "paragraph" per page of the document
+            doc = f.stem.rsplit(" - ", 1)[-1]
+            page = None
+            for line in raw.splitlines():
+                m = PAGE_RE.match(line)
+                if m:
+                    page = [f"p.{m.group(1)}", m.group(2), doc, ""]
+                    paras.append(page)
+                elif page is not None and line.strip():
+                    page[3] += (" " if page[3] else "") + line.strip()
+            paras = [tuple(p) for p in paras]
+        else:
+            for line in raw.splitlines():
+                m = PARA_RE.match(line)
+                if m:
+                    paras.append(m.groups())
         hits = []
         for i, (ts, link, spk, text) in enumerate(paras):
             if a.speaker and a.speaker.lower() not in spk.lower():
@@ -128,13 +148,14 @@ def main():
             continue
         hit_meetings += 1
         total += len(hits)
-        board, name = f.parent.name, f.stem
+        board = f.parent.parent.name
+        name = f.stem if a.records else f.stem[:-len(" - Transcript")]
         rows.append((name, board, len(hits), draft))
         if a.counts:
             continue
         print(f"\n## {name} ({board}): {len(hits)} hit{'s' * (len(hits) != 1)}"
               + (" [DRAFT: speaker names not reviewed]" if draft else ""))
-        print(f"File: transcripts/{board}/{f.name}")
+        print(f"File: {f.relative_to(ROOT)}")
         shown = set()
         for i, m in hits[:a.max]:
             for j in range(max(0, i - a.around), min(len(paras), i + a.around + 1)):
@@ -157,17 +178,20 @@ def main():
         for name, board, n, draft in rows:
             print(f"| {name} | {board} | {n} | {'DRAFT, not reviewed' if draft else 'reviewed'} |")
 
-    boards = sorted({f.parent.name for f in files})
-    print("\n---\nCoverage: searched " + ", ".join(boards) + f"; {len(files)} meetings from "
+    boards = sorted({f.parent.parent.name for f in files})
+    unit = "official documents" if a.records else "meeting transcripts"
+    print("\n---\nCoverage: searched " + ", ".join(boards) + f"; {len(files)} {unit} from "
           f"{files[0].name[:10]} to {files[-1].name[:10]}.")
     known = [v["folder"] for k, v in json.loads((ROOT / "config" / "boards.json").read_text()).items()
              if not k.startswith("_")]
     missing = [b for b in known if b not in boards and (not a.board or b in a.board)]
     if missing:
-        print("Not searched (no transcripts in the library for these dates): " + ", ".join(missing) + ".")
+        print(f"Not searched (no {unit} in the library for these dates): " + ", ".join(missing) + ".")
     print("Terms: " + "; ".join(terms) + (f"; speaker contains '{a.speaker}'" if a.speaker else "")
           + (f"; same paragraph must contain: {', '.join(a.all)}" if a.all else ""))
-    print(f"Result: {total} hit{'s' * (total != 1)} in {hit_meetings} of {len(files)} meetings.")
+    print(f"Result: {total} hit{'s' * (total != 1)} in {hit_meetings} of {len(files)} {unit}.")
+    if not a.records:
+        print("Official records (minutes, agendas, Summaries of Action) were not searched: add --records to search them.")
 
 
 if __name__ == "__main__":

@@ -15,7 +15,7 @@ from collections import defaultdict
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-LIB = ROOT / "transcripts"
+LIB = ROOT / "boards"
 OUT = ROOT / "exports" / "notebooklm"
 ZIP = ROOT / "exports" / "Old Bridge meetings for NotebookLM.zip"
 MAX_WORDS = 450_000          # NotebookLM's limit is 500,000 words per source; keep a margin
@@ -26,8 +26,8 @@ def main():
               json.loads((ROOT / "config" / "boards.json").read_text(encoding="utf-8")).items()
               if not k.startswith("_")}
     groups = defaultdict(list)
-    for f in sorted(LIB.glob("*/20*.md")):
-        groups[(f.parent.name, f.name[:4])].append(f)
+    for f in sorted(LIB.glob("*/20??/20* - Transcript.md")):
+        groups[(f.parent.parent.name, f.name[:4])].append(f)
 
     OUT.mkdir(parents=True, exist_ok=True)
     for old in OUT.glob("*.md"):

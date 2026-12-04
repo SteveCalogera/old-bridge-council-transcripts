@@ -10,7 +10,7 @@ beats speed. Read `CLAUDE.md` (the research rules) first; this skill is how to f
 
 ## Tools
 
-- `.venv/bin/python -I scripts/search.py TERM [TERM ...]` searches every transcript in `transcripts/`:
+- `.venv/bin/python -I scripts/search.py TERM [TERM ...]` searches every transcript in `boards/`:
   - adds spelling variants from `config/aliases.md` automatically;
   - prints hits by meeting, oldest first, each with its clickable timestamp, speaker and text;
   - flags meetings whose speaker names are still a draft (not reviewed): treat their labels as unknown;
@@ -24,12 +24,14 @@ beats speed. Read `CLAUDE.md` (the research rules) first; this skill is how to f
     - `--counts` prints a table of hits per meeting.
     - `--exact` turns off the spelling variants.
     - `--regex` takes a regular expression.
+    - `--records` searches the township's official records instead (minutes, agendas, Summaries of Action); hits link to the PDF page.
   - `--help` explains everything.
-- Read a whole transcript (`transcripts/<board>/<date> <type>.md`) when a hit needs more context than `--around` gives.
+- Read a whole file (`boards/<board>/<year>/<date> <type> - Transcript.md`, or `- Minutes.md` beside it) when a hit needs more context than `--around` gives.
 - Indexes:
-  - `transcripts/<board>/README.md` lists every meeting.
-  - `transcripts/planning-board/applications.md` and `transcripts/zoning-board/applications.md` list every application number.
-- The official record: the township's minutes, resolutions and ordinances on oldbridge.com.
+  - `boards/<board>/README.md` lists every meeting with links to its transcript and official records.
+  - `boards/council/votes.md` (and `votes.csv`) lists every Council roll-call vote from the minutes, with the page.
+  - `boards/planning-board/applications.md` and `boards/zoning-board/applications.md` list every application number.
+- The official record: the township's minutes, resolutions, Summaries of Action and ordinances. Copies are in `boards/` as text (each page links to the PDF); anything not there yet is on oldbridge.com.
 
 ## Method
 
@@ -74,7 +76,7 @@ beats speed. Read `CLAUDE.md` (the research rules) first; this skill is how to f
   - find the roll call (`--all "roll call" --around 2`) and report each member's answer as quoted;
   - give the item's number and title as read aloud;
   - speech recognition is weakest on votes and numbers, so tell Steve to check the video at the timestamp;
-  - offer to check the minutes or resolution on oldbridge.com for the official result.
+  - check the official result in `boards/council/votes.md` and the minutes (`--records`); cite the minutes page. If the minutes aren't in the library yet, say so and offer to check oldbridge.com.
 - **An ordinance or resolution's path:**
   - Follow it through every step: discussion, introduction (first reading), public hearing and adoption (second reading), any amendments.
   - Item labels change from meeting to meeting (for example FR3 on one agenda becomes H3 at the hearing), so track it by its title words and its code sections ("250-42", "prohibited uses"), not by the agenda label.
@@ -84,6 +86,7 @@ beats speed. Read `CLAUDE.md` (the research rules) first; this skill is how to f
   1. Start from `applications.md` for the number.
   2. Then search the applicant, address and attorney.
   3. List every hearing: date, what happened (carried, testimony, vote), the key testimony and the public objections, each quoted.
+  4. Search `--records` for the number and the applicant: the Summary of Action and minutes give the official decision.
 - **Public comment on a topic:** list each commenter by name as labelled, with a short quote. Summarize the themes only after listing the people, and label it as a summary.
 - **Comparison or contradiction:** put the quotes side by side with dates and links. Describe the difference in neutral words, and let the quotes carry the weight.
 - **Numbers (money, counts, dates):** quote the sentence, give the timestamp, and flag that numbers are often misheard.

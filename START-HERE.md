@@ -1,6 +1,9 @@
 # Start here: a beginner's guide
 
-This library holds full written transcripts of Old Bridge Township public meetings: the Township Council, the Planning Board and the Zoning Board. Every paragraph says who is speaking, and every timestamp links to that moment in the township's YouTube video.
+This library holds Old Bridge Township public meetings: the Township Council, the Planning Board and the Zoning Board.
+
+- **Transcripts** of the meeting videos. Every paragraph says who is speaking, and every timestamp links to that moment in the township's YouTube video.
+- **The township's official records**, such as meeting minutes, converted to text. Each page links to the township's original PDF.
 
 **You don't need an account to read it.** Everything below works from any web browser, on a computer or a phone.
 
@@ -9,8 +12,10 @@ This library holds full written transcripts of Old Bridge Township public meetin
 ## 1. Find a meeting
 
 1. Go to the library's front page, the page you're on now if you came from the main link. Scroll down to **Meetings**.
-2. Click **Meetings** next to a board, for example **Township Council**.
-3. You'll see a table of meetings, newest first. Click the meeting name in the **Meeting** column to open its transcript. The **YouTube** column opens the original video.
+2. Click **Open** next to a board, for example **Township Council**.
+3. You'll see a table of meetings, newest first. For each meeting, **Transcript** opens what was said, **Official records** opens the township's minutes (and other documents, when there are any), and **YouTube** opens the original video. A blank cell means that record isn't available: no video was posted, or the township hasn't published the minutes yet.
+
+The files themselves are in the `boards` folder: one folder per board, one folder per year inside it, and every record of a meeting side by side, for example `2026-06-23 Council Meeting - Transcript.md` and `2026-06-23 Council Meeting - Minutes.md`.
 
 To get back, use your browser's Back button, or click the library's name at the top of the page.
 
@@ -34,7 +39,6 @@ What the labels mean:
 | `Public speaker 2 (name not stated)` | A resident who didn't give a name. The number counts unnamed speakers within that meeting only. |
 | `(guest)` / `(honoree)` | A presenter, an applicant's attorney or expert, or someone being recognised |
 | `Unidentified` | A few words that couldn't be matched to anyone, such as "Second." |
-| `Speaker 7` | Not yet named. This only appears in meetings marked *Draft*. |
 
 ## 3. Search
 
@@ -42,10 +46,10 @@ What the labels mean:
 - **Across every meeting:** use the search box at the top of GitHub and choose **"In this repository"**. GitHub only lets you search after you sign in, but a free account is enough: click **Sign up** at the top right.
 - **Names are sometimes misheard.** If a search finds nothing, try a shorter piece of the name, such as `Joknow` instead of `Joknowitz`. Also try known misspellings, which are listed in [config/aliases.md](config/aliases.md).
 
-## 4. Download transcripts
+## 4. Download meetings
 
 - **One meeting:** open the transcript, then click the **download** button. It's a small arrow icon at the top right of the text, next to **Raw**. You get a plain text file (`.md`) that opens in any text editor or word processor.
-- **Everything:** on the front page, click the green **Code** button → **Download ZIP**. It's about 30 MB. The transcripts are in the `transcripts` folder inside it, in one folder per board.
+- **Everything:** on the front page, click the green **Code** button → **Download ZIP**. It's about 30 MB. Everything is in the `boards` folder inside it: one folder per board, then one per year.
 
 ## 5. Ask an AI about the meetings
 
@@ -67,13 +71,13 @@ Claude can read this library directly from GitHub, so there's nothing to downloa
 
 **In any chat (all plans, including Free)**
 1. Click **+** at the lower left of the message box → **Add from GitHub**.
-2. Paste the library's address, `https://github.com/SteveCalogera/old-bridge-council-transcripts`, and click **Add repository**.
+2. Paste the library's address, `https://github.com/SteveCalogera/old-bridge-public-meetings`, and click **Add repository**.
 3. Ask your question. Claude opens the transcripts it needs.
 
 **In a Project (paid plans: Pro, Max, Team), for a lasting research workspace.** A Project keeps the transcripts loaded for every chat inside it.
 1. Click **Projects → New project** and give it a name, for example "Old Bridge Planning Board".
 2. In **Project knowledge**, click **+** → **GitHub**, and paste the library's address.
-3. Open the `transcripts` folder and tick the board, the year or the meetings you want. Then click **Add files**.
+3. Open the `boards` folder and tick the board, the year or the meetings you want. Then click **Add files**.
 4. Watch the capacity meter in Project knowledge. If it's full, choose fewer meetings, such as one year of one board.
 5. **To pick up new meetings later,** click the library in Project knowledge → **Sync now**.
 
@@ -88,7 +92,7 @@ Claude can read this library directly from GitHub, so there's nothing to downloa
 **Advanced: let ChatGPT read the library on GitHub.** ChatGPT only connects to libraries in *your own* GitHub account, so make your own copy first.
 1. Sign in to GitHub, open the library, and click **Fork** (top right) → **Create fork**. You now have your own copy.
 2. In ChatGPT, open **Settings → Plugins** (called **Apps** or **Connectors** in some versions) → **GitHub**, and connect. When GitHub asks which repositories ChatGPT may use, pick your copy.
-3. Ask your question and name the library, for example "In my old-bridge-council-transcripts repository, …". On some plans, GitHub works only in **Deep research** or **Agent mode**, not in ordinary chat.
+3. Ask your question and name the library, for example "In my old-bridge-public-meetings repository, …". On some plans, GitHub works only in **Deep research** or **Agent mode**, not in ordinary chat.
 4. **To pick up new meetings later,** open your copy on GitHub and click **Sync fork → Update branch**.
 
 ### ChatGPT or Claude, free accounts: attach a few meetings
@@ -114,7 +118,7 @@ These transcripts were made automatically: a computer transcribed the speech and
 
 - **Check every quote against the video** by clicking its timestamp before you use it.
 - **Check names, numbers and votes extra carefully.** Short "Yes" votes in a roll call are often credited to the clerk, because they're too short to tell apart by voice.
-- **Official outcomes are in the township's minutes and resolutions** on oldbridge.com.
+- **Official outcomes are in the township's minutes and resolutions.** Where the library has a meeting's minutes, they're linked from the board's table and from the top of the transcript. The minutes were mostly scanned and read by a computer, so check names and numbers against the original page: each page heading in the minutes links to it.
 - Occasionally two people who spoke back to back are merged under one name. The video settles it.
 
 ## Questions or corrections

@@ -16,7 +16,7 @@ Steve says a board and a time frame ("do the Zoning Board for 2025", "add the Li
 
 - Run `.venv/bin/python -I scripts/select_meetings.py <board> <from> <to> --plan`.
   - Dates can be `2025`, `2025-03`, `2025-03-15` or `now`.
-  - For "catch up", use the day after the newest meeting already in `transcripts/<folder>/`, through `now`.
+  - For "catch up", use the day after the newest meeting already in `boards/<folder>/` (see its README), through `now`.
 - Meetings already transcribed are skipped automatically later.
 - Tell Steve:
   - how many meetings and hours of video;
@@ -56,11 +56,12 @@ Steve says a board and a time frame ("do the Zoning Board for 2025", "add the Li
 ## 5. Publish
 
 1. Run `.venv/bin/python -I scripts/publish.py`. It:
-   - files transcripts by board in `transcripts/<folder>/`;
+   - files transcripts by board and year in `boards/<folder>/<year>/`, beside that meeting's official records, and links them to each other;
+   - leaves out meetings that still have "Speaker N" labels (it lists them), so only named meetings are published;
    - links every timestamp to the YouTube moment;
    - rebuilds the meeting tables;
    - rebuilds the application index for Planning and Zoning.
-2. Commit only this run's files: the meeting folders, `transcripts/`, `README.md`, `config/` and `docs/`. Never commit unrelated work in progress.
+2. Commit only this run's files: the meeting folders, `boards/`, `README.md`, `config/` and `docs/`. Never commit unrelated work in progress.
 3. Write a plain message, then `git push`. The repository is public: commit with the repo's configured no-reply email, and never commit logs, local Mac paths or anything outside this run's files.
 4. Run `.venv/bin/python -I scripts/export_notebooklm.py` to refresh the NotebookLM files in `exports/` (not committed), and offer Steve the new ones.
 

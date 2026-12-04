@@ -82,6 +82,6 @@ The whole process, including naming and publishing, is in [process.md](process.m
 .venv/bin/python scripts/publish.py
 ```
 
-Rebuilds `transcripts/<board>/` (one dated file per meeting, timestamps linked to YouTube), each board's meeting list,
+Rebuilds the transcripts in `boards/<board>/<year>/` (one dated file per meeting, timestamps linked to YouTube, next to the meeting's minutes and other official records from `scripts/records.py`), each board's meeting list,
 the Planning and Zoning application indexes (`applications.md`, built from application numbers mentioned in the transcripts), and the board overview in `README.md`.
 Run it after any new meeting or name change, then commit and push.

@@ -13,7 +13,7 @@ batch.log
 meetings/*/work/audio.wav
 meetings/*/clips/
 
-# Same text as transcripts/, which adds the video links
+# Same text as the transcripts in boards/, which add the video links
 meetings/*/* - Transcript.md
 
 .DS_Store
@@ -24,3 +24,7 @@ exports/
 # Steve's own research write-ups: kept on the Mac, not published
 reports/
 research_notes/
+
+# Original township PDFs: kept on the Mac; the library stores their text and links to the township copy
+pdfs/
+bin/
