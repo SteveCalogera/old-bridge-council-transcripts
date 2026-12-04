@@ -1,0 +1,4212 @@
+1
+00:00:00,000 --> 00:00:29,980
+ Thank you.
+
+2
+00:00:30,000 --> 00:00:59,980
+ Thank you.
+
+3
+00:01:00,000 --> 00:01:29,980
+ Thank you.
+
+4
+00:01:30,000 --> 00:01:59,980
+ Thank you.
+
+5
+00:02:00,000 --> 00:02:29,980
+ Thank you.
+
+6
+00:02:30,000 --> 00:02:59,980
+ Thank you.
+
+7
+00:03:00,000 --> 00:03:29,980
+ Thank you.
+
+8
+00:03:30,000 --> 00:03:59,980
+ Thank you.
+
+9
+00:04:00,000 --> 00:04:29,980
+ Thank you.
+
+10
+00:04:30,000 --> 00:04:59,980
+ Thank you.
+
+11
+00:05:00,000 --> 00:05:22,140
+ I'd like to start the meeting, if everybody would please rise.
+
+12
+00:05:22,140 --> 00:05:28,800
+ I pledge allegiance to the flag of the United States of America, and to the Republic of
+
+13
+00:05:28,800 --> 00:05:34,780
+ for which it stands, one nation, only God, indivisible, with liberty and justice for all.
+
+14
+00:05:35,300 --> 00:05:36,240
+ Please be seated.
+
+15
+00:05:37,500 --> 00:05:38,700
+ Good evening, everyone.
+
+16
+00:05:38,980 --> 00:05:44,600
+ Welcome to Township of Old Bridge Zoning Board of Adjustment Special Meeting, June 29, 2026.
+
+17
+00:05:45,560 --> 00:05:48,740
+ Adequate notice of this meeting of the Old Bridge Township Zoning Board of Adjustment
+
+18
+00:05:48,740 --> 00:05:53,080
+ has been provided in accordance with the Open Public Meetings Act at least 48 hours
+
+19
+00:05:53,080 --> 00:05:57,000
+ prior to the commencement of this meeting by primarily posting in the municipal complex,
+
+20
+00:05:57,100 --> 00:05:58,640
+ giving the time, the date, the location,
+
+21
+00:05:58,640 --> 00:06:00,920
+ the agenda of this meeting.
+
+22
+00:06:00,920 --> 00:06:02,860
+ Mailing such announcement at Home News and Tribune,
+
+23
+00:06:02,860 --> 00:06:04,560
+ filing a copy of such announcement
+
+24
+00:06:04,560 --> 00:06:06,700
+ with the municipal clerk and posting this agenda
+
+25
+00:06:06,700 --> 00:06:08,500
+ on the municipal website.
+
+26
+00:06:08,500 --> 00:06:10,260
+ May we have a roll call, Ms. Percelli.
+
+27
+00:06:10,260 --> 00:06:11,200
+ - Certainly.
+
+28
+00:06:11,200 --> 00:06:12,560
+ Ms. Andrews?
+
+29
+00:06:12,560 --> 00:06:13,680
+ - Present.
+
+30
+00:06:13,680 --> 00:06:14,600
+ - Ms. Gomez?
+
+31
+00:06:15,720 --> 00:06:16,800
+ Absent.
+
+32
+00:06:16,800 --> 00:06:17,740
+ Mr. Izzo?
+
+33
+00:06:18,980 --> 00:06:19,840
+ Absent.
+
+34
+00:06:19,840 --> 00:06:20,780
+ Mr. Scogno?
+
+35
+00:06:20,780 --> 00:06:21,620
+ - Here.
+
+36
+00:06:21,620 --> 00:06:22,460
+ - Ms. Spinelli?
+
+37
+00:06:22,460 --> 00:06:23,300
+ - Here.
+
+38
+00:06:23,300 --> 00:06:24,140
+ - Mr. Singh?
+
+39
+00:06:24,140 --> 00:06:24,980
+ - Here.
+
+40
+00:06:24,980 --> 00:06:25,980
+ - Ms. Fernbach?
+
+41
+00:06:25,980 --> 00:06:26,760
+ - Here.
+
+42
+00:06:26,760 --> 00:06:34,400
+ Mr. Varga? Here. Mr. Darje? Present. Mr. Van Burnham? Here. Welcome everyone, welcome
+
+43
+00:06:34,400 --> 00:06:39,280
+ board. Thanks for everybody coming to a special meeting. I know many of us had
+
+44
+00:06:39,280 --> 00:06:43,000
+ other issues but I want to thank everybody for being here. Council tonight of
+
+45
+00:06:43,000 --> 00:06:48,520
+ course Pat Varga to my right and your left. We're gonna obviously we only have
+
+46
+00:06:48,520 --> 00:06:52,200
+ this one application this evening. I would ask at this point would you swear
+
+47
+00:06:52,200 --> 00:07:02,720
+ in the professionals. Mr. Varga. You just state your name, gentlemen. Rakesh Darji with
+
+48
+00:07:02,720 --> 00:07:07,920
+ environmental resolutions. Patrick Van Burnham with environmental resolutions.
+
+49
+00:07:07,920 --> 00:07:15,320
+ Thank you both. This meeting is being simultaneously sent out over cable TV channel 15 here in
+
+50
+00:07:15,320 --> 00:07:21,920
+ the township as well as YouTube live. If you're watching at home and you ever need to refer
+
+51
+00:07:21,920 --> 00:07:26,020
+ Refer to the meeting, you can find that on YouTube.
+
+52
+00:07:26,020 --> 00:07:27,360
+ Tonight we have one application.
+
+53
+00:07:27,360 --> 00:07:33,760
+ As I said, I'll read it into the record it's 072026Z, NFRA MCC LLC.
+
+54
+00:07:33,760 --> 00:07:37,380
+ This is in the H Zone, the hospital.
+
+55
+00:07:37,380 --> 00:07:44,320
+ Block 17000, lot 28.11, Hospital Plaza Road, and Furry Road.
+
+56
+00:07:44,320 --> 00:07:49,840
+ The applicant is seeking to add a solar array in the existing medical center.
+
+57
+00:07:49,840 --> 00:07:55,320
+ This is going to require a major preliminary final site plan with C and D variances.
+
+58
+00:07:55,320 --> 00:07:57,740
+ Niall O'Brien, Esquire, representing the applicant.
+
+59
+00:07:57,740 --> 00:07:58,740
+ Sir.
+
+60
+00:07:58,740 --> 00:08:02,680
+ NEAL O'Brien, thank you so much.
+
+61
+00:08:02,680 --> 00:08:08,520
+ I apologize, we have it written incorrectly.
+
+62
+00:08:08,520 --> 00:08:10,120
+ No, you have it written correctly.
+
+63
+00:08:10,120 --> 00:08:11,120
+ But it's pronounced Niall?
+
+64
+00:08:11,120 --> 00:08:12,120
+ It sure is.
+
+65
+00:08:12,120 --> 00:08:13,120
+ Okay.
+
+66
+00:08:13,120 --> 00:08:14,120
+ Go ahead, sir.
+
+67
+00:08:14,120 --> 00:08:15,120
+ Thank you, Mr. Chairman.
+
+68
+00:08:15,120 --> 00:08:21,680
+ law firm of Archer and Griner for the applicant and for MCLOC. The applicant is a solar installer,
+
+69
+00:08:21,680 --> 00:08:27,280
+ solar developer, and has partnered with the with Hackensack Meridian Health, the owners of the
+
+70
+00:08:27,280 --> 00:08:33,280
+ Old Bridge Medical Center, to provide solar arrays in certain parking areas associated with that
+
+71
+00:08:33,280 --> 00:08:40,960
+ medical center. The facilities include typical panels, inverters, racking systems, and electrical
+
+72
+00:08:40,960 --> 00:08:47,080
+ interconnections they consist of long span canopy carport structures over those parking
+
+73
+00:08:47,080 --> 00:08:52,540
+ areas so as you'll hear they make use of the existing impervious coverage rather than going
+
+74
+00:08:52,540 --> 00:08:58,900
+ into a farm field or taking up otherwise undisturbed land there's no expansion of the building footprint
+
+75
+00:08:58,900 --> 00:09:06,160
+ very little additional impervious coverage and no changes to circulation parking or on-site
+
+76
+00:09:06,160 --> 00:09:10,400
+ operations. There are of course several different kinds of solar projects
+
+77
+00:09:10,400 --> 00:09:14,620
+ happening in New Jersey right now. Some of them are in farm fields as you've
+
+78
+00:09:14,620 --> 00:09:19,180
+ probably seen. This isn't one of those. Others are called community energy solar
+
+79
+00:09:19,180 --> 00:09:24,100
+ programs which are pursuant to Board of Public Utilities program where the
+
+80
+00:09:24,100 --> 00:09:28,960
+ facilities have to be on car garages or on roofs of very large buildings. They
+
+81
+00:09:28,960 --> 00:09:33,340
+ feed power back into the electrical grid. They're intended to benefit the
+
+82
+00:09:33,340 --> 00:09:38,720
+ electrical grid and electrical consumers. This one is neither. This one is an accessory
+
+83
+00:09:38,720 --> 00:09:44,560
+ use to the existing hospital facility. All of the power generated by these facilities
+
+84
+00:09:44,560 --> 00:09:49,400
+ will feed the hospital, and as you'll hear, they account for almost all of the hospital's
+
+85
+00:09:49,400 --> 00:09:55,040
+ energy demands over the course of a year. For the hospital in particular, you'll hear
+
+86
+00:09:55,040 --> 00:10:00,760
+ in testimony that these facilities will improve energy resiliency, significantly reduce operating
+
+87
+00:10:00,760 --> 00:10:06,960
+ costs by reducing electrical bills and also advance community-wide sustainability goals
+
+88
+00:10:06,960 --> 00:10:12,060
+ by using clean energy rather than energy from fossil fuels.
+
+89
+00:10:12,060 --> 00:10:15,460
+ Your ordinance is silent with respect to solar facilities.
+
+90
+00:10:15,460 --> 00:10:20,000
+ So of course we must take the position, as your professionals did, that they are not permitted
+
+91
+00:10:20,000 --> 00:10:21,000
+ by ordinance.
+
+92
+00:10:21,000 --> 00:10:25,120
+ For that reason, even though they could be considered logically accessory to this hospital
+
+93
+00:10:25,120 --> 00:10:29,000
+ building hospital use, we're asking you for use variance approval this evening to allow
+
+94
+00:10:29,000 --> 00:10:35,260
+ for those facilities. We're also asking for preliminary and final site plan approval.
+
+95
+00:10:35,260 --> 00:10:41,100
+ And because the solar canopies are located in parking areas and come reasonably close
+
+96
+00:10:41,100 --> 00:10:45,720
+ to the property lines, closer than the building certainly, we're also to the extent necessary
+
+97
+00:10:45,720 --> 00:10:51,140
+ asking for bulk variance approvals from certain setback requirements in your ordinance, again,
+
+98
+00:10:51,140 --> 00:10:56,640
+ for these solar arrays. Mr. Chairman, it's my understanding that the application is being
+
+99
+00:10:56,640 --> 00:11:00,640
+ deemed complete and that we may proceed, am I correct in that understanding?
+
+100
+00:11:00,640 --> 00:11:04,640
+ You are, sir. Thank you. So if I may, I'll call our
+
+101
+00:11:04,640 --> 00:11:08,640
+ first witness who will be our civil engineer, Todd Giddings from Dewberry.
+
+102
+00:11:12,640 --> 00:11:16,640
+ Todd, if you will, the board attorney will swear you in.
+
+103
+00:11:16,640 --> 00:11:20,640
+ Sir, just raise your right hand. You swear or affirm, tell the truth, nothing but the truth.
+
+104
+00:11:20,640 --> 00:11:24,640
+ I help you God. I do. Please state your name and spell your last for the record.
+
+105
+00:11:24,640 --> 00:11:33,600
+ Todd Giddings. My name is Todd Giddings. My last name is G-I-T-T-I-N-G-S. Over to you,
+
+106
+00:11:33,680 --> 00:11:38,940
+ Councillor. Thank you. Todd, you haven't appeared before this board before, correct?
+
+107
+00:11:39,360 --> 00:11:43,760
+ Correct. So if you wouldn't mind, just relay for the board your professional qualifications
+
+108
+00:11:43,760 --> 00:11:48,300
+ that entitle you to give the testimony you're going to give this evening. Sure. I'm a licensed
+
+109
+00:11:48,300 --> 00:11:51,440
+ civil engineer in the state of New Jersey, was licensed, been licensed since
+
+110
+00:11:51,440 --> 00:12:00,040
+ 2004. I testify in front of many boards throughout the state. I graduated from
+
+111
+00:12:00,040 --> 00:12:06,660
+ Drexel University. Your license in New Jersey is in good standing. Thank you. We
+
+112
+00:12:06,660 --> 00:12:10,260
+ certainly are going to accept him for his expertise and we want to thank you.
+
+113
+00:12:10,260 --> 00:12:14,980
+ For those watching at home it's always nice so they understand who's talking.
+
+114
+00:12:14,980 --> 00:12:23,980
+ So, Mr. Giddings, if you could just start by orienting the board to this property to the extent that some of the members might not be familiar with it.
+
+115
+00:12:23,980 --> 00:12:25,980
+ Sure.
+
+116
+00:12:31,980 --> 00:12:32,980
+ Hold it.
+
+117
+00:12:32,980 --> 00:12:34,980
+ You want to try that one?
+
+118
+00:12:34,980 --> 00:12:35,980
+ It did fly.
+
+119
+00:12:35,980 --> 00:12:36,980
+ There it is.
+
+120
+00:12:36,980 --> 00:12:37,980
+ Okay.
+
+121
+00:12:37,980 --> 00:12:42,980
+ So I'll start with just an orientation of the site.
+
+122
+00:12:42,980 --> 00:12:45,620
+ The site is bound by a ferry road to the south.
+
+123
+00:12:46,080 --> 00:12:50,100
+ You have Route 18 to the west.
+
+124
+00:12:51,220 --> 00:12:56,120
+ There is a small right-of-way here that borders the site.
+
+125
+00:12:57,680 --> 00:13:02,320
+ Avalon Way on the east side, which is a private road that actually runs, is within the site.
+
+126
+00:13:02,780 --> 00:13:05,840
+ You have a residential property here and then a larger residential property over here.
+
+127
+00:13:08,140 --> 00:13:14,220
+ immediately i guess we'll call this to the rear of the western um parking lot you have the senior
+
+128
+00:13:14,220 --> 00:13:22,460
+ facility uh living here and to the north is the uh avalon way um residential property
+
+129
+00:13:24,620 --> 00:13:30,780
+ or avalon bay community i'm sorry and council mr giddings is referring to what is actually
+
+130
+00:13:30,780 --> 00:13:37,980
+ sheet c201 it's a our overall site plan with uh aerial overlay we'll refer to that as a1
+
+131
+00:13:37,980 --> 00:13:43,980
+ sounds fair council thank you thank you um todd any environmental constraints on this property
+
+132
+00:13:44,780 --> 00:13:52,300
+ so there are two areas of wetlands within the property um a small isolated patch here
+
+133
+00:13:52,940 --> 00:13:59,020
+ and there's a larger area wetlands that runs in this area here um these have been reviewed by
+
+134
+00:14:00,060 --> 00:14:03,900
+ dep we've had discussions about this project with them and they feel there's no needs for
+
+135
+00:14:03,900 --> 00:14:11,660
+ any additional permitting the um the facilities won't touch the transition areas associated with
+
+136
+00:14:11,660 --> 00:14:16,220
+ those wetlands correct correct so the the current there's currently a 50-foot buffer off of the
+
+137
+00:14:16,220 --> 00:14:25,420
+ wetlands um that actually encroaches into the uh parking lot um it's sort of good to say we think
+
+138
+00:14:25,420 --> 00:14:29,020
+ that may have been that the parking lot may have been built before the wetlands existed and
+
+139
+00:14:29,020 --> 00:14:33,420
+ when the avalon way was constructed and that and that was permitted uh i think that's when these
+
+140
+00:14:33,420 --> 00:14:35,420
+ these wetlands were identified.
+
+141
+00:14:35,420 --> 00:14:40,040
+ So this, again, it's a fully developed medical campus, hospital campus.
+
+142
+00:14:40,040 --> 00:14:41,040
+ Correct.
+
+143
+00:14:41,040 --> 00:14:45,720
+ You have -- what's broken up in the -- I guess they identify as three different buildings.
+
+144
+00:14:45,720 --> 00:14:49,800
+ You have your building one, which is your main hospital.
+
+145
+00:14:49,800 --> 00:14:52,240
+ Building two is your surgical center.
+
+146
+00:14:52,240 --> 00:14:57,980
+ And building three is a combination of different medical offices and other facilities.
+
+147
+00:14:57,980 --> 00:15:05,580
+ For a lot of the property perimeter, there is pretty significant existing vegetative buffering, correct?
+
+148
+00:15:06,260 --> 00:15:06,620
+ Correct.
+
+149
+00:15:07,840 --> 00:15:11,080
+ You can see a row of trees on the other side of Avalon Way.
+
+150
+00:15:12,140 --> 00:15:18,700
+ Quite an extent of trees between Avalon, the way community, and this northern parking lot.
+
+151
+00:15:20,140 --> 00:15:22,760
+ As well as there is some screening on this side as well.
+
+152
+00:15:23,480 --> 00:15:30,120
+ Okay. So in terms of the project itself, and if you need to refer to your other two exhibits, please do so.
+
+153
+00:15:31,060 --> 00:15:31,180
+ Sure.
+
+154
+00:15:33,560 --> 00:15:38,800
+ Just as the application for the site includes, the overall site is comprised of two different lots,
+
+155
+00:15:39,560 --> 00:15:42,940
+ which are shown on this plan we have here.
+
+156
+00:15:44,420 --> 00:15:46,780
+ You have block 2811 and block 2812.
+
+157
+00:15:46,780 --> 00:15:52,200
+ The total area of the site is about 30 acres, just over 30 acres.
+
+158
+00:15:53,480 --> 00:16:07,800
+ The proposed, I guess, improvements that we're looking to as part of the application is for
+
+159
+00:16:07,800 --> 00:16:14,600
+ the installation of a total of 17 solar arrays throughout the two parking lots, the Western
+
+160
+00:16:14,600 --> 00:16:15,600
+ parking lot.
+
+161
+00:16:15,600 --> 00:16:18,240
+ I'm calling this the Western parking lot.
+
+162
+00:16:18,240 --> 00:16:24,800
+ There are 10 carports, the northern or, I guess, rear parking lot to the hospital, there
+
+163
+00:16:24,800 --> 00:16:27,060
+ are additional seven carports.
+
+164
+00:16:27,060 --> 00:16:31,920
+ The minimum clearance for all of the arrays is 14 feet.
+
+165
+00:16:31,920 --> 00:16:36,700
+ The height does vary depending on the size or dimension of the overall carport, but the
+
+166
+00:16:36,700 --> 00:16:41,380
+ range is basically from a high side of 18.5 feet to 20 feet.
+
+167
+00:16:41,380 --> 00:16:47,340
+ Now the 14 feet is the clearance to the underside, the 18.5 and 20-foot dimensions are to the
+
+168
+00:16:47,340 --> 00:16:53,040
+ top of steel. So what additional ground features will
+
+169
+00:16:53,040 --> 00:16:59,340
+ be necessary to bring these into service? So as part of the project, there are two
+
+170
+00:16:59,340 --> 00:17:02,640
+ areas that will have ground-based electrical equipment. You have a small
+
+171
+00:17:02,640 --> 00:17:09,780
+ area here. This will be fenced in. There will be a rack of inverters. Those are
+
+172
+00:17:09,780 --> 00:17:15,360
+ post-mounted. There will also be two small equipment pads. One will be, you know, to
+
+173
+00:17:15,360 --> 00:17:21,360
+ house a transformer and switch gear again that's here you have another similar setup uh right here
+
+174
+00:17:23,040 --> 00:17:26,480
+ and then how will the interconnect with the buildings so
+
+175
+00:17:29,440 --> 00:17:34,000
+ this pad here there's an existing uh switch gear here so the connection will go from this
+
+176
+00:17:34,000 --> 00:17:42,400
+ set of equipment here right right here uh to power the building um so there will be no no changes
+
+177
+00:17:42,400 --> 00:17:46,940
+ here in in circulation parking access parking counts no reduction in parking
+
+178
+00:17:46,940 --> 00:17:53,440
+ supply at least not permanently that is correct that's correct so what variances
+
+179
+00:17:53,440 --> 00:18:01,480
+ are we asking for here so as part of the the project there are as I guess you'll
+
+180
+00:18:01,480 --> 00:18:09,520
+ say earlier a few in addition to the use variance setback variances I guess the
+
+181
+00:18:09,520 --> 00:18:18,400
+ setbacks required for the site are 100 feet. We're asking for variance to allow a 75-foot
+
+182
+00:18:18,400 --> 00:18:28,400
+ front yard setback here and also 25-foot yard setbacks around the side yards and a rear yard
+
+183
+00:18:28,400 --> 00:18:33,520
+ setback of about 26 feet, which is -- the closest point is right here.
+
+184
+00:18:33,520 --> 00:18:38,000
+ MR. And there are some design waivers. Our planner will provide testimony regarding
+
+185
+00:18:38,000 --> 00:18:42,000
+ the variances, there are three design waivers that we're asking for, two that were identified
+
+186
+00:18:42,000 --> 00:18:44,240
+ in Mr. Dargy's letter, correct?
+
+187
+00:18:44,240 --> 00:18:47,320
+ Correct.
+
+188
+00:18:47,320 --> 00:18:55,040
+ As part of the project, all the trees underneath of these carports and light poles will need
+
+189
+00:18:55,040 --> 00:18:56,040
+ to be removed.
+
+190
+00:18:56,040 --> 00:19:01,080
+ I know the ordinance has a middle and parking area tree requirement.
+
+191
+00:19:01,080 --> 00:19:04,960
+ So by removing the trees, we would need that waiver, and the same is for the light pole
+
+192
+00:19:04,960 --> 00:19:05,960
+ spacing.
+
+193
+00:19:05,960 --> 00:19:10,180
+ And the reason being, of course, that the trees just wouldn't live under the canopies.
+
+194
+00:19:10,420 --> 00:19:10,760
+ Correct.
+
+195
+00:19:11,080 --> 00:19:16,900
+ But the applicant's proposing replacement on-site and contribution to the township's tree fund
+
+196
+00:19:16,900 --> 00:19:20,800
+ as compensation for those trees being removed, correct?
+
+197
+00:19:21,120 --> 00:19:21,760
+ That is correct.
+
+198
+00:19:23,140 --> 00:19:25,420
+ What's the second design waiver we're asking for?
+
+199
+00:19:25,660 --> 00:19:28,560
+ So the other design waiver has to do with the parking stall widths.
+
+200
+00:19:28,960 --> 00:19:31,660
+ The ordinance requires, I believe, a 10-foot width.
+
+201
+00:19:34,140 --> 00:19:39,700
+ The existing parking in the west is primarily 9 feet wide now the northern parking lot is 10
+
+202
+00:19:41,380 --> 00:19:46,460
+ The waiver that we require is due to the placement of the columns within the parking lot
+
+203
+00:19:47,460 --> 00:19:51,640
+ In some cases there is a three-foot diameter concrete pier that will
+
+204
+00:19:52,260 --> 00:19:58,660
+ Be placed in the parking areas which will obviously impede or reduce that effective width of those parking lots of parking spaces
+
+205
+00:19:59,520 --> 00:20:02,380
+ And there's various the worst case is seven and a half feet
+
+206
+00:20:02,580 --> 00:20:06,800
+ There are cases where it's eight and a half feet in some cases where it's even only nine and a half feet depending on the
+
+207
+00:20:07,320 --> 00:20:13,140
+ Configuration that's certainly not all of the parking spaces. It's just a few of them where it's necessary to put up
+
+208
+00:20:13,740 --> 00:20:16,540
+ Up here in a piling to hold up the solar arrays
+
+209
+00:20:17,820 --> 00:20:19,020
+ Correct
+
+210
+00:20:19,020 --> 00:20:24,200
+ What's the third design waiver that we're asking for regarding the lighting standards so?
+
+211
+00:20:26,160 --> 00:20:28,440
+ The removal so the ordinance requires
+
+212
+00:20:29,080 --> 00:20:31,080
+ lighting standards to be
+
+213
+00:20:31,140 --> 00:20:33,140
+ Have a I guess a specific spacing
+
+214
+00:20:35,620 --> 00:20:41,700
+ Since we'll be removing the light poles and replacing it with under canopy lighting that lighting spacing will not adhere to the same
+
+215
+00:20:42,000 --> 00:20:47,140
+ requirement or will not require the same amount of spacing due to the nature of the build down lighting and
+
+216
+00:20:47,880 --> 00:20:51,380
+ And the different intensity of the light versus a pulley. So we're proposing
+
+217
+00:20:53,020 --> 00:20:58,740
+ Under canopy embedded lights downward pointing correct, and those will do what?
+
+218
+00:21:00,240 --> 00:21:06,400
+ The light parking spaces correct, so the under canopy lighting will effectively replace the whole lights
+
+219
+00:21:06,780 --> 00:21:08,780
+ And in most cases will make it actually brighter
+
+220
+00:21:10,020 --> 00:21:16,480
+ Just due to the nature of the down lighting and the canopy and typically with underneath the canopy you typically have require
+
+221
+00:21:17,060 --> 00:21:20,500
+ A brighter heart or a high number of foot candles
+
+222
+00:21:21,060 --> 00:21:27,940
+ Under a structure so they'll light underneath the canopies, but not spill lighting over property lines, correct?
+
+223
+00:21:28,680 --> 00:21:34,840
+ Correct. There will be some spillage of lighting outside, but it's minimal compared to a pole light.
+
+224
+00:21:35,120 --> 00:21:38,620
+ A pole-mounted light that would be 20, 25 feet in height?
+
+225
+00:21:38,740 --> 00:21:39,060
+ Correct.
+
+226
+00:21:39,380 --> 00:21:43,600
+ And these just simply function differently because they're a different kind of light?
+
+227
+00:21:43,860 --> 00:21:44,220
+ Correct.
+
+228
+00:21:46,940 --> 00:21:54,740
+ Explain to board a little bit about drainage on site and whether or not this project will impact stormwater management currently on the site.
+
+229
+00:21:56,100 --> 00:22:02,240
+ So inherently, solar arrays are in the state of New Jersey
+
+230
+00:22:02,240 --> 00:22:05,860
+ considered impervious surface, because the rain,
+
+231
+00:22:05,860 --> 00:22:07,880
+ as it hits the top, actually drains through and still
+
+232
+00:22:07,880 --> 00:22:08,560
+ reaches the ground.
+
+233
+00:22:13,500 --> 00:22:16,120
+ There is a slight increase in impervious surface on the site.
+
+234
+00:22:16,120 --> 00:22:18,200
+ I think we calculated-- or in the application,
+
+235
+00:22:18,200 --> 00:22:22,560
+ I think it's 0.2%, which is just over 2,000 square feet.
+
+236
+00:22:22,560 --> 00:22:28,780
+ That is composed of the foundations for the canopies that are in landscape areas.
+
+237
+00:22:29,420 --> 00:22:35,840
+ Obviously, some of the columns are in park lot, but also some actually are extended to landscaped islands on the ends.
+
+238
+00:22:36,880 --> 00:22:40,760
+ The other areas that are additional impervious would be the equipment pads.
+
+239
+00:22:41,460 --> 00:22:46,560
+ I've recalculated those, actually, looked at it, and the 2,000 is significantly higher than what it actually is.
+
+240
+00:22:46,640 --> 00:22:48,160
+ It's probably less than half of that in reality.
+
+241
+00:22:48,920 --> 00:22:52,080
+ So we're actually adding less than 1,000 square feet of impervious to the site.
+
+242
+00:22:52,560 --> 00:23:00,840
+ The underground conduit banks, are you confident there will be no conflicts with existing utilities,
+
+243
+00:23:00,840 --> 00:23:01,840
+ existing easements?
+
+244
+00:23:01,840 --> 00:23:02,840
+ MR.
+
+245
+00:23:02,840 --> 00:23:03,840
+ We are.
+
+246
+00:23:03,840 --> 00:23:09,380
+ We've ran, you know, an analysis or, you know, utility conflict review early on.
+
+247
+00:23:09,380 --> 00:23:10,380
+ So we've worked around those.
+
+248
+00:23:10,380 --> 00:23:16,560
+ And if you do encounter things in the field, the conduits have the ability to move essentially
+
+249
+00:23:16,560 --> 00:23:17,560
+ up or down or left or right.
+
+250
+00:23:17,560 --> 00:23:19,800
+ You do have some flexibility in those runs.
+
+251
+00:23:19,800 --> 00:23:23,120
+ So you can't avoid any kind of potential conflicts.
+
+252
+00:23:23,120 --> 00:23:29,680
+ And in terms of the build-out of this property over time, the DEP stormwater management rules
+
+253
+00:23:29,680 --> 00:23:35,140
+ require, do they not, that if you have a cumulative increase in impervious over time, you have
+
+254
+00:23:35,140 --> 00:23:36,540
+ to implement stormwater.
+
+255
+00:23:36,540 --> 00:23:38,240
+ How does that break down for this site?
+
+256
+00:23:38,240 --> 00:23:39,240
+ Correct.
+
+257
+00:23:39,240 --> 00:23:45,100
+ So I went back and reviewed some of the historic, I guess, development of the site just to see
+
+258
+00:23:45,100 --> 00:23:54,520
+ where how things developed since 2004 regulations or that you said timeline starts.
+
+259
+00:23:54,520 --> 00:24:05,540
+ The I guess western parking lot lost it again was constructed around 2012-2013, it was open
+
+260
+00:24:05,540 --> 00:24:08,340
+ in 2013 based on aerial photography.
+
+261
+00:24:08,340 --> 00:24:13,380
+ At that time there were stormwater management was installed, you have basin here and a basin
+
+262
+00:24:13,380 --> 00:24:14,380
+ here.
+
+263
+00:24:14,380 --> 00:24:19,320
+ this basin was somewhat functional but it looks like it may have been upgraded as part
+
+264
+00:24:19,320 --> 00:24:21,200
+ of that overall system.
+
+265
+00:24:21,200 --> 00:24:30,900
+ So it appears that stormwater management was in place for that development.
+
+266
+00:24:30,900 --> 00:24:34,560
+ There's also recently some work done on, I guess, building two over here.
+
+267
+00:24:34,560 --> 00:24:40,380
+ There was a concourse addition and emergency department project that my company actually
+
+268
+00:24:40,380 --> 00:24:41,380
+ was involved in.
+
+269
+00:24:41,380 --> 00:24:46,080
+ And at that time, they actually reviewed stormwater, and there was actually an operation maintenance
+
+270
+00:24:46,080 --> 00:24:49,760
+ plan for stormwater put in place, so we know once again that the stormwater was reviewed
+
+271
+00:24:49,760 --> 00:24:57,260
+ at that time, and that was in 20 -- I think that -- the operations manual was recorded
+
+272
+00:24:57,260 --> 00:24:58,260
+ in 2018.
+
+273
+00:24:58,260 --> 00:24:59,260
+ MR.
+
+274
+00:24:59,260 --> 00:25:04,040
+ And the rest of the site was constructed prior to 2004, correct?
+
+275
+00:25:04,040 --> 00:25:05,040
+ MR.
+
+276
+00:25:05,040 --> 00:25:06,040
+ That is correct.
+
+277
+00:25:06,040 --> 00:25:07,040
+ MR.
+
+278
+00:25:07,040 --> 00:25:08,920
+ So we don't have the cumulative increase here, even though it's very, very marginal
+
+279
+00:25:08,920 --> 00:25:13,060
+ associated with this project, we don't have the cumulative increase here that would warrant
+
+280
+00:25:13,060 --> 00:25:15,540
+ stormwater management measures for this project.
+
+281
+00:25:15,540 --> 00:25:16,540
+ MR.
+
+282
+00:25:16,540 --> 00:25:17,540
+ Correct.
+
+283
+00:25:17,540 --> 00:25:18,540
+ MR.
+
+284
+00:25:18,540 --> 00:25:20,320
+ Mr. Chairman, any questions for Mr. Giddings?
+
+285
+00:25:20,320 --> 00:25:21,320
+ MR.
+
+286
+00:25:21,320 --> 00:25:22,320
+ Mr. Dargy.
+
+287
+00:25:22,320 --> 00:25:23,320
+ MR.
+
+288
+00:25:23,320 --> 00:25:26,820
+ I don't have any questions about the testimony Mr. Giddings gave.
+
+289
+00:25:26,820 --> 00:25:32,000
+ Actually, you know, just -- there is a question, I guess, regarding the parking spots.
+
+290
+00:25:32,000 --> 00:25:36,580
+ I know we talked about the width would be reduced to 7.5 for a few.
+
+291
+00:25:36,580 --> 00:25:41,340
+ Is there any opportunity for shifting the canopies at all, or may not the canopies or
+
+292
+00:25:41,340 --> 00:25:45,940
+ at least the footings, towards the head of the stalls, because our concern really was
+
+293
+00:25:45,940 --> 00:25:52,020
+ more that the footings were located near the middle or the central portion of the parking
+
+294
+00:25:52,020 --> 00:25:54,680
+ stalls where you had the door swings, right?
+
+295
+00:25:54,680 --> 00:25:55,980
+ That's really the concern.
+
+296
+00:25:55,980 --> 00:26:00,340
+ I think the seven and a half feet, or I'm sorry, yeah, seven and a half to nine and a
+
+297
+00:26:00,340 --> 00:26:05,980
+ half feet wouldn't be a concern if it was closer to the front of the stalls where really
+
+298
+00:26:05,980 --> 00:26:13,420
+ you're just you know heading into the stall and it doesn't impact door swing so excuse me a second
+
+299
+00:26:16,140 --> 00:26:16,380
+ so
+
+300
+00:26:20,060 --> 00:26:26,060
+ there are two types of uh footings that we're looking at there's the exposed three foot diameter
+
+301
+00:26:26,060 --> 00:26:32,060
+ concrete pillar with a column on top we're also proposing a flush mount pillar which will be at
+
+302
+00:26:32,060 --> 00:26:39,360
+ grade level. In that case, you will have a base plate, which is a basically 20 inch by
+
+303
+00:26:39,360 --> 00:26:44,960
+ 22 inch steel. Maybe, you know, with grouting, it will be about two inches high. So that
+
+304
+00:26:44,960 --> 00:26:51,580
+ will have minimum impact on that space. But what actually in those cases will be the,
+
+305
+00:26:51,580 --> 00:26:57,380
+ I guess, the driver of the effective width is the steel column. In that case, I'm just
+
+306
+00:26:57,380 --> 00:27:02,060
+ looking for my I had a whole breakdown of all the parking spaces I'll give you
+
+307
+00:27:02,060 --> 00:27:07,460
+ that dimension of the so the steel comm itself is only at 10 inches wide okay by
+
+308
+00:27:07,460 --> 00:27:11,900
+ 12 inches deep so in those cases you're only actually losing five inches out of
+
+309
+00:27:11,900 --> 00:27:19,340
+ the space for one side so anywhere where there's significance you know I guess an
+
+310
+00:27:19,340 --> 00:27:28,080
+ offset from the curb. We have shown the flush mount columns. In those cases, your effective
+
+311
+00:27:28,080 --> 00:27:32,340
+ width is not necessarily 7 1/2 feet. I can give you a breakdown.
+
+312
+00:27:32,340 --> 00:27:35,620
+ It'll be basically 9 minus 5 inches.
+
+313
+00:27:35,620 --> 00:27:41,840
+ Correct. So in the case where the spaces are only 9 feet wide, it's closer to 8 1/2.
+
+314
+00:27:41,840 --> 00:27:43,840
+ And if it's 10 1/2, it's actually 9 1/2.
+
+315
+00:27:43,840 --> 00:27:47,240
+ So is the answer to Mr. Darjean's question, yes, if we can look at these?
+
+316
+00:27:49,660 --> 00:27:56,720
+ So we can look at them to see if we can make more of them to flush footings, and then...
+
+317
+00:27:56,720 --> 00:27:58,440
+ We'll give you some testimony in that, Rekesh.
+
+318
+00:27:58,660 --> 00:27:59,420
+ Okay, great.
+
+319
+00:28:00,920 --> 00:28:02,080
+ Anything else, Mr. Darjean?
+
+320
+00:28:02,360 --> 00:28:03,940
+ I don't have anything at this time, Mr. Chairman.
+
+321
+00:28:04,100 --> 00:28:05,260
+ Okay, Mr. Van Bergen?
+
+322
+00:28:05,260 --> 00:28:07,300
+ I just have one question, too.
+
+323
+00:28:08,100 --> 00:28:12,620
+ Regarding the ground-mounted equipment, the inverters,
+
+324
+00:28:12,940 --> 00:28:19,460
+ Has there been conversations with the fire marshal in terms of their location, specifically
+
+325
+00:28:19,460 --> 00:28:22,120
+ with regard to fire suppression?
+
+326
+00:28:22,120 --> 00:28:25,900
+ We had a meeting with the fire official today, and we'll give you some testimony regarding
+
+327
+00:28:25,900 --> 00:28:26,900
+ that meeting, too.
+
+328
+00:28:26,900 --> 00:28:27,900
+ Okay.
+
+329
+00:28:27,900 --> 00:28:28,900
+ Thank you.
+
+330
+00:28:28,900 --> 00:28:29,900
+ Thank you.
+
+331
+00:28:29,900 --> 00:28:30,900
+ I have no further questions, Mr. Chairman.
+
+332
+00:28:30,900 --> 00:28:31,900
+ Thank you, Mr. Chairman.
+
+333
+00:28:31,900 --> 00:28:32,900
+ I'll start on my left, going down.
+
+334
+00:28:32,900 --> 00:28:33,900
+ Ms. Franbeck?
+
+335
+00:28:33,900 --> 00:28:34,900
+ No.
+
+336
+00:28:34,900 --> 00:28:35,900
+ Mr. Singh?
+
+337
+00:28:35,900 --> 00:28:36,900
+ No.
+
+338
+00:28:36,900 --> 00:28:37,900
+ Ms. Spinelli?
+
+339
+00:28:37,900 --> 00:28:38,900
+ I actually have a question.
+
+340
+00:28:38,900 --> 00:28:52,000
+ Thinking at this, am I thinking correctly the whole entire parking lot is going to be under these panels, besides maybe that one little section in front of the building?
+
+341
+00:28:52,780 --> 00:28:54,820
+ That pink area, are they all panels?
+
+342
+00:28:55,240 --> 00:29:07,780
+ So is all the spots basically underneath these, you're doing the whole entire parking lot, I guess is what I'm saying, with the exception of just that strip by the one building and then the circle.
+
+343
+00:29:07,780 --> 00:29:13,700
+ there's two areas there yeah yeah okay yes like having your own little garage when you pull into
+
+344
+00:29:13,700 --> 00:29:23,940
+ work it's like an open air deck without the deck mr scogner no questions mrs andrews yeah i was
+
+345
+00:29:23,940 --> 00:29:30,580
+ just concerned about how many uh seven and a half um fleet parking spaces that will be because most
+
+346
+00:29:30,580 --> 00:29:36,020
+ of the cars if you go down and you look at it they're quite large many of them are very large
+
+347
+00:29:36,020 --> 00:29:41,480
+ SUVs and I just can't see how you can open your door correctly, especially if you're
+
+348
+00:29:41,480 --> 00:29:47,320
+ letting someone out in front of the hospital.
+
+349
+00:29:47,320 --> 00:29:56,740
+ So when we talk about 7 1/2 feet, we're looking at a specific point within the parking space.
+
+350
+00:29:56,740 --> 00:30:02,000
+ In many cases, that 7 1/2 feet is between -- it varies, it can be 2 1/2 to 3 1/2, sometimes
+
+351
+00:30:02,000 --> 00:30:04,660
+ even four and a half feet from the head.
+
+352
+00:30:04,660 --> 00:30:07,220
+ So in most of those cases, you're not actually,
+
+353
+00:30:07,220 --> 00:30:10,120
+ you're still, your door is still not quite there.
+
+354
+00:30:10,120 --> 00:30:12,360
+ So your door swing can still happen.
+
+355
+00:30:12,360 --> 00:30:15,240
+ Again, we can look at trying to minimize that
+
+356
+00:30:15,240 --> 00:30:19,580
+ if there are specific locations that are of concern.
+
+357
+00:30:20,660 --> 00:30:23,100
+ I know that we've talked about with the team
+
+358
+00:30:25,200 --> 00:30:29,440
+ providing bumpers in those areas.
+
+359
+00:30:29,440 --> 00:30:31,280
+ So you don't just have steel on steel door.
+
+360
+00:30:31,280 --> 00:30:35,700
+ There will be bumpers or some kind of protective coating in those areas to help.
+
+361
+00:30:35,700 --> 00:30:44,500
+ I think we did just agree to work with Mr. Gardner to eliminate those.
+
+362
+00:30:44,500 --> 00:30:52,120
+ The lighting, you said, it's probably going to help those that live over in Avalon.
+
+363
+00:30:52,120 --> 00:30:53,460
+ It won't spill as much, right?
+
+364
+00:30:53,460 --> 00:30:54,460
+ Correct.
+
+365
+00:30:54,460 --> 00:30:55,460
+ And you won't see the brightness.
+
+366
+00:30:55,460 --> 00:30:57,460
+ Which they probably see now.
+
+367
+00:30:57,460 --> 00:30:59,860
+ won't you shouldn't you'll see the brightness underneath but you won't see
+
+368
+00:30:59,860 --> 00:31:04,480
+ that that floating late in the air correct I've seen this something like
+
+369
+00:31:04,480 --> 00:31:09,340
+ this and maybe you've done it and I'm curious if that's the same setup where
+
+370
+00:31:09,340 --> 00:31:14,920
+ Rutgers the Athletic Center is their entire parking lot and adjoining parking
+
+371
+00:31:14,920 --> 00:31:20,800
+ lots will have these arrays is this a similar to what we're seeing here I'm
+
+372
+00:31:20,800 --> 00:31:25,240
+ not familiar that specific project but I I've worked on many of these corporate
+
+373
+00:31:25,240 --> 00:31:29,200
+ projects and they're all generally the same with the changes the height the
+
+374
+00:31:29,200 --> 00:31:34,840
+ angles but in generally they behave in the same fashion. Okay thank you. Counselor
+
+375
+00:31:34,840 --> 00:31:42,160
+ you have anything? Nothing from me Mr. Chairman. Thank you. I'll call Keith Coast from HMH
+
+376
+00:31:42,160 --> 00:31:51,760
+ who is here on behalf of the hospital itself. All right sir before you begin
+
+377
+00:31:51,760 --> 00:31:54,860
+ please raise your right hand. You swear or affirm, tell the truth, nothing but the
+
+378
+00:31:54,860 --> 00:31:58,680
+ truth to help you God. I do. Please state your name and spell your last for the record. My name
+
+379
+00:31:58,680 --> 00:32:05,680
+ is Keith Cost and my last name is KOST. Over to you Councillor. Thank you Councillor. So have a seat
+
+380
+00:32:05,680 --> 00:32:12,080
+ um describe this facility and you're here for the applicant you're not testifying as an expert we
+
+381
+00:32:12,080 --> 00:32:16,760
+ don't need your your numerous qualifications but um just describe this facility from a
+
+382
+00:32:16,760 --> 00:32:23,960
+ institutional perspective. Yeah absolutely so Old Bridge Medical Center is a 113 bed community
+
+383
+00:32:23,960 --> 00:32:31,400
+ Hospital. It has roughly 5,000 physicians and specialists and provides surgical and pediatric
+
+384
+00:32:31,400 --> 00:32:36,920
+ and general care. It is one of the township's essential community institutions and a major
+
+385
+00:32:36,920 --> 00:32:44,120
+ local employer. Its role as a community health care provider makes maintaining uninterruptible
+
+386
+00:32:44,120 --> 00:32:50,360
+ operations essential to both the public health and community well-being. So in the design of this
+
+387
+00:32:50,360 --> 00:32:58,680
+ project um the applicant here is clearly trying to to implement a solar project that benefits the
+
+388
+00:32:58,680 --> 00:33:05,400
+ hospital but for the administration your focus is very much on maintaining quality and continuity of
+
+389
+00:33:05,400 --> 00:33:11,960
+ care access to the facility in terms of numbers of parking spaces and minimizing interruptions to
+
+390
+00:33:11,960 --> 00:33:16,760
+ facilities during construction is that correct yeah that's absolutely correct so when we looked
+
+391
+00:33:16,760 --> 00:33:22,040
+ at this I want to say we looked at this 10 or 15 different ways to really make it functionally the
+
+392
+00:33:22,040 --> 00:33:27,240
+ best for the hospital and best for the patients coming in and out so from that we worked with the
+
+393
+00:33:27,240 --> 00:33:33,000
+ hospital staff and developed a parking plan to offset the staff that visits the hospital
+
+394
+00:33:33,000 --> 00:33:38,120
+ to park 2.8 miles down the road so they'll be offset and shuttled back and forth to work
+
+395
+00:33:38,120 --> 00:33:41,800
+ so there'll be no interruption to the patients and visitors there'll be an interruption to the
+
+396
+00:33:41,800 --> 00:33:45,740
+ the hospital staff, and they'll be shuttled on and off-site.
+
+397
+00:33:45,740 --> 00:33:50,540
+ And in terms of the construction phasing, you've reviewed that with the applicant here,
+
+398
+00:33:50,540 --> 00:33:54,960
+ and you're confident that this project can be implemented in a way that does not interfere
+
+399
+00:33:54,960 --> 00:33:57,040
+ with this facility's primary function?
+
+400
+00:33:57,040 --> 00:33:58,040
+ That's correct.
+
+401
+00:33:58,040 --> 00:34:05,640
+ So we reviewed this, and the approach is to go phase by phase in about six to eight sections,
+
+402
+00:34:05,640 --> 00:34:11,780
+ and everything, once they're done, will be returned back to the hospital in its entirety.
+
+403
+00:34:11,780 --> 00:34:13,560
+ So there'll be no partial work left
+
+404
+00:34:13,560 --> 00:34:15,160
+ to do underneath the canopies.
+
+405
+00:34:15,160 --> 00:34:17,800
+ Once they open up underneath that section,
+
+406
+00:34:17,800 --> 00:34:20,180
+ it'll go back to the hospital and back to normal parking,
+
+407
+00:34:20,180 --> 00:34:24,380
+ so there's no revisiting, redistrict, disruption.
+
+408
+00:34:26,920 --> 00:34:28,380
+ - I talked about cost savings,
+
+409
+00:34:28,380 --> 00:34:30,700
+ and to the extent you're able to disclose,
+
+410
+00:34:30,700 --> 00:34:32,980
+ what's, as you understand it,
+
+411
+00:34:32,980 --> 00:34:37,120
+ is the generating capacity of this project
+
+412
+00:34:37,120 --> 00:34:39,000
+ in comparison to the hospital's needs,
+
+413
+00:34:39,000 --> 00:34:41,480
+ What does it mean to you, to the hospital financially?
+
+414
+00:34:41,780 --> 00:34:42,580
+ How does that all work?
+
+415
+00:34:43,000 --> 00:34:47,140
+ So when it comes to the financials for this project, that's not really my focus.
+
+416
+00:34:47,300 --> 00:34:49,500
+ I don't really care about the money per se.
+
+417
+00:34:49,760 --> 00:34:51,740
+ I'm more focused on the community benefit.
+
+418
+00:34:52,320 --> 00:34:57,680
+ So this is going to offset 2,645 metric tons of carbon a year.
+
+419
+00:34:57,680 --> 00:35:03,240
+ So that's a significant offset from what we would be purchasing from fossil fuel generating plants.
+
+420
+00:35:03,860 --> 00:35:08,440
+ So that's a community benefit in itself where you're going to be breathing fresher, healthier air.
+
+421
+00:35:09,000 --> 00:35:15,100
+ But as a financial benefit that's going to coincide with that, it's roughly a $920,000 a year savings.
+
+422
+00:35:15,100 --> 00:35:20,940
+ We're going to be able to offset roughly 98% of our entire electric usage for this facility.
+
+423
+00:35:21,600 --> 00:35:31,000
+ So over 30 years, roughly $27 million in utility cost savings, stabilizing costs for the facility and therefore to the patients.
+
+424
+00:35:31,200 --> 00:35:31,580
+ Absolutely.
+
+425
+00:35:31,840 --> 00:35:38,620
+ So everything that we can obviously save from the operational perspective is able to be reused and reallocated towards another.
+
+426
+00:35:38,620 --> 00:35:44,440
+ solution or care level. Why were the parking areas chosen for for the solar
+
+427
+00:35:44,440 --> 00:35:48,820
+ facilities? So the parking lot areas we chose we looked initially at the roofs
+
+428
+00:35:48,820 --> 00:35:52,060
+ there wasn't really too much to do on the roofs because there's quite a bit of
+
+429
+00:35:52,060 --> 00:35:56,240
+ equipment that supports the hospital below. We chose those parking lot areas
+
+430
+00:35:56,240 --> 00:36:00,620
+ specifically because they were already developed spaces. They would not create
+
+431
+00:36:00,620 --> 00:36:05,260
+ any significant impact to parking because we will off-site and shuttle the staff
+
+432
+00:36:05,260 --> 00:36:12,860
+ back and forth and it will allow us to build all of this on-site generation without any land
+
+433
+00:36:12,860 --> 00:36:17,580
+ disturbance. So what are some of the additional benefits we talked about covered carports what
+
+434
+00:36:17,580 --> 00:36:22,380
+ are some of the additional benefits here? So some of the additional benefits is it's going to reduce
+
+435
+00:36:22,380 --> 00:36:26,700
+ the snow and maintenance for the parking lots you're obviously going to have less sunlight
+
+436
+00:36:26,700 --> 00:36:31,500
+ beating down on the parking lot less plow trucks salting on the road so the parking lots will last
+
+437
+00:36:31,500 --> 00:36:37,820
+ longer it's also going to act as a covered deck for lack of a better term but a covered carport
+
+438
+00:36:37,820 --> 00:36:42,060
+ where you can park underneath it and the water will shed off to the sides so for the most part
+
+439
+00:36:42,060 --> 00:36:47,660
+ when patients staff whoever is coming in they can park in a pretty safe spot from snow rain and
+
+440
+00:36:47,660 --> 00:36:52,140
+ anything else that can come down walk out walk into the facility both out of the rain and out
+
+441
+00:36:52,140 --> 00:36:58,380
+ of the sun correct um anything else you'd like to tell the board about the project no i would just
+
+442
+00:36:58,380 --> 00:37:03,500
+ like to say thank you for taking your time to be here tonight and I would like to really express
+
+443
+00:37:03,500 --> 00:37:09,820
+ that this is more of a benefit to the community and ourselves to make the environment truly better
+
+444
+00:37:09,820 --> 00:37:16,380
+ for everyone that we serve. It's not so much just to build solar panels to build them and save money.
+
+445
+00:37:16,380 --> 00:37:22,460
+ We really want to do this for all the right reasons. Questions Mr. Chairman? I'll start with
+
+446
+00:37:22,460 --> 00:37:27,840
+ with Mr. Dargy. I don't have any questions, Mr. Chairman. I have no questions either, Mr. Chairman.
+
+447
+00:37:28,840 --> 00:37:33,240
+ So you're an employee of the hospital? I didn't catch what... Yes, sir. I'm the director of energy
+
+448
+00:37:33,240 --> 00:37:38,100
+ for Hackensack Marino. Okay. Thank you. I'll start down on my left from the panel.
+
+449
+00:37:40,320 --> 00:37:47,640
+ How many parking places will you lose? And I didn't catch that. That might be a question. Yeah,
+
+450
+00:37:47,640 --> 00:37:52,980
+ i'm sorry yeah i don't believe there's any loss there's going to be to todd's what he discussed
+
+451
+00:37:52,980 --> 00:37:57,180
+ earlier the column placements but there's not going to be any total loss in parking spaces
+
+452
+00:37:57,180 --> 00:38:04,140
+ okay because it's a difficult place to park for patients yeah we're hoping to improve some of that
+
+453
+00:38:04,140 --> 00:38:09,640
+ with the carport canopies of having the coverage to keep everybody dry when they walk in
+
+454
+00:38:09,640 --> 00:38:16,420
+ Mr. Singh? No I don't. Ms. Spinell? I'm good, thank you.
+
+455
+00:38:16,420 --> 00:38:19,240
+ Mr. Scognail? Maintenance on these items?
+
+456
+00:38:19,240 --> 00:38:24,960
+ So this is part of a 30-year contract. So ENFRA is going to be maintaining these solar
+
+457
+00:38:24,960 --> 00:38:29,700
+ panels in their entirety. They're responsible and guaranteeing the production of the solar,
+
+458
+00:38:29,700 --> 00:38:32,800
+ so they will be maintaining them throughout the whole entire life of the panels.
+
+459
+00:38:32,800 --> 00:38:35,740
+ And what is the maintenance? What do they do?
+
+460
+00:38:35,740 --> 00:38:40,940
+ they will we're going to have an expert but they're going to do um you know general panel
+
+461
+00:38:40,940 --> 00:38:47,020
+ cleaning thinking safety wise yeah they're going to be checking into all that mrs edgers
+
+462
+00:38:49,500 --> 00:38:54,060
+ uh just you said you mentioned a shuttle is that shuttle just during the work that you're going to
+
+463
+00:38:54,060 --> 00:38:59,100
+ be bringing that's correct and you're going to be doing it in phases that's correct we're going to
+
+464
+00:38:59,100 --> 00:39:04,060
+ do it in phases and only the people that will be parking in those phases will be shuttled off and
+
+465
+00:39:04,060 --> 00:39:12,300
+ back and that will just be employees and not the general patients that's correct we prioritize the
+
+466
+00:39:12,300 --> 00:39:19,420
+ patients to stay on site and the employees will be shuttled off thank you nothing for me mr
+
+467
+00:39:19,420 --> 00:39:26,140
+ chairman mr o'brien thank you mr chairman thank you keith so if i could um call um mr cole to
+
+468
+00:39:26,140 --> 00:39:32,380
+ answer some of those operational and maintenance questions who is from um the applicant m for mc llc
+
+469
+00:39:33,580 --> 00:39:34,700
+ Sir, please raise your right hand.
+
+470
+00:39:35,120 --> 00:39:37,380
+ Do you swear or affirm, tell the truth, and nothing about the truth to help you God?
+
+471
+00:39:37,720 --> 00:39:38,540
+ Please state your name.
+
+472
+00:39:38,600 --> 00:39:39,520
+ It's very last for the record.
+
+473
+00:39:39,940 --> 00:39:40,800
+ Brandon Cole.
+
+474
+00:39:41,400 --> 00:39:42,560
+ C-O-L-E.
+
+475
+00:39:43,820 --> 00:39:44,660
+ Over to you, Councillor.
+
+476
+00:39:45,280 --> 00:39:46,060
+ Thank you, Councillor.
+
+477
+00:39:46,860 --> 00:39:50,300
+ Brandon, what's your role at NFRA and your involvement with this project?
+
+478
+00:39:50,300 --> 00:39:55,060
+ I just want to say, again, echoing my team here, thank you so much for this special meeting today.
+
+479
+00:39:55,360 --> 00:39:59,260
+ Know that it was a special commendation, and we're very much appreciative of it.
+
+480
+00:39:59,740 --> 00:40:03,340
+ So I am the representative for the applicant, NFRA.
+
+481
+00:40:03,580 --> 00:40:08,400
+ I'm the project executive for this solar project with HMH.
+
+482
+00:40:08,400 --> 00:40:12,620
+ Infra is an energy as a service provider.
+
+483
+00:40:12,620 --> 00:40:18,640
+ Basically we help fund and finance critical infrastructure replacements.
+
+484
+00:40:18,640 --> 00:40:25,640
+ We maintain existing infrastructure or equipment we put on site, so chillers, boilers, air handling
+
+485
+00:40:25,640 --> 00:40:29,320
+ equipment in critical areas like hospitals.
+
+486
+00:40:29,320 --> 00:40:30,960
+ We are also in the solar industry.
+
+487
+00:40:30,960 --> 00:40:36,960
+ So like they said before, we are a solar provider where we work with the local community trade
+
+488
+00:40:36,960 --> 00:40:43,880
+ partners to design, engineer, and then ultimately build these solar assets.
+
+489
+00:40:43,880 --> 00:40:47,180
+ We have partnered with HMH for multiple hospitals.
+
+490
+00:40:47,180 --> 00:40:53,300
+ This is a key flagship hospital, the Old Bridge site, where we are building this as part of
+
+491
+00:40:53,300 --> 00:40:57,140
+ their 30-year long-term sustainability goals.
+
+492
+00:40:57,140 --> 00:41:04,220
+ We are confident that this will be a major achiever because of how much energy it actually
+
+493
+00:41:04,220 --> 00:41:06,920
+ reduces over time.
+
+494
+00:41:06,920 --> 00:41:13,060
+ So give the board, if you don't mind, an overview of the canopy system itself.
+
+495
+00:41:13,060 --> 00:41:14,060
+ What are we talking about?
+
+496
+00:41:14,060 --> 00:41:15,060
+ Sure.
+
+497
+00:41:15,060 --> 00:41:17,220
+ And a lot of this was already kind of stated, but I'll say it in a different way.
+
+498
+00:41:17,220 --> 00:41:23,280
+ We have two systems, System A and System B. So everything, as Mr. Koss said before, is
+
+499
+00:41:23,280 --> 00:41:27,080
+ on existing ground mounted constructed facilities.
+
+500
+00:41:27,080 --> 00:41:31,980
+ There's no more parking garages we have to build, no more work we have to do to put these
+
+501
+00:41:31,980 --> 00:41:34,180
+ canopies on site.
+
+502
+00:41:34,180 --> 00:41:38,580
+ System A is the north lot, or the lot on the rear of the hospital.
+
+503
+00:41:38,580 --> 00:41:44,440
+ The west lot is system B. Solar, as you all know, is a passive technology, so there's
+
+504
+00:41:44,440 --> 00:41:49,520
+ no really working parts, there's no loud noise or anything like that.
+
+505
+00:41:49,520 --> 00:41:55,780
+ So everything is limited to the structural steel, about 14 feet at its minimum point,
+
+506
+00:41:55,780 --> 00:41:59,800
+ up to 20 feet at its maximum point and height.
+
+507
+00:41:59,800 --> 00:42:06,360
+ The PV modules are installed on top of the structural steel members.
+
+508
+00:42:06,360 --> 00:42:13,160
+ All of the structural steel and the PV modules have been structurally tested, fire tested.
+
+509
+00:42:13,160 --> 00:42:18,920
+ We've done a very thorough feasibility process with several structural vendors as well as
+
+510
+00:42:18,920 --> 00:42:23,280
+ a review process of the manufacturer or the modules themselves.
+
+511
+00:42:23,280 --> 00:42:30,360
+ Additionally, the modules receive sunlight and then produce energy and then we collect
+
+512
+00:42:30,360 --> 00:42:36,900
+ that energy through inverters and electrical switch gear onto the two switch pad equipment
+
+513
+00:42:36,900 --> 00:42:39,380
+ pads that Mr. Giddings previously stated.
+
+514
+00:42:39,380 --> 00:42:44,160
+ So System B has its own equipment pad and System A has its own equipment pad.
+
+515
+00:42:44,160 --> 00:42:51,400
+ Again, they are self-contained in a fenced-in area, won't allow anyone on site or inside
+
+516
+00:42:51,400 --> 00:42:56,780
+ the fenced-in area except for qualified professionals, which would be the facility themselves and
+
+517
+00:42:56,780 --> 00:43:01,240
+ then the people who would maintain it, and yes, INFRA is going to maintain and operate
+
+518
+00:43:01,240 --> 00:43:02,240
+ these facilities.
+
+519
+00:43:02,240 --> 00:43:08,480
+ The question was what kind of activities are included in that?
+
+520
+00:43:08,480 --> 00:43:14,120
+ So cleaning, general O&M on an annual basis, any replacements.
+
+521
+00:43:14,120 --> 00:43:20,300
+ We do system capacity tests to make sure everything is working its optimum point.
+
+522
+00:43:20,300 --> 00:43:25,560
+ We have monitoring and metering integrated into these solar systems where we can actually
+
+523
+00:43:25,560 --> 00:43:31,500
+ see at the string level, which is basically at the module level, if there's anything,
+
+524
+00:43:31,500 --> 00:43:34,700
+ any modules not producing at the optimum level.
+
+525
+00:43:34,700 --> 00:43:36,540
+ So we have remote monitoring.
+
+526
+00:43:36,540 --> 00:43:40,580
+ We have a on-site staff who can take care of everything also.
+
+527
+00:43:40,580 --> 00:43:46,580
+ In terms of the structural and mounting approach, obviously, you know, safety of construction
+
+528
+00:43:46,580 --> 00:43:54,200
+ here is important, not just to the hospital, but also to the township.
+
+529
+00:43:54,200 --> 00:43:56,360
+ Some of the board members may not be aware.
+
+530
+00:43:56,360 --> 00:44:02,300
+ The process for review for a healthcare facility is different than the process for a regular
+
+531
+00:44:02,300 --> 00:44:07,540
+ building which first goes through the board then goes to the local construction office.
+
+532
+00:44:07,540 --> 00:44:12,300
+ How does that work for a health care facility and explain to the board some of what was looked
+
+533
+00:44:12,300 --> 00:44:13,300
+ at during that review?
+
+534
+00:44:13,300 --> 00:44:14,300
+ Yes, sir.
+
+535
+00:44:14,300 --> 00:44:16,420
+ So there's two more points we have to do.
+
+536
+00:44:16,420 --> 00:44:21,080
+ So the first one is we have to go through the local or the statewide AHJ authority having
+
+537
+00:44:21,080 --> 00:44:24,520
+ jurisdiction over code review which is the Department of Community Affairs.
+
+538
+00:44:24,520 --> 00:44:26,960
+ I know a lot of you are familiar with them.
+
+539
+00:44:26,960 --> 00:44:32,100
+ So they've already reviewed this project in full of our electrical plans, our structural
+
+540
+00:44:32,100 --> 00:44:37,200
+ plans, our structural calculations, our site plan from Dewberry, and they've given us full
+
+541
+00:44:37,200 --> 00:44:42,620
+ approval over the disciplines of fire protection, structural, electrical, and site civil.
+
+542
+00:44:42,620 --> 00:44:46,380
+ So we do have that review process taken care of.
+
+543
+00:44:46,380 --> 00:44:50,460
+ That's not because it's a solar array, it's because it's a health care facility.
+
+544
+00:44:50,460 --> 00:44:54,180
+ It's a health care facility, therefore, it's required to go to the DCA.
+
+545
+00:44:54,180 --> 00:44:59,840
+ We have satisfied those design requirements to code and proper engineering judgment.
+
+546
+00:44:59,840 --> 00:45:04,980
+ The second one would be the local fire marshals.
+
+547
+00:45:04,980 --> 00:45:11,140
+ We have worked with Captain and Fire Chief Matthew Bond over the past few months and
+
+548
+00:45:11,140 --> 00:45:19,680
+ today I was able to sit with him and the former fire chief, Bob Burney, and we reviewed this
+
+549
+00:45:19,680 --> 00:45:20,680
+ in full.
+
+550
+00:45:20,680 --> 00:45:29,400
+ We reviewed the labeling for the IFC requirements and FPA requirements for the points of interconnection.
+
+551
+00:45:29,400 --> 00:45:32,660
+ We reviewed the locations where the system can be turned off.
+
+552
+00:45:32,660 --> 00:45:36,620
+ We agreed that a training onsite, which would just show them kind of where everything is
+
+553
+00:45:36,620 --> 00:45:38,680
+ at, would be conducted.
+
+554
+00:45:38,680 --> 00:45:43,340
+ Additionally, they had some questions about, you know, how they would maneuver their engines
+
+555
+00:45:43,340 --> 00:45:49,400
+ and their ladder trucks, so much so that we met them onsite and kind of orchestrated that
+
+556
+00:45:49,400 --> 00:45:53,380
+ Exercise and they were satisfied with this design and we have received that letter today
+
+557
+00:45:53,380 --> 00:45:57,660
+ In fact, they were able to issue that review letter on the spot saying we're good with this design. Yeah
+
+558
+00:45:58,760 --> 00:46:01,920
+ For the record the board has a copy of that. Thank you chairman
+
+559
+00:46:03,920 --> 00:46:06,140
+ You also mentioned structural analysis
+
+560
+00:46:06,140 --> 00:46:12,020
+ You did geotechnical analysis and the environmental resolutions asks for copies of those and of course will provide you well
+
+561
+00:46:12,620 --> 00:46:16,300
+ Talk a little more about the lighting. What are the lighting levels?
+
+562
+00:46:16,880 --> 00:46:23,440
+ How how does this under canopy lighting work and what does it not do to adjacent properties? Sure, so again
+
+563
+00:46:23,920 --> 00:46:29,200
+ I will be a little bit redundant with what was previously stated except I can give a few more details on the fixtures
+
+564
+00:46:29,600 --> 00:46:32,560
+ So the existing light poles will be removed
+
+565
+00:46:32,960 --> 00:46:37,920
+ They are located farther away apart and not on every aisle about every other aisle
+
+566
+00:46:38,480 --> 00:46:45,040
+ There's a light pole. So we will remove those and we will install the downlit canopy fixtures
+
+567
+00:46:45,600 --> 00:46:53,760
+ they are LED so they are energy efficient. The existing light poles just for relative magnitude
+
+568
+00:46:53,760 --> 00:47:00,880
+ comparisons have a brightness level of about two foot candles. The lighting that we will provide
+
+569
+00:47:02,400 --> 00:47:08,320
+ is around that or a little bit greater in terms of averages so it does improve the lighting over
+
+570
+00:47:08,320 --> 00:47:17,440
+ the entire canopy, I'm sorry, the entire parking lot. There's more, so there won't be any gaps
+
+571
+00:47:17,440 --> 00:47:22,480
+ or dark spots under the canopies for better security, but additionally, as was previously
+
+572
+00:47:22,480 --> 00:47:28,160
+ stated, because they're going to be underneath the panels themselves and they're structural steel,
+
+573
+00:47:28,160 --> 00:47:34,080
+ like I believe you mentioned, you know, the noise pollution or the light pollution will be reduced.
+
+574
+00:47:35,680 --> 00:47:39,200
+ we've talked a little bit about construction phasing but didn't really get into too much
+
+575
+00:47:39,200 --> 00:47:45,440
+ detail can you expand on that yes so within each construction phase we will take a segment of the
+
+576
+00:47:45,440 --> 00:47:51,120
+ parking lot it won't be the entire system a it won't be the entire system b it'll be about
+
+577
+00:47:51,920 --> 00:48:00,080
+ equivalent to a canopy so equivalent to the purple rectangles the lay down area the staging area
+
+578
+00:48:00,080 --> 00:48:07,040
+ any erection of steel or equipment or storage everything will be contained within that zone
+
+579
+00:48:07,040 --> 00:48:12,560
+ in that phase we're not going to have occupying another phase and then moving on to the next and
+
+580
+00:48:12,560 --> 00:48:17,520
+ have two there might be some overlap just as we transition off to get everything wired up
+
+581
+00:48:17,520 --> 00:48:25,040
+ but in terms of allowing proper parking counts we will only occupy one at a time and everything
+
+582
+00:48:25,040 --> 00:48:33,760
+ will be constrained within that boundary. We will have, as needed, a flagman or proper signage
+
+583
+00:48:33,760 --> 00:48:38,960
+ work with the facility to make sure to coordinate with traffic flow. Everything's been coordinated
+
+584
+00:48:38,960 --> 00:48:43,680
+ and, as Mr. Kost said, they have reviewed this extensively with the facilities and the leadership
+
+585
+00:48:43,680 --> 00:48:49,120
+ there. So public and emergency access will remain open? So not just during
+
+586
+00:48:49,120 --> 00:48:54,640
+ construction, but yes, also after construction, you know, we do not have any egress or ingress
+
+587
+00:48:54,640 --> 00:48:59,360
+ issues here. We kind of stayed out of the front area for that purpose because we don't
+
+588
+00:48:59,360 --> 00:49:04,560
+ want to interrupt the emergency department room and the parking associated with that.
+
+589
+00:49:05,760 --> 00:49:14,400
+ In terms of visual impacts, if I could ask for Exhibit A4 and then A5. A lot of the time,
+
+590
+00:49:14,400 --> 00:49:18,960
+ Mr. Cole, you get asked the question, do these things cause any glare? The sun's hitting them,
+
+591
+00:49:18,960 --> 00:49:21,440
+ they must be bright. Sure. Could you speak a little bit to that?
+
+592
+00:49:21,440 --> 00:49:24,300
+ So if you think about it, about everything produces glare.
+
+593
+00:49:24,300 --> 00:49:25,540
+ It's just about to what extent.
+
+594
+00:49:25,540 --> 00:49:29,480
+ So that's the reflectivity.
+
+595
+00:49:29,480 --> 00:49:32,760
+ So these panels are solar panels.
+
+596
+00:49:32,760 --> 00:49:35,560
+ Their intent is to absorb sunlight and turn that into energy.
+
+597
+00:49:35,560 --> 00:49:37,980
+ So at the nature of the technology,
+
+598
+00:49:37,980 --> 00:49:40,100
+ they are not intended to reflect light.
+
+599
+00:49:40,100 --> 00:49:41,900
+ They are intended to absorb it.
+
+600
+00:49:41,900 --> 00:49:43,600
+ Of course, they are not 100% efficient,
+
+601
+00:49:43,600 --> 00:49:47,840
+ so there will be some form of reflectivity.
+
+602
+00:49:47,840 --> 00:49:56,720
+ So the glass itself is about 35 percent reflective, however, the panels we are installing has
+
+603
+00:49:56,720 --> 00:50:01,520
+ a anti-reflective coating, it's a silicone dioxide coating, and it reduces it to less
+
+604
+00:50:02,720 --> 00:50:08,800
+ around 3 percent. The manufacturer's quoted 1.8 percent reflectivity, so it's very, very low.
+
+605
+00:50:09,520 --> 00:50:16,880
+ If you look at the way these canopies are situated, and I believe it was stated over here,
+
+606
+00:50:16,880 --> 00:50:26,220
+ Most of the parking lot is covered, so a car window is about 8% to 15% reflective depending
+
+607
+00:50:26,220 --> 00:50:28,680
+ on where the sun is at, right?
+
+608
+00:50:28,680 --> 00:50:34,520
+ So in a way, and actually it's true, these canopies improve the conditions of the sun
+
+609
+00:50:34,520 --> 00:50:39,460
+ reflectivity on the cars by bringing it down to around 2% or 3%.
+
+610
+00:50:39,460 --> 00:50:44,640
+ So for somebody looking into the parking lot, today was a bright sunny day.
+
+611
+00:50:44,640 --> 00:50:49,740
+ There is more glare now coming from car windshields and car windows than there will be from these
+
+612
+00:50:49,740 --> 00:50:50,740
+ solar panels.
+
+613
+00:50:50,740 --> 00:50:53,240
+ That is correct.
+
+614
+00:50:53,240 --> 00:50:57,400
+ That is correct.
+
+615
+00:50:57,400 --> 00:51:01,140
+ Let's just take a quick -- what are we looking at in this exhibit, Mr. Cole?
+
+616
+00:51:01,140 --> 00:51:02,140
+ Okay.
+
+617
+00:51:02,140 --> 00:51:05,140
+ This is System A. This is the rear of the hospital.
+
+618
+00:51:05,140 --> 00:51:08,520
+ That's for the record of remarks, this is Exhibit A-2.
+
+619
+00:51:08,520 --> 00:51:09,520
+ Thank you, counsel.
+
+620
+00:51:09,520 --> 00:51:10,520
+ Thank you.
+
+621
+00:51:10,520 --> 00:51:12,520
+ So these are the seven arrays.
+
+622
+00:51:12,520 --> 00:51:17,740
+ There's a light there, I believe, if you'd like to use it.
+
+623
+00:51:17,740 --> 00:51:23,040
+ That's the attorney about the technology.
+
+624
+00:51:23,040 --> 00:51:24,940
+ Okay.
+
+625
+00:51:24,940 --> 00:51:29,420
+ So I believe that this is Avalon Way on the east.
+
+626
+00:51:29,420 --> 00:51:33,700
+ We have the seven canopies directly behind the facility.
+
+627
+00:51:33,700 --> 00:51:39,220
+ So the equipment pads will be located in this green area here.
+
+628
+00:51:39,220 --> 00:51:42,920
+ It will not pose any issues with the traffic flow.
+
+629
+00:51:42,920 --> 00:51:45,260
+ There's an existing electrical switch here.
+
+630
+00:51:45,260 --> 00:51:47,580
+ That is, again, I'm sorry for redundancy,
+
+631
+00:51:47,580 --> 00:51:50,620
+ existing and already connected to the hospital.
+
+632
+00:51:50,620 --> 00:51:52,380
+ We are just connecting our solar
+
+633
+00:51:52,380 --> 00:51:54,920
+ to this piece of gear itself.
+
+634
+00:51:54,920 --> 00:51:56,340
+ That way we are directly tied,
+
+635
+00:51:56,340 --> 00:51:59,440
+ interconnected to the consumption of the hospital here.
+
+636
+00:52:01,440 --> 00:52:03,180
+ - So very little visibility here
+
+637
+00:52:03,180 --> 00:52:05,380
+ from streets from adjacent.
+
+638
+00:52:05,380 --> 00:52:12,380
+ You will not see this from the -- from the front road.
+
+639
+00:52:12,380 --> 00:52:13,380
+ I forget what it's called.
+
+640
+00:52:13,380 --> 00:52:14,380
+ Sorry.
+
+641
+00:52:14,380 --> 00:52:15,380
+ Thank you.
+
+642
+00:52:15,380 --> 00:52:16,380
+ Ferry Road.
+
+643
+00:52:16,380 --> 00:52:18,380
+ And if you don't mind, if you could go to the next one,
+
+644
+00:52:18,380 --> 00:52:20,380
+ and this would be A3.
+
+645
+00:52:20,380 --> 00:52:22,380
+ And that's -- what are we looking at there, Mr. Cole?
+
+646
+00:52:22,380 --> 00:52:23,380
+ Yes, sir.
+
+647
+00:52:23,380 --> 00:52:26,380
+ So Ferry Road is right here.
+
+648
+00:52:26,380 --> 00:52:28,380
+ This is the Building 3.
+
+649
+00:52:28,380 --> 00:52:30,380
+ I believe they call it MOB.
+
+650
+00:52:30,380 --> 00:52:33,380
+ These are the areas we are now not improving.
+
+651
+00:52:33,380 --> 00:52:35,480
+ There's the 10 canopies here.
+
+652
+00:52:35,480 --> 00:52:38,220
+ So this is a-- what this picture is literally
+
+653
+00:52:38,220 --> 00:52:42,720
+ is a 3D model of what we are going to produce.
+
+654
+00:52:42,720 --> 00:52:46,620
+ The pictures were represented by real live pictures
+
+655
+00:52:46,620 --> 00:52:51,160
+ of already installed solar panels provided by the manufacturer.
+
+656
+00:52:51,160 --> 00:52:53,060
+ So this is pretty accurate.
+
+657
+00:52:53,060 --> 00:52:55,200
+ Obviously, they're showing some landscaping
+
+658
+00:52:55,200 --> 00:52:57,500
+ and other areas that are just not developed,
+
+659
+00:52:57,500 --> 00:53:01,040
+ but this is just for demonstration purposes only.
+
+660
+00:53:01,040 --> 00:53:06,260
+ So what we're going to do, again, install these canopies over with structural steel.
+
+661
+00:53:06,260 --> 00:53:08,140
+ There's the concrete caissons.
+
+662
+00:53:08,140 --> 00:53:14,400
+ And then right over here, again, this is a poorly developed image, will be the grassy
+
+663
+00:53:14,400 --> 00:53:18,600
+ area where we're going to put the inverters, which is the electrical conversion electrical
+
+664
+00:53:18,600 --> 00:53:19,600
+ equipment.
+
+665
+00:53:19,600 --> 00:53:26,360
+ And then we're going to trench everything back to this existing point of electrical interconnection
+
+666
+00:53:26,360 --> 00:53:28,900
+ behind the facility.
+
+667
+00:53:28,900 --> 00:53:33,800
+ And to the extent that the Board professionals think that the landscape buffer there between
+
+668
+00:53:33,800 --> 00:53:37,660
+ the apartments and the arrays needs to be supplemented, we'll work with them to do that?
+
+669
+00:53:37,660 --> 00:53:38,660
+ Yes, sir.
+
+670
+00:53:38,660 --> 00:53:39,660
+ Okay.
+
+671
+00:53:39,660 --> 00:53:41,360
+ Any questions for Mr. Cole?
+
+672
+00:53:41,360 --> 00:53:42,360
+ Mr. Darjeet.
+
+673
+00:53:42,360 --> 00:53:46,080
+ I don't have any questions for this witness, Mr. Chairman.
+
+674
+00:53:46,080 --> 00:53:47,080
+ Mr. Van Burnam.
+
+675
+00:53:47,080 --> 00:53:49,140
+ I just have one question.
+
+676
+00:53:49,140 --> 00:53:52,240
+ We touched on the lighting a little bit.
+
+677
+00:53:52,240 --> 00:53:54,060
+ What is the kind of schedule for that?
+
+678
+00:53:54,060 --> 00:53:55,560
+ Will it ever be dimmed?
+
+679
+00:53:55,560 --> 00:54:02,120
+ um you know if you just give some testimony it will not be dimmed it's just a fixed uh fixture
+
+680
+00:54:02,840 --> 00:54:08,280
+ uh sorry is a fixed schedule so they have a current a lighting schedule that with their
+
+681
+00:54:08,280 --> 00:54:12,200
+ circuit all we're going to do is just integrate the existing circuit so whatever schedule they
+
+682
+00:54:12,200 --> 00:54:16,280
+ have before but there's no dimming capabilities with our lighting okay the hospital of course
+
+683
+00:54:17,640 --> 00:54:23,480
+ oh yeah of course okay thank you on off going down to my left mr varnbeck
+
+684
+00:54:25,240 --> 00:54:26,240
+ Mr. Singh?
+
+685
+00:54:26,240 --> 00:54:27,240
+ I don't.
+
+686
+00:54:27,240 --> 00:54:28,240
+ Mr. Spinelli?
+
+687
+00:54:28,240 --> 00:54:29,240
+ No.
+
+688
+00:54:29,240 --> 00:54:30,240
+ I guess I don't.
+
+689
+00:54:30,240 --> 00:54:31,240
+ Mr. Scognail?
+
+690
+00:54:31,240 --> 00:54:36,240
+ It is an eyesore to me.
+
+691
+00:54:36,240 --> 00:54:40,240
+ But for the residents that live there, can they see that?
+
+692
+00:54:40,240 --> 00:54:44,240
+ They will see this, yes, sir.
+
+693
+00:54:44,240 --> 00:54:47,240
+ And what powers the lights?
+
+694
+00:54:47,240 --> 00:54:55,240
+ It's actually, the lights are connected to the existing circuit of the hospital.
+
+695
+00:54:55,240 --> 00:55:00,520
+ so there's a dedicated lighting circuit that we're tying into so it's just the utility or
+
+696
+00:55:00,520 --> 00:55:07,960
+ it'll be the solar so the winter months when we don't have much it'll be by the utility
+
+697
+00:55:07,960 --> 00:55:14,520
+ the utility still powers this this facility this is so that's a good question this is this does not
+
+698
+00:55:14,520 --> 00:55:20,280
+ replace the utility power this supplements the utility power so it will reduce the utility
+
+699
+00:55:20,280 --> 00:55:24,600
+ consumption from the hospital, and where, you're right, in the winter when there's a lot-
+
+700
+00:55:24,600 --> 00:55:27,800
+ It's seasonal, basically. That's correct. There will be less production,
+
+701
+00:55:27,800 --> 00:55:30,680
+ then the utility consumption will be increased during those months.
+
+702
+00:55:33,240 --> 00:55:37,800
+ Thank you. Ms. Andrews? I'm good. Councilor?
+
+703
+00:55:37,800 --> 00:55:42,440
+ Nothing from me, Mr. Chair. Mr. O'Brien. Thank you, Councilor. We do have a planner to
+
+704
+00:55:43,080 --> 00:55:46,600
+ provide you with the necessary rationale for the variances. Thank you, Mr. Coles.
+
+705
+00:55:46,600 --> 00:55:46,920
+ Thank you.
+
+706
+00:55:50,280 --> 00:55:59,100
+ all right sir please raise your hand when you have a chance do you swear or affirm tell truth
+
+707
+00:55:59,100 --> 00:56:03,420
+ nothing but the truth's happy god please state your name this very last for the record or lance
+
+708
+00:56:03,420 --> 00:56:11,580
+ landgraf l-a-n-d-g-r-a-f as in frank and over to you counselor thank you council so mr landgraf if
+
+709
+00:56:11,580 --> 00:56:15,480
+ you you've never appeared here before correct that's correct i have not and you give the board
+
+710
+00:56:15,480 --> 00:56:20,160
+ the benefit of your qualifications that um qualify you to give testimony you're about to give sure
+
+711
+00:56:20,160 --> 00:56:23,360
+ So I've been licensed since 1991 as a planner in the state of New Jersey.
+
+712
+00:56:23,560 --> 00:56:27,220
+ I also hold the AICP certification, which is a national certification.
+
+713
+00:56:27,980 --> 00:56:30,000
+ Also, additional testing goes along with that.
+
+714
+00:56:30,080 --> 00:56:31,400
+ I've had that since 1993.
+
+715
+00:56:32,320 --> 00:56:36,460
+ I currently sit as the planner for the city of Brigantine down in Atlantic County,
+
+716
+00:56:36,620 --> 00:56:40,280
+ and I am also the director of planning at the CRDA in Atlantic City.
+
+717
+00:56:40,500 --> 00:56:42,740
+ He'll certainly accept his credentials and his expertise.
+
+718
+00:56:43,380 --> 00:56:44,620
+ He drove a long way, I guess, right?
+
+719
+00:56:45,020 --> 00:56:47,140
+ A little bit, but it's always nice to see different communities.
+
+720
+00:56:47,140 --> 00:56:49,540
+ So beautiful township building here.
+
+721
+00:56:49,860 --> 00:56:52,440
+ Like I'm also an elected official in my town.
+
+722
+00:56:52,440 --> 00:56:54,780
+ My building is over 120 years old.
+
+723
+00:56:54,780 --> 00:56:57,080
+ - I just redid this in the past couple of years
+
+724
+00:56:57,080 --> 00:56:58,460
+ the interior here. - This is very nice.
+
+725
+00:56:58,460 --> 00:57:00,500
+ Ours is ancient, but.
+
+726
+00:57:00,500 --> 00:57:01,720
+ - Mr. O'Brien.
+
+727
+00:57:01,720 --> 00:57:02,940
+ - Thank you, Mr. Chairman.
+
+728
+00:57:02,940 --> 00:57:07,940
+ So Mr. Landgraf, we have here pretty unique situation.
+
+729
+00:57:08,280 --> 00:57:10,800
+ We have an inherently beneficial use
+
+730
+00:57:10,800 --> 00:57:13,020
+ serving an inherently beneficial use.
+
+731
+00:57:13,020 --> 00:57:14,980
+ How does that work from a planning perspective
+
+732
+00:57:14,980 --> 00:57:16,500
+ in terms of this property?
+
+733
+00:57:16,500 --> 00:57:19,180
+ - Sure, so essentially under the municipal land use law,
+
+734
+00:57:19,180 --> 00:57:23,240
+ there's several different criteria for a D1-type variance.
+
+735
+00:57:23,240 --> 00:57:24,160
+ You guys are zoning boards.
+
+736
+00:57:24,160 --> 00:57:26,440
+ You see these quite often, I would assume.
+
+737
+00:57:26,440 --> 00:57:31,300
+ So there's three ways to address a D1 variance.
+
+738
+00:57:31,300 --> 00:57:33,700
+ One, proposed use is an inherently beneficial one,
+
+739
+00:57:33,700 --> 00:57:36,540
+ which we think this use is, as well as the hospital,
+
+740
+00:57:36,540 --> 00:57:39,420
+ is considered an inherently beneficial use.
+
+741
+00:57:39,420 --> 00:57:42,240
+ Or the denial-of-use variance would result in undue hardship.
+
+742
+00:57:42,240 --> 00:57:44,200
+ We're not going in that direction tonight.
+
+743
+00:57:44,200 --> 00:57:47,040
+ Or the site proposed would promote the general welfare,
+
+744
+00:57:47,040 --> 00:57:49,580
+ and that is particularly well suited for the proposed use.
+
+745
+00:57:49,580 --> 00:57:51,180
+ I think we meet that as well,
+
+746
+00:57:51,180 --> 00:57:53,840
+ but the aspect of inherently beneficial use,
+
+747
+00:57:53,840 --> 00:57:56,220
+ hospitals are considered that under the state
+
+748
+00:57:56,220 --> 00:57:59,820
+ municipal land use law, as well as solar facilities
+
+749
+00:57:59,820 --> 00:58:02,220
+ are both considered inherently beneficial
+
+750
+00:58:02,220 --> 00:58:04,060
+ in the state of New Jersey, because their impact
+
+751
+00:58:04,060 --> 00:58:07,260
+ to the general health, safety, and welfare of all of us,
+
+752
+00:58:07,260 --> 00:58:10,840
+ of the entire community, by providing, as you heard,
+
+753
+00:58:10,840 --> 00:58:13,740
+ the hospital representative talk about the impact
+
+754
+00:58:13,740 --> 00:58:16,660
+ to the carbon pollution in our environment.
+
+755
+00:58:16,660 --> 00:58:20,200
+ happen to have solar on my house I absolutely love it my bills in the
+
+756
+00:58:20,200 --> 00:58:24,040
+ summertime are $7 a month while I'm running air conditioning in the
+
+757
+00:58:24,040 --> 00:58:26,260
+ wintertime they go up a little bit because I have to buy like this
+
+758
+00:58:26,260 --> 00:58:30,640
+ gentleman said you have to buy some of that utility power back from utility
+
+759
+00:58:30,640 --> 00:58:35,060
+ company but still my bills are in the much less than my neighbors who don't
+
+760
+00:58:35,060 --> 00:58:38,860
+ have solar forty to fifty dollars a month instead of four or five six hundred
+
+761
+00:58:38,860 --> 00:58:43,480
+ dollars so it's something that that only not only benefits the hospital but us as
+
+762
+00:58:43,480 --> 00:58:52,380
+ a community and a state. So if a use is listed in the definition of inherently beneficial
+
+763
+00:58:52,380 --> 00:58:56,900
+ use when you crack open your municipal land use law, what does that mean? So it basically
+
+764
+00:58:56,900 --> 00:59:02,840
+ takes over the positive criteria of your proofs. What you typically would have to go through
+
+765
+00:59:02,840 --> 00:59:07,100
+ would be how the positive and negatives are balanced. Here the positives for these two
+
+766
+00:59:07,100 --> 00:59:11,880
+ uses are already proven because they're an inherently beneficial use considered under
+
+767
+00:59:11,880 --> 00:59:17,180
+ the state MLU well. The hospital itself is a permitted use in the zone, so we're not really
+
+768
+00:59:17,180 --> 00:59:22,300
+ dealing with that, but this is an accessory to that hospital that makes that hospital function
+
+769
+00:59:22,300 --> 00:59:31,340
+ better and more efficiently. So the positive criteria are, as they say in case law, presumptively
+
+770
+00:59:31,340 --> 00:59:35,900
+ satisfied by an inherently beneficial use? That's correct. So how do we address the negative criteria?
+
+771
+00:59:35,900 --> 00:59:41,140
+ So under the case law, it's called SICA v. Board of Adjustment, Township of Wall.
+
+772
+00:59:41,280 --> 00:59:44,260
+ It's a SICA standard. S-I-C-A is the standard.
+
+773
+00:59:44,780 --> 00:59:45,940
+ And it's a balancing test.
+
+774
+00:59:46,280 --> 00:59:51,240
+ There's four kind of tests you go through to deal with the aspect of the negative criteria.
+
+775
+00:59:51,860 --> 00:59:54,560
+ And the first one is identify the public interest at stake.
+
+776
+00:59:54,920 --> 00:59:56,880
+ I think we've kind of done that mostly here.
+
+777
+00:59:57,420 --> 01:00:00,200
+ Reduction of use of non-renewable energy resources.
+
+778
+01:00:00,800 --> 01:00:03,940
+ Increase the use of renewable energy resources.
+
+779
+01:00:04,160 --> 01:00:08,080
+ Reduced cost of energy usage, 98% is pretty strong.
+
+780
+01:00:08,320 --> 01:00:12,980
+ That's, I wish I could get quite to that on my small little 10 megawatt thing.
+
+781
+01:00:13,740 --> 01:00:22,880
+ Public interest in renewable energy facilities, legislators already expressed and recognized that compelling public interest in developing renewable energy facilities,
+
+782
+01:00:23,440 --> 01:00:28,460
+ noting their reduced greenhouse gas emissions, provide that impact, that positive impact.
+
+783
+01:00:29,740 --> 01:00:33,760
+ Limit dependence on fossil fuels, improve air and water quality.
+
+784
+01:00:34,160 --> 01:00:41,340
+ The project is consistent with the state's energy master plan by locating of all these solar rays on existing impervious areas.
+
+785
+01:00:41,540 --> 01:00:43,080
+ We're not building any new parking lots here.
+
+786
+01:00:43,120 --> 01:00:45,320
+ We're going over top of those parking lots.
+
+787
+01:00:45,820 --> 01:00:53,120
+ Typically, you try and put them on buildings as well, but as you heard from the applicant or the hospital operation, it really isn't possible here.
+
+788
+01:00:53,360 --> 01:00:57,060
+ There's a lot of things going on on the roof of this structure to maintain the facilities.
+
+789
+01:00:57,420 --> 01:01:00,500
+ I'm sure cooling and heating facilities as air exchangers as well.
+
+790
+01:01:02,500 --> 01:01:09,840
+ And then finally as established on the MLU well itself to promote is a goal of municipal land use law to promote
+
+791
+01:01:10,320 --> 01:01:13,520
+ Renewable energy resources, and that's NJSA colon 40
+
+792
+01:01:14,360 --> 01:01:19,920
+ 55 D to end under the MLU well, so this these both these uses are
+
+793
+01:01:22,420 --> 01:01:32,140
+ On a high order of compelling public interest absolutely absolutely what what does the board what does the board do next under the psychoanalysis?
+
+794
+01:01:32,500 --> 01:01:37,720
+ So you look at, identify any detrimental effects, if any, that would ensue from the grant of the variance.
+
+795
+01:01:37,720 --> 01:01:41,260
+ And I'm reading right from the SICA cases, if you've seen me looking at my notes here.
+
+796
+01:01:42,300 --> 01:01:44,440
+ The impact of surrounding properties is important.
+
+797
+01:01:45,300 --> 01:01:46,780
+ Would be limited in our case.
+
+798
+01:01:47,340 --> 01:01:52,180
+ The structures are only going to be just about 20 feet high at its high point on the high end.
+
+799
+01:01:52,280 --> 01:01:59,340
+ And if you can see this particular, I think this is A3, these arrays are actually angled away from the senior housing facility.
+
+800
+01:01:59,460 --> 01:02:00,900
+ So there's a slight slope of them.
+
+801
+01:02:01,520 --> 01:02:06,200
+ So you wouldn't see, if there was reflection coming off of these, that reflection would be in a different direction.
+
+802
+01:02:06,320 --> 01:02:10,760
+ So that kind of helps that off-site impact from that aspect.
+
+803
+01:02:10,760 --> 01:02:15,460
+ And these are also areas where there are stacked parked cars on a building basis.
+
+804
+01:02:15,700 --> 01:02:16,300
+ Absolutely correct.
+
+805
+01:02:16,420 --> 01:02:20,700
+ Lights going in and out at night and glare during the day from windshields.
+
+806
+01:02:20,740 --> 01:02:23,700
+ This should reduce a lot of that glare from the windshields.
+
+807
+01:02:24,000 --> 01:02:28,580
+ And at night, from my aspect of this, I look at it, it's bringing those lights down lower,
+
+808
+01:02:29,340 --> 01:02:31,260
+ and you will not, it will have a dark sky effect.
+
+809
+01:02:31,380 --> 01:02:33,880
+ You won't have light pollution going up into the sky.
+
+810
+01:02:33,880 --> 01:02:37,320
+ A lot of communities, specifically in more southern
+
+811
+01:02:37,320 --> 01:02:39,440
+ and Cumberland County and Salem County,
+
+812
+01:02:39,440 --> 01:02:41,260
+ they have dark sky legislation
+
+813
+01:02:41,260 --> 01:02:43,620
+ where you cannot have light spill upward.
+
+814
+01:02:43,620 --> 01:02:45,940
+ You have to lower your light poles
+
+815
+01:02:45,940 --> 01:02:47,860
+ to bring that light down to the ground.
+
+816
+01:02:47,860 --> 01:02:50,580
+ This is doing just that by focusing that light
+
+817
+01:02:50,580 --> 01:02:53,840
+ in an area that's already covered,
+
+818
+01:02:53,840 --> 01:02:56,380
+ almost like a garage without side walls, obviously,
+
+819
+01:02:56,380 --> 01:02:58,740
+ but you'll have that focus of the light down.
+
+820
+01:02:58,740 --> 01:03:01,380
+ You won't have that light pollution going up into the air.
+
+821
+01:03:01,380 --> 01:03:06,340
+ So there is landscaping between the apartments there and that first array.
+
+822
+01:03:06,780 --> 01:03:09,040
+ You can't see all of it, but you can see some of it.
+
+823
+01:03:09,340 --> 01:03:18,360
+ The applicant has indicated that they will supplement that landscape buffer if it's deemed appropriate or helpful by the board professionals.
+
+824
+01:03:18,800 --> 01:03:21,260
+ How does that factor into the balancing test here?
+
+825
+01:03:21,640 --> 01:03:23,340
+ So I think it's certainly a positive of that.
+
+826
+01:03:23,480 --> 01:03:28,620
+ What I would suggest we do is once the structures are built, we go out and look at it with your planner.
+
+827
+01:03:28,620 --> 01:03:34,940
+ your planner, look at what's needed along that property line to create that buffer from those
+
+828
+01:03:34,940 --> 01:03:39,940
+ residences across that parking lot. And how does that serve the third step of the balancing test?
+
+829
+01:03:40,480 --> 01:03:44,580
+ So we believe that we can address any issues that are being created with that buffering,
+
+830
+01:03:44,660 --> 01:03:49,460
+ with the design of the project, and how it's already been laid out to minimize those impacts.
+
+831
+01:03:49,600 --> 01:03:55,040
+ And certainly any reasonable conditions that the board comes up with, we can work with into that
+
+832
+01:03:55,040 --> 01:04:00,320
+ that process so then where do you wind up with your analysis of of the use variance i think we've
+
+833
+01:04:00,320 --> 01:04:05,840
+ we've complied with the ceca test we meet the four uh issues of the ceca test with this application
+
+834
+01:04:05,840 --> 01:04:10,160
+ and that would grant the board the ability to grant this variance or these two variances
+
+835
+01:04:10,160 --> 01:04:17,920
+ um with regard to the the use variance so um how about the bulk variances so there are
+
+836
+01:04:17,920 --> 01:04:24,400
+ three bulk variances uh we're looking at setback requirements for um required 100 feet to property
+
+837
+01:04:24,400 --> 01:04:31,120
+ lines were at 75, 25, and looks like just under 27 feet. Under more case law, and I hate to throw
+
+838
+01:04:31,120 --> 01:04:34,720
+ case law at everybody, they didn't tell me that when I went to planning school, that I would have
+
+839
+01:04:34,720 --> 01:04:42,320
+ to learn more law than I really ever wanted to. But the Price-Himji LLC application, though it's
+
+840
+01:04:42,320 --> 01:04:48,240
+ kind of sets the standards for when a use is not permitted in a zone, like we are here with our
+
+841
+01:04:48,240 --> 01:04:53,440
+ solar array, there's no criteria, there's no setbacks, there's no area and bulk requirements.
+
+842
+01:04:53,440 --> 01:04:58,760
+ So based on that case law, they say, all right, well, those variances are then subsumed into the D1 variance.
+
+843
+01:04:59,220 --> 01:05:03,960
+ And that's kind of how you look at, you give it some criteria that we think we meet,
+
+844
+01:05:03,960 --> 01:05:09,200
+ based on what I just testified to, because there's no, all right, solar array,
+
+845
+01:05:09,340 --> 01:05:12,700
+ if that was a permitted use in the zone, you would have a setback to that.
+
+846
+01:05:12,780 --> 01:05:15,600
+ You would have different criteria for it.
+
+847
+01:05:15,660 --> 01:05:21,700
+ Your regulations, and most towns, honestly, do not have criteria for solar arrays.
+
+848
+01:05:22,600 --> 01:05:24,420
+ Newer towns, some towns are starting to add those,
+
+849
+01:05:24,420 --> 01:05:26,440
+ but in this case, yours does not.
+
+850
+01:05:26,440 --> 01:05:29,560
+ So we would suggest that under case law,
+
+851
+01:05:29,560 --> 01:05:34,060
+ these three variances would be subsumed into the D1.
+
+852
+01:05:34,060 --> 01:05:36,300
+ - And if the board declines to take that position,
+
+853
+01:05:36,300 --> 01:05:39,000
+ can we justify the bulk variances on their own?
+
+854
+01:05:39,000 --> 01:05:41,140
+ - I believe we can go through those.
+
+855
+01:05:41,140 --> 01:05:42,560
+ The relief is helping to facilitate
+
+856
+01:05:42,560 --> 01:05:43,700
+ inherently beneficial use.
+
+857
+01:05:43,700 --> 01:05:46,340
+ We kind of leaning on that a little bit.
+
+858
+01:05:46,340 --> 01:05:48,360
+ We would look at the C2 type criteria,
+
+859
+01:05:48,360 --> 01:05:49,820
+ not a hardship variance.
+
+860
+01:05:49,820 --> 01:05:51,740
+ You would look at the flexible C
+
+861
+01:05:51,740 --> 01:05:53,480
+ And the grant of the requested bulk variance
+
+862
+01:05:53,480 --> 01:05:55,500
+ would further the purpose of zoning
+
+863
+01:05:55,500 --> 01:05:57,160
+ or promote the public health, safety, morals,
+
+864
+01:05:57,160 --> 01:06:01,160
+ and general welfare consistent with NJSA 40.55D-2A
+
+865
+01:06:03,040 --> 01:06:05,120
+ by allowing the relief associated with the bulk variance
+
+866
+01:06:05,120 --> 01:06:07,240
+ to help in co-locating the benefits
+
+867
+01:06:07,240 --> 01:06:09,060
+ of renewable energy resources.
+
+868
+01:06:09,060 --> 01:06:12,960
+ We would meet 2G and 2M of the municipal land use law
+
+869
+01:06:12,960 --> 01:06:15,640
+ by providing sufficient space in appropriate location
+
+870
+01:06:15,640 --> 01:06:16,900
+ for a variety of commercial uses
+
+871
+01:06:16,900 --> 01:06:19,960
+ as well as the renewable energy aspects of things,
+
+872
+01:06:19,960 --> 01:06:22,760
+ which is in 2N, I already mentioned that.
+
+873
+01:06:22,760 --> 01:06:24,600
+ So my opinion as a professional planner,
+
+874
+01:06:24,600 --> 01:06:26,200
+ I would think these variances,
+
+875
+01:06:26,200 --> 01:06:27,840
+ even if they are not subsumed,
+
+876
+01:06:27,840 --> 01:06:30,800
+ can be justified with the criteria
+
+877
+01:06:30,800 --> 01:06:32,800
+ that I just mentioned under the municipal language law.
+
+878
+01:06:32,800 --> 01:06:34,640
+ - Any detriment to the public good here,
+
+879
+01:06:34,640 --> 01:06:37,140
+ any substantial impairment of zone plan and zoning work?
+
+880
+01:06:37,140 --> 01:06:38,640
+ - Again, I don't believe so.
+
+881
+01:06:38,640 --> 01:06:40,020
+ I think with what we're going to design
+
+882
+01:06:40,020 --> 01:06:42,140
+ and what we can add with the township planners,
+
+883
+01:06:42,140 --> 01:06:43,980
+ the direction with some landscaping
+
+884
+01:06:43,980 --> 01:06:46,880
+ along that back area where the residential abutment is,
+
+885
+01:06:46,880 --> 01:06:48,020
+ then I definitely would think
+
+886
+01:06:48,020 --> 01:06:54,920
+ can we can limit any negative impact okay in terms of also the the the setback
+
+887
+01:06:54,920 --> 01:06:59,060
+ variance is probably the the one that could be deemed most impactful is the
+
+888
+01:06:59,060 --> 01:07:02,780
+ one nearest the apartments one such measure might be to pull the facilities
+
+889
+01:07:02,780 --> 01:07:07,100
+ back away from the apartments a little bit to give a little more space between
+
+890
+01:07:07,100 --> 01:07:10,040
+ the apartments and sure if we need a little bit more space to get some
+
+891
+01:07:10,040 --> 01:07:13,280
+ landscaping in there and distance you can certainly look at pulling that back
+
+892
+01:07:13,280 --> 01:07:19,680
+ a little bit. We'll work with environmental resolutions to do that. Absolutely. Thank you,
+
+893
+01:07:19,680 --> 01:07:27,520
+ Mr. Chairman. Mr. Van Bergen, we'll go with you first. Thank you. I have a question and I would
+
+894
+01:07:27,520 --> 01:07:32,320
+ agree, I wouldn't argue with calling this inherently beneficial use or combination of two inherently
+
+895
+01:07:32,320 --> 01:07:38,880
+ beneficial uses. I guess just in your opinion, you know, we don't have to meet site suitability
+
+896
+01:07:38,880 --> 01:07:44,000
+ because it's being inherently beneficial um but could you just provide some testimony in terms of
+
+897
+01:07:44,000 --> 01:07:51,600
+ how you know this configuration may align with other projects of a similar scale um just because
+
+898
+01:07:51,600 --> 01:07:57,440
+ we are dealing with the subsuming of the setback sure variant their setback standards so i i've
+
+899
+01:07:57,440 --> 01:08:02,880
+ worked on one other hospital type application um in neptune actually it wasn't on the physical
+
+900
+01:08:02,880 --> 01:08:07,200
+ hospital but it was on their i.t building their building is separate from the hospital but very
+
+901
+01:08:07,200 --> 01:08:11,820
+ Very similar, they actually were able to put some on their roof as well, but we had similar
+
+902
+01:08:11,820 --> 01:08:14,600
+ issues with residences in the neighborhood.
+
+903
+01:08:14,600 --> 01:08:16,980
+ And we provided buffering.
+
+904
+01:08:16,980 --> 01:08:21,160
+ It's a little bit of a catch-22 if you've ever been around a solar facility.
+
+905
+01:08:21,160 --> 01:08:25,020
+ You don't want trees hanging over the sides of it because it blocks the sun.
+
+906
+01:08:25,020 --> 01:08:30,160
+ I actually learned that even one wire hanging over one solar panel can actually degrade
+
+907
+01:08:30,160 --> 01:08:31,580
+ that by a certain amount of percentage.
+
+908
+01:08:31,580 --> 01:08:36,960
+ So you don't want anything that can block the solar, the sun from hitting the solar panels.
+
+909
+01:08:36,960 --> 01:08:41,480
+ But certainly here, especially with us angling away, that's only a 5 percent slope on these,
+
+910
+01:08:41,480 --> 01:08:43,720
+ so it's very minimal, but they're angled away.
+
+911
+01:08:43,720 --> 01:08:48,600
+ So any trees or landscaping that we put on those -- that buffering side, I don't think
+
+912
+01:08:48,600 --> 01:08:54,080
+ would be -- would not impact the operation of this site and would certainly be a benefit
+
+913
+01:08:54,080 --> 01:08:55,560
+ to those neighbors.
+
+914
+01:08:55,560 --> 01:08:59,140
+ We had to do similar adjustments at the site in Neptune.
+
+915
+01:08:59,140 --> 01:09:06,940
+ And you also heard the hospital administration's view that providing 98 percent of this facility
+
+916
+01:09:06,940 --> 01:09:12,140
+ needs using existing parking spaces would certainly show that this property is particularly
+
+917
+01:09:12,140 --> 01:09:13,440
+ suited for this.
+
+918
+01:09:13,440 --> 01:09:14,440
+ Agreed.
+
+919
+01:09:14,440 --> 01:09:17,480
+ The other aspect of that is, well, you said it, it's paved already.
+
+920
+01:09:17,480 --> 01:09:19,800
+ So it's already impervious coverage.
+
+921
+01:09:19,800 --> 01:09:21,440
+ This is just adding a cover to that.
+
+922
+01:09:21,440 --> 01:09:23,480
+ Well, I think it will enhance the parking lot.
+
+923
+01:09:23,480 --> 01:09:29,380
+ Certainly walking out of my office today into my car that was probably 115 degrees, that
+
+924
+01:09:29,380 --> 01:09:31,480
+ was a little -- it will be a little bit nicer.
+
+925
+01:09:31,480 --> 01:09:33,280
+ Removing snow in the wintertime is a lot easier.
+
+926
+01:09:33,280 --> 01:09:36,540
+ I heard that stated tonight.
+
+927
+01:09:36,540 --> 01:09:41,720
+ So I think those things add to the benefit of the hospital, which in essence benefits
+
+928
+01:09:41,720 --> 01:09:43,060
+ this community as well.
+
+929
+01:09:43,060 --> 01:09:45,720
+ I hope I answered your question.
+
+930
+01:09:45,720 --> 01:09:48,880
+ It's a long way to get to an answer.
+
+931
+01:09:48,880 --> 01:09:52,560
+ You touched on the landscaping that's surrounding it as well.
+
+932
+01:09:52,560 --> 01:09:57,060
+ I guess, in your opinion, do you feel that there's still, you know, acceptable lighting
+
+933
+01:09:57,060 --> 01:10:01,820
+ for, or sunlighting for that landscaping, the trees and everything surrounding it?
+
+934
+01:10:01,820 --> 01:10:06,140
+ These wouldn't impact the survivability of any of the surrounding landscape.
+
+935
+01:10:06,140 --> 01:10:10,000
+ We would have to be careful what landscaping we chose to put in there.
+
+936
+01:10:10,000 --> 01:10:12,440
+ We certainly don't want to put something that needs bright sunlight.
+
+937
+01:10:12,440 --> 01:10:15,520
+ You want to put things in there that are a little bit more -- can deal with shade a little
+
+938
+01:10:15,520 --> 01:10:18,040
+ bit and I think that would be an appropriate design.
+
+939
+01:10:18,040 --> 01:10:22,600
+ Once you see where those shadows fall, after the canopy is put in, do a site visit and
+
+940
+01:10:22,600 --> 01:10:25,960
+ walk around the site and say, look, we have to add things here, we have to, you know, maybe
+
+941
+01:10:25,960 --> 01:10:28,460
+ change some of the plantings in the area.
+
+942
+01:10:28,460 --> 01:10:29,460
+ Okay.
+
+943
+01:10:29,460 --> 01:10:33,020
+ I have no more questions, Mr. Chairman.
+
+944
+01:10:33,020 --> 01:10:34,020
+ Mr. Dhargy?
+
+945
+01:10:34,020 --> 01:10:39,060
+ i don't have any questions the chairman all right we'll start again down on the left
+
+946
+01:10:41,140 --> 01:10:50,180
+ singh no question mr spinelli thank you it seems to me that the homes are set lower than
+
+947
+01:10:50,180 --> 01:10:59,540
+ the actual uh solar panels is that correct so the first floor of those the senior housing there
+
+948
+01:10:59,540 --> 01:11:03,780
+ would certainly be lower because they're at grade all right so the top floor would actually
+
+949
+01:11:03,780 --> 01:11:09,700
+ see down onto it? It would be looking over the top of it, yes. So no buffer would take that away?
+
+950
+01:11:10,260 --> 01:11:14,500
+ No, but they're looking over a parking lot now. Yeah, they're looking over a parking lot now. Yeah,
+
+951
+01:11:15,060 --> 01:11:20,100
+ to me this, I mean, matter of opinion, a sea of parking over a sea of solar,
+
+952
+01:11:21,300 --> 01:11:26,180
+ six one half dozen the other. I don't know if that's correct. I mean, if you look at the
+
+953
+01:11:26,180 --> 01:11:32,500
+ one stand of trees there that's between the solar array and the apartments, it's quite high. I mean,
+
+954
+01:11:32,500 --> 01:11:34,540
+ And what are you going to do about that tree?
+
+955
+01:11:35,220 --> 01:11:36,220
+ That's going to stay there.
+
+956
+01:11:36,260 --> 01:11:38,760
+ I thought it fit blocks.
+
+957
+01:11:39,340 --> 01:11:43,700
+ What I'm saying is those panels are angled away from that senior housing building.
+
+958
+01:11:44,300 --> 01:11:45,500
+ So those trees are behind it.
+
+959
+01:11:45,580 --> 01:11:46,800
+ So that's not going to impact us.
+
+960
+01:11:46,840 --> 01:11:47,660
+ We don't have to touch that.
+
+961
+01:11:47,720 --> 01:11:48,840
+ So we can add trees back there.
+
+962
+01:11:48,840 --> 01:11:52,120
+ I don't think we're taking out trees around the perimeter at all on this.
+
+963
+01:11:52,220 --> 01:11:54,120
+ So we can add trees back there then.
+
+964
+01:11:54,120 --> 01:11:59,260
+ And we can add trees where you see that tall tree and continue that across in both directions.
+
+965
+01:11:59,260 --> 01:11:59,420
+ Okay.
+
+966
+01:11:59,740 --> 01:12:00,100
+ Thank you.
+
+967
+01:12:00,500 --> 01:12:00,940
+ Absolutely.
+
+968
+01:12:02,140 --> 01:12:03,140
+ Mrs. Andrews.
+
+969
+01:12:03,140 --> 01:12:04,140
+ Mrs. Andrews.
+
+970
+01:12:04,140 --> 01:12:05,140
+ No questions.
+
+971
+01:12:05,140 --> 01:12:09,140
+ Mr. I'm good.
+
+972
+01:12:09,140 --> 01:12:13,900
+ I'm all right.
+
+973
+01:12:13,900 --> 01:12:16,900
+ That's what we have an affirmative testimony for you, Mr. Chairman.
+
+974
+01:12:16,900 --> 01:12:19,500
+ I'm going to go to a public portion.
+
+975
+01:12:19,500 --> 01:12:24,060
+ I think everyone here is a professional, I think, on the team.
+
+976
+01:12:24,060 --> 01:12:26,180
+ I will open this up to the public, however.
+
+977
+01:12:26,180 --> 01:12:34,620
+ This is matter 7-2026Z, NFRA, MCC, LCC, for adding solar array to the existing medical
+
+978
+01:12:34,620 --> 01:12:35,620
+ center.
+
+979
+01:12:35,620 --> 01:12:36,620
+ Anyone here want to be heard on that matter?
+
+980
+01:12:36,620 --> 01:12:39,200
+ Please stand or raise your hand.
+
+981
+01:12:39,200 --> 01:12:43,060
+ Again, I believe everyone in here is on the team.
+
+982
+01:12:43,060 --> 01:12:44,940
+ So I'm going to close the public portion, Councillor?
+
+983
+01:12:44,940 --> 01:12:45,940
+ Mayor Redekop: That's correct, Mr. Chairman.
+
+984
+01:12:45,940 --> 01:12:47,340
+ Mayor Redekop: All right.
+
+985
+01:12:47,340 --> 01:12:48,340
+ Final comments, sir?
+
+986
+01:12:48,340 --> 01:12:51,500
+ Mayor Redekop: No, I think we've tried to answer all of your questions.
+
+987
+01:12:51,500 --> 01:12:55,120
+ We did submit a response to the environmental resolutions letter.
+
+988
+01:12:55,120 --> 01:12:59,840
+ We always view those response letters as continuing discussion.
+
+989
+01:12:59,840 --> 01:13:04,780
+ If your professionals have any questions or want to make any further revisions, we are
+
+990
+01:13:04,780 --> 01:13:13,060
+ easy to find and will cooperate with any measures or any improvements or changes that are deemed
+
+991
+01:13:13,060 --> 01:13:15,280
+ appropriate by your professionals and the Board.
+
+992
+01:13:15,280 --> 01:13:16,900
+ CHAIRMAN BRYANT: Very good, Mr. O'Brien.
+
+993
+01:13:16,900 --> 01:13:21,180
+ I'm just going to ask the panel for the last time if they have any questions for any of
+
+994
+01:13:21,180 --> 01:13:25,040
+ witnesses that came up forward or you have a problem with something, I would ask you
+
+995
+01:13:25,040 --> 01:13:26,540
+ to bring it up now.
+
+996
+01:13:26,540 --> 01:13:27,540
+ No questions.
+
+997
+01:13:27,540 --> 01:13:28,540
+ Mr. Singh?
+
+998
+01:13:28,540 --> 01:13:29,540
+ No question.
+
+999
+01:13:29,540 --> 01:13:30,540
+ Ms. McDonald?
+
+1000
+01:13:30,540 --> 01:13:31,540
+ Nothing.
+
+1001
+01:13:31,540 --> 01:13:34,040
+ Mrs. Andrews and Counsel, you have nothing, right?
+
+1002
+01:13:34,040 --> 01:13:35,040
+ Nothing for me.
+
+1003
+01:13:35,040 --> 01:13:41,940
+ I've seen this before and I mentioned it and when I said it's probably been over at Rutgers
+
+1004
+01:13:41,940 --> 01:13:47,800
+ University in the RAC probably for at least a dozen years that I know of and possibly longer.
+
+1005
+01:13:47,800 --> 01:13:54,120
+ So I know it works for them, and I'm guessing that it is renewable energy that they're probably
+
+1006
+01:13:54,120 --> 01:13:55,580
+ using for their buildings on site.
+
+1007
+01:13:55,580 --> 01:13:59,300
+ We have demanding bosses, the folks that run the hospital.
+
+1008
+01:13:59,300 --> 01:14:00,300
+ Yeah.
+
+1009
+01:14:00,300 --> 01:14:07,560
+ No, it certainly seems, obviously you have an inherently beneficial usage here.
+
+1010
+01:14:07,560 --> 01:14:10,680
+ I'm not bothered by that.
+
+1011
+01:14:10,680 --> 01:14:16,480
+ I did hear you say you'll be glad to work with the professionals to iron anything out
+
+1012
+01:14:16,480 --> 01:14:19,780
+ should we be in favor of this use?
+
+1013
+01:14:19,780 --> 01:14:21,480
+ Most definitely, yes.
+
+1014
+01:14:21,480 --> 01:14:26,280
+ Good. And Mr. Darje, anything you want to add before--
+
+1015
+01:14:26,280 --> 01:14:28,720
+ I'm assuming you're going to ask for a vote, sir?
+
+1016
+01:14:28,720 --> 01:14:29,720
+ We are.
+
+1017
+01:14:29,720 --> 01:14:30,720
+ Okay.
+
+1018
+01:14:30,720 --> 01:14:33,400
+ Mr. Chairman, I have no questions or concerns
+
+1019
+01:14:33,400 --> 01:14:37,540
+ with regard to the applicant's responses.
+
+1020
+01:14:37,540 --> 01:14:40,400
+ We did receive a response memo from the applicant,
+
+1021
+01:14:40,400 --> 01:14:41,840
+ responding to every one of our comments
+
+1022
+01:14:41,840 --> 01:14:43,700
+ in a point-by-point fashion.
+
+1023
+01:14:43,700 --> 01:14:45,600
+ I'm satisfied with those responses.
+
+1024
+01:14:45,600 --> 01:14:51,540
+ I'm confident that should the board act favorably, the plans and other documents will be revised
+
+1025
+01:14:51,540 --> 01:14:54,840
+ to comply with our memo. Mr. Van Barton?
+
+1026
+01:14:54,840 --> 01:14:59,840
+ Based on the testimony and the responses given in the response memo by the applicant,
+
+1027
+01:14:59,840 --> 01:15:01,980
+ I have no further questions, Mr. Chairman.
+
+1028
+01:15:01,980 --> 01:15:04,580
+ Okay. Councilor, do you have anything to add?
+
+1029
+01:15:04,580 --> 01:15:09,020
+ Nothing from me, Mr. Chairman. All right. We're going to take one vote,
+
+1030
+01:15:09,020 --> 01:15:10,020
+ correct, Councilor?
+
+1031
+01:15:10,020 --> 01:15:16,800
+ major preliminary final site plan C and D variance and design there's three
+
+1032
+01:15:16,800 --> 01:15:22,680
+ waivers right that's correct that's okay with you and both variances yes
+
+1033
+01:15:22,680 --> 01:15:29,340
+ they're not subsumed as you correct yes thank you all right this will require a
+
+1034
+01:15:29,340 --> 01:15:34,960
+ vote this is for D1 variance but we're just going to wrap up everything which
+
+1035
+01:15:34,960 --> 01:15:38,940
+ major preliminary and final site plan C and D variance someone want to move this
+
+1036
+01:15:38,940 --> 01:15:45,080
+ for an approval move it is there a second moved in second by Ms. Andrews
+
+1037
+01:15:45,080 --> 01:15:53,800
+ oh please Ms. Andrews yes Mr. Scogno yes with the strong encouragement about the
+
+1038
+01:15:53,800 --> 01:16:01,520
+ trees thank you Spinelli yes Mr. Singh yes a strong yes Ms. Fermbach yes
+
+1039
+01:16:01,520 --> 01:16:06,000
+ Chairman Sullivan I think it's a great project I think that it's gonna work out
+
+1040
+01:16:06,000 --> 01:16:13,020
+ great for the hospital it even looks pretty good too so my vote is yes thank
+
+1041
+01:16:13,020 --> 01:16:16,980
+ you all again for coming out tonight truly appreciate we appreciate all your
+
+1042
+01:16:16,980 --> 01:16:21,060
+ witnesses and their tests and their the information supplied to the board kind
+
+1043
+01:16:21,060 --> 01:16:29,700
+ of makes it easier to make those decisions thank you sir all right board
+
+1044
+01:16:29,700 --> 01:16:33,900
+ we don't have anyone from the public here tonight so I don't think there's
+
+1045
+01:16:33,900 --> 01:16:38,380
+ going to be any further questions comments counselor we need all right
+
+1046
+01:16:38,380 --> 01:16:45,840
+ our next meeting July 16th July 16th full agenda I'm assuming of course of
+
+1047
+01:16:45,840 --> 01:16:50,460
+ course okay board members anything else I wish everybody healthy happy holidays
+
+1048
+01:16:50,460 --> 01:16:56,280
+ that's coming up please please be safe unfortunately mr. Izzo couldn't be with
+
+1049
+01:16:56,280 --> 01:17:00,660
+ us tonight in a little medical emergency that he went to the hospital for so
+
+1050
+01:17:00,660 --> 01:17:07,280
+ we'll keep him in our thoughts as well oh yeah well he was he just gonna get
+
+1051
+01:17:07,280 --> 01:17:12,420
+ checked so having said that someone move for an adjournment please is there a
+
+1052
+01:17:12,420 --> 01:17:19,600
+ second all in favor aye aye any opposed we stand adjourned thank you board members
+
+1053
+01:17:30,660 --> 01:18:00,220
+ Thank you.
+

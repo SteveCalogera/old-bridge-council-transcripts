@@ -101,7 +101,7 @@ Then run `./transcribe.sh --rename "meetings/Old Bridge Township Council Meeting
 - just before, Speaker 1: "…no one likes a text i know is anyone yes john if everything anita said is true"
   - **[00:56:27]** "and i've never known her not to mention stuff like that it's ridiculous i definitely agree with her there i mean i mean they're going to put the blame on us and it's definitely not us"
 
-## Speaker 27: Nina Joknowitz (public comment)
+## Speaker 27: Nina Jochnowitz (public comment)
 2.3 min of speech, 1 paragraphs, first at 01:04:57. Name source: names.json.
 
 - just before, Speaker 1: "…your name, no address. Okay, is there anyone in the public who wishes to be heard this evening?"

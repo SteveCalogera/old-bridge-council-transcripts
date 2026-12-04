@@ -132,7 +132,7 @@ Then run `./transcribe.sh --rename "meetings/Old Bridge Township Council Meeting
 - just before, Speaker 8: "… they were claiming they have the best police department because I had said we do. So I'm going to once again say we do."
   - **[00:23:22]** "All right, guys. Congratulations."
 
-## Speaker 55: Richard Pucherelli (public comment)
+## Speaker 55: Richard Pucciarelli (public comment)
 2.5 min of speech, 1 paragraphs, first at 01:25:15. Name source: names.json.
 
 - just before, Speaker 53: "…doable. Thank you."

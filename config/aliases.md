@@ -9,7 +9,7 @@ Speech recognition mishears names and places. When researching, search for every
 | Disbrow Road | Disco Road, Disbro |
 | Old Bridge | Ulbricht, Obridge, Albridge |
 | Calogera | Calagira, Kalagira |
-| Joknowitz | Joknowicz, Chuck noise |
+| Jochnowitz (Nina; spelled for the record Dec 3, 2026) | Joknowitz, Joknowicz, Jachnowitz, Chuck noise |
 | Pascarello | Pescarello, Pasquarello |
 | Moravec | Morvek |
 | Milo Russo | Miloruso, Mila-Russo, Joe Milo |
@@ -38,3 +38,15 @@ Speech recognition mishears names and places. When researching, search for every
 | Clauser (Peter, attorney) | Clouser |
 | Linfanti | Linfonte |
 | Bhavsar | Bhaussar |
+| Pucciarelli (Richard) | Puccarelli, Pucherelli |
+| Furnbach (Catherine, Zoning Board) | Fernbach, Fernbeck, Firmbeck |
+| Mannino (Charles, Zoning Board) | Menino, Bonino |
+| Izzo (Louis, Zoning Board vice chair) | Rizzo |
+| Gomez (Dolores, Zoning Board) | Thomas |
+| Scogno (Leon, Zoning Board) | Scognio |
+| Varga (Pat, board attorney) | Vargas |
+| Desi (Paul, board traffic engineer) | Desai |
+| Tetreault (board traffic engineer) | Tetchwalt |
+| Van Buren (board planner) | Van Burnham, Van Bergen |
+| Bertin (Calisto, engineer) | Burton |
+| Granata (attorney) | Granada, Grinata |

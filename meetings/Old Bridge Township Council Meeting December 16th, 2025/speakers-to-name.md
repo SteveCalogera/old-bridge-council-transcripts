@@ -91,7 +91,7 @@ Then run `./transcribe.sh --rename "meetings/Old Bridge Township Council Meeting
 - just before, Speaker 29: "…, hope everybody has a Merry Christmas, Happy Hanukkah, Happy Holidays, and an incredible New Year. God bless everybody."
   - **[00:58:09]** "First, I would just also like to extend my condolences to the families of the senseless killings in Australia and Brown University. It's just senseless, and we really do need to do better as a society. I also want to extend my condolences to the family of Rob Reiner and his wife which really does hi"
 
-## Speaker 15: Nina Joknowitz (public comment)
+## Speaker 15: Nina Jochnowitz (public comment)
 2.7 min of speech, 4 paragraphs, first at 00:30:52. Name source: names.json.
 
 - just before, Speaker 23: "…er season year after year thank you councilwoman DeCaro. Thank you all. Merry Christmas. Happy New Year. Happy Hanukkah."

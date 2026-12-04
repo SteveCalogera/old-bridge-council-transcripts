@@ -17,7 +17,7 @@
 - Councilman Erik DePalma (995 words)
 - David Himmelman, applicant's attorney (928 words)
 - Erwin Pfeiffer, applicant's architect (712 words)
-- Planning Board Engineer Rakesh Darji (537 words)
+- Board Engineer Rakesh Darji (537 words)
 - Zoning Officer Daniel Holihan (273 words)
 - Planning Board Member Edward Ferrara (241 words)
 - Planning Board Member Keith McIsaac (178 words)
@@ -132,7 +132,7 @@
 
 **[00:31:23](https://youtu.be/NYvRvNJgsfw?t=1883) Planning Board Chairman Edward Lauer:** okay thank you for that information we're going to go to our professionals
 
-**[00:31:32](https://youtu.be/NYvRvNJgsfw?t=1892) Planning Board Engineer Rakesh Darji:** Mr. Darje would you like to go first I don't have any questions with applicants
+**[00:31:32](https://youtu.be/NYvRvNJgsfw?t=1892) Board Engineer Rakesh Darji:** Mr. Darje would you like to go first I don't have any questions with applicants
 
 **[00:31:38](https://youtu.be/NYvRvNJgsfw?t=1898) Township Planner (Veena):** engineer mr. chairman okay I don't have any questions except for actually Eric just asked me a question and I think I gave him the right answer how much is each unit square feet wise less than Around 2,000 square feet.
 
@@ -200,7 +200,7 @@
 
 **[00:45:34](https://youtu.be/NYvRvNJgsfw?t=2734) Planning Board Chairman Edward Lauer:** Okay, thank you. We'll go to our professionals. Mr. Darje.
 
-**[00:45:38](https://youtu.be/NYvRvNJgsfw?t=2738) Planning Board Engineer Rakesh Darji:** I don't have any questions for the applicants or architect, Mr. Chairman.
+**[00:45:38](https://youtu.be/NYvRvNJgsfw?t=2738) Board Engineer Rakesh Darji:** I don't have any questions for the applicants or architect, Mr. Chairman.
 
 **[00:45:41](https://youtu.be/NYvRvNJgsfw?t=2741) Planning Board Chairman Edward Lauer:** Ms. Sawant.
 
@@ -316,7 +316,7 @@
 
 **[01:12:02](https://youtu.be/NYvRvNJgsfw?t=4322) Planning Board Chairman Edward Lauer:** Okay, thank you. Mr. Darci?
 
-**[01:12:05](https://youtu.be/NYvRvNJgsfw?t=4325) Planning Board Engineer Rakesh Darji:** I think Bini covered it.
+**[01:12:05](https://youtu.be/NYvRvNJgsfw?t=4325) Board Engineer Rakesh Darji:** I think Bini covered it.
 
 **[01:12:06](https://youtu.be/NYvRvNJgsfw?t=4326) Unidentified:** Okay. Mr. DePalma?
 
@@ -332,7 +332,7 @@
 
 **[01:13:09](https://youtu.be/NYvRvNJgsfw?t=4389) Councilman Erik DePalma:** Yeah, we typically at least have some level of representation to see what it looks like to make sure that it fits the surrounding developments. And the brew pub itself, that's our general public, right? It's going to be open to the public. So I would say with Wiener, I would think we need to look at the parking variance because I think when you hear brewpub, I think things like that could potentially get extremely crowded. That parking lot is not huge to begin with. I've been to a number of events where we have an HOA meeting or stuff like that where it fills up. I think we have to look at what the parking potential could be.
 
-**[01:13:58](https://youtu.be/NYvRvNJgsfw?t=4438) Planning Board Engineer Rakesh Darji:** - Mr. Chairman, I do have a question. There was a comment in our memo regarding liquor license and everything. Would the applicant be the one testifying to that, Mr. Chair?
+**[01:13:58](https://youtu.be/NYvRvNJgsfw?t=4438) Board Engineer Rakesh Darji:** - Mr. Chairman, I do have a question. There was a comment in our memo regarding liquor license and everything. Would the applicant be the one testifying to that, Mr. Chair?
 
 **[01:14:06](https://youtu.be/NYvRvNJgsfw?t=4446) Planning Board Member Joseph Pedi:** okay any questions to my left be on Spring Valley Road where the hotel is
 
@@ -382,7 +382,7 @@
 
 **[01:22:37](https://youtu.be/NYvRvNJgsfw?t=4957) Mr. Viswanathan (applicant):** We do have a full liquor license. We're entitled to get a full liquor license.
 
-**[01:22:42](https://youtu.be/NYvRvNJgsfw?t=4962) Planning Board Engineer Rakesh Darji:** I know you're in the middle of your testimony. My question was really regarding the fact that you have two separate facilities. Does the one liquor license cover both facilities? And I know there are special brewery licenses and all that, so that's kind of what the testimony I was hoping was.
+**[01:22:42](https://youtu.be/NYvRvNJgsfw?t=4962) Board Engineer Rakesh Darji:** I know you're in the middle of your testimony. My question was really regarding the fact that you have two separate facilities. Does the one liquor license cover both facilities? And I know there are special brewery licenses and all that, so that's kind of what the testimony I was hoping was.
 
 **[01:22:57](https://youtu.be/NYvRvNJgsfw?t=4977) Mr. Viswanathan (applicant):** Right. BrewPub needs a separate license from the state of New Jersey. Right. But as far as the C license that I have, that I could use it in the hotel. The restaurant. As well as the people who want to have it in the restaurant or up in the event space, they can bring their own. They could drink it. I'm allowed to do that as far as I'm concerned. Jason Mandier is my consultant for the liquor license. That's what he told me. As far as a brew pub license, it's a separate license, nothing to do with the local body, but it's got to be done through the state of New Jersey.
 
@@ -498,7 +498,7 @@
 
 **[01:55:55](https://youtu.be/NYvRvNJgsfw?t=6955) Loralei Totten, applicant's engineer:** quite to the property line on either end and we designed this plan a while ago I don't remember of the reasons why if we can extend extend it to the property line we will if there's some physical constraint I would like to discuss that with your board but if possible we would extend it to the ends that's that's acceptable to me mr.
 
-**[01:56:21](https://youtu.be/NYvRvNJgsfw?t=6981) Planning Board Engineer Rakesh Darji:** chairman that we will work with the advocate and if it's physically possible
+**[01:56:21](https://youtu.be/NYvRvNJgsfw?t=6981) Board Engineer Rakesh Darji:** chairman that we will work with the advocate and if it's physically possible
 
 **[01:56:25](https://youtu.be/NYvRvNJgsfw?t=6985) Lawrence Sachs, applicant's attorney:** to extend the sidewalk that's what we want all right and on one of the comments also is about the rear door that a side concrete sidewalk should be extended to include a walkway yes that's correct
 
@@ -508,11 +508,11 @@
 
 **[01:58:30](https://youtu.be/NYvRvNJgsfw?t=7110) Planning Board Chairman Edward Lauer:** Thank you. Let's go to our professionals. Mr. Darci.
 
-**[01:58:34](https://youtu.be/NYvRvNJgsfw?t=7114) Planning Board Engineer Rakesh Darji:** I do have one quick question, just to clarification. On the plan, you have along Spring Valley Road, it says New Property Line Reference Survey. Is that a dedication from the past application? Yes.
+**[01:58:34](https://youtu.be/NYvRvNJgsfw?t=7114) Board Engineer Rakesh Darji:** I do have one quick question, just to clarification. On the plan, you have along Spring Valley Road, it says New Property Line Reference Survey. Is that a dedication from the past application? Yes.
 
 **[01:58:50](https://youtu.be/NYvRvNJgsfw?t=7130) Loralei Totten, applicant's engineer:** That was never made.
 
-**[01:58:53](https://youtu.be/NYvRvNJgsfw?t=7133) Planning Board Engineer Rakesh Darji:** Okay, so you're doing that as part of this application then? Yes. The dedication? Okay. So as part of the, again, should the board act favorably, we would have to have the meets and bounds of descriptions and everything for the dedication submitted for review.
+**[01:58:53](https://youtu.be/NYvRvNJgsfw?t=7133) Board Engineer Rakesh Darji:** Okay, so you're doing that as part of this application then? Yes. The dedication? Okay. So as part of the, again, should the board act favorably, we would have to have the meets and bounds of descriptions and everything for the dedication submitted for review.
 
 **[01:59:09](https://youtu.be/NYvRvNJgsfw?t=7149) Township Planner (Veena):** I recollect talking about the roadway dedication when we had a pre-application meeting almost okay okay we just need a copy okay and then we can just label it that way on the plan so here's what I was thinking since the parking variance is being sought and actually now that I look at it the parking variance is quite significant but one thought I had was the 11 parking spaces that you have along Spring Valley Road right the new proposed probably what you can do is tandem parking spaces for employees right in the front right and there is I asked Rakesh to check the grading it slopes down probably you'll need a retaining
 
@@ -522,11 +522,11 @@
 
 **[02:00:57](https://youtu.be/NYvRvNJgsfw?t=7257) Lawrence Sachs, applicant's attorney:** We'll do that, and we'll provide some type of revised plan.
 
-**[02:01:02](https://youtu.be/NYvRvNJgsfw?t=7262) Planning Board Engineer Rakesh Darji:** Yeah, that would be part of compliance. Appliance, yeah. Great.
+**[02:01:02](https://youtu.be/NYvRvNJgsfw?t=7262) Board Engineer Rakesh Darji:** Yeah, that would be part of compliance. Appliance, yeah. Great.
 
 **[02:01:07](https://youtu.be/NYvRvNJgsfw?t=7267) Loralei Totten, applicant's engineer:** I did forget to mention that there is a, we will need a slope variant, not a variant, it's a slope waiver, because currently, when this facility was constructed, the hotel, it slopes down at a normal slope of like four to one but that's 20 percent and and the slope along here is all man-made slopes which is what and then there's slopes in the detention basin so that's what our report had referred to so I guess technically we do need we would request a design waiver or disturbing those man-made slopes along the edge but I believe that the benefits definitely outweigh the detriments of granting that that that
 
-**[02:01:59](https://youtu.be/NYvRvNJgsfw?t=7319) Planning Board Engineer Rakesh Darji:** waiver from those yet the intention usually just for the board certification the intention for having that requirement is so that it's a really a stability concern when you just when you disturb steep slopes it's hard to stabilize them. In this particular case, we're talking about a steep slope that's going to be basically filled in. So stability is not even a concern here. So I would have no objection to that
+**[02:01:59](https://youtu.be/NYvRvNJgsfw?t=7319) Board Engineer Rakesh Darji:** waiver from those yet the intention usually just for the board certification the intention for having that requirement is so that it's a really a stability concern when you just when you disturb steep slopes it's hard to stabilize them. In this particular case, we're talking about a steep slope that's going to be basically filled in. So stability is not even a concern here. So I would have no objection to that
 
 **[02:02:24](https://youtu.be/NYvRvNJgsfw?t=7344) Planning Board Chairman Edward Lauer:** waiver. Okay. Are you finished? I am. I guess my question would be, why isn't the, I thought
 
@@ -598,7 +598,7 @@
 
 **[02:08:22](https://youtu.be/NYvRvNJgsfw?t=7702) Planning Board Chairman Edward Lauer:** So they're going to be bringing in more fill? Yes. Okay. And again, that kidney-shaped piece on the north, that's just going to be ground level with the rest of the parking lot? I'm not sure. It's like a vacant, just north of the proposed parking lot. It's like kind of triangular.
 
-**[02:08:40](https://youtu.be/NYvRvNJgsfw?t=7720) Planning Board Engineer Rakesh Darji:** it's gonna be it's gonna be a little slope down there'd be slope slopes down
+**[02:08:40](https://youtu.be/NYvRvNJgsfw?t=7720) Board Engineer Rakesh Darji:** it's gonna be it's gonna be a little slope down there'd be slope slopes down
 
 **[02:08:46](https://youtu.be/NYvRvNJgsfw?t=7726) Planning Board Chairman Edward Lauer:** towards the road okay once they fill it in right they're gonna fill up higher than okay that's all thank you okay thank you okay we'll move it up to the public any questions this witness so you know hands close the public all right
 
@@ -638,7 +638,7 @@
 
 **[02:22:20](https://youtu.be/NYvRvNJgsfw?t=8540) Lawrence Sachs, applicant's attorney:** have any other questions of Mr. Kennel certainly is available. Okay thank you
 
-**[02:22:25](https://youtu.be/NYvRvNJgsfw?t=8545) Planning Board Engineer Rakesh Darji:** let's go to our professionals Mr. Darje. I don't have any questions for Mr.
+**[02:22:25](https://youtu.be/NYvRvNJgsfw?t=8545) Board Engineer Rakesh Darji:** let's go to our professionals Mr. Darje. I don't have any questions for Mr.
 
 **[02:22:32](https://youtu.be/NYvRvNJgsfw?t=8552) Councilman Erik DePalma:** kennel okay thank you lena me neither i just have one question you you said for for peak for the hotel you said 64. well we recorded 55 and that was with 87 rooms booked
 
@@ -662,17 +662,17 @@
 
 **[02:25:40](https://youtu.be/NYvRvNJgsfw?t=8740) Councilman Erik DePalma:** 39 to 40 for both the for the first for the first floor correct so if you had a worst-case scenario 100 you're still yet saying the testimony is that it's still an excess of we'll have a service say 25 spots additional correct thank you you're
 
-**[02:26:00](https://youtu.be/NYvRvNJgsfw?t=8760) Planning Board Engineer Rakesh Darji:** welcome. Okay. To my left, any questions? Mr. Chairman, I do have one question. Mr. Sacks, I don't know if Ms. Totten is the right person to answer the question or maybe the operator. The refuse, how is refuse being handled for the two restaurants now? Well, I think the plan was
+**[02:26:00](https://youtu.be/NYvRvNJgsfw?t=8760) Board Engineer Rakesh Darji:** welcome. Okay. To my left, any questions? Mr. Chairman, I do have one question. Mr. Sacks, I don't know if Ms. Totten is the right person to answer the question or maybe the operator. The refuse, how is refuse being handled for the two restaurants now? Well, I think the plan was
 
 **[02:26:26](https://youtu.be/NYvRvNJgsfw?t=8786) Lawrence Sachs, applicant's attorney:** to have just the existing trash enclosure for the hotel and the refuse for this building. If need be, if there's a concern about that, we certainly could.
 
-**[02:26:41](https://youtu.be/NYvRvNJgsfw?t=8801) Planning Board Engineer Rakesh Darji:** Yeah, the size of the enclosure is a concern, obviously, because you have one looks like 20-foot by 12-foot enclosure for the hotel, and then restaurants I know do produce a decent amount of refuse. I would expect a refuse enclosure for the restaurant.
+**[02:26:41](https://youtu.be/NYvRvNJgsfw?t=8801) Board Engineer Rakesh Darji:** Yeah, the size of the enclosure is a concern, obviously, because you have one looks like 20-foot by 12-foot enclosure for the hotel, and then restaurants I know do produce a decent amount of refuse. I would expect a refuse enclosure for the restaurant.
 
 **[02:26:59](https://youtu.be/NYvRvNJgsfw?t=8819) Township Planner (Veena):** Yeah, I would expect a refuse enclosure closer to the restaurant building than use the one that is there for the hotel.
 
 **[02:27:25](https://youtu.be/NYvRvNJgsfw?t=8845) Lawrence Sachs, applicant's attorney:** if the concern is you want to see something on the new on the site where the building is we may lose a parking space or two but we'll work or maybe not we'll work with you to see where we
 
-**[02:27:38](https://youtu.be/NYvRvNJgsfw?t=8858) Planning Board Engineer Rakesh Darji:** could we could fit it in yeah all right all right just because i think i think a refuse enclosure probably is necessary especially for proximity too because usually restaurants you're carrying restaurant waste okay that's I'm done now okay I might think of
+**[02:27:38](https://youtu.be/NYvRvNJgsfw?t=8858) Board Engineer Rakesh Darji:** could we could fit it in yeah all right all right just because i think i think a refuse enclosure probably is necessary especially for proximity too because usually restaurants you're carrying restaurant waste okay that's I'm done now okay I might think of
 
 **[02:28:01](https://youtu.be/NYvRvNJgsfw?t=8881) Planning Board Chairman Edward Lauer:** something on the drive home but we're good right okay I'm gonna open up to the public again see no public close the public portion thank you thank you
 
@@ -688,7 +688,7 @@
 
 **[02:36:24](https://youtu.be/NYvRvNJgsfw?t=9384) Planning Board Chairman Edward Lauer:** Okay, our professionals. I don't have any questions.
 
-**[02:36:27](https://youtu.be/NYvRvNJgsfw?t=9387) Planning Board Engineer Rakesh Darji:** I don't have any questions, Mr. Chairman. Okay, to my right.
+**[02:36:27](https://youtu.be/NYvRvNJgsfw?t=9387) Board Engineer Rakesh Darji:** I don't have any questions, Mr. Chairman. Okay, to my right.
 
 **[02:36:31](https://youtu.be/NYvRvNJgsfw?t=9391) Planning Board Chairman Edward Lauer:** Anybody to my left?
 
@@ -698,7 +698,7 @@
 
 **[02:36:59](https://youtu.be/NYvRvNJgsfw?t=9419) Planning Board Attorney Joseph Sordillo:** Mr. Zavillo? Yes, before I give a summary, I just want to clarify. At one point, the applicant was agreeing to restrict it only to the patrons of the hotel with regard to the second floor use. There was discussions of adding the tandem parking that that may alleviate the need for that restriction. I just want to make sure when I summarize the conditions, are we saying that condition is no longer necessary as one of the conditions for the board based upon the testimony? Okay. I just want to make sure that that's what the consensus, because we went back and forth a little bit on it, so I wanted to show it was clear.
 
-**[02:37:35](https://youtu.be/NYvRvNJgsfw?t=9455) Planning Board Engineer Rakesh Darji:** From an engineering standpoint, I would concur with the general sentiment that the board just expressed, because given Mr. Kennel's testimony about the actual parking demand and also the additional parking that Ms. Silant, with her magic wand, created this evening, I think would lend itself to allowing, plus that use would probably be at an off-peak time as well. So I think it would be wise.
+**[02:37:35](https://youtu.be/NYvRvNJgsfw?t=9455) Board Engineer Rakesh Darji:** From an engineering standpoint, I would concur with the general sentiment that the board just expressed, because given Mr. Kennel's testimony about the actual parking demand and also the additional parking that Ms. Silant, with her magic wand, created this evening, I think would lend itself to allowing, plus that use would probably be at an off-peak time as well. So I think it would be wise.
 
 **[02:38:00](https://youtu.be/NYvRvNJgsfw?t=9480) Planning Board Attorney Joseph Sordillo:** Okay, then, Mr. Chairman, a vote in favor of this application would be a vote granting the requested major preliminary and final site plan approval with the variances and design waivers that has been testified to this evening. In addition to the typical conditions of approval that the board requires, the board will comply or work with the professionals to comply with the professional reports that were submitted. They will work with the board professionals with regard to the final architectural design of the building, specifically with regard to the restaurant and microbrewery facades.
 

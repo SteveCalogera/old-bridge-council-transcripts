@@ -109,7 +109,7 @@ Then run `./transcribe.sh --rename "meetings/Old Bridge Township Council Meeting
 - just before, Speaker 6: "…I'm sorry, sir. That's your time. Could you just spell your last name for me for the record?"
   - **[00:49:39]** "Sure. It's H-S-U."
 
-## Speaker 37: Nina Joknowitz (public comment)
+## Speaker 37: Nina Jochnowitz (public comment)
 2.1 min of speech, 1 paragraphs, first at 01:00:10. Name source: names.json.
 
 - just before, Speaker 2: "…Thank you."

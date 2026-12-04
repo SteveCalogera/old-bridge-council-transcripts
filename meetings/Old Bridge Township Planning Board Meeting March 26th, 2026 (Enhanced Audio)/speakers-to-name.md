@@ -35,7 +35,7 @@ Then run `./transcribe.sh --rename "meetings/Old Bridge Township Planning Board 
 - just before, Speaker 8: "…s boards throughout New Jersey, including the Old Bridge CBA. I have over 10 years of design experience. Thank you, sir."
   - **[00:29:20]** "Josh, we're going to be relatively limited this evening with your direct as I indicated to the board during my proffer. We've got the benefit of an extensive board report. We want to work through it cohesively and with the board professionals. We know we can. That's not going to happen. this evening"
 
-## Speaker 11: Planning Board Engineer Rakesh Darji
+## Speaker 11: Board Engineer Rakesh Darji
 3.5 min of speech, 4 paragraphs, first at 00:18:00. Name source: names.json.
 
 - just before, Speaker 12: "…arch and extensive work. If you go to EPA's site, you will be able to see a lot of material on the CPS Madison Superfund"

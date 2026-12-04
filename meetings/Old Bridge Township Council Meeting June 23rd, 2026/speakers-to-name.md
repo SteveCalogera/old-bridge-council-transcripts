@@ -64,7 +64,7 @@ Then run `./transcribe.sh --rename "meetings/Old Bridge Township Council Meeting
 - just before, Speaker 1: "…Thank you. Anna, can we have a breakdown, please, of the overtime?"
   - **[00:16:55]** "Yes, thank you. The major uptick in this last payroll were the primary elections, as well as our clean communities clean up, and the sworn police overtime for that payroll was $24,335.91, deduct grants $6,017.62, deduct ETO $7,974.24 for a total of $10,344.05. We currently have one officer on light "
 
-## Speaker 18: Nina Joknowitz (public comment)
+## Speaker 18: Nina Jochnowitz (public comment)
 7.2 min of speech, 15 paragraphs, first at 00:32:24. Name source: names.json.
 
 - just before, Speaker 13: "…ck with the prosecutor, see when he was last there, try to get an idea of the process in that regard as well. Thank you."

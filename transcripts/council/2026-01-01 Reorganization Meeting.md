@@ -23,7 +23,7 @@
 **Public comment, in speaking order.** Names are as spoken; spellings are not verified:
 - Steve Calogera (public comment)
 - Former Councilwoman Jill DeCaro (public comment)
-- Nina Joknowitz (public comment)
+- Nina Jochnowitz (public comment)
 - Brooke Richards Patterson (public comment)
 
 ## How this was made, and its limits
@@ -621,15 +621,15 @@
 
 **[01:20:34](https://youtu.be/L-DjPSpTwgk?t=4834) Unidentified:** I'll clean it up. Oh, oh, oh, oh.
 
-**[01:20:44](https://youtu.be/L-DjPSpTwgk?t=4844) Nina Joknowitz (public comment):** thank you senator but um first uh i wanted to say happy new years hope this is a better year than last year looking forward to carl nina japan it's correct yes ma'am thank you sorry old bridge that carl mark dave kieran and of course everybody else eric mary anita and darren as well as tony do the right thing for the township i expect that you will i was hoping that you would have actually tabled um the possible appointment of of the mayor's husband to uh mua in discussion in lieu of the discussion. By the way, I also agree with Councilman Razzoli's taking this up because I don't think that nepotism is good for the town. I think that a lot of us all want volunteers that care about the town. However, MUA carries a distinctive role and that includes, as Bill mentioned, that there is health care included. And so that health care was taken out of the township's rights and council at one point, not that you took it, by the way, I'm not saying you did, but that some people on the council and including the former mayor had health care from the township, which was found to be incorrect. And I'm wondering if this is part of the reason why she was asking to have this person appointed, her husband, understandably so. I'm not saying you were. just however that back to the point that nepotism I think it's really important that you you speak to this next next time and discuss it and perhaps even rethink appointments and by the way I'm happy you voted no against Patricia
+**[01:20:44](https://youtu.be/L-DjPSpTwgk?t=4844) Nina Jochnowitz (public comment):** thank you senator but um first uh i wanted to say happy new years hope this is a better year than last year looking forward to carl nina japan it's correct yes ma'am thank you sorry old bridge that carl mark dave kieran and of course everybody else eric mary anita and darren as well as tony do the right thing for the township i expect that you will i was hoping that you would have actually tabled um the possible appointment of of the mayor's husband to uh mua in discussion in lieu of the discussion. By the way, I also agree with Councilman Razzoli's taking this up because I don't think that nepotism is good for the town. I think that a lot of us all want volunteers that care about the town. However, MUA carries a distinctive role and that includes, as Bill mentioned, that there is health care included. And so that health care was taken out of the township's rights and council at one point, not that you took it, by the way, I'm not saying you did, but that some people on the council and including the former mayor had health care from the township, which was found to be incorrect. And I'm wondering if this is part of the reason why she was asking to have this person appointed, her husband, understandably so. I'm not saying you were. just however that back to the point that nepotism I think it's really important that you you speak to this next next time and discuss it and perhaps even rethink appointments and by the way I'm happy you voted no against Patricia
 
 **[01:22:44](https://youtu.be/L-DjPSpTwgk?t=4964) Township Attorney (Mark):** testa Verde she is not good for this town we are not we're not I'm allowed to I know you are, but again, as I just said, you can agree, but no ad hominem attacks, right?
 
-**[01:23:00](https://youtu.be/L-DjPSpTwgk?t=4980) Nina Joknowitz (public comment):** I'm not attacking. I just said I'm grateful that you did that.
+**[01:23:00](https://youtu.be/L-DjPSpTwgk?t=4980) Nina Jochnowitz (public comment):** I'm not attacking. I just said I'm grateful that you did that.
 
 **[01:23:03](https://youtu.be/L-DjPSpTwgk?t=4983) Township Attorney (Mark):** But you were about to say something about the individual? Excuse me. Excuse me, sir.
 
-**[01:23:09](https://youtu.be/L-DjPSpTwgk?t=4989) Nina Joknowitz (public comment):** No disrespect. I was not going to say anything other than thank you for voting against her. I appreciate that, yes. I'd hope that you would do the same for some of the council people as well. And I know that you're going to try to your best. I'll provide you with any tools you need necessary. Thank you. Listen, have a great New Year's Day. And I hope that the rest of the meeting is exciting and fun and positive. I look forward to this year being a great year. Senator?
+**[01:23:09](https://youtu.be/L-DjPSpTwgk?t=4989) Nina Jochnowitz (public comment):** No disrespect. I was not going to say anything other than thank you for voting against her. I appreciate that, yes. I'd hope that you would do the same for some of the council people as well. And I know that you're going to try to your best. I'll provide you with any tools you need necessary. Thank you. Listen, have a great New Year's Day. And I hope that the rest of the meeting is exciting and fun and positive. I look forward to this year being a great year. Senator?
 
 **[01:23:47](https://youtu.be/L-DjPSpTwgk?t=5027) Council President Mary Rita Sohor:** Anyone else?
 

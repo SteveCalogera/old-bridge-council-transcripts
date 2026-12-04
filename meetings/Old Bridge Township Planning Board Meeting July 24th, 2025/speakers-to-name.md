@@ -35,7 +35,7 @@ Then run `./transcribe.sh --rename "meetings/Old Bridge Township Planning Board 
 - just before, Speaker 6: "…a typical commercial EV position gives you two positions. So why wouldn't you consider two and get the benefit of eight?"
   - **[00:53:48]** "We do have two. So we're getting the credit for four. And that's where it gets confusing as technical versus physical."
 
-## Speaker 10: Planning Board Engineer Rakesh Darji
+## Speaker 10: Board Engineer Rakesh Darji
 6.6 min of speech, 13 paragraphs, first at 00:29:30. Name source: names.json.
 
 - just before, Speaker 1: "…Rakesh, would you like to comment?"

@@ -113,7 +113,7 @@ Then run `./transcribe.sh --rename "meetings/Old Bridge Township Council Meeting
 - just before, Speaker 2: "…- Councilman Desai."
   - **[01:09:34]** "- One thing I would like to say that our business administrator works so politely and decisively i had few problems in my ward and when i call her i think she jumped right away and she solved the problem sometime it is beyond control because i think we're still working on soo meister road and spring"
 
-## Speaker 23: Nina Joknowitz (public comment)
+## Speaker 23: Nina Jochnowitz (public comment)
 1.7 min of speech, 1 paragraphs, first at 00:59:51. Name source: names.json.
 
 - just before, Speaker 1: "…okay is there anyone else for the public portion"

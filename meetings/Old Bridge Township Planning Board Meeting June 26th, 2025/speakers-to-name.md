@@ -121,7 +121,7 @@ Then run `./transcribe.sh --rename "meetings/Old Bridge Township Planning Board 
 - just before, Speaker 4: "…Okay, thank you, Mr. DePalma. Anybody on my left? Barbara?"
   - **[00:47:56]** "Okay, you're saying like this piece by the public works area that they're claiming can be developed."
 
-## Speaker 25: Planning Board Engineer Rakesh Darji
+## Speaker 25: Board Engineer Rakesh Darji
 0.6 min of speech, 3 paragraphs, first at 01:21:24. Name source: names.json.
 
 - just before, Speaker 21: "…e no further questions for scotty's available for the board and is any questions about okay uh mr darcy would like to go"

@@ -104,7 +104,7 @@ Then run `./transcribe.sh --rename "meetings/Old Bridge Township Council Meeting
 - just before, Speaker 23: "…, you know, God forbid something happened, I was not going to be afforded that. That was decision made. Yeah. Everybody."
   - **[01:44:19]** "Councilman Desai, one thing. The reason why you got a letter December 15th is to remind you. Is to remind you what you already know. So what Anna's trying to tell you is she's letting you know that it's going to end, which you already knew for about eight months. That's pretty much what it comes dow"
 
-## Speaker 20: Nina Joknowitz (public comment)
+## Speaker 20: Nina Jochnowitz (public comment)
 4.5 min of speech, 3 paragraphs, first at 00:23:08. Name source: names.json.
 
 - just before, Speaker 7: "…- Sorry, sir, that's your time."

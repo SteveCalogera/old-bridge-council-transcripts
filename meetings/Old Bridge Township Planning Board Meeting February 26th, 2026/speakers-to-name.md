@@ -25,7 +25,7 @@ Then run `./transcribe.sh --rename "meetings/Old Bridge Township Planning Board 
 - just before, Speaker 23: "… been practicing um land use uh engineering and been before your board and numerous times as well as uh board throughout"
   - **[00:25:09]** "the state of new jerry's all right mr chairman we offer uh you're accepted thank you thank you All right, just a couple of preliminary questions. Sharif, did you prepare or supervise the preparation of the preliminary subdivision plan last revised July 28, 2026? Yes. Okay. Did you prepare or supervi"
 
-## Speaker 20: Planning Board Engineer Rakesh Darji
+## Speaker 20: Board Engineer Rakesh Darji
 13.0 min of speech, 42 paragraphs, first at 00:43:23. Name source: names.json.
 
 - just before, Speaker 22: "…ony it requires just a recognition and an understanding that it is an existing condition i i would tend to agree with mr"

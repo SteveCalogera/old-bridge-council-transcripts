@@ -51,7 +51,7 @@ Then run `./transcribe.sh --rename "meetings/Old Bridge Township Council Meeting
 - just before, Speaker 1: "…to be heard this evening? Okay, seeing no hands, then I'll close the public portion and we'll go on to council comments."
   - **[00:54:13]** "Council President, before you go, can I just add one, just one thing? Absolutely. I wanted to thank the PBA 127A for really working with our administration. It was really a pleasure. You know, it was like Sergeant Cotrera said, it was six meetings, but they were very, very productive meetings. It wa"
 
-## Speaker 35: Nina Joknowitz (public comment)
+## Speaker 35: Nina Jochnowitz (public comment)
 2.9 min of speech, 1 paragraphs, first at 00:50:48. Name source: names.json.
 
 - just before, Speaker 1: "…very very nice okay now all this what a nice positive night good evening nice"

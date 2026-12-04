@@ -149,7 +149,7 @@ Then run `./transcribe.sh --rename "meetings/Old Bridge Township Council Meeting
 - just before, Speaker 6: "…is there anyone else good evening"
   - **[02:30:01]** "Carmela Spinelli I just have a question because I thought executive sessions were private and the matters discussed and presented in executive sessions was private and I was amazed with sitting home watching that we had a council member state one of the subjects about what you were going into an exe"
 
-## Speaker 48: Nina Joknowitz (public comment)
+## Speaker 48: Nina Jochnowitz (public comment)
 1.3 min of speech, 1 paragraphs, first at 02:35:40. Name source: names.json.
 
 - just before, Speaker 16: "…Sorry, that's your time."

@@ -73,7 +73,7 @@ Then run `./transcribe.sh --rename "meetings/Old Bridge Township Council Meeting
 - just before, Speaker 6: "…the school gets 60% 60 cents how much more do they need"
   - **[01:12:57]** "stop we have to remain. I just wanted to say about the surplus we're not hiding money under mattresses and Moody's give us the bond rating which enables us to borrow money at a very low rate. Did you want to say something? Good. Okay he's"
 
-## Speaker 23: Nina Joknowitz (public comment)
+## Speaker 23: Nina Jochnowitz (public comment)
 3.0 min of speech, 1 paragraphs, first at 00:33:47. Name source: names.json.
 
 - just before, Speaker 2: "…Thank you. Is there anyone else in the public who wishes to be heard this evening?"

@@ -63,7 +63,7 @@ Then run `./transcribe.sh --rename "meetings/Old Bridge Township Council Meeting
 - just before, Speaker 2: "…Does anyone on my left have a question or a comment? Anyone on my right? Mr. Asperger?"
   - **[01:08:52]** "I just want to say, Anita, she brought up an amazing question. In 20 years, nothing, no state aid has increased in this town or in Jersey. And for all of you to maintain it for 20 years and take care of the town, the roads, the parks, and not a dime more in 20 years, I am so thankful, and I mean thi"
 
-## Speaker 14: Nina Joknowitz (public comment)
+## Speaker 14: Nina Jochnowitz (public comment)
 3.1 min of speech, 2 paragraphs, first at 01:13:04. Name source: names.json.
 
 - just before, Speaker 26: "…ame for the record please or Mary Ann Sweet I've been in resident for overage for almost 20 years who wishes to be heard"

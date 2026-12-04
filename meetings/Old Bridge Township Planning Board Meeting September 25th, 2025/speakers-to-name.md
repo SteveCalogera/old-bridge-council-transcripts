@@ -35,7 +35,7 @@ Then run `./transcribe.sh --rename "meetings/Old Bridge Township Planning Board 
 - just before, Speaker 4: "…daniel could we have a roll call please mr DePalma here mr lenning here mr agopian here miss"
   - **[00:05:25]** "Ms. Cannon? Here. Mr. Renna? Here. Mr. Petty? Here. Ms. Macella? Here. Mr. McIsaac is absent. Mr. Brennan? Here. Mr. Ferrara? Here. And Chairman Lauer? Here. Okay. We can go with the swearing of the professionals, please."
 
-## Speaker 22: Planning Board Engineer Rakesh Darji
+## Speaker 22: Board Engineer Rakesh Darji
 3.4 min of speech, 6 paragraphs, first at 00:56:39. Name source: names.json.
 
 - just before, Speaker 1: "…Are you finished with your testimony? Yes. Okay. Rakesh, would you like to?"

@@ -33,7 +33,7 @@ No speech from 01:04:00 to 02:21:45 (for example, a closed executive session).
 - Former Councilwoman Jill DeCaro (public comment)
 - Carmela Spinelli (public comment)
 - Crystal Mercado (public comment)
-- Nina Joknowitz (public comment)
+- Nina Jochnowitz (public comment)
 - John DeCruz (public comment)
 - Catherine Whitley (public comment)
 
@@ -406,7 +406,7 @@ No speech from 01:04:00 to 02:21:45 (for example, a closed executive session).
 
 **[02:35:27](https://youtu.be/8TM4OEgbmak?t=9327) Council President Mary Rita Sohor:** Sorry, that's your time.
 
-**[02:35:40](https://youtu.be/8TM4OEgbmak?t=9340) Nina Joknowitz (public comment):** Nina Joknowitz, do I have to give anything else? Old Bridge resident. By the way, thank you, council, for accepting the resignation of the person on the zoning board. I appreciate that, and I'm sure that that will put to end a number of the things that people have had in question and also apply. Thank you. I know, Mr. Prezola. But thank you, again. I do have a question, and it actually is in regard to the clerk's documentation and Mary's signatures on the January 29th summary of the minutes of the meeting. It didn't appear to include a number of the things that were said by one of the councilpersons, Dr. Belli, and I'm concerned that it was an omission that I don't think is fair to the public. I mean, 50,000-plus people, I just looked today, and the New Jersey NJ.com saw the video. So it doesn't actually say what was said. And I understand that it's a summary, but it was not very accurate to the summary. And so I was hoping that the council would look back to January 29th and review the omission and update it properly so that it actually reflects what was said. But thank you guys again, and have a great night.
+**[02:35:40](https://youtu.be/8TM4OEgbmak?t=9340) Nina Jochnowitz (public comment):** Nina Joknowitz, do I have to give anything else? Old Bridge resident. By the way, thank you, council, for accepting the resignation of the person on the zoning board. I appreciate that, and I'm sure that that will put to end a number of the things that people have had in question and also apply. Thank you. I know, Mr. Prezola. But thank you, again. I do have a question, and it actually is in regard to the clerk's documentation and Mary's signatures on the January 29th summary of the minutes of the meeting. It didn't appear to include a number of the things that were said by one of the councilpersons, Dr. Belli, and I'm concerned that it was an omission that I don't think is fair to the public. I mean, 50,000-plus people, I just looked today, and the New Jersey NJ.com saw the video. So it doesn't actually say what was said. And I understand that it's a summary, but it was not very accurate to the summary. And so I was hoping that the council would look back to January 29th and review the omission and update it properly so that it actually reflects what was said. But thank you guys again, and have a great night.
 
 **[02:37:01](https://youtu.be/8TM4OEgbmak?t=9421) Council President Mary Rita Sohor:** Is there anyone else in the public who wishes to be heard this evening?
 

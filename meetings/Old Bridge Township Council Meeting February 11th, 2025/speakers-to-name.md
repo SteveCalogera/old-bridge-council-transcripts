@@ -55,7 +55,7 @@ Then run `./transcribe.sh --rename "meetings/Old Bridge Township Council Meeting
 - just before, Speaker 11: "…times restrictions have to be placed so that people don't go it out of to control and they don't damage public problems."
   - **[00:45:35]** "I just want to say the last word. It is a tradition, not only in Old Bridge or state of New Jersey, but all over the USA. Hundreds of places, town, and even at the state level and county level, India's Independence Day flag raising ceremony is being celebrated. We will be the first town to say no. N"
 
-## Speaker 18: Nina Joknowitz (public comment)
+## Speaker 18: Nina Jochnowitz (public comment)
 4.6 min of speech, 2 paragraphs, first at 00:49:51. Name source: names.json.
 
 - just before, Speaker 17: "…ou don't have freedom to be yourself you don't have freedom and that that's all I want to say thank you thank you anyone"

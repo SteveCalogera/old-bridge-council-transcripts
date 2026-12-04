@@ -25,7 +25,7 @@ Then run `./transcribe.sh --rename "meetings/Old Bridge Township Council Meeting
 - just before, Speaker 41: "…- Move."
   - **[02:42:51]** "- Second. - Moved by Dr. Greenberg-Belli. Second by Councilman DePalma. Roll call. Councilman Accettulli? - Yes. - Councilwoman De Caro? - Yes. DePalma yes Councilman desai Councilman garcia yes Councilman Paskitti yes council vice president dr Greenberg-Belli yes council president Sohor yes eight g"
 
-## Speaker 32: Nina Joknowitz (public comment)
+## Speaker 32: Nina Jochnowitz (public comment)
 5.3 min of speech, 11 paragraphs, first at 00:52:03. Name source: names.json.
 
 - just before, Speaker 1: "…Good evening."

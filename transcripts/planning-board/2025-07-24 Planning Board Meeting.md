@@ -9,7 +9,7 @@
 - Walter Toto, applicant's attorney (1,436 words)
 - Frank Miskovich, applicant's traffic engineer (1,306 words)
 - Planning Board Attorney Joseph Sordillo (1,068 words)
-- Planning Board Engineer Rakesh Darji (1,042 words)
+- Board Engineer Rakesh Darji (1,042 words)
 - Planning Board Chairman Edward Lauer (887 words)
 - Township Planner (Veena) (650 words)
 - Jignesh Thakkar (applicant) (438 words)
@@ -174,7 +174,7 @@
 
 **[00:29:27](https://youtu.be/hJYJdYt3EPk?t=1767) Planning Board Chairman Edward Lauer:** I'd like to go to our professional.
 
-**[00:29:30](https://youtu.be/hJYJdYt3EPk?t=1770) Planning Board Engineer Rakesh Darji:** Mr. Chairman, I don't really have any questions for the applicant's engineer. With regard to the elevator issue, I think the only light I can shed on that is normally that's not the purview of the board, either the planning board or zoning board, but I understand what you're saying is that the construction office is indicating that, hey, the plans were approved a certain way. It's kind of an odd thing. Right. Go ahead, Jeff. The chairman actually just
+**[00:29:30](https://youtu.be/hJYJdYt3EPk?t=1770) Board Engineer Rakesh Darji:** Mr. Chairman, I don't really have any questions for the applicant's engineer. With regard to the elevator issue, I think the only light I can shed on that is normally that's not the purview of the board, either the planning board or zoning board, but I understand what you're saying is that the construction office is indicating that, hey, the plans were approved a certain way. It's kind of an odd thing. Right. Go ahead, Jeff. The chairman actually just
 
 **[00:29:56](https://youtu.be/hJYJdYt3EPk?t=1796) Planning Board Attorney Joseph Sordillo:** asked me that same question, is this something even the board can grant? And I think what the board can do, if it's so inclined to do so, is just say that it's not opposed to it. In essence, I mean, I come with the federal language in the resolution, but it would be that the board is not opposed and has no restrictions against the construction office for granting those TCO before the elevator is installed. But ultimately, as Rakesh said, it will be a construction department final decision. So the construction department, even the board says we're okay with it, the construction department says no, you have to build it. There's nothing we can do. We understand.
 
@@ -182,7 +182,7 @@
 
 **[00:30:34](https://youtu.be/hJYJdYt3EPk?t=1834) Councilman Erik DePalma:** There's no change to the plan. It's a change to the timeline of the construction or the implementation of the elevator.
 
-**[00:30:54](https://youtu.be/hJYJdYt3EPk?t=1854) Planning Board Engineer Rakesh Darji:** Well, there is some relief that they need for the generator, though. Yeah. Thank you.
+**[00:30:54](https://youtu.be/hJYJdYt3EPk?t=1854) Board Engineer Rakesh Darji:** Well, there is some relief that they need for the generator, though. Yeah. Thank you.
 
 **[00:31:00](https://youtu.be/hJYJdYt3EPk?t=1860) Unidentified:** Could I ask a question? Now, under construction and everything else, under the plans, elevator was part of the plans, so you do guys have the shaft, everything going in. You just don't have the company that's going to come and install the elevator. Is that what I'm hearing?
 
@@ -196,7 +196,7 @@
 
 **[00:32:02](https://youtu.be/hJYJdYt3EPk?t=1922) Bhaskar Halari, applicant's engineer:** We did. That's exactly, we've been, for the last one month, we met four companies. And it seems to me these elevators installer have a proprietary controllers. So no other company can use the other company's controller. That's how they control the services of the elevator. So everybody we talk to, they pretty much say they have to remove all their controllers and all that and redo their installation. So, most of the guys are saying about eight weeks to do it, but we get into contract and, you know, the little bit delays or whatnot, so we're just thinking six months is enough time to get this done. But basically, we have lost that money from the previous company, and we have to start. You have to get a change of contract. Yes, yes.
 
-**[00:32:47](https://youtu.be/hJYJdYt3EPk?t=1967) Planning Board Engineer Rakesh Darji:** Yeah, and in general, just as a point of clarification, the board doesn't really get into the details of elevators and interior finishes. We ask for architectural plans so that we have an idea of the size, scale, the aesthetics of the building and the like, and none of that has changed. I think this is, it's kind of, I guess, maybe the construction office is being overly cautious, if nothing else, and I hope they're not watching. but I think the request is a valid request, and I'm sure Joe can word it such that it basically states that the board doesn't have an objection, but ultimately all the requirements and responsibilities and all that lies with the construction office and the applicant, we're simply saying we don't have any qualms with the timing
+**[00:32:47](https://youtu.be/hJYJdYt3EPk?t=1967) Board Engineer Rakesh Darji:** Yeah, and in general, just as a point of clarification, the board doesn't really get into the details of elevators and interior finishes. We ask for architectural plans so that we have an idea of the size, scale, the aesthetics of the building and the like, and none of that has changed. I think this is, it's kind of, I guess, maybe the construction office is being overly cautious, if nothing else, and I hope they're not watching. but I think the request is a valid request, and I'm sure Joe can word it such that it basically states that the board doesn't have an objection, but ultimately all the requirements and responsibilities and all that lies with the construction office and the applicant, we're simply saying we don't have any qualms with the timing
 
 **[00:33:48](https://youtu.be/hJYJdYt3EPk?t=2028) Bhaskar Halari, applicant's engineer:** when the elevator gets put into commission yes thank you I'm done okay
 
@@ -254,7 +254,7 @@
 
 **[00:38:16](https://youtu.be/hJYJdYt3EPk?t=2296) Planning Board Chairman Edward Lauer:** question? Okay. Excuse me. I'm going to let myself ask some questions. Originally, your approval, were you on track with your parking? Maybe Rakesh, was he on track with his parking
 
-**[00:38:37](https://youtu.be/hJYJdYt3EPk?t=2317) Planning Board Engineer Rakesh Darji:** for the size of the building originally? The size of the building, the parking requirement, yes.
+**[00:38:37](https://youtu.be/hJYJdYt3EPk?t=2317) Board Engineer Rakesh Darji:** for the size of the building originally? The size of the building, the parking requirement, yes.
 
 **[00:38:43](https://youtu.be/hJYJdYt3EPk?t=2323) Walter Toto, applicant's attorney:** 36 required we proposed 36 right they met the parking for the for all office okay i i was i
 
@@ -274,11 +274,11 @@
 
 **[00:40:45](https://youtu.be/hJYJdYt3EPk?t=2445) Bhaskar Halari, applicant's engineer:** So the first floor is 3,600 square feet total, but all 3,600 is not usable in the sense because we have two stairwells and elevator and common area and all that.
 
-**[00:40:58](https://youtu.be/hJYJdYt3EPk?t=2458) Planning Board Engineer Rakesh Darji:** The parking, I don't mean to interject, but I think, well, I guess I do mean to interject. The parking is based off of the gross square footage, and it's based off of the use of that space. So gross square footage office is one space for every 200 square feet, and gross square footage of medical space is one parking space for every 150 square feet. I think the applicant is proposing up to 3,600 square feet of medical on the first floor, and that would basically be 24 parking spaces. and they're proposing the entire second floor as 3,600 square foot of office, and that would be 18 parking spaces. So the total requirement for this space, regardless of the number of employees and what have you, is the 18 and 34 combined, which is 42. So the actual 18 and 24, I apologize. Thank you. Thank you, Councilman. 18 and 24 combined, so it's 42.
+**[00:40:58](https://youtu.be/hJYJdYt3EPk?t=2458) Board Engineer Rakesh Darji:** The parking, I don't mean to interject, but I think, well, I guess I do mean to interject. The parking is based off of the gross square footage, and it's based off of the use of that space. So gross square footage office is one space for every 200 square feet, and gross square footage of medical space is one parking space for every 150 square feet. I think the applicant is proposing up to 3,600 square feet of medical on the first floor, and that would basically be 24 parking spaces. and they're proposing the entire second floor as 3,600 square foot of office, and that would be 18 parking spaces. So the total requirement for this space, regardless of the number of employees and what have you, is the 18 and 34 combined, which is 42. So the actual 18 and 24, I apologize. Thank you. Thank you, Councilman. 18 and 24 combined, so it's 42.
 
 **[00:42:01](https://youtu.be/hJYJdYt3EPk?t=2521) Planning Board Chairman Edward Lauer:** In your opinion, you think they're sufficient?
 
-**[00:42:04](https://youtu.be/hJYJdYt3EPk?t=2524) Planning Board Engineer Rakesh Darji:** So I'm going to wait for Mr. Miskiewicz's testimony, and then I can agree to it. But I'm sure he'll have some convincing testimony to justify the variance. That'd be good.
+**[00:42:04](https://youtu.be/hJYJdYt3EPk?t=2524) Board Engineer Rakesh Darji:** So I'm going to wait for Mr. Miskiewicz's testimony, and then I can agree to it. But I'm sure he'll have some convincing testimony to justify the variance. That'd be good.
 
 **[00:42:15](https://youtu.be/hJYJdYt3EPk?t=2535) Bhaskar Halari, applicant's engineer:** Yes.
 
@@ -300,7 +300,7 @@
 
 **[00:50:49](https://youtu.be/hJYJdYt3EPk?t=3049) Planning Board Chairman Edward Lauer:** Rakesh, would you like to comment?
 
-**[00:50:54](https://youtu.be/hJYJdYt3EPk?t=3054) Planning Board Engineer Rakesh Darji:** Thank you, Mr. Chairman. Our review memo was dated July 18th. I think Mr. Miskovich really provided all the testimony that we had requested in our memo. With regard to the parking variance, I think the testimony that Mr. Miskovich provided, And I think it's valid testimony and it's something that I can definitely support. We have seen, I know COVID is an excuse for a lot of things or a reason for a lot of things, but it's just, it did change a lot of things. So from a viability standpoint, there is a lower demand for just general office. So to make this project viable, I see the applicant's point in requesting the medical space use. And then also just the parking demand is different now than it was when this application was approved in 2016. The demand is a little lower for general office. I know in my office we have a few folks that work remotely and all that, so there are less cars parked in our parking lot than there were six, seven years ago. It's a very plausible and viable or valid testimony. An amount of spaces, essentially, with the two make-ready spaces, the applicant is providing 38 spaces on paper, basically. There are 36 spaces, but with the two credit that they get for the two EV spaces, it's 38, where 42 is required. So from a deviation standpoint, we're not talking about a gross deviation from the requirement. So I would support the testimony. I don't have any questions for Mr. Miskovich, but I'm happy to answer any questions the board may have.
+**[00:50:54](https://youtu.be/hJYJdYt3EPk?t=3054) Board Engineer Rakesh Darji:** Thank you, Mr. Chairman. Our review memo was dated July 18th. I think Mr. Miskovich really provided all the testimony that we had requested in our memo. With regard to the parking variance, I think the testimony that Mr. Miskovich provided, And I think it's valid testimony and it's something that I can definitely support. We have seen, I know COVID is an excuse for a lot of things or a reason for a lot of things, but it's just, it did change a lot of things. So from a viability standpoint, there is a lower demand for just general office. So to make this project viable, I see the applicant's point in requesting the medical space use. And then also just the parking demand is different now than it was when this application was approved in 2016. The demand is a little lower for general office. I know in my office we have a few folks that work remotely and all that, so there are less cars parked in our parking lot than there were six, seven years ago. It's a very plausible and viable or valid testimony. An amount of spaces, essentially, with the two make-ready spaces, the applicant is providing 38 spaces on paper, basically. There are 36 spaces, but with the two credit that they get for the two EV spaces, it's 38, where 42 is required. So from a deviation standpoint, we're not talking about a gross deviation from the requirement. So I would support the testimony. I don't have any questions for Mr. Miskovich, but I'm happy to answer any questions the board may have.
 
 **[00:52:38](https://youtu.be/hJYJdYt3EPk?t=3158) Planning Board Chairman Edward Lauer:** Okay. Thank you. Anybody to my right?
 
@@ -322,31 +322,31 @@
 
 **[00:55:21](https://youtu.be/hJYJdYt3EPk?t=3321) Walter Toto, applicant's attorney:** upstairs that's 21 yeah it doesn't leave much yeah it's only a threshold question for whoever
 
-**[00:55:28](https://youtu.be/hJYJdYt3EPk?t=3328) Planning Board Engineer Rakesh Darji:** we market this thing anybody else mr chairman yes apologize if i may two things that i did forget um one thing is we did ask where the ev spaces will be located do we do we know where they are
+**[00:55:28](https://youtu.be/hJYJdYt3EPk?t=3328) Board Engineer Rakesh Darji:** we market this thing anybody else mr chairman yes apologize if i may two things that i did forget um one thing is we did ask where the ev spaces will be located do we do we know where they are
 
 **[00:55:45](https://youtu.be/hJYJdYt3EPk?t=3345) Bhaskar Halari, applicant's engineer:** So they will be located on a right-hand side of the building as you see where the ADA spot is on the front. So one space that right next to ADA that's around the corner. So those two spots, we have a conduit there in that island area, landscape island area. Not in the front, in the front of the building where the ADA spot is, to the right side. To the right. No, don't come down. Right, so that, okay. Yes, okay. On the left side of the traffic arrow and the first ADA parking on the right side. So those two spaces can be served by the... Perfect. Yes. Okay, thank you.
 
 **[00:56:29](https://youtu.be/hJYJdYt3EPk?t=3389) Walter Toto, applicant's attorney:** There was a question about building height as well.
 
-**[00:56:32](https://youtu.be/hJYJdYt3EPk?t=3392) Planning Board Engineer Rakesh Darji:** Yeah, I wasn't going to let that go because it's an existing building, but if you can tell us, sure.
+**[00:56:32](https://youtu.be/hJYJdYt3EPk?t=3392) Board Engineer Rakesh Darji:** Yeah, I wasn't going to let that go because it's an existing building, but if you can tell us, sure.
 
 **[00:56:36](https://youtu.be/hJYJdYt3EPk?t=3396) Walter Toto, applicant's attorney:** I believe it's 30 feet. Okay. That's correct? Yeah, 30 feet.
 
-**[00:56:39](https://youtu.be/hJYJdYt3EPk?t=3399) Planning Board Engineer Rakesh Darji:** Perfect. And last thing, because Veena's not here and she might be watching from home, so I just want to make sure I cover it. The APKIN does require relief, as it was mentioned earlier, for the generator location. Specifically, it's section 250-50. All detached accessory structures are to be located to the rear or the front line of the building, of the principal building, and if located in the side yard, shall conform to the side yard requirements that would otherwise be applicable. The APKIN is actually proposing the generator to be forward of the building, but it's behind the existing trash enclosure. So the enclosure is already in a location that requires relief. Presumably that relief was granted at the time of approval. So this is the same relief that was granted for the enclosure, but just a little bit further back. And I do agree with the location of it being the least conspicuous location. It's hidden behind the trash enclosure. The APKIN's testimony is that it's not a very large generator, so it will be effectively hidden behind that enclosure. And the benefit that the APKIN has of having the use of the backup power supply, I believe, does outweigh any detriment. And from an aesthetic standpoint, it is located where it actually causes the least amount of detriment.
+**[00:56:39](https://youtu.be/hJYJdYt3EPk?t=3399) Board Engineer Rakesh Darji:** Perfect. And last thing, because Veena's not here and she might be watching from home, so I just want to make sure I cover it. The APKIN does require relief, as it was mentioned earlier, for the generator location. Specifically, it's section 250-50. All detached accessory structures are to be located to the rear or the front line of the building, of the principal building, and if located in the side yard, shall conform to the side yard requirements that would otherwise be applicable. The APKIN is actually proposing the generator to be forward of the building, but it's behind the existing trash enclosure. So the enclosure is already in a location that requires relief. Presumably that relief was granted at the time of approval. So this is the same relief that was granted for the enclosure, but just a little bit further back. And I do agree with the location of it being the least conspicuous location. It's hidden behind the trash enclosure. The APKIN's testimony is that it's not a very large generator, so it will be effectively hidden behind that enclosure. And the benefit that the APKIN has of having the use of the backup power supply, I believe, does outweigh any detriment. And from an aesthetic standpoint, it is located where it actually causes the least amount of detriment.
 
 **[00:58:06](https://youtu.be/hJYJdYt3EPk?t=3486) Planning Board Chairman Edward Lauer:** Okay, thank you. Are we finished over here?
 
 **[00:58:10](https://youtu.be/hJYJdYt3EPk?t=3490) Unidentified:** Is there parameters on the footprint of that generator? Because they mentioned that it's not being spec'd out yet? Is this just a rendition?
 
-**[00:58:20](https://youtu.be/hJYJdYt3EPk?t=3500) Planning Board Engineer Rakesh Darji:** So they've given a size, but I imagine the testimony will be that it's a generic size, but it will be no bigger than that.
+**[00:58:20](https://youtu.be/hJYJdYt3EPk?t=3500) Board Engineer Rakesh Darji:** So they've given a size, but I imagine the testimony will be that it's a generic size, but it will be no bigger than that.
 
 **[00:58:27](https://youtu.be/hJYJdYt3EPk?t=3507) Bhaskar Halari, applicant's engineer:** Correct, yes. So we did look into certain generators, and we picked that dimension based on that, that it will fit within that area.
 
-**[00:58:35](https://youtu.be/hJYJdYt3EPk?t=3515) Planning Board Engineer Rakesh Darji:** Can you just tell us the size of the box?
+**[00:58:35](https://youtu.be/hJYJdYt3EPk?t=3515) Board Engineer Rakesh Darji:** Can you just tell us the size of the box?
 
 **[00:58:37](https://youtu.be/hJYJdYt3EPk?t=3517) Bhaskar Halari, applicant's engineer:** So four by eight.
 
-**[00:58:38](https://youtu.be/hJYJdYt3EPk?t=3518) Planning Board Engineer Rakesh Darji:** four by eight so the generator i imagine will be significantly smaller than four by eight but
+**[00:58:38](https://youtu.be/hJYJdYt3EPk?t=3518) Board Engineer Rakesh Darji:** four by eight so the generator i imagine will be significantly smaller than four by eight but
 
 **[00:58:43](https://youtu.be/hJYJdYt3EPk?t=3523) Bhaskar Halari, applicant's engineer:** i would expect but i drew it a little bigger just in case to cover you know any possibilities
 

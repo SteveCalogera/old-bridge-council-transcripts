@@ -17,7 +17,7 @@
 - Zoning Officer Daniel Holihan (194 words)
 - Bryan Ehnes, applicant's engineer (132 words)
 - Planning Board Vice Chair Barbara Cannon (127 words)
-- Planning Board Engineer Rakesh Darji (94 words)
+- Board Engineer Rakesh Darji (94 words)
 - Planning Board Member Joseph Pedi (39 words)
 
 ## How this was made, and its limits
@@ -161,7 +161,7 @@
 
 **[01:21:08](https://youtu.be/41rWXmF3FWw?t=4868) Peter Clauser, applicant's attorney:** shifted further away from them thank you i have no further questions i have no further questions for scotty's available for the board and is any questions about okay uh mr darcy would like to go
 
-**[01:21:24](https://youtu.be/41rWXmF3FWw?t=4884) Planning Board Engineer Rakesh Darji:** first all right we've had extensive conversations and meetings with the applicant professionals uh in the preparation of the revised plans. I don't have any questions for Mr. Turner. The applicant's applying for preliminary only at this time, and we're confident that the comments in our memo will be addressed as part of the final plan application should the board act favorably.
+**[01:21:24](https://youtu.be/41rWXmF3FWw?t=4884) Board Engineer Rakesh Darji:** first all right we've had extensive conversations and meetings with the applicant professionals uh in the preparation of the revised plans. I don't have any questions for Mr. Turner. The applicant's applying for preliminary only at this time, and we're confident that the comments in our memo will be addressed as part of the final plan application should the board act favorably.
 
 **[01:21:51](https://youtu.be/41rWXmF3FWw?t=4911) Unidentified:** Okay, thank you. Mr. Tacho? Yeah, I think Rakesh pretty well summarized everything. There's, I think that the issues that are out there will be resolved and final, yeah.
 
@@ -185,7 +185,7 @@
 
 **[01:24:56](https://youtu.be/41rWXmF3FWw?t=5096) Planning Board Chairman Edward Lauer:** Thank you, Allison. You're welcome. Okay, our professionals, any comments?
 
-**[01:25:01](https://youtu.be/41rWXmF3FWw?t=5101) Planning Board Engineer Rakesh Darji:** I'd like to hear Allison talk for 20 more minutes. I like for Kesh to leave. I second. No, Mr. Chairman, I have no questions.
+**[01:25:01](https://youtu.be/41rWXmF3FWw?t=5101) Board Engineer Rakesh Darji:** I'd like to hear Allison talk for 20 more minutes. I like for Kesh to leave. I second. No, Mr. Chairman, I have no questions.
 
 **[01:25:12](https://youtu.be/41rWXmF3FWw?t=5112) Councilman Erik DePalma:** I have no questions. I just want to, just a quick comment, so I just want to thank Mr. Clauser, the engineer, the planner, and everyone on that team and the developer for hearing the residents and addressing their issues. As I said earlier, I'll bring the affordable housing piece back into it. This is the opportunity that this board has, as well as residents, to come up and work on a more palatable development coming next to whether it's their home or other areas. So I do want to thank you. I know it's an excess cost, that it costs time, effort for not only the folks here, but also our planners. But I did want to make sure that I thanked you guys on the record. Appreciate that. It's easy to say I moved the picture. It's not as simple as just cutting that out and moving it up. It's not an erector set. It's not Legos. These are millions of dollars worth of designs that are gonna be put in. And just so you guys all know, we do appreciate everything that was done to make sure that this room wasn't filled again with those residents and their displeasure. Thank you. - Thank you.
 
@@ -233,7 +233,7 @@
 
 **[01:33:03](https://youtu.be/41rWXmF3FWw?t=5583) Planning Board Chairman Edward Lauer:** Okay, I'd like to open up to our professionals.
 
-**[01:33:08](https://youtu.be/41rWXmF3FWw?t=5588) Planning Board Engineer Rakesh Darji:** I have no questions for Mr. Ennis.
+**[01:33:08](https://youtu.be/41rWXmF3FWw?t=5588) Board Engineer Rakesh Darji:** I have no questions for Mr. Ennis.
 
 **[01:33:10](https://youtu.be/41rWXmF3FWw?t=5590) Unidentified:** Mr. Tetreault? I have no questions.
 

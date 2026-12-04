@@ -1,0 +1,4220 @@
+1
+00:00:00,000 --> 00:00:29,980
+ Thank you.
+
+2
+00:00:30,000 --> 00:00:59,980
+ Thank you.
+
+3
+00:01:00,000 --> 00:01:29,980
+ Thank you.
+
+4
+00:01:30,000 --> 00:01:59,980
+ Thank you.
+
+5
+00:02:00,000 --> 00:02:29,980
+ Thank you.
+
+6
+00:02:30,000 --> 00:02:59,980
+ Thank you.
+
+7
+00:03:00,000 --> 00:03:29,980
+ Thank you.
+
+8
+00:03:30,000 --> 00:03:59,980
+ Thank you.
+
+9
+00:04:00,000 --> 00:04:29,980
+ Thank you.
+
+10
+00:04:30,000 --> 00:04:59,980
+ Thank you.
+
+11
+00:05:00,000 --> 00:05:29,980
+ Thank you.
+
+12
+00:05:30,000 --> 00:05:59,980
+ Thank you.
+
+13
+00:06:00,000 --> 00:06:29,980
+ Thank you.
+
+14
+00:06:30,000 --> 00:06:59,980
+ Thank you.
+
+15
+00:07:00,000 --> 00:07:29,980
+ Thank you.
+
+16
+00:07:30,000 --> 00:07:54,000
+ I'd like to start the meeting with everyone, please rise.
+
+17
+00:07:54,000 --> 00:08:11,140
+ Please be seated, welcome everyone to the Township of Old Bridge Zoning Board of Adjustment
+
+18
+00:08:11,140 --> 00:08:13,740
+ meeting, May 7, 2026.
+
+19
+00:08:14,240 --> 00:08:18,580
+ Adequate notice of this meeting, the Old Bridge Township Zoning Board of Adjustment has been
+
+20
+00:08:18,580 --> 00:08:22,900
+ provided in accordance with the Open Public Meetings Act at least 48 hours prior to the
+
+21
+00:08:22,900 --> 00:08:26,840
+ commencement of the meeting, by prominently posting in the municipal complex an announcement,
+
+22
+00:08:26,980 --> 00:08:30,840
+ giving the time, the date, the location, and the agenda of this meeting, also by mailing such
+
+23
+00:08:30,840 --> 00:08:34,980
+ announcement to the Home News and Tribune, filing a copy of such announcement with the municipal
+
+24
+00:08:34,980 --> 00:08:40,480
+ clerk, and posting the agenda on the municipal website. Mr. Hollihan, could we have a roll call,
+
+25
+00:08:40,580 --> 00:08:49,520
+ please? Ms. Andrews? Present. Ms. Gomez? Here. Mr. Izzo? Here. Mr. Scogno? Here. Ms. Spinelli? Here.
+
+26
+00:08:50,160 --> 00:08:51,700
+ Mr. Singh is absent.
+
+27
+00:08:52,240 --> 00:08:52,840
+ Ms. Fernbach?
+
+28
+00:08:53,220 --> 00:08:53,460
+ Here.
+
+29
+00:08:53,740 --> 00:08:54,440
+ And Chairman Sullivan?
+
+30
+00:08:54,980 --> 00:08:55,180
+ Here.
+
+31
+00:08:55,960 --> 00:09:01,940
+ This meeting is being televised on OBTV Channel 15 here within the township.
+
+32
+00:09:02,720 --> 00:09:05,940
+ Simultaneously, it's also being sent out over YouTube Live.
+
+33
+00:09:06,440 --> 00:09:09,220
+ You can always refer back to those meetings on YouTube.
+
+34
+00:09:10,240 --> 00:09:12,580
+ This evening of counsel is Mr. Joe McKeown.
+
+35
+00:09:12,680 --> 00:09:15,540
+ He's seated to my right and your left from the Dasty firm.
+
+36
+00:09:16,620 --> 00:09:19,860
+ Dan Hollihan filling in for our normal secretary this evening.
+
+37
+00:09:20,160 --> 00:09:25,720
+ Would you please swear in our professionals for the evening, Mr. McIlwain.
+
+38
+00:09:25,720 --> 00:09:30,720
+ Please rise.
+
+39
+00:09:30,720 --> 00:09:34,040
+ Please state your names.
+
+40
+00:09:34,040 --> 00:09:35,040
+ Thank you both.
+
+41
+00:09:35,040 --> 00:09:40,040
+ Mr. Howland is the Zoning Officer for the Tenantship, and for those that may not know,
+
+42
+00:09:40,040 --> 00:09:44,040
+ Ms. Sawan is the planning profession for the Tenantship.
+
+43
+00:09:44,040 --> 00:09:45,040
+ Okay.
+
+44
+00:09:45,040 --> 00:09:46,040
+ We've gone to that.
+
+45
+00:09:46,040 --> 00:09:50,440
+ to that, we have a couple C variances, and then we're going to have one major application.
+
+46
+00:09:51,000 --> 00:09:56,040
+ If anyone is here on any of the last three on the agenda, they're not going to be heard,
+
+47
+00:09:56,520 --> 00:10:03,400
+ and I'll read them into the record quickly. 23-2025Z, that's BJ's Wholesale Club,
+
+48
+00:10:03,960 --> 00:10:10,920
+ located on US 9. They're seeking major preliminary and final site plan with C and D variances.
+
+49
+00:10:11,800 --> 00:10:16,800
+ They're looking to put in, I believe, additional gas dispensers on the property.
+
+50
+00:10:17,600 --> 00:10:19,040
+ Not going to be heard this evening.
+
+51
+00:10:19,180 --> 00:10:20,860
+ That matter has been postponed.
+
+52
+00:10:21,100 --> 00:10:24,200
+ It will be on the agenda July 16, 2026.
+
+53
+00:10:24,200 --> 00:10:26,220
+ Once again, will not be heard this evening.
+
+54
+00:10:26,900 --> 00:10:36,400
+ 32-2025Z, Hazel Bell NE, I'm assuming that stands for Northeast, LLC, Zone EDO3, physical
+
+55
+00:10:36,400 --> 00:10:39,620
+ locations 1300, U.S. Highway 9.
+
+56
+00:10:40,280 --> 00:10:46,620
+ They're seeking major preliminary and final site plan with C&E variants, applicants proposing a drive-thru fast food restaurant.
+
+57
+00:10:47,300 --> 00:10:54,480
+ That application has been adjourned to the public for a hearing on August 6th, 2026, without further notice.
+
+58
+00:10:54,480 --> 00:10:56,980
+ If you're here on that matter, it will not be heard this evening.
+
+59
+00:10:57,680 --> 00:11:01,000
+ Finally, 63-2025Z, Sophie's Taqueria.
+
+60
+00:11:01,680 --> 00:11:06,600
+ That's Block 15506, Lot 7.1 on US 9.
+
+61
+00:11:07,380 --> 00:11:10,320
+ They're seeking C variants for painted signage.
+
+62
+00:11:10,920 --> 00:11:15,300
+ Applicants seeking the approval for existing painted signs located on the restaurant.
+
+63
+00:11:16,200 --> 00:11:21,620
+ That application has been adjourned to the public hearing on August 20th, 2026,
+
+64
+00:11:21,900 --> 00:11:25,100
+ without further notice, once again, not to be heard this evening.
+
+65
+00:11:25,680 --> 00:11:32,200
+ That would move us on to we have two C variants and there will be one other application beyond that.
+
+66
+00:11:32,200 --> 00:11:33,260
+ I'll call them in order.
+
+67
+00:11:33,500 --> 00:11:39,540
+ 03-2026Z Joseph Sabatino, Josephine Sabatino, I'm sorry.
+
+68
+00:11:40,820 --> 00:11:47,040
+ That's Block 5003, Lot 9, 19 Brewster Circle on all bridges for concrete patio,
+
+69
+00:11:47,540 --> 00:11:49,540
+ or there's some multiple C variances.
+
+70
+00:11:49,920 --> 00:11:51,200
+ This is a continuation of the matter.
+
+71
+00:11:51,560 --> 00:11:55,260
+ Applicants seeking to legitimize the concrete patio in the rear of the yard.
+
+72
+00:11:55,700 --> 00:11:56,260
+ Sabatino.
+
+73
+00:11:57,920 --> 00:11:59,220
+ Board Attorney, I'll sway you in.
+
+74
+00:11:59,660 --> 00:12:00,060
+ Thank you.
+
+75
+00:12:01,340 --> 00:12:03,380
+ Do you swear or affirm to tell the whole truth to help again?
+
+76
+00:12:03,500 --> 00:12:06,600
+ And state your full name and spell your last, please.
+
+77
+00:12:09,420 --> 00:12:10,440
+ Spell your last, please.
+
+78
+00:12:13,780 --> 00:12:14,340
+ Thank you.
+
+79
+00:12:15,240 --> 00:12:16,060
+ Green, it's on.
+
+80
+00:12:16,240 --> 00:12:17,200
+ Okay, good now.
+
+81
+00:12:17,740 --> 00:12:19,080
+ Just say your name for the record.
+
+82
+00:12:19,240 --> 00:12:20,180
+ Josephine Sabatino.
+
+83
+00:12:20,300 --> 00:12:21,640
+ Thank you, just so they can do that.
+
+84
+00:12:23,140 --> 00:12:29,900
+ The last time we met, we had heard a testimony from you about a concrete patio that runs behind
+
+85
+00:12:29,900 --> 00:12:30,460
+ your home.
+
+86
+00:12:30,640 --> 00:12:30,880
+ Yes.
+
+87
+00:12:31,080 --> 00:12:32,700
+ It is HOA controlled.
+
+88
+00:12:32,840 --> 00:12:37,020
+ However, the HOA is indifferent to what you've done.
+
+89
+00:12:38,160 --> 00:12:40,440
+ You have no opposition.
+
+90
+00:12:41,120 --> 00:12:43,540
+ The problem was that there was a concrete patio.
+
+91
+00:12:43,760 --> 00:12:51,080
+ It went to the far end of the lot line, and I believe it went to the side yard setback as well.
+
+92
+00:12:54,120 --> 00:13:08,120
+ I think there's been a discussion or a suggestion of how this can be handled, because right now you're seeking variances because you're controlling all the top of the property there.
+
+93
+00:13:08,320 --> 00:13:18,760
+ Right. So right now there's the deck, and to legalize the concrete that's already there, and then put concrete where the deck currently is. That's what I'm trying to do.
+
+94
+00:13:19,700 --> 00:13:23,240
+ Ms. Swamp, you originally started to handle this on Danny's behalf.
+
+95
+00:13:23,240 --> 00:13:25,460
+ Right. I mean, Danny can talk, too.
+
+96
+00:13:25,540 --> 00:13:29,260
+ But I did get a chance to speak to the engineering office.
+
+97
+00:13:29,800 --> 00:13:37,060
+ And the site is fully, the whole site is impervious coverage.
+
+98
+00:13:37,460 --> 00:13:44,700
+ So it is the recommendation of the township engineer that to the rear side,
+
+99
+00:13:44,700 --> 00:13:54,400
+ She's okay with a zero feet setback because that abuts the HOA property and there shouldn't be any drainage issues.
+
+100
+00:13:54,600 --> 00:14:08,680
+ However, she recommends that the side yard to the, that's the north side yard, we have a minimum of three feet because otherwise the whole site is going to be paved.
+
+101
+00:14:09,840 --> 00:14:11,560
+ And that was the recommendation.
+
+102
+00:14:11,560 --> 00:14:13,460
+ Okay. Mr. Howland, do you have anything to add?
+
+103
+00:14:14,700 --> 00:14:16,400
+ No, I don't have any objections to that.
+
+104
+00:14:17,420 --> 00:14:20,960
+ Is this an understanding that you were going to have this performed?
+
+105
+00:14:21,800 --> 00:14:24,120
+ So what is the north part of it?
+
+106
+00:14:24,120 --> 00:14:24,620
+ I'm sorry.
+
+107
+00:14:26,800 --> 00:14:30,160
+ So where the driveway is, is that?
+
+108
+00:14:30,360 --> 00:14:31,960
+ As you look at that picture, it's to the right.
+
+109
+00:14:32,060 --> 00:14:33,100
+ You see the arrow on the top?
+
+110
+00:14:33,700 --> 00:14:42,260
+ So the north is this side property line.
+
+111
+00:14:42,640 --> 00:14:42,940
+ Okay.
+
+112
+00:14:43,760 --> 00:14:48,440
+ So what the engineering department's recommendation is from this section here where the fence
+
+113
+00:14:48,440 --> 00:14:57,740
+ is, over to the street, the three feet essentially be cut back from this right-hand side to allow
+
+114
+00:14:57,740 --> 00:14:59,580
+ for drainage between the two properties.
+
+115
+00:15:00,180 --> 00:15:02,560
+ Towards the back too, straight to the back.
+
+116
+00:15:02,620 --> 00:15:03,280
+ It's through the whole back.
+
+117
+00:15:03,340 --> 00:15:03,840
+ Yep, yep.
+
+118
+00:15:03,840 --> 00:15:07,680
+ So there is a patch of grass between me and that neighbor.
+
+119
+00:15:08,780 --> 00:15:12,760
+ There's a patch, like between my driveway and the neighbor's driveway, there is a patch
+
+120
+00:15:12,760 --> 00:15:13,620
+ of grass in the middle.
+
+121
+00:15:13,620 --> 00:15:20,280
+ correct and that is what they're saying to the back however there is no so up against the fence
+
+122
+00:15:20,280 --> 00:15:28,080
+ yes so that so that um that i could talk to the contractor about because that that means he would
+
+123
+00:15:28,080 --> 00:15:34,200
+ have to cut what was already there now what about where the deck is is that okay that is okay
+
+124
+00:15:34,200 --> 00:15:40,240
+ that is okay and that's what that's what they were saying you can concrete the deck because the deck
+
+125
+00:15:40,240 --> 00:15:48,320
+ already there and you have stones there but however on the side yard there be a three feet
+
+126
+00:15:48,320 --> 00:15:54,640
+ cutting that then yes so essentially you would cut where the driveway ends and then go straight
+
+127
+00:15:54,640 --> 00:16:00,720
+ back straight back three three feet okay yes okay and then but just to be clear again where the deck
+
+128
+00:16:00,720 --> 00:16:08,880
+ is i can concrete yes the zero yes okay all right we'll leave the side yards got it and the reason
+
+129
+00:16:08,880 --> 00:16:16,560
+ we are doing that is so that because on the left side you have a neighbor who is encroaching correct
+
+130
+00:16:16,560 --> 00:16:24,560
+ but he has a small strip of land okay uh that takes in the water since your site is fully paved
+
+131
+00:16:24,560 --> 00:16:31,280
+ there's no way for the water to go so it will go to your neighbor's property so to have that
+
+132
+00:16:31,280 --> 00:16:38,000
+ drainage there we want a landscape strip got it okay all right would you be in agreement with that
+
+133
+00:16:38,000 --> 00:16:39,000
+ Yes.
+
+134
+00:16:39,000 --> 00:16:40,000
+ If the board were to act favorably.
+
+135
+00:16:40,000 --> 00:16:41,000
+ Yes.
+
+136
+00:16:41,000 --> 00:16:43,000
+ Let me see if there's any questions for the board.
+
+137
+00:16:43,000 --> 00:16:44,000
+ Okay.
+
+138
+00:16:44,000 --> 00:16:45,000
+ I'm going to start down on my left.
+
+139
+00:16:45,000 --> 00:16:46,000
+ I'm good.
+
+140
+00:16:46,000 --> 00:16:47,000
+ Thank you.
+
+141
+00:16:47,000 --> 00:16:48,000
+ All right.
+
+142
+00:16:48,000 --> 00:16:53,000
+ I'm going to go to a public portion then.
+
+143
+00:16:53,000 --> 00:16:54,000
+ Okay.
+
+144
+00:16:54,000 --> 00:17:01,000
+ I'll come back and then you can ask me if you want to ask me for a vote or if you want
+
+145
+00:17:01,000 --> 00:17:02,000
+ to think about it.
+
+146
+00:17:02,000 --> 00:17:03,000
+ Okay.
+
+147
+00:17:03,000 --> 00:17:04,000
+ Okay.
+
+148
+00:17:04,000 --> 00:17:10,240
+ is, again, matter 3-2026Z, physical locations at 19 Brewster Circle. Anyone here in the
+
+149
+00:17:10,240 --> 00:17:16,020
+ courtroom this evening have any concern or comments, now would be the time. Please raise
+
+150
+00:17:16,020 --> 00:17:22,080
+ your hand or stand. Once again, this will be the only time for public comment.
+
+151
+00:17:24,280 --> 00:17:29,200
+ Counsel, I'm going to close the public portion, seeing no hands. Okay, I'm back to you. If you'd
+
+152
+00:17:29,200 --> 00:17:35,000
+ like us to take a vote, you'll need a plurality. This is only a C variance of the voting members
+
+153
+00:17:35,000 --> 00:17:39,540
+ of seven. Okay. So yes, I would like you to take a vote, please. So you would agree as part of it
+
+154
+00:17:39,540 --> 00:17:45,340
+ that you will cut that back three feet on the side yard side. Yes. The end that goes to the
+
+155
+00:17:45,340 --> 00:17:51,960
+ property line in the back, it actually abuts the HOA's property. Okay. And the deck is okay. Okay.
+
+156
+00:17:51,960 --> 00:17:57,400
+ The concrete. Where the deck is now. Okay. All right. Yes. That's an understanding by the board.
+
+157
+00:17:58,320 --> 00:18:00,420
+ Someone interested in moving it as spoken?
+
+158
+00:18:00,820 --> 00:18:01,060
+ Izzo.
+
+159
+00:18:01,340 --> 00:18:02,020
+ Is there a second?
+
+160
+00:18:02,800 --> 00:18:03,600
+ Andrews, second.
+
+161
+00:18:04,060 --> 00:18:04,620
+ Roll call, please.
+
+162
+00:18:06,840 --> 00:18:07,760
+ Ms. Andrews?
+
+163
+00:18:07,860 --> 00:18:08,100
+ Yes.
+
+164
+00:18:08,320 --> 00:18:08,920
+ Ms. Gomez?
+
+165
+00:18:09,220 --> 00:18:09,480
+ Yes.
+
+166
+00:18:09,880 --> 00:18:10,360
+ Mr. Izzo?
+
+167
+00:18:10,680 --> 00:18:10,980
+ Yes.
+
+168
+00:18:11,380 --> 00:18:12,020
+ Mr. Scogna?
+
+169
+00:18:12,140 --> 00:18:12,460
+ Yes.
+
+170
+00:18:12,860 --> 00:18:13,460
+ Ms. Spinelli?
+
+171
+00:18:13,720 --> 00:18:14,020
+ Yes.
+
+172
+00:18:14,720 --> 00:18:15,280
+ Ms. Fernbach?
+
+173
+00:18:15,520 --> 00:18:15,840
+ Yes.
+
+174
+00:18:16,040 --> 00:18:16,780
+ And Chairman Sullivan.
+
+175
+00:18:19,840 --> 00:18:20,840
+ My vote is yes.
+
+176
+00:18:24,380 --> 00:18:25,740
+ This is another matter of the matter.
+
+177
+00:18:25,820 --> 00:18:26,320
+ Yeah, okay.
+
+178
+00:18:26,720 --> 00:18:32,920
+ The motion has has passed. Okay. Thank you everyone. I appreciate it. Just make sure if this is your building permits involved
+
+179
+00:18:34,120 --> 00:18:36,340
+ No building permits, but there are zoning permits
+
+180
+00:18:36,340 --> 00:18:42,100
+ So once you get the resolution from Maureen give me a caller come see me. We'll take address. Okay. Thank you. Thank you for coming
+
+181
+00:18:42,100 --> 00:18:44,100
+ Thank you everyone. I appreciate it. Thank you
+
+182
+00:18:56,720 --> 00:19:10,020
+ All right, the next matter is 05-2026-Z, John Rodriguez.
+
+183
+00:19:10,680 --> 00:19:15,920
+ This is Block 18044, Lot 14, 21 Stony Brook Drive is a physical location.
+
+184
+00:19:16,120 --> 00:19:20,560
+ This is for proposing to expand the current driveway to the property line.
+
+185
+00:19:21,440 --> 00:19:24,580
+ Mr. Rodriguez, counsel will put you under both again.
+
+186
+00:19:24,580 --> 00:19:29,700
+ Do you swear or affirm to tell the whole truth and nothing but the truth of the gun?
+
+187
+00:19:29,860 --> 00:19:30,200
+ I do.
+
+188
+00:19:30,680 --> 00:19:32,640
+ And state your full name and spell your last name.
+
+189
+00:19:33,020 --> 00:19:36,340
+ John Rodriguez, R-O-D-R-I-G-U-E-S.
+
+190
+00:19:37,920 --> 00:19:45,700
+ This is a continuation, Mr. Rodriguez, and I know that there was some conversation you had, I believe, with the zoning officer?
+
+191
+00:19:46,120 --> 00:19:47,480
+ Correct. I also had one with Vena.
+
+192
+00:19:47,600 --> 00:19:48,840
+ With Ms. Zawan as well?
+
+193
+00:19:49,180 --> 00:19:49,320
+ Yep.
+
+194
+00:19:51,120 --> 00:19:55,000
+ In your words, let me go to them, and then you can either agree or not.
+
+195
+00:19:55,080 --> 00:19:55,520
+ Who's going to?
+
+196
+00:19:57,620 --> 00:19:58,300
+ Mrs. Awan.
+
+197
+00:19:58,780 --> 00:20:03,820
+ So I did have a conversation with the engineering office,
+
+198
+00:20:03,820 --> 00:20:06,380
+ and they have made some recommendations.
+
+199
+00:20:07,200 --> 00:20:13,700
+ One of them was they don't encourage a zero-feet setback from the property line
+
+200
+00:20:13,700 --> 00:20:19,320
+ because often later on the neighbors start complaining about drainage issues.
+
+201
+00:20:19,660 --> 00:20:26,300
+ So the engineer has recommended three feet from the fence, which would be two feet from the property line.
+
+202
+00:20:27,180 --> 00:20:42,260
+ She has also recommended that the stormwater drain to be relocated to have a Belgian block for the curb.
+
+203
+00:20:42,260 --> 00:20:49,260
+ and then at the entrance of the driveway, that driveway being widened.
+
+204
+00:20:49,880 --> 00:20:50,340
+ Am I right?
+
+205
+00:20:51,100 --> 00:20:51,360
+ Yes.
+
+206
+00:20:52,180 --> 00:20:56,700
+ So those were the three conditions that she has approved.
+
+207
+00:20:56,840 --> 00:21:02,440
+ She also said that if the applicant may wish,
+
+208
+00:21:02,620 --> 00:21:08,680
+ they could actually pave a bit or one feet onto the lawn side,
+
+209
+00:21:08,680 --> 00:21:15,560
+ the other side of the driveway because her comment was anyways the utilities are for any roadway
+
+210
+00:21:15,560 --> 00:21:22,460
+ there are utilities underneath so and probably even right now the utilities may very well be
+
+211
+00:21:22,460 --> 00:21:28,820
+ under the existing driveway so if they wish to have a wider driveway he could expand it on the
+
+212
+00:21:28,820 --> 00:21:34,840
+ other side she wouldn't have an objection to that however she does require want a two feet
+
+213
+00:21:34,840 --> 00:21:37,140
+ setback from the property line
+
+214
+00:21:37,140 --> 00:21:39,080
+ and three feet from the fence.
+
+215
+00:21:39,280 --> 00:21:40,440
+ And what was it about
+
+216
+00:21:40,440 --> 00:21:42,740
+ the gutter or the leader?
+
+217
+00:21:43,200 --> 00:21:44,280
+ To relocate it.
+
+218
+00:21:48,440 --> 00:21:50,100
+ And the curb cut on the front
+
+219
+00:21:50,100 --> 00:21:51,720
+ has to be widened or lessened?
+
+220
+00:21:52,300 --> 00:21:53,220
+ Widened, I believe.
+
+221
+00:21:53,600 --> 00:21:54,000
+ Widened?
+
+222
+00:21:55,860 --> 00:21:57,380
+ Yes, it would be widened.
+
+223
+00:22:01,780 --> 00:22:03,880
+ Mr. Rodriguez, I guess you've already
+
+224
+00:22:03,880 --> 00:22:07,240
+ had this conversation yeah I actually had a discussion with him this morning okay
+
+225
+00:22:07,240 --> 00:22:13,000
+ do you do you agree with the conditions that they're looking to impose yes and
+
+226
+00:22:13,000 --> 00:22:19,720
+ you would agree to them all okay I'm gonna go on my left questions starting
+
+227
+00:22:19,720 --> 00:22:21,880
+ down
+
+228
+00:22:27,200 --> 00:22:32,560
+ your sewer line trap is normally like in the driveway towards the end by the
+
+229
+00:22:32,560 --> 00:22:39,000
+ the street is it's actually if you're looking at the picture to the left of the driveway it's it
+
+230
+00:22:39,000 --> 00:22:43,620
+ it's in the landscape it's in the landscape and won't be covered nope thank you
+
+231
+00:22:43,620 --> 00:22:53,340
+ okay i have none uh if you don't mind then i'm going to go to a public portion
+
+232
+00:22:53,340 --> 00:23:01,820
+ once again oh three dash uh i'm sorry oh five dash uh 2026 this is 21 stony brook drive for
+
+233
+00:23:01,820 --> 00:23:03,580
+ and expansion of the driveway.
+
+234
+00:23:03,580 --> 00:23:05,340
+ Anyone here in the courtroom wish to be heard,
+
+235
+00:23:05,340 --> 00:23:07,520
+ please raise your hand or stand.
+
+236
+00:23:09,060 --> 00:23:10,920
+ Once again, this will be the only opportunity
+
+237
+00:23:10,920 --> 00:23:11,940
+ for public comment.
+
+238
+00:23:13,760 --> 00:23:16,260
+ Council seeing none, I'm gonna close the public portion.
+
+239
+00:23:17,300 --> 00:23:18,920
+ Final comments, any?
+
+240
+00:23:19,840 --> 00:23:21,400
+ Want me to ask for a vote?
+
+241
+00:23:21,400 --> 00:23:22,960
+ - Yes, please.
+
+242
+00:23:22,960 --> 00:23:25,800
+ - Would be, is there multiple?
+
+243
+00:23:25,800 --> 00:23:27,660
+ Or is it just the one C because?
+
+244
+00:23:27,660 --> 00:23:31,340
+ - It's actually a design waiver, that's it.
+
+245
+00:23:31,820 --> 00:23:38,140
+ So this is only for the design waiver, it's for two foot off of the side yard, along with
+
+246
+00:23:38,140 --> 00:23:44,800
+ the relocating the drainage pipe and the driveway cut, correct.
+
+247
+00:23:45,360 --> 00:23:46,800
+ Someone move that for approval?
+
+248
+00:23:47,120 --> 00:23:47,280
+ Izzo?
+
+249
+00:23:47,720 --> 00:23:48,160
+ Second.
+
+250
+00:23:49,540 --> 00:23:50,400
+ Moved and second.
+
+251
+00:23:50,980 --> 00:23:51,520
+ Roll call, please.
+
+252
+00:23:51,980 --> 00:23:52,580
+ Ms. Andrews?
+
+253
+00:23:53,020 --> 00:23:53,300
+ Yes.
+
+254
+00:23:53,600 --> 00:23:54,040
+ Ms. Gomez?
+
+255
+00:23:54,320 --> 00:23:54,600
+ Yes.
+
+256
+00:23:54,900 --> 00:23:55,400
+ Mr. Izzo?
+
+257
+00:23:55,640 --> 00:23:55,920
+ Yes.
+
+258
+00:23:56,220 --> 00:23:56,720
+ Mr. Scott?
+
+259
+00:23:56,740 --> 00:23:57,020
+ Yes.
+
+260
+00:23:57,780 --> 00:23:58,340
+ Ms. Spinelli?
+
+261
+00:23:58,540 --> 00:23:58,800
+ Yes.
+
+262
+00:23:59,300 --> 00:23:59,860
+ Ms. Fernbach?
+
+263
+00:24:00,100 --> 00:24:00,400
+ Yes.
+
+264
+00:24:00,400 --> 00:24:01,360
+ And Chairman Sullivan.
+
+265
+00:24:01,820 --> 00:24:03,780
+ Yes, thank you very much for coming back again.
+
+266
+00:24:04,900 --> 00:24:05,800
+ Permits, or?
+
+267
+00:24:07,540 --> 00:24:08,640
+ Yeah, we'll talk tomorrow.
+
+268
+00:24:08,880 --> 00:24:11,020
+ Okay, just check with Mr. Howell.
+
+269
+00:24:11,680 --> 00:24:12,360
+ Thank you again.
+
+270
+00:24:12,600 --> 00:24:13,560
+ Good luck on your project.
+
+271
+00:24:13,740 --> 00:24:14,000
+ Thank you.
+
+272
+00:24:18,040 --> 00:24:25,620
+ All right, this will bring us to our only application this evening, 15-2025Z, GHS Properties Management, LLC.
+
+273
+00:24:26,940 --> 00:24:35,400
+ This is an 80-01 zone, block 12, lot 34, physical location 34, state route 35.
+
+274
+00:24:36,520 --> 00:24:40,220
+ Single-family home, major preliminary and final site plan with C&D variances.
+
+275
+00:24:41,120 --> 00:24:46,360
+ Applicant proposes to convert the existing office to a single-family residence within addition.
+
+276
+00:24:47,300 --> 00:24:50,600
+ Jared Pape, on behalf of the applicant, sir.
+
+277
+00:24:51,260 --> 00:24:54,240
+ Good evening, Mr. Chair, members of the board, board professionals.
+
+278
+00:24:54,860 --> 00:24:58,020
+ My name is Jared Pape with the law firm of Heilbrunn Pape.
+
+279
+00:24:58,500 --> 00:25:00,560
+ Filling in tonight for my colleague, Peter Clouser,
+
+280
+00:25:00,800 --> 00:25:07,020
+ our office has the privilege of representing the applicant GHS Properties Management, LLC.
+
+281
+00:25:08,180 --> 00:25:12,880
+ First, just want to respectfully request that the board can confirm our notices were adequate
+
+282
+00:25:12,880 --> 00:25:14,660
+ so that we may proceed this evening.
+
+283
+00:25:15,780 --> 00:25:16,580
+ That's correct.
+
+284
+00:25:17,320 --> 00:25:18,000
+ Thank you.
+
+285
+00:25:18,000 --> 00:25:21,960
+ With me this evening are John DuPont, our licensed engineer,
+
+286
+00:25:22,200 --> 00:25:29,280
+ Allison Coffin, professional planner, both of whom will be offering testimony. Also present and
+
+287
+00:25:29,280 --> 00:25:35,300
+ available if needed are Christopher Malloy, the project architect, and representatives of the
+
+288
+00:25:35,300 --> 00:25:43,100
+ applicant as well. Just as a synopsis, the applicant is seeking use and bulk variance relief together
+
+289
+00:25:43,100 --> 00:25:50,580
+ with site plan approval to permit the use of an existing structure on the property to be used as
+
+290
+00:25:50,580 --> 00:25:58,600
+ single-family residence. The property is located at Block 12, Lot 34, which is also known as 34
+
+291
+00:25:58,600 --> 00:26:07,300
+ State Route 35 in Old Bridge, and it's located in the EDO 1 zone. As you'll hear in testimony,
+
+292
+00:26:08,120 --> 00:26:14,300
+ single-family residential uses are not permitted in the EDO 1 zone. Accordingly, we're seeking
+
+293
+00:26:14,300 --> 00:26:20,900
+ use variance relief. However, the existing structure that's on the site has the look and
+
+294
+00:26:20,900 --> 00:26:26,720
+ feel of a single-family residence rather than a commercial property, and it's surrounded by other
+
+295
+00:26:26,720 --> 00:26:33,540
+ single-family residences. It's also noteworthy that the property is significantly undersized
+
+296
+00:26:33,540 --> 00:26:41,700
+ at about 0.1 acre. It's about one-tenth of the size of what's required as a minimum lot area
+
+297
+00:26:41,700 --> 00:26:44,160
+ in the EDL1 zone, which is one acre.
+
+298
+00:26:45,560 --> 00:26:47,760
+ And that'll be further addressed by the professionals,
+
+299
+00:26:47,980 --> 00:26:49,780
+ but just as a practical matter,
+
+300
+00:26:49,900 --> 00:26:53,500
+ that greatly limits the ability of the site
+
+301
+00:26:53,500 --> 00:26:56,220
+ to accommodate both the commercial and retail uses
+
+302
+00:26:56,220 --> 00:26:59,760
+ that are contemplated in the EDL1 zone.
+
+303
+00:27:00,200 --> 00:27:03,440
+ So with that as a preview, Mr. Chair,
+
+304
+00:27:03,880 --> 00:27:05,200
+ we are prepared to proceed
+
+305
+00:27:05,200 --> 00:27:06,780
+ unless there's any comments or questions,
+
+306
+00:27:07,280 --> 00:27:09,140
+ and I'd ask that we begin with a testimony
+
+307
+00:27:09,140 --> 00:27:11,340
+ of our engineer, John DuPont.
+
+308
+00:27:11,700 --> 00:27:12,700
+ By all means.
+
+309
+00:27:12,700 --> 00:27:13,700
+ Thanks.
+
+310
+00:27:13,700 --> 00:27:21,700
+ Mr. DuPont, board attorney, will swear you in.
+
+311
+00:27:21,700 --> 00:27:22,700
+ You raise your hand.
+
+312
+00:27:22,700 --> 00:27:24,700
+ Do you swear or affirm to tell the whole truth through open gun?
+
+313
+00:27:24,700 --> 00:27:25,700
+ I do.
+
+314
+00:27:25,700 --> 00:27:26,700
+ Thank you.
+
+315
+00:27:26,700 --> 00:27:28,700
+ And state your full name and spell your last, please.
+
+316
+00:27:28,700 --> 00:27:31,700
+ John DuPont, D-U capital P-O-N-T.
+
+317
+00:27:31,700 --> 00:27:36,700
+ All yours, Mr. .
+
+318
+00:27:36,700 --> 00:27:40,700
+ I suppose begin by providing your credentials for the board this evening.
+
+319
+00:27:40,700 --> 00:27:44,860
+ am a licensed professional engineer state of jersey have been so for over 30 years
+
+320
+00:27:45,500 --> 00:27:50,780
+ for the past 28 years i've served as the borough of carteret engineer and planner for the township
+
+321
+00:27:50,780 --> 00:27:55,100
+ and the planning zoning boards i've been boards throughout the state including this board before
+
+322
+00:27:55,980 --> 00:27:59,580
+ i've seen you before this board as well we certainly recognize his expertise and his
+
+323
+00:27:59,580 --> 00:28:05,100
+ credentials thank you very much well i'll i'll pass it to you mr defon i know there's limited
+
+324
+00:28:05,100 --> 00:28:10,960
+ elements of from a site plan perspective so if you could walk the board through the where the
+
+325
+00:28:10,960 --> 00:28:15,780
+ property is located and kind of the simple elements of the plan certainly will so as you
+
+326
+00:28:15,780 --> 00:28:26,260
+ heard this is 34 state route 35 block 12 lot 34 the existing property is 50 by 100 it's only 0.11
+
+327
+00:28:26,260 --> 00:28:33,600
+ acres the property currently contains a single building with three parking spaces in the rear
+
+328
+00:28:33,600 --> 00:28:40,240
+ the property the applicant is currently using as an office for themselves the current state of the
+
+329
+00:28:40,240 --> 00:28:45,200
+ property has several non-conformities which i'll run through just for the record the minimum lot
+
+330
+00:28:45,200 --> 00:28:52,560
+ area in this zone it's by the way it's edo zone minimum lot area is one acre we have 0.11 acres
+
+331
+00:28:53,440 --> 00:28:59,840
+ the lot width requirement is 125 feet we have 50 feet the minimum front yard setback
+
+332
+00:28:59,840 --> 00:29:09,040
+ is 30 feet existing is 24.88 feet the minimum side yard setback is 25 we have 7.7 on one side
+
+333
+00:29:09,040 --> 00:29:16,160
+ we have 13.4 on the other minimum total sides combined 50 feet we have 31.1 feet
+
+334
+00:29:17,440 --> 00:29:26,720
+ minimum rear yard setback is 50 we have 46.35 the minimum landscape area ratio is 0.4
+
+335
+00:29:27,760 --> 00:29:34,080
+ we currently have 0.34 which was not shown on that cover sheet submitted so i just want to
+
+336
+00:29:34,080 --> 00:29:39,040
+ bring to the attention we do in fact have an existing non-conformity for lar in that zone
+
+337
+00:29:40,560 --> 00:29:48,400
+ and buffer requirements 125 feet we have 24.88 so all that is existing today now under proposed
+
+338
+00:29:48,400 --> 00:29:53,360
+ conditions the applicants proposing to convert us into a two and a half story single family dwelling
+
+339
+00:29:54,240 --> 00:29:58,800
+ the footprint will not change but there's a second story addition going on which will impact
+
+340
+00:29:58,800 --> 00:30:03,520
+ setbacks and i'll go through that in detail the single family dwelling will have five bedrooms
+
+341
+00:30:05,120 --> 00:30:11,360
+ and from an engineering standpoint the project is very straightforward we're not increasing the
+
+342
+00:30:11,360 --> 00:30:17,440
+ impervious we're not changing the drainage we're not changing setbacks we're not modifying the
+
+343
+00:30:17,440 --> 00:30:22,900
+ the parking areas we're not impacting adjacent properties with any flow
+
+344
+00:30:22,900 --> 00:30:26,560
+ drainage or any other adverse impacts because there's no construction outside
+
+345
+00:30:26,560 --> 00:30:31,720
+ the second-story addition now we have an aerial I think it's the second one just
+
+346
+00:30:31,720 --> 00:30:38,680
+ just to get your exhibit yeah there you go so we just put together the exhibit
+
+347
+00:30:38,680 --> 00:30:44,080
+ we showed your zone map on the bottom of the screen that shows the edo we have
+
+348
+00:30:44,080 --> 00:30:50,000
+ the property in question there shown and then on top of the sheet it's an aerial and we've outlone
+
+349
+00:30:50,000 --> 00:30:55,620
+ the zone again the property right now and our planner will get into more detail of this is
+
+350
+00:30:55,620 --> 00:31:00,580
+ surrounded by single-family homes now there are a couple businesses in this zone but there's
+
+351
+00:31:00,580 --> 00:31:06,000
+ significant amount of residential development all surrounding our property so this is gonna
+
+352
+00:31:06,000 --> 00:31:10,020
+ stick out as an oddball this is gonna fit the community
+
+353
+00:31:10,020 --> 00:31:18,260
+ so under the proposed conditions a couple things do happen we do we are now required to get a d1
+
+354
+00:31:18,260 --> 00:31:23,540
+ use variance because the residential use is not permitted in this zone we're also going to need
+
+355
+00:31:23,540 --> 00:31:31,120
+ a d4 variance because under proposed conditions we exceed your far your maximum allowable is 0.3
+
+356
+00:31:31,120 --> 00:31:37,300
+ and we are proposing 0.32 in addition there'll be a couple bulk variances required
+
+357
+00:31:37,300 --> 00:31:44,820
+ the front yard setback currently is in violation it's 24.88 with the new second story overhang
+
+358
+00:31:44,820 --> 00:31:50,040
+ it's going to go to 20.88 again the foundation doesn't change but the second story overhang
+
+359
+00:31:50,040 --> 00:31:55,780
+ will come forward more and the maximum building height in this zone you'll have two stories
+
+360
+00:31:55,780 --> 00:32:01,700
+ 30 feet we're proposing two and a half stories 28.7 feet but still two and a half stories
+
+361
+00:32:01,700 --> 00:32:07,800
+ so that's the additional relief needed our planner will go into detail in those variances
+
+362
+00:32:07,800 --> 00:32:13,860
+ but from an engineering standpoint that's truly it oh do you want me to I'll touch on the LAR yes
+
+363
+00:32:13,860 --> 00:32:20,280
+ please so when we remeasured and did the limited area ratio the landscaping ratio
+
+364
+00:32:20,280 --> 00:32:26,580
+ our attorney asked us what would it be to be conforming how could we do it if we remove 300
+
+365
+00:32:26,580 --> 00:32:30,960
+ square feet of the asphalt in the rear which we can do and still meet all the parking requirements
+
+366
+00:32:30,960 --> 00:32:33,320
+ and have no issue, we can then make that conforming
+
+367
+00:32:33,320 --> 00:32:33,880
+ if the board wishes.
+
+368
+00:32:35,320 --> 00:32:37,180
+ And that's the extent of the engineering testimony.
+
+369
+00:32:38,220 --> 00:32:39,880
+ And just to emphasize that last point,
+
+370
+00:32:41,220 --> 00:32:43,420
+ so yeah, as shown on the submitted plans,
+
+371
+00:32:43,560 --> 00:32:47,200
+ the landscape area ratio was shown as conforming,
+
+372
+00:32:47,260 --> 00:32:48,980
+ but after further review, it was determined
+
+373
+00:32:48,980 --> 00:32:51,800
+ that it's not conforming in its current condition.
+
+374
+00:32:51,800 --> 00:32:56,040
+ But as Mr. DuPont stated, it can be made conforming
+
+375
+00:32:56,040 --> 00:32:58,880
+ by actually reducing some of the impervious in the back.
+
+376
+00:32:59,240 --> 00:33:01,780
+ And we'd still meet the parking requirements without any problem.
+
+377
+00:33:02,060 --> 00:33:04,320
+ So I just wanted to stress that one point.
+
+378
+00:33:04,600 --> 00:33:08,760
+ But I have nothing further unless there's any questions or comments from the board.
+
+379
+00:33:10,040 --> 00:33:10,500
+ Mr. Vaughn.
+
+380
+00:33:11,000 --> 00:33:13,040
+ Mr. Vaughn, just a quick question.
+
+381
+00:33:13,500 --> 00:33:19,220
+ With the current use, what was the parking that is available on the site?
+
+382
+00:33:19,720 --> 00:33:21,320
+ There's three parking spaces in the rear.
+
+383
+00:33:22,660 --> 00:33:28,900
+ And for the single-family home, based on the requirements, what would be the parking?
+
+384
+00:33:29,240 --> 00:33:33,240
+ we'd still have three parker spaces in the rear plus a long-extended driveway right
+
+385
+00:33:36,200 --> 00:33:43,000
+ so if if the board was to require you to remove some of the paving and add landscaping would you
+
+386
+00:33:43,000 --> 00:33:51,000
+ lose any parking i think we'd lose one space right and i think that would be a bigger issue
+
+387
+00:33:51,000 --> 00:33:56,200
+ because there is no on-street parking you're on the highway that is correct right so something for
+
+388
+00:33:56,200 --> 00:34:07,720
+ for the board to consider I have no further questions I don't know when you
+
+389
+00:34:07,720 --> 00:34:12,040
+ spoke about perhaps mitigating that but I guess we're putting some more green
+
+390
+00:34:12,040 --> 00:34:18,720
+ space or getting rid of that pavement how much would it take and why would you
+
+391
+00:34:18,720 --> 00:34:24,440
+ think you'd lose one it takes 300 square feet yeah so if I cut off there's three
+
+392
+00:34:24,440 --> 00:34:29,400
+ spaces in the back that kind of reach the landscape area now so any reduction in asphalt
+
+393
+00:34:29,400 --> 00:34:35,480
+ would I think lose one space and I will say the way it is now and I just pulled into the site today
+
+394
+00:34:35,480 --> 00:34:42,060
+ obviously highway route 35 is very busy today you can park three cars in the back you can turn around
+
+395
+00:34:42,060 --> 00:34:48,240
+ nicely and come out forward it's actually works very well for the dwelling it'll work very well
+
+396
+00:34:48,240 --> 00:34:55,920
+ But it's okay if you wanted to increase the buffer in the back, or maybe even perhaps maybe the buffer against the building in the rear.
+
+397
+00:34:57,040 --> 00:34:58,920
+ We could lose 300 square feet.
+
+398
+00:34:59,140 --> 00:35:01,040
+ I'd be down in two spaces and a driveway.
+
+399
+00:35:02,660 --> 00:35:10,480
+ As we were preparing for this meeting, this issue came up, so we wanted to be prepared with a way to make the variance go away.
+
+400
+00:35:10,600 --> 00:35:12,400
+ Obviously, that's always preferable.
+
+401
+00:35:12,400 --> 00:35:16,580
+ But in this case, it might make sense to keep the parking, and we're open.
+
+402
+00:35:17,200 --> 00:35:18,880
+ We'll defer to the board on that point.
+
+403
+00:35:19,040 --> 00:35:21,380
+ Chairman, if I may, can I add something else?
+
+404
+00:35:22,560 --> 00:35:26,240
+ If you look at the area surrounding it, right,
+
+405
+00:35:26,300 --> 00:35:29,340
+ and the board has heard numerous applications
+
+406
+00:35:29,340 --> 00:35:35,400
+ for single-family homes, for D4s within the harbor area,
+
+407
+00:35:35,400 --> 00:35:38,560
+ those lot sizes are quite tight.
+
+408
+00:35:39,040 --> 00:35:43,280
+ So it is not unusual for an undersized lot
+
+409
+00:35:43,280 --> 00:35:45,340
+ to have the landscape area ratio.
+
+410
+00:35:45,540 --> 00:35:49,680
+ you look at the entire area and the homes in the neighborhood you will find
+
+411
+00:35:49,680 --> 00:35:55,140
+ many such homes that have less or landscape area ratio than what is
+
+412
+00:35:55,140 --> 00:35:59,160
+ required and especially when we are looking at this property as a single
+
+413
+00:35:59,160 --> 00:36:05,700
+ family home something for you to keep in mind yeah so it's even odd when you
+
+414
+00:36:05,700 --> 00:36:13,260
+ have in that area that extra parking particularly coming on to route 35 of all
+
+415
+00:36:13,260 --> 00:36:21,020
+ roads that would be don't want people backing out to that roadway and I would
+
+416
+00:36:21,020 --> 00:36:25,080
+ agree that the back work we're turn around with certainly an aid in
+
+417
+00:36:25,080 --> 00:36:29,700
+ particular that's gonna if there's an approval for single-family so I think
+
+418
+00:36:29,700 --> 00:36:35,020
+ that's the lesser of the issues anyway the LA are so I don't have anything
+
+419
+00:36:35,020 --> 00:36:36,520
+ I'll start down on my left
+
+420
+00:36:36,520 --> 00:36:37,940
+ for this witness
+
+421
+00:36:37,940 --> 00:36:40,560
+ coming right up Ms. Gomez
+
+422
+00:36:40,560 --> 00:36:43,200
+ I just have one question
+
+423
+00:36:43,200 --> 00:36:44,200
+ it's five bedrooms
+
+424
+00:36:44,200 --> 00:36:47,140
+ so how many parking spots would be
+
+425
+00:36:47,140 --> 00:36:49,160
+ required for five bedrooms is that the
+
+426
+00:36:49,160 --> 00:36:51,160
+ three? it's three but we'd meet it
+
+427
+00:36:51,160 --> 00:36:52,860
+ with the driveway too but yes
+
+428
+00:36:52,860 --> 00:36:54,120
+ three spaces are required
+
+429
+00:36:54,120 --> 00:36:56,820
+ Mr. Scott
+
+430
+00:36:56,820 --> 00:36:58,960
+ yes thank you I know that you say
+
+431
+00:36:58,960 --> 00:37:01,140
+ you're surrounded by other residential
+
+432
+00:37:01,140 --> 00:37:02,880
+ homes when were they
+
+433
+00:37:04,080 --> 00:37:04,660
+ established
+
+434
+00:37:05,020 --> 00:37:12,540
+ in the edo one i don't know exactly when it's okay older neighborhood okay so the edo aspects
+
+435
+00:37:13,100 --> 00:37:18,940
+ indicates that you should boost the local tax base and the job market so now you've
+
+436
+00:37:18,940 --> 00:37:23,900
+ taken away your commercial and you're going to residential how are you satisfying that
+
+437
+00:37:25,020 --> 00:37:28,940
+ well i think our planner will probably address that um with with the planning proofs
+
+438
+00:37:30,540 --> 00:37:37,000
+ Okay, so we haven't passed this part of it to even speak about what you plan to build.
+
+439
+00:37:38,780 --> 00:37:41,240
+ Well, plan to build, I'm sorry, repeat that?
+
+440
+00:37:41,780 --> 00:37:47,400
+ In other words, we haven't passed you on going from the commercial to residential.
+
+441
+00:37:48,060 --> 00:37:52,100
+ And you're presenting what you're going to build and change.
+
+442
+00:37:52,760 --> 00:37:55,140
+ So I think we should address that first.
+
+443
+00:37:55,420 --> 00:37:58,700
+ Well, I think you're going to have a professional planner give you the planning proofs of that.
+
+444
+00:37:59,380 --> 00:38:00,420
+ And discuss the area.
+
+445
+00:38:00,540 --> 00:38:07,780
+ discusses on. I'm not, I'm talking about, I'm not considering your construction, how you're going
+
+446
+00:38:07,780 --> 00:38:14,860
+ to change the building, and the size is less than what you should have. We haven't approved you for
+
+447
+00:38:14,860 --> 00:38:23,260
+ going from the EDO commercial to residential. That's, that's correct. Okay, thank you.
+
+448
+00:38:23,880 --> 00:38:30,540
+ was this a residence before it became a commercial
+
+449
+00:38:30,540 --> 00:38:37,220
+ I'm not aware of that maybe perhaps the applicant would know that we don't know the full history
+
+450
+00:38:37,220 --> 00:38:43,400
+ of the property the the applicant has owned the property for a few years it certainly has always
+
+451
+00:38:43,400 --> 00:38:48,520
+ had the look and feel of a single-family residence at least since since he purchased it but we don't
+
+452
+00:38:48,520 --> 00:38:53,520
+ I don't know the full history, origin of the structure.
+
+453
+00:38:59,020 --> 00:39:02,240
+ - I'm sorry, how many rooms are on the main floor?
+
+454
+00:39:02,240 --> 00:39:03,920
+ - As proposed?
+
+455
+00:39:03,920 --> 00:39:05,120
+ - Yes, as of now.
+
+456
+00:39:08,600 --> 00:39:10,600
+ - We should have our architect answer that question.
+
+457
+00:39:10,600 --> 00:39:13,400
+ He would, if I could make a note of it and have him come up.
+
+458
+00:39:13,400 --> 00:39:15,180
+ - I was just wondering if you have some bedrooms
+
+459
+00:39:15,180 --> 00:39:17,600
+ or is the upstairs going to be all bedrooms?
+
+460
+00:39:18,520 --> 00:39:21,860
+ - Why don't we have, when the architect comes up,
+
+461
+00:39:21,860 --> 00:39:24,340
+ we could just wear him and we'll get those questions.
+
+462
+00:39:24,340 --> 00:39:25,180
+ - Thank you.
+
+463
+00:39:28,300 --> 00:39:31,100
+ - Most of those homes down there are along that strip.
+
+464
+00:39:34,340 --> 00:39:38,840
+ There's such a mix of commercial and residential.
+
+465
+00:39:38,840 --> 00:39:41,260
+ I don't know where it's defined.
+
+466
+00:39:41,260 --> 00:39:43,720
+ Do you know when the ED01 was assigned to that?
+
+467
+00:39:46,180 --> 00:39:49,320
+ So this was originally, if I'm not mistaken,
+
+468
+00:39:49,320 --> 00:39:52,760
+ in the CN zone, it was the neighborhood commercial zone
+
+469
+00:39:52,760 --> 00:39:56,000
+ which has existed for the longest time.
+
+470
+00:39:56,000 --> 00:39:59,240
+ It changed to ED01 just recently,
+
+471
+00:39:59,240 --> 00:40:03,200
+ like maybe three or four years ago when,
+
+472
+00:40:04,280 --> 00:40:05,880
+ because as you all know,
+
+473
+00:40:05,880 --> 00:40:08,880
+ we have almost 43 zones in Old Bridge
+
+474
+00:40:08,880 --> 00:40:13,680
+ and I'm trying to evaluate them to see if we can merge.
+
+475
+00:40:13,680 --> 00:40:17,380
+ so CN and ED01 have the same purposes.
+
+476
+00:40:17,380 --> 00:40:21,040
+ So we, with the help of the council,
+
+477
+00:40:21,040 --> 00:40:24,920
+ decided to replace the CN zone with the ED01 zone,
+
+478
+00:40:24,920 --> 00:40:26,180
+ but that was only recently.
+
+479
+00:40:26,180 --> 00:40:29,800
+ It has always been a commercial zone there.
+
+480
+00:40:30,800 --> 00:40:33,580
+ But again, the challenge with that area
+
+481
+00:40:33,580 --> 00:40:38,300
+ is that some of the lots are quite tight,
+
+482
+00:40:38,300 --> 00:40:42,160
+ so it is difficult to accommodate
+
+483
+00:40:42,160 --> 00:40:45,480
+ even a commercial use in certain instances.
+
+484
+00:40:45,480 --> 00:40:48,860
+ So that's something the board has to evaluate
+
+485
+00:40:48,860 --> 00:40:51,080
+ when granting the use variant.
+
+486
+00:40:51,080 --> 00:40:52,920
+ - Just to elaborate on that point,
+
+487
+00:40:52,920 --> 00:40:55,960
+ as we had indicated, this is a greatly undersized lot.
+
+488
+00:40:55,960 --> 00:40:58,900
+ It's about a 10th of the size that's required.
+
+489
+00:40:58,900 --> 00:41:01,600
+ One acre is required, we're about 0.11.
+
+490
+00:41:01,600 --> 00:41:05,000
+ So the EDO zone, the permitted uses,
+
+491
+00:41:05,000 --> 00:41:08,700
+ there's a variety of commercial and retail type uses,
+
+492
+00:41:08,700 --> 00:41:11,100
+ all of which obviously would have parking requirements,
+
+493
+00:41:11,100 --> 00:41:14,700
+ which would be a real challenge on this lot.
+
+494
+00:41:14,700 --> 00:41:17,220
+ So, a lot of these variances,
+
+495
+00:41:17,220 --> 00:41:20,100
+ certainly the bulk variances are largely driven
+
+496
+00:41:20,100 --> 00:41:24,680
+ by the fact that this lot is significantly undersized.
+
+497
+00:41:26,120 --> 00:41:29,860
+ - Is there any past history that we could rely on
+
+498
+00:41:29,860 --> 00:41:33,420
+ prior to the ownership, present ownership?
+
+499
+00:41:34,620 --> 00:41:37,300
+ I mean, it looks to me like it was a house.
+
+500
+00:41:37,300 --> 00:41:39,880
+ It doesn't look commercial to me at all.
+
+501
+00:41:41,100 --> 00:41:41,800
+ It has the field.
+
+502
+00:41:41,860 --> 00:41:42,760
+ As I said, we don't...
+
+503
+00:41:42,760 --> 00:41:47,120
+ I don't know that that's, in fact, I don't know that it was built like that for...
+
+504
+00:41:47,120 --> 00:41:49,620
+ We don't know the full history.
+
+505
+00:41:49,780 --> 00:41:53,020
+ Okay, and the planner's not going to be able to speak to that either, I assume.
+
+506
+00:41:53,220 --> 00:41:54,660
+ I don't believe she has the full...
+
+507
+00:41:54,660 --> 00:41:56,200
+ But there was a business there.
+
+508
+00:41:56,260 --> 00:41:58,520
+ You were running it as a business, LLC, right?
+
+509
+00:41:58,760 --> 00:42:02,700
+ So our client purchased the property a few years ago,
+
+510
+00:42:03,320 --> 00:42:11,080
+ and for their personal construction business, they've used it for an office space.
+
+511
+00:42:11,100 --> 00:42:14,800
+ casually there, but that's really been the extent.
+
+512
+00:42:15,040 --> 00:42:15,800
+ With employees.
+
+513
+00:42:16,940 --> 00:42:18,560
+ I'd have to have the applicants.
+
+514
+00:42:21,280 --> 00:42:21,720
+ Chairman?
+
+515
+00:42:22,320 --> 00:42:22,880
+ Yes, go ahead.
+
+516
+00:42:22,920 --> 00:42:29,160
+ Having living in the harbor myself, that was a residential long ago, before it became commercial.
+
+517
+00:42:30,660 --> 00:42:31,460
+ All right, thank you.
+
+518
+00:42:32,760 --> 00:42:33,900
+ I have nothing else.
+
+519
+00:42:33,980 --> 00:42:34,800
+ Counselor, did you have something?
+
+520
+00:42:35,040 --> 00:42:35,440
+ I did.
+
+521
+00:42:35,560 --> 00:42:36,020
+ I thought so.
+
+522
+00:42:37,220 --> 00:42:38,040
+ Thank you, Chairman.
+
+523
+00:42:38,120 --> 00:42:38,820
+ Well, you were kicking me.
+
+524
+00:42:38,820 --> 00:42:39,140
+ That's fine.
+
+525
+00:42:41,100 --> 00:42:49,500
+ Um, so you testified that if, um, the board required you to remove some of the asphalt
+
+526
+00:42:49,500 --> 00:42:53,740
+ to meet the minimum landscape area ratio, you could do that, correct?
+
+527
+00:42:53,740 --> 00:42:54,740
+ Correct.
+
+528
+00:42:54,740 --> 00:42:58,100
+ And what is your current, uh, landscape ratio?
+
+529
+00:42:58,100 --> 00:43:00,800
+ It's 0.34.
+
+530
+00:43:00,800 --> 00:43:17,440
+ We have nothing else obviously if you haven't sure we weren't planning on calling the architect
+
+531
+00:43:17,440 --> 00:43:20,720
+ but perhaps just to answer just for those that would be helpful yeah sure
+
+532
+00:43:30,800 --> 00:43:37,580
+ Thank you Chairman, would you raise your right hand?
+
+533
+00:43:37,580 --> 00:43:42,880
+ Can you state your full name and spell your last name?
+
+534
+00:43:42,880 --> 00:43:46,600
+ Christopher Malloy, M-A-L-L-O-Y.
+
+535
+00:43:46,600 --> 00:43:52,640
+ Just provide your credentials for the board as well please.
+
+536
+00:43:52,640 --> 00:43:55,420
+ Yeah, I'm a licensed architect in the state of New Jersey.
+
+537
+00:43:55,420 --> 00:43:58,560
+ I've had my license for about five and a half years.
+
+538
+00:43:58,560 --> 00:44:01,500
+ I've testified in front of other boards, not this one.
+
+539
+00:44:01,620 --> 00:44:02,540
+ This is my first time here.
+
+540
+00:44:03,660 --> 00:44:04,520
+ We'll accept these credentials.
+
+541
+00:44:05,680 --> 00:44:06,320
+ Thank you.
+
+542
+00:44:06,440 --> 00:44:10,940
+ So there was a question, I believe it was asking about the number of bedrooms on each floor.
+
+543
+00:44:11,020 --> 00:44:11,620
+ Is that correct?
+
+544
+00:44:12,040 --> 00:44:13,780
+ As proposed, correct?
+
+545
+00:44:14,280 --> 00:44:14,420
+ Yeah.
+
+546
+00:44:14,580 --> 00:44:15,500
+ Could you speak to that?
+
+547
+00:44:15,620 --> 00:44:15,740
+ Yeah.
+
+548
+00:44:15,940 --> 00:44:21,320
+ So currently we're proposing one bedroom on the first floor and four bedrooms on the second floor.
+
+549
+00:44:24,620 --> 00:44:28,100
+ We're not necessarily adding any rooms right now.
+
+550
+00:44:28,560 --> 00:44:33,640
+ There's a large open office area that we're going to re-imagine as a living dining room,
+
+551
+00:44:33,640 --> 00:44:38,820
+ a conference room that we're going to convert into the bedroom, and there's a staff lounge
+
+552
+00:44:38,820 --> 00:44:43,740
+ area that we're going to re-imagine as a kitchen area.
+
+553
+00:44:43,740 --> 00:44:45,780
+ Thank you.
+
+554
+00:44:45,780 --> 00:44:51,180
+ Anything else, Mr. Sanchez?
+
+555
+00:44:51,180 --> 00:44:59,560
+ well I don't know that that might not be flexible depending on whether they get approval or not
+
+556
+00:44:59,560 --> 00:45:04,440
+ no I want to know because I was wondering how they were going to have the five bedrooms from
+
+557
+00:45:04,440 --> 00:45:10,500
+ converting it from an office into a residence where where everything was going to be located
+
+558
+00:45:10,500 --> 00:45:16,020
+ if I may ask how many bathrooms will there be in the house yeah so there's one and a
+
+559
+00:45:16,020 --> 00:45:27,580
+ bathrooms downstairs and two full bathrooms upstairs any other questions
+
+560
+00:45:27,580 --> 00:45:33,900
+ chairman I'm gonna go down this this and for this witness the architect okay I'm
+
+561
+00:45:33,900 --> 00:45:35,400
+ I have a question.
+
+562
+00:45:35,620 --> 00:45:36,640
+ There's no basement, correct?
+
+563
+00:45:37,500 --> 00:45:38,360
+ There's a crawl space.
+
+564
+00:45:41,960 --> 00:45:42,560
+ Spinelli?
+
+565
+00:45:50,060 --> 00:45:53,160
+ The proposed square footage, what is it?
+
+566
+00:45:57,700 --> 00:45:58,740
+ Give me one second.
+
+567
+00:46:03,900 --> 00:46:10,320
+ Would it be 1,598?
+
+568
+00:46:10,320 --> 00:46:11,320
+ Yes.
+
+569
+00:46:11,320 --> 00:46:12,320
+ That's it.
+
+570
+00:46:12,320 --> 00:46:22,660
+ Mr. Wan, did you have any questions of the architect?
+
+571
+00:46:22,660 --> 00:46:24,780
+ Mr. Holley, any?
+
+572
+00:46:24,780 --> 00:46:25,780
+ No?
+
+573
+00:46:25,780 --> 00:46:26,780
+ Thank you.
+
+574
+00:46:26,780 --> 00:46:28,780
+ We appreciate your appearance.
+
+575
+00:46:28,780 --> 00:46:29,780
+ Thank you.
+
+576
+00:46:29,780 --> 00:46:30,780
+ Thank you.
+
+577
+00:46:30,780 --> 00:46:34,780
+ We'll have Allison Coffin as our next and final witness.
+
+578
+00:46:42,780 --> 00:46:45,780
+ Do you swear or affirm to tell the whole truth to help you come?
+
+579
+00:46:45,780 --> 00:46:46,780
+ Yes, I do.
+
+580
+00:46:46,780 --> 00:46:47,780
+ Thank you very much.
+
+581
+00:46:47,780 --> 00:46:49,780
+ State your full name and spell your last name.
+
+582
+00:46:49,780 --> 00:46:51,780
+ Allison Coffin, C-O-F-F-I-N.
+
+583
+00:46:51,780 --> 00:46:53,780
+ What do you share with the board your congratulations?
+
+584
+00:46:53,780 --> 00:46:56,780
+ I'm a licensed professional planner in the state of New Jersey.
+
+585
+00:46:56,780 --> 00:46:59,780
+ I'm certified by the American Institute of Certified Planners.
+
+586
+00:46:59,780 --> 00:47:02,320
+ I'm employed by James W. Higgins Associates.
+
+587
+00:47:02,420 --> 00:47:03,500
+ We're out of Ocean Township.
+
+588
+00:47:04,240 --> 00:47:08,020
+ I have appeared here a few times over the last 20 years.
+
+589
+00:47:08,020 --> 00:47:14,180
+ Ms. Coffin is a frequent flyer here, and we recognize her gold memberships in the club.
+
+590
+00:47:15,100 --> 00:47:16,600
+ We will accept her credentials.
+
+591
+00:47:17,080 --> 00:47:17,520
+ Thank you.
+
+592
+00:47:17,820 --> 00:47:21,860
+ Ms. Coffin, we're here seeking use and bulk variance relief.
+
+593
+00:47:22,000 --> 00:47:26,040
+ If you could provide the board with your justifications for that variance relief.
+
+594
+00:47:26,040 --> 00:47:26,500
+ Sure.
+
+595
+00:47:26,920 --> 00:47:31,220
+ The site that we're looking at is a 5,000-square-foot rectangular lot.
+
+596
+00:47:31,580 --> 00:47:33,360
+ It's got frontage on southbound Route 35.
+
+597
+00:47:33,960 --> 00:47:37,960
+ The site contains an existing one-and-a-half-story commercial office building,
+
+598
+00:47:38,240 --> 00:47:43,360
+ which was originally constructed as a residence and was at some point converted for commercial use.
+
+599
+00:47:43,360 --> 00:47:48,120
+ The applicant proposes to convert the structure to residential use
+
+600
+00:47:48,120 --> 00:47:51,260
+ with the addition of a new floor for a total of two-and-a-half floors
+
+601
+00:47:51,260 --> 00:47:54,080
+ and reconstruction of the front porch and steps.
+
+602
+00:47:54,680 --> 00:47:56,980
+ The site is located in the ED01 zone.
+
+603
+00:47:57,560 --> 00:48:02,680
+ The proposed single-family dwelling is not a permitted use in the zone, so a D1 use variance is requested.
+
+604
+00:48:03,260 --> 00:48:05,060
+ There's also some other variances needed.
+
+605
+00:48:05,620 --> 00:48:10,660
+ The lot area and width are currently nonconforming, where an acre is required,
+
+606
+00:48:10,660 --> 00:48:12,780
+ and we're just a little over a tenth of an acre.
+
+607
+00:48:13,340 --> 00:48:17,420
+ A lot width is 125 feet is required, and the site is 50 feet.
+
+608
+00:48:18,060 --> 00:48:23,680
+ There's front yard setback, where 30 feet is required, and with the addition, it's 20.88 feet.
+
+609
+00:48:24,260 --> 00:48:29,500
+ There's a side yard setback where 25 on one side is required and a combined of 50 feet.
+
+610
+00:48:30,560 --> 00:48:37,480
+ And 7.7 feet exists on one side and 13.4 feet on the other and 31.1 feet combined.
+
+611
+00:48:37,480 --> 00:48:45,600
+ And we're putting addition at that same setback so the existing conditions are non-conforming and the proposed are also non-conforming.
+
+612
+00:48:46,020 --> 00:48:51,080
+ There's a rear yard setback of 50 feet required and 46.35 feet proposed.
+
+613
+00:48:51,620 --> 00:48:57,540
+ The height in feet is conforming, but the zone permits two stories and two-and-a-half stories as proposed.
+
+614
+00:48:58,280 --> 00:49:00,220
+ And we have FAR, which is a D variance.
+
+615
+00:49:00,700 --> 00:49:05,340
+ 0.30 is permitted, and 0.32 is proposed.
+
+616
+00:49:06,240 --> 00:49:08,100
+ Then we have landscape area ratio.
+
+617
+00:49:08,260 --> 00:49:10,060
+ That is an existing non-conforming condition.
+
+618
+00:49:10,060 --> 00:49:14,760
+ And there is a buffer required along the state highway of 125 feet,
+
+619
+00:49:14,980 --> 00:49:19,480
+ and we've got, let's say, probably 20.88 feet, the new setback proposed.
+
+620
+00:49:19,860 --> 00:49:22,120
+ But again, the lot is only 100 feet deep.
+
+621
+00:49:23,200 --> 00:49:26,240
+ So again, the sum of the variances, we've got a D1 for use,
+
+622
+00:49:26,680 --> 00:49:31,100
+ a D4 for floor area ratio, a new variance for the number of stories.
+
+623
+00:49:31,760 --> 00:49:35,920
+ We have existing variances that are being expanded by way of that addition
+
+624
+00:49:35,920 --> 00:49:39,340
+ for front yard, side yard, combined side yard, and rear yard.
+
+625
+00:49:39,960 --> 00:49:43,780
+ And the existing unchanged variances are lot area, lot width,
+
+626
+00:49:44,160 --> 00:49:48,660
+ landscape area ratio, unless we eliminate some of the parking and the buffer.
+
+627
+00:49:49,280 --> 00:49:53,220
+ But it's my opinion that special reasons do exist for the granting of these variances
+
+628
+00:49:53,220 --> 00:49:58,200
+ and that they can be granted without detriment to the health, safety, and general welfare of the public.
+
+629
+00:49:58,800 --> 00:50:04,860
+ Looking first at that D1 use variance, the special reasons for that exist in the granting of that variance
+
+630
+00:50:04,860 --> 00:50:08,880
+ and that the site is particularly suited to the proposed residential use.
+
+631
+00:50:09,200 --> 00:50:14,440
+ This subject site is significantly undersized for the EDO1 zone.
+
+632
+00:50:14,940 --> 00:50:22,500
+ It has an area of 5,000 square feet, where an acre, which is 43,560 square feet, is the minimum required.
+
+633
+00:50:23,180 --> 00:50:26,860
+ It has a width of 50 feet, where 125 feet is required.
+
+634
+00:50:27,060 --> 00:50:32,020
+ It has a depth of 100 feet, where a buffer of 125 feet is required.
+
+635
+00:50:32,780 --> 00:50:38,220
+ The combined side yard setback is 50 feet, where the lot is only 50 feet wide.
+
+636
+00:50:38,940 --> 00:50:44,380
+ The subject site is also adjacent to other single-family dwellings on both sides,
+
+637
+00:50:44,500 --> 00:50:48,900
+ both in the ED01 zone and to the rear where it abuts the R5 zone.
+
+638
+00:50:49,600 --> 00:50:53,680
+ The site is consistent with the size of other residential lots in the area,
+
+639
+00:50:53,680 --> 00:50:59,120
+ but more specifically, it is consistent with what's anticipated in that adjacent R5 zone.
+
+640
+00:50:59,720 --> 00:51:03,280
+ So if we look at the property through the R5 zoning criteria,
+
+641
+00:51:03,820 --> 00:51:07,680
+ it has a lot area of 5,000 square feet, which the site is.
+
+642
+00:51:08,080 --> 00:51:11,540
+ There's a lot width of 50 feet, which the site is.
+
+643
+00:51:12,020 --> 00:51:15,700
+ There's a front yard requirement of 20 feet, which the site would meet.
+
+644
+00:51:16,100 --> 00:51:17,900
+ A side yard setback of 9 feet.
+
+645
+00:51:18,480 --> 00:51:23,880
+ The existing house is at 7.7 feet on one side, so this would be an existing nonconformity.
+
+646
+00:51:24,600 --> 00:51:28,900
+ A combined side yard of 15 feet, which the site meets.
+
+647
+00:51:29,300 --> 00:51:33,800
+ A rear yard setback of 25 feet, which the proposed conditions meet.
+
+648
+00:51:34,440 --> 00:51:38,860
+ a height of 35 feet and 2 1⁄2 stories, which the proposal meets,
+
+649
+00:51:39,900 --> 00:51:45,160
+ a floor area ratio of 0.4, which the site meets,
+
+650
+00:51:45,580 --> 00:51:48,560
+ and we wouldn't meet the LAR of 0.45.
+
+651
+00:51:49,020 --> 00:51:50,720
+ That's an existing non-conforming condition.
+
+652
+00:51:51,380 --> 00:51:56,460
+ So given that this lot is not appropriately sized for the types of commercial uses
+
+653
+00:51:56,460 --> 00:52:01,680
+ that are anticipated in the EDL1 zone, it's located in a residential neighborhood,
+
+654
+00:52:02,440 --> 00:52:07,240
+ and it's comparable with the requirements of the adjacent residential R5 zone.
+
+655
+00:52:07,240 --> 00:52:12,740
+ It's my opinion that the site is particularly well-suited to the residence that's proposed.
+
+656
+00:52:13,580 --> 00:52:19,760
+ These remaining variances should be considered as subsumed within that D1 variance for the dwelling.
+
+657
+00:52:20,520 --> 00:52:22,800
+ While the site fully accommodates the proposed FAR,
+
+658
+00:52:23,560 --> 00:52:28,420
+ it should be considered a de minimis deviation from the ED01 standard.
+
+659
+00:52:28,600 --> 00:52:31,180
+ It's 0.3 required, where it's 0.32.
+
+660
+00:52:31,960 --> 00:52:37,780
+ But in this case, it's also appropriate for the use, as the proposed FAR would be permitted in the adjacent R5 zone.
+
+661
+00:52:38,040 --> 00:52:44,060
+ The majority of the bulk variance conditions, both existing and proposed, again, conform to the adjacent zone,
+
+662
+00:52:44,140 --> 00:52:47,920
+ so they're appropriate for a residential lot on this size property.
+
+663
+00:52:48,740 --> 00:52:52,800
+ The only exception, again, is that side yard setback and the LAR, and there would be hardship here.
+
+664
+00:52:53,220 --> 00:52:58,380
+ The existing structure is at 7.7 feet, and the proposed vertical addition matches the current setback,
+
+665
+00:52:58,720 --> 00:53:02,660
+ and the existing LAR would be unchanged unless we eliminate a parking space.
+
+666
+00:53:03,520 --> 00:53:06,660
+ There is, in my opinion, no detriment to these proposed variances.
+
+667
+00:53:07,520 --> 00:53:10,460
+ The proposed use is consistent with the character of the neighborhood.
+
+668
+00:53:11,080 --> 00:53:15,560
+ The FAR and bulk relief requests are appropriate for this use on a lot of this size.
+
+669
+00:53:16,440 --> 00:53:22,820
+ The last test for a variance is whether or not it would substantially impair the intent and purpose of your master plan and zoning ordinance.
+
+670
+00:53:23,380 --> 00:53:30,660
+ Now, the EDO-1 zone is oriented towards economic development, but it permits mostly commercial and mini warehouse uses on one-acre lots.
+
+671
+00:53:30,860 --> 00:53:42,120
+ This lot is so small that it cannot reasonably support uses that are anticipated within the EDO-1 zone at the scale that they're anticipated with the required amount of parking.
+
+672
+00:53:42,840 --> 00:53:58,340
+ Granting a residential use variance for this small, residentially scaled lot in a residential area is unlikely to undermine the larger zone's overall economic development objectives, which are more appropriately advanced on larger and more commercially suitable parcels.
+
+673
+00:53:58,760 --> 00:54:08,420
+ So this is a unique situation, where the lot is significantly undersized for the zone, surrounding by residences that are built to that R5 standard, and the lot itself supports that.
+
+674
+00:54:08,840 --> 00:54:14,540
+ Under these unique circumstances, the use of this site as proposed is appropriate despite its current zoning.
+
+675
+00:54:16,320 --> 00:54:17,080
+ Thank you.
+
+676
+00:54:17,420 --> 00:54:19,600
+ Mr. Chair, we have nothing further.
+
+677
+00:54:19,920 --> 00:54:21,520
+ Ms. Coffin is available for questions.
+
+678
+00:54:21,860 --> 00:54:22,480
+ Thank you, Ms. Coffin.
+
+679
+00:54:22,920 --> 00:54:23,580
+ Mr. Wan.
+
+680
+00:54:24,780 --> 00:54:26,620
+ I don't have any questions.
+
+681
+00:54:26,620 --> 00:54:33,840
+ Just the one question, Ms. Coffin, we have already talked about this in the past too.
+
+682
+00:54:34,600 --> 00:54:41,320
+ When you are defending a use variance, you would agree that in addition to site suitability,
+
+683
+00:54:41,320 --> 00:54:50,720
+ something that you look for is if the site can be developed with the permitted uses in this zone.
+
+684
+00:54:51,220 --> 00:55:02,820
+ And I think your analysis is that this 5,000 square feet lot cannot accommodate any of the permitted uses in the 80-01 zone.
+
+685
+00:55:03,120 --> 00:55:03,940
+ Is that right?
+
+686
+00:55:04,120 --> 00:55:04,680
+ That's correct.
+
+687
+00:55:05,700 --> 00:55:07,740
+ I have no other questions.
+
+688
+00:55:08,680 --> 00:55:10,020
+ So, one second.
+
+689
+00:55:10,340 --> 00:55:13,580
+ So just to simplify it, right?
+
+690
+00:55:14,400 --> 00:55:18,760
+ If it was a retail use on an existing building,
+
+691
+00:55:19,860 --> 00:55:26,320
+ do you still think you would need a number of bulk variances based on the ETO1 side?
+
+692
+00:55:26,320 --> 00:55:32,320
+ And more importantly, would you also trigger a parking variance?
+
+693
+00:55:32,480 --> 00:55:39,260
+ Because that is critical to the location because it being on the state highway.
+
+694
+00:55:39,740 --> 00:55:44,380
+ I don't want to bore the board with going through all of the parking requirements for the zone,
+
+695
+00:55:44,460 --> 00:55:46,020
+ but I did look into all of the uses.
+
+696
+00:55:46,160 --> 00:55:49,600
+ Retail, for example, is one space for 150 square feet.
+
+697
+00:55:49,600 --> 00:55:51,600
+ It would need more than the three spaces there.
+
+698
+00:55:51,700 --> 00:55:54,220
+ Frankly, the office that's there now could have four spaces.
+
+699
+00:55:54,400 --> 00:56:01,060
+ And then you wouldn't have that circulation space at the back if you have to add more parking.
+
+700
+00:56:01,380 --> 00:56:04,880
+ You would lose what little bit of greenery you have back there
+
+701
+00:56:04,880 --> 00:56:06,180
+ if you added another parking space.
+
+702
+00:56:06,260 --> 00:56:06,480
+ Correct.
+
+703
+00:56:06,620 --> 00:56:08,940
+ And even a tandem parking wouldn't work there
+
+704
+00:56:08,940 --> 00:56:10,440
+ because the site is too tight.
+
+705
+00:56:10,740 --> 00:56:11,040
+ Yes.
+
+706
+00:56:11,440 --> 00:56:12,000
+ That is good.
+
+707
+00:56:12,580 --> 00:56:14,220
+ I don't have any further questions.
+
+708
+00:56:14,220 --> 00:56:17,880
+ In a sense, it would be zoned into inutility in a sense?
+
+709
+00:56:18,120 --> 00:56:18,480
+ Yes.
+
+710
+00:56:20,560 --> 00:56:21,700
+ Let's see if the board has it.
+
+711
+00:56:22,360 --> 00:56:23,700
+ We'll start to end with Ms. Bernbeck.
+
+712
+00:56:28,580 --> 00:56:29,200
+ Ms. Gomez.
+
+713
+00:56:30,000 --> 00:56:30,940
+ I just have a question.
+
+714
+00:56:31,060 --> 00:56:38,560
+ neighbor next door what do they think about it I didn't ask them okay we'll
+
+715
+00:56:38,560 --> 00:56:43,900
+ get to a public portion I think there is someone I just have a quick question um
+
+716
+00:56:43,900 --> 00:56:48,460
+ I know you're going up I have a story what is in that half a story that you're
+
+717
+00:56:48,460 --> 00:56:53,200
+ going up like why is it two and a half and not two I don't know if that's for
+
+718
+00:56:53,200 --> 00:56:57,280
+ you or the art I'm sorry I probably should have asked that before but that's
+
+719
+00:56:57,280 --> 00:57:01,000
+ my one question and my second question which again I'm sorry I probably should
+
+720
+00:57:01,000 --> 00:57:06,440
+ asked it before but I just thought about it are you changing the footprint of the building meaning
+
+721
+00:57:06,440 --> 00:57:11,080
+ I know you're you're changing the inside you're reconfiguring it but are you adding are you
+
+722
+00:57:11,080 --> 00:57:17,000
+ expanding outwards and not just upwards I can have the architect address it but I the foot the
+
+723
+00:57:17,000 --> 00:57:24,040
+ footprint is not changing are you just going up okay and we can have the architect either now or
+
+724
+00:57:24,040 --> 00:57:29,240
+ later later is fine it was just I meant to ask it before and I forgot 11 wrap that up that's fine
+
+725
+00:57:29,240 --> 00:57:37,240
+ A number of comments that right now it looks like a home, and you have a business there.
+
+726
+00:57:38,940 --> 00:57:44,140
+ And now you're going to take that and make it another home.
+
+727
+00:57:44,880 --> 00:57:47,580
+ So why not put the business in there also?
+
+728
+00:57:49,720 --> 00:57:52,760
+ Well, the business is not adequately supported by parking.
+
+729
+00:57:52,760 --> 00:57:58,980
+ The applicant is currently using it, and they have been trying to sell the property commercially and been unsuccessful.
+
+730
+00:57:59,240 --> 00:58:00,940
+ based on my discussions with them.
+
+731
+00:58:02,080 --> 00:58:04,200
+ Free parking spaces isn't really enough
+
+732
+00:58:04,200 --> 00:58:06,400
+ to support a viable commercial use
+
+733
+00:58:06,400 --> 00:58:07,580
+ in a building of this size.
+
+734
+00:58:07,720 --> 00:58:08,600
+ Well, it's an LLC.
+
+735
+00:58:08,920 --> 00:58:10,540
+ I mean, how much parking do you need?
+
+736
+00:58:10,620 --> 00:58:12,880
+ Well, it depends tremendously on what the LLC does.
+
+737
+00:58:13,620 --> 00:58:15,300
+ And so it wasn't profitable?
+
+738
+00:58:15,560 --> 00:58:16,880
+ It wasn't worth staying?
+
+739
+00:58:17,280 --> 00:58:18,560
+ Oh, you said they're looking to sell it.
+
+740
+00:58:18,940 --> 00:58:19,180
+ Yes.
+
+741
+00:58:19,980 --> 00:58:21,840
+ So they're going to close the business?
+
+742
+00:58:22,260 --> 00:58:22,960
+ I don't know that.
+
+743
+00:58:23,100 --> 00:58:23,640
+ You don't know that.
+
+744
+00:58:23,660 --> 00:58:24,360
+ They relocate.
+
+745
+00:58:24,500 --> 00:58:24,740
+ Okay.
+
+746
+00:58:25,140 --> 00:58:25,980
+ So they're going to take it
+
+747
+00:58:25,980 --> 00:58:27,680
+ and make it a home, a residence.
+
+748
+00:58:27,880 --> 00:58:28,820
+ That's what they want to do.
+
+749
+00:58:29,100 --> 00:58:30,100
+ and end the business.
+
+750
+00:58:30,100 --> 00:58:31,100
+ That's what it sounds like.
+
+751
+00:58:31,100 --> 00:58:32,100
+ I don't know.
+
+752
+00:58:32,100 --> 00:58:33,100
+ I don't know that they're ending the business.
+
+753
+00:58:33,100 --> 00:58:34,100
+ Okay.
+
+754
+00:58:34,100 --> 00:58:39,100
+ So why doesn't the business follow the home when they build a new home, turn it into a
+
+755
+00:58:39,100 --> 00:58:40,100
+ home?
+
+756
+00:58:40,100 --> 00:58:43,580
+ But the business back, that's where it is now.
+
+757
+00:58:43,580 --> 00:58:45,100
+ And keep it commercial.
+
+758
+00:58:45,100 --> 00:58:47,860
+ Keep the site commercial?
+
+759
+00:58:47,860 --> 00:58:50,000
+ That's not the proposal from this applicant.
+
+760
+00:58:50,000 --> 00:58:54,460
+ Are you suggesting like a combination residence and business use?
+
+761
+00:58:54,460 --> 00:58:56,420
+ Well, what is it now?
+
+762
+00:58:56,420 --> 00:58:57,420
+ It's a-
+
+763
+00:58:57,420 --> 00:59:04,180
+ resident live there no it's a commercial property commercial property and and the
+
+764
+00:59:04,180 --> 00:59:08,520
+ business is run from that property now that's correct okay and now you're going
+
+765
+00:59:08,520 --> 00:59:17,580
+ to turn it into a resident home and and then why not keep the commercial part of
+
+766
+00:59:17,580 --> 00:59:24,300
+ it in the home then and keep it in the ED01 we have the applicant speak to it
+
+767
+00:59:24,300 --> 00:59:30,060
+ but i do not believe it's the applicant's intent to for the applicant to remain at the property
+
+768
+00:59:30,060 --> 00:59:37,460
+ this would be a residence for someone else so as to your point about them wrapping up or closing
+
+769
+00:59:37,460 --> 00:59:41,260
+ the business again we can have them speak about it but it's my understanding that they would
+
+770
+00:59:41,260 --> 00:59:47,320
+ simply relocate and a new resident would a new party would come in for the residential purpose
+
+771
+00:59:47,320 --> 00:59:54,320
+ I just don't want to get away from this EDO-1 that, you know, now we're going to allow this
+
+772
+00:59:54,320 --> 01:00:01,000
+ and make it a resident and what's the sense of having EDO-1? EDO-1, EDO-3?
+
+773
+01:00:02,380 --> 01:00:05,100
+ This is a very, very small part of the larger-
+
+774
+01:00:05,100 --> 01:00:07,840
+ That doesn't matter. It's in the zone. Thank you.
+
+775
+01:00:09,220 --> 01:00:15,860
+ Mr. Rizzo, is the applicant going to live in that home or is he going to sell it as a home?
+
+776
+01:00:15,860 --> 01:00:18,700
+ We can have the applicant come in and address these questions.
+
+777
+01:00:20,440 --> 01:00:21,340
+ Mrs. Andrews?
+
+778
+01:00:24,720 --> 01:00:25,280
+ Counselor?
+
+779
+01:00:28,960 --> 01:00:37,560
+ Your engineer testified that the applicant would be amenable to removing one of the spaces to meet the LAR.
+
+780
+01:00:38,300 --> 01:00:44,420
+ Could the site handle the reduction in parking spaces?
+
+781
+01:00:45,280 --> 01:00:51,780
+ And would it be your testimony that it would still meet the parking requirement if that parking space was removed?
+
+782
+01:00:52,140 --> 01:01:00,840
+ I think, I don't want to step on our engineer's toes, but I think it may be possible to remove some of the asphalt without reducing the number of parking spaces.
+
+783
+01:01:01,040 --> 01:01:07,260
+ Looking at the site plan, there is an area that is striped for a handicapped stall.
+
+784
+01:01:07,700 --> 01:01:10,120
+ That would not be necessary for a single-family home.
+
+785
+01:01:10,480 --> 01:01:12,520
+ So that area of striping could be eliminated.
+
+786
+01:01:12,680 --> 01:01:14,020
+ We could still have three parking spaces.
+
+787
+01:01:15,280 --> 01:01:25,040
+ You have another witness you want to bring the architect back up to fill in.
+
+788
+01:01:25,040 --> 01:01:26,040
+ Sure.
+
+789
+01:01:26,040 --> 01:01:30,280
+ Let's have the architect address the half story question and then we can have the applicant
+
+790
+01:01:30,280 --> 01:01:34,320
+ address the other questions if that's accepted.
+
+791
+01:01:34,320 --> 01:01:37,000
+ Mr. Molloy back.
+
+792
+01:01:37,000 --> 01:01:38,880
+ Mr. Molloy's already under oath.
+
+793
+01:01:38,880 --> 01:01:44,780
+ So there was a question as to what would be in the half of the two and a half stories.
+
+794
+01:01:44,780 --> 01:01:50,760
+ yeah so the half-story is the unfinished attic space over the second floor and
+
+795
+01:01:50,760 --> 01:01:53,880
+ then in regards to the footprint we're not changing the footprint on the first
+
+796
+01:01:53,880 --> 01:01:58,460
+ floor we're overhanging in the second floor on the front in the back by four
+
+797
+01:01:58,460 --> 01:02:02,320
+ feet on the front and the back
+
+798
+01:02:06,600 --> 01:02:08,600
+ Thank you.
+
+799
+01:02:08,600 --> 01:02:13,600
+ I have a representative of the applicant.
+
+800
+01:02:17,600 --> 01:02:22,600
+ Mr. Pape, what is he going to speak to?
+
+801
+01:02:22,600 --> 01:02:25,600
+ So there was questions as to --
+
+802
+01:02:25,600 --> 01:02:27,600
+ You said it's not the applicant.
+
+803
+01:02:27,600 --> 01:02:29,600
+ You said a representative of the applicant?
+
+804
+01:02:29,600 --> 01:02:31,600
+ Well, the applicant's an LLC.
+
+805
+01:02:31,600 --> 01:02:32,600
+ Oh, okay.
+
+806
+01:02:32,600 --> 01:02:33,600
+ I got you.
+
+807
+01:02:33,600 --> 01:02:34,600
+ Go ahead.
+
+808
+01:02:34,600 --> 01:02:35,600
+ Thank you.
+
+809
+01:02:35,600 --> 01:02:40,100
+ So perhaps you could introduce yourself and your title or be sworn first.
+
+810
+01:02:41,040 --> 01:02:41,540
+ Raise your hand.
+
+811
+01:02:41,640 --> 01:02:41,980
+ Thank you.
+
+812
+01:02:42,560 --> 01:02:43,940
+ Do you swear or affirm to tell the whole truth?
+
+813
+01:02:44,020 --> 01:02:44,420
+ So hope you can.
+
+814
+01:02:44,860 --> 01:02:45,140
+ I do.
+
+815
+01:02:45,440 --> 01:02:47,480
+ And would you state your full name and spell your last?
+
+816
+01:02:47,820 --> 01:02:49,900
+ Aray Spall, S-P-A-L-L.
+
+817
+01:02:52,300 --> 01:02:53,800
+ A-R-A-I-Z.
+
+818
+01:02:57,280 --> 01:03:02,460
+ Again, could you just identify your relationship to the applicant, to the LLC?
+
+819
+01:03:03,500 --> 01:03:10,780
+ so my father is sagir ahmed he's the owner of the llc president of the llc and i'm also part
+
+820
+01:03:10,780 --> 01:03:15,420
+ would it be accurate to describe you as a project manager for this for this endeavor yes
+
+821
+01:03:18,060 --> 01:03:26,140
+ could you identify when the property was purchased by the llc so towards the end of 2021 and at the
+
+822
+01:03:26,140 --> 01:03:33,100
+ time of the purchase was there were there any occupants um was it a vacant property when you
+
+823
+01:03:33,100 --> 01:03:37,980
+ purchased it it was mostly vacant they had like a small boutique shop or something of the sort um
+
+824
+01:03:37,980 --> 01:03:41,820
+ it didn't look like they were occupying it but they did have some stuff in there so i can't really
+
+825
+01:03:41,820 --> 01:03:47,580
+ speak to if they were active but yeah it looked like a venue and more recently it's is it correct
+
+826
+01:03:47,580 --> 01:03:55,900
+ it's been occupied by your llc yes so we occupy as our office for our realty um brokerage and our
+
+827
+01:03:55,900 --> 01:04:02,300
+ construction business um and the initial plan was to only occupy a part of it and rent out a portion
+
+828
+01:04:02,300 --> 01:04:08,300
+ of it um to subsidize the you know the mortgage and all that stuff but uh when we started to market
+
+829
+01:04:08,300 --> 01:04:14,140
+ it um people used to come in um you know potential tenants and they would say you know this lot is not
+
+830
+01:04:14,140 --> 01:04:19,660
+ suitable for our business whether it be retail or office space or anything like that so we actually
+
+831
+01:04:19,660 --> 01:04:26,540
+ couldn't rent it out so um in 2020 uh 2023 we attempted to sell it so we put it on listing
+
+832
+01:04:26,540 --> 01:04:32,000
+ as a commercial property um and again the same thing happened people would come and um they would
+
+833
+01:04:32,000 --> 01:04:36,700
+ say um you know we need a space for our office or our commercial business but this lot is very
+
+834
+01:04:36,700 --> 01:04:40,660
+ undersized three parking spaces you know we can hardly fit the owners in who's going to come here
+
+835
+01:04:40,660 --> 01:04:46,420
+ come in here and you know uh you know there's no foot traffic obviously it's on 335 so it's very
+
+836
+01:04:46,420 --> 01:04:50,620
+ it was very very limited and we actually if i recall correctly we didn't even get a single
+
+837
+01:04:50,620 --> 01:04:56,100
+ offer on the property as a commercial use would it to summarize then it would be accurate to say
+
+838
+01:04:56,100 --> 01:05:02,100
+ that over the past several years since you've owned the property there's been consistent
+
+839
+01:05:02,100 --> 01:05:08,180
+ marketing efforts both to find a tenant or to sell the property for a commercial use or retail
+
+840
+01:05:08,180 --> 01:05:14,380
+ use that would be consistent with the zone and yeah been unsuccessful and as a result we're here
+
+841
+01:05:14,380 --> 01:05:20,500
+ tonight requesting so for the first two three years yes that's exactly what we did we tried
+
+842
+01:05:20,500 --> 01:05:25,980
+ to first get tenants we saw okay nobody wants to rent this space out um we would try to sell it and
+
+843
+01:05:25,980 --> 01:05:29,240
+ we couldn't sell it either and then that's when we started you know exploring our options of what
+
+844
+01:05:29,240 --> 01:05:32,640
+ we could do with this space and obviously after talking with the attorneys and professionals they
+
+845
+01:05:32,640 --> 01:05:37,580
+ said that you know this this is you know so right to our our right side there's a house to our left
+
+846
+01:05:37,580 --> 01:05:42,160
+ side there's a house to the back there's a house um you know we're basically in a neighborhood so
+
+847
+01:05:42,160 --> 01:05:46,780
+ yeah so we tried very hard to make this a commercial space we also occupied it ourself
+
+848
+01:05:46,780 --> 01:05:53,060
+ after it wouldn't sell but uh to answer uh one of the board members questions is that you know
+
+849
+01:05:53,060 --> 01:05:56,180
+ the business shut down or anything no our construction business we're just going to shift
+
+850
+01:05:56,180 --> 01:06:00,900
+ it to our uh we have a space in edison so no employees or anybody uh like that would be losing
+
+851
+01:06:00,900 --> 01:06:05,620
+ their jobs or anything um we are just going to shift that office to a different space that's
+
+852
+01:06:05,620 --> 01:06:10,260
+ more suitable for our for our business so because even let me just add one more thing that even for
+
+853
+01:06:10,260 --> 01:06:14,340
+ our business we've outgrown this property there's three parking spaces in the back so if me and my
+
+854
+01:06:14,340 --> 01:06:19,220
+ dad go in separate cars and two more employees show up it's a nightmare so it's we can't even
+
+855
+01:06:19,220 --> 01:06:24,100
+ even get in and out of there because because of that so well thank you for the history i hope that
+
+856
+01:06:24,100 --> 01:06:29,620
+ addresses the questions and concerns obviously it remains available if there's any follow-up but um
+
+857
+01:06:30,260 --> 01:06:39,140
+ that's all let me see we'll start down ms bernbach anything for the uh witness now if you said that
+
+858
+01:06:39,140 --> 01:06:47,780
+ you and your dad parked there it was crowded so if you have a five bedroom house is it safe to
+
+859
+01:06:47,780 --> 01:06:53,960
+ assume there's going to be at least two cars I'm concerned about the safety of
+
+860
+01:06:53,960 --> 01:06:59,780
+ the people in the house and the cars so the highway right I mean the project
+
+861
+01:06:59,780 --> 01:07:05,020
+ would comply from a parking perspective as was addressed in in testimony and
+
+862
+01:07:05,020 --> 01:07:11,540
+ there was the discussion about the LAR variants and perhaps in this case maybe
+
+863
+01:07:11,540 --> 01:07:15,440
+ it makes more sense to request that variance to maintain that extra parking
+
+864
+01:07:15,440 --> 01:07:22,640
+ space. So the testimony tonight was that it would be compliant from a parking perspective as a
+
+865
+01:07:22,640 --> 01:07:28,700
+ five-bedroom house. Also, so I said when me and my dad show up there in different cars and we have
+
+866
+01:07:28,700 --> 01:07:32,520
+ two more employees with different cars, if there's four cars and one has to park in the back, that's
+
+867
+01:07:32,520 --> 01:07:36,760
+ when it becomes an issue. So if there are four cars, it becomes sort of a problem. And in a
+
+868
+01:07:36,760 --> 01:07:41,000
+ business, obviously, you have people coming in and out and things of that nature. But for a five-bedroom
+
+869
+01:07:41,000 --> 01:07:45,900
+ house i believe if even if you have three cars well you know they fit perfectly fine it's when
+
+870
+01:07:45,900 --> 01:07:50,020
+ you start adding cars to that and backing out and stuff like that becomes an issue for a commercial
+
+871
+01:07:50,020 --> 01:08:00,120
+ use and you don't think that would be an issue i i realize three parking spaces are required for a
+
+872
+01:08:00,120 --> 01:08:07,560
+ five-bedroom house i think five-bedroom i think at least two adults and children
+
+873
+01:08:07,560 --> 01:08:16,320
+ or teenagers and i just don't know if that would be adequate space for that big of a house
+
+874
+01:08:16,320 --> 01:08:23,300
+ i think is what i'm saying well i think we're here tonight because there were efforts to
+
+875
+01:08:23,300 --> 01:08:29,880
+ to use this property in a use that is compliant with the edo zone most of which would likely
+
+876
+01:08:29,880 --> 01:08:38,200
+ require more parking than what's there today so again not to be repetitive it is compliant
+
+877
+01:08:38,200 --> 01:08:43,220
+ i understand your concerns but it does meet the rsis standards
+
+878
+01:08:43,220 --> 01:08:48,740
+ it's going to be known
+
+879
+01:08:48,740 --> 01:08:56,860
+ it's not compliant with the edo1 zone it's residential and it's that's not in compliance
+
+880
+01:08:56,860 --> 01:08:59,300
+ I was referring to the parking residence.
+
+881
+01:09:00,160 --> 01:09:00,560
+ Thank you.
+
+882
+01:09:01,640 --> 01:09:02,060
+ Ms. Rizzo.
+
+883
+01:09:03,240 --> 01:09:04,100
+ No, I'm good.
+
+884
+01:09:06,500 --> 01:09:07,420
+ Mrs. Andrews?
+
+885
+01:09:07,720 --> 01:09:07,920
+ Yeah.
+
+886
+01:09:08,740 --> 01:09:12,260
+ You were talking about the house on the side and behind.
+
+887
+01:09:12,380 --> 01:09:13,500
+ Are those all residential?
+
+888
+01:09:14,000 --> 01:09:14,300
+ Yes.
+
+889
+01:09:15,020 --> 01:09:15,460
+ Yes.
+
+890
+01:09:15,460 --> 01:09:16,540
+ So you're surrounded by residential?
+
+891
+01:09:16,540 --> 01:09:16,780
+ Yes.
+
+892
+01:09:17,220 --> 01:09:18,660
+ Right, left, back.
+
+893
+01:09:18,900 --> 01:09:20,980
+ Are they all about the same size as your house?
+
+894
+01:09:21,720 --> 01:09:23,120
+ I would say so.
+
+895
+01:09:23,160 --> 01:09:25,760
+ I don't want to say for a fact, but eye test, yes.
+
+896
+01:09:26,860 --> 01:09:38,000
+ And I would note, this was mentioned in testimony before, but just to emphasize this point, the property abuts the R5 zone, which is a residential zone.
+
+897
+01:09:38,200 --> 01:09:45,820
+ So the houses on either side are also in the EDO zone, but the house to the rear is in the R5 zone.
+
+898
+01:09:45,920 --> 01:09:55,380
+ And the testimony was that this proposed house would largely be compliant with the standards of the R5, which is, again, right there.
+
+899
+01:09:55,380 --> 01:10:02,660
+ Okay. Also, I'm assuming that you are not going to be living there, that the house will be renovated and then you will be selling it.
+
+900
+01:10:03,720 --> 01:10:07,640
+ So, it's not entirely out of the picture. I could personally probably occupy that.
+
+901
+01:10:07,720 --> 01:10:10,280
+ There's still discussions going on, but it's a 50-50.
+
+902
+01:10:10,520 --> 01:10:12,500
+ Either I could occupy it or we could sell it.
+
+903
+01:10:12,760 --> 01:10:19,960
+ So, it's a 50-50 proposition if you're going to occupy it yourself or if it is going to be going up to sale.
+
+904
+01:10:20,100 --> 01:10:20,400
+ Yes.
+
+905
+01:10:20,660 --> 01:10:21,420
+ Okay, thank you.
+
+906
+01:10:22,420 --> 01:10:30,140
+ Thank you chairman no questions for me. I don't have anything mr.
+
+907
+01:10:34,220 --> 01:10:44,780
+ Correct when I get the public question sure that's okay with you this is a 15
+
+908
+01:10:44,780 --> 01:10:56,560
+ 15-2025 is either physical location here, it's 34-35, changing a PD-01 zone into residential
+
+909
+01:10:56,560 --> 01:10:57,560
+ usage.
+
+910
+01:10:57,560 --> 01:11:00,640
+ Anyone here in the courtroom wish to be heard on this matter?
+
+911
+01:11:00,640 --> 01:11:03,280
+ Come on up, ma'am.
+
+912
+01:11:03,280 --> 01:11:06,020
+ Yes, you can come on up.
+
+913
+01:11:06,020 --> 01:11:09,640
+ Mr. Pape, is that -- that's on, right?
+
+914
+01:11:09,640 --> 01:11:11,540
+ This one's on, yeah.
+
+915
+01:11:11,540 --> 01:11:12,540
+ Hold on.
+
+916
+01:11:12,540 --> 01:11:13,540
+ You can come through.
+
+917
+01:11:13,540 --> 01:11:17,600
+ before you testify to anything the board attorney is going to swear you in okay
+
+918
+01:11:17,600 --> 01:11:27,360
+ because this is a quasi-judicial body yes and would you state your full name
+
+919
+01:11:27,360 --> 01:11:27,920
+ And spell your last.
+
+920
+01:11:29,040 --> 01:11:30,300
+ And Shira Osegale.
+
+921
+01:11:31,460 --> 01:11:32,320
+ And spell your last.
+
+922
+01:11:33,200 --> 01:11:35,400
+ O-S-E-G-H-A-L-E.
+
+923
+01:11:38,140 --> 01:11:40,880
+ I-N-S-H-I-R-A.
+
+924
+01:11:42,800 --> 01:11:45,480
+ All right, ma'am, you have some comments or questions or?
+
+925
+01:11:45,800 --> 01:11:46,760
+ I just have a question.
+
+926
+01:11:46,760 --> 01:11:47,700
+ I am a neighbor.
+
+927
+01:11:47,880 --> 01:11:55,360
+ I just want to know, will it be a residential area where tenants will be there or like a rental?
+
+928
+01:11:56,480 --> 01:12:01,200
+ - So what's being proposed is a single-family residence,
+
+929
+01:12:01,200 --> 01:12:05,400
+ but it's not, it wouldn't be part of this approval
+
+930
+01:12:05,400 --> 01:12:08,100
+ as to whether it would be renter-occupied
+
+931
+01:12:08,100 --> 01:12:11,260
+ or owner-occupied, and I also don't believe
+
+932
+01:12:11,260 --> 01:12:14,200
+ that's been determined at this point in any of that.
+
+933
+01:12:17,700 --> 01:12:19,340
+ - Thank you very much for appearing.
+
+934
+01:12:21,340 --> 01:12:23,340
+ Anybody else wish to be heard on this matter?
+
+935
+01:12:25,540 --> 01:12:31,400
+ last call for the evening. I see none. I'm going to close the public portion. Back to you, Mr. Pape.
+
+936
+01:12:32,580 --> 01:12:34,820
+ Sure. So just some closing comments.
+
+937
+01:12:39,300 --> 01:12:46,160
+ What's being proposed, we believe as identified in testimony, is a single-family residence that's
+
+938
+01:12:46,160 --> 01:12:50,840
+ consistent with the neighborhood. There's single-family residences on all sides.
+
+939
+01:12:51,780 --> 01:12:59,080
+ We recognize that the zone, which as of a few years ago, has switched to the EDO zone,
+
+940
+01:12:59,160 --> 01:13:03,560
+ does not permit single-family residences, but you also heard from the applicant that
+
+941
+01:13:03,560 --> 01:13:11,460
+ there's been an effort made to search for a compliant use for years at this point, and
+
+942
+01:13:11,460 --> 01:13:13,100
+ they've been unsuccessful in those efforts.
+
+943
+01:13:13,100 --> 01:13:19,340
+ So they're here tonight seeking variance relief from this board to put this property to good
+
+944
+01:13:19,340 --> 01:13:25,280
+ use as mr. chair you noted as to really not so as to not see this property go
+
+945
+01:13:25,280 --> 01:13:31,320
+ into in utility so we would request the board act favorably on this application
+
+946
+01:13:31,320 --> 01:13:44,900
+ thank you yes I just want to make sure that anybody have any issues that you
+
+947
+01:13:44,900 --> 01:13:51,880
+ want to bring up before we call for a vote coming right down mr. Scott now
+
+948
+01:13:51,880 --> 01:13:55,880
+ good
+
+949
+01:13:59,880 --> 01:14:07,420
+ that's ok if it's possible to put in the resolution that it cannot be used as a
+
+950
+01:14:07,420 --> 01:14:13,900
+ B&B I don't know if that's a possibility I don't know that we can do
+
+951
+01:14:13,900 --> 01:14:22,720
+ that. Chairman, I can answer that. The local zoning ordinance doesn't permit
+
+952
+01:14:22,720 --> 01:14:28,340
+ Airbnbs, so they would have to come back for a use variance to do that.
+
+953
+01:14:33,680 --> 01:14:43,140
+ Anything else, Ms. Andrews? Everybody else is okay? You know there's a mixed bag. I
+
+954
+01:14:43,140 --> 01:14:51,340
+ hate to use that term, but on that highway, I can remember as a young driver traversing
+
+955
+01:14:51,340 --> 01:14:56,760
+ that in the early 70s, and you couldn't really decide where it began and where it ended,
+
+956
+01:14:56,760 --> 01:15:03,520
+ and this was busy here, but then there's what were really little bungalows back, and going
+
+957
+01:15:03,520 --> 01:15:09,180
+ back prior to that, that people went, that was the shore destination, and it's come a
+
+958
+01:15:09,180 --> 01:15:13,100
+ long way. It's been gentrified going out on the
+
+959
+01:15:13,100 --> 01:15:17,220
+ Bay Shore, and I think people are trying to make the best of their homes.
+
+960
+01:15:17,840 --> 01:15:21,100
+ Many of them pass through bequeathed through
+
+961
+01:15:21,100 --> 01:15:24,880
+ families, and people that were born there, lived there,
+
+962
+01:15:25,000 --> 01:15:29,060
+ died there, and the rest of the family took over. I don't think this
+
+963
+01:15:29,060 --> 01:15:32,560
+ is detrimental to the zone plan. I don't see it as such.
+
+964
+01:15:32,980 --> 01:15:36,820
+ I don't doubt that there was a residence. One of our own board members says that it's a
+
+965
+01:15:36,820 --> 01:15:41,440
+ recollection there was a residence in that original building it looks at a
+
+966
+01:15:41,440 --> 01:15:46,660
+ little bit newer than most but I don't know that could go back as far as the
+
+967
+01:15:46,660 --> 01:15:52,540
+ 60s I don't I don't really have a problem with this it's kind of on the tip
+
+968
+01:15:52,540 --> 01:15:58,420
+ of the zone over there we're not quite sure I know that the video zone went
+
+969
+01:15:58,420 --> 01:16:05,080
+ probably I think it's as this one said it was about two years ago and even as a
+
+970
+01:16:05,080 --> 01:16:11,880
+ a CN, there was still a lot of residential use because nobody can really do business
+
+971
+01:16:11,880 --> 01:16:17,320
+ there. We've had a few people that have come before this board for commercial use. They
+
+972
+01:16:17,320 --> 01:16:22,640
+ opened a business and they closed it within a year because they can't do business there.
+
+973
+01:16:23,380 --> 01:16:31,140
+ So I certainly don't want to see that happen. I'd rather see a usage that is not only appropriate,
+
+974
+01:16:31,140 --> 01:16:34,500
+ but it kind of blends with the neighborhood.
+
+975
+01:16:35,240 --> 01:16:37,200
+ So I don't have any particular problem with it.
+
+976
+01:16:38,100 --> 01:16:40,920
+ I don't hear anyone else that wanted to say anything.
+
+977
+01:16:41,400 --> 01:16:43,240
+ Having said that, I guess you're going to call for a vote?
+
+978
+01:16:43,880 --> 01:16:44,820
+ Yes, Mr. Chair.
+
+979
+01:16:46,960 --> 01:16:49,600
+ Can we do the whole thing at once, right?
+
+980
+01:16:49,960 --> 01:16:56,940
+ So it is a major preliminary final site plan
+
+981
+01:16:56,940 --> 01:16:59,200
+ with C and D variances inclusive, correct?
+
+982
+01:16:59,960 --> 01:17:01,800
+ Anyone wish to move this for approval?
+
+983
+01:17:02,840 --> 01:17:03,040
+ Izzo.
+
+984
+01:17:03,040 --> 01:17:05,200
+ Okay, and the second was I who?
+
+985
+01:17:05,640 --> 01:17:07,360
+ Did I get Ms. Spinelli or was that Ms. Gomez?
+
+986
+01:17:08,440 --> 01:17:10,200
+ Well, I don't know if I was first or second.
+
+987
+01:17:10,360 --> 01:17:11,040
+ I think you were second.
+
+988
+01:17:11,260 --> 01:17:12,080
+ Okay, that's fine.
+
+989
+01:17:12,560 --> 01:17:13,220
+ Full call, please.
+
+990
+01:17:13,600 --> 01:17:14,180
+ Ms. Andrews?
+
+991
+01:17:15,920 --> 01:17:18,500
+ Yes, and I hope a nice young family moved in.
+
+992
+01:17:19,300 --> 01:17:19,940
+ Ms. Gomez?
+
+993
+01:17:20,460 --> 01:17:21,780
+ Yes, and welcome to the neighborhood.
+
+994
+01:17:22,380 --> 01:17:22,840
+ Mr. Izzo?
+
+995
+01:17:23,280 --> 01:17:23,680
+ Yes.
+
+996
+01:17:24,160 --> 01:17:24,800
+ Mr. Scogna?
+
+997
+01:17:24,860 --> 01:17:25,100
+ No.
+
+998
+01:17:25,800 --> 01:17:26,360
+ Ms. Spinelli?
+
+999
+01:17:26,640 --> 01:17:26,960
+ Yes.
+
+1000
+01:17:27,680 --> 01:17:28,220
+ Ms. Fernbach?
+
+1001
+01:17:29,960 --> 01:17:30,940
+ And Chairman Sullivan.
+
+1002
+01:17:32,080 --> 01:17:36,660
+ Yeah, I think for all the aforementioned that I put on the record, my vote is yes.
+
+1003
+01:17:37,880 --> 01:17:38,440
+ Thank you.
+
+1004
+01:17:38,700 --> 01:17:39,700
+ Thank you, Mr. Pape.
+
+1005
+01:17:40,080 --> 01:17:40,460
+ Thank you.
+
+1006
+01:17:40,520 --> 01:17:41,040
+ You're professionals.
+
+1007
+01:17:41,400 --> 01:17:42,040
+ We appreciate it.
+
+1008
+01:17:42,180 --> 01:17:42,700
+ Thank you all.
+
+1009
+01:17:44,220 --> 01:17:47,560
+ Board members, that does come to bring the meeting almost to a close.
+
+1010
+01:17:47,720 --> 01:17:49,620
+ We have a couple things left.
+
+1011
+01:17:49,680 --> 01:17:52,560
+ We have some resolutions that we're going to read into the record, correct, Mr.
+
+1012
+01:17:56,160 --> 01:17:57,080
+ Okay, sure.
+
+1013
+01:17:58,300 --> 01:17:58,660
+ Okay.
+
+1014
+01:17:58,840 --> 01:17:59,520
+ I'll tell you what.
+
+1015
+01:17:59,780 --> 01:18:05,020
+ We're going to take a quick recess, less than five minutes, but we're going to go off the other, Council has that conference.
+
+1016
+01:18:05,740 --> 01:18:06,560
+ Okay, thank you.
+
+1017
+01:18:29,780 --> 01:18:59,760
+ Thank you.
+
+1018
+01:18:59,780 --> 01:19:29,760
+ Thank you.
+
+1019
+01:19:29,780 --> 01:19:59,760
+ Thank you.
+
+1020
+01:19:59,780 --> 01:20:29,760
+ Thank you.
+
+1021
+01:20:29,780 --> 01:20:59,760
+ Thank you.
+
+1022
+01:20:59,780 --> 01:21:29,760
+ Thank you.
+
+1023
+01:21:29,780 --> 01:21:59,760
+ Thank you.
+
+1024
+01:21:59,780 --> 01:22:29,760
+ Thank you.
+
+1025
+01:22:29,780 --> 01:22:55,860
+ all right we have returned from recess after a brief moment maybe we have a
+
+1026
+01:22:55,860 --> 01:23:07,900
+ roll call Mr. Poulahan. Ms. Andrews? Present. Ms. Gomez? Here. Mr. Izzo? Here. Mr. Scogno? Here. Ms. Benelli? Here. Ms.
+
+1027
+01:23:07,900 --> 01:23:13,700
+ Fernbach? Here. And Chairman Sullivan? I am here. We have just a couple of resolutions to get
+
+1028
+01:23:13,700 --> 01:23:21,140
+ through board and then we'll refer to adjournment uh first resolution is oh three 2026 z josephine
+
+1029
+01:23:21,140 --> 01:23:28,980
+ sabatino c variants mr mackerel thank you chairman this is granting application for
+
+1030
+01:23:28,980 --> 01:23:39,460
+ bulk variance um for property 19 um rooster circle uh block 5003 lot nine this is for a
+
+1031
+01:23:39,460 --> 01:23:47,700
+ three foot yard setback three foot yard setback is required sorry i am mistaken um she
+
+1032
+01:23:49,460 --> 01:23:54,100
+ the applicant will comply with the setback of three feet for the side yard the
+
+1033
+01:23:54,900 --> 01:24:02,500
+ applicant is required uh requiring a zero foot rear yard setback where three is required
+
+1034
+01:24:02,500 --> 01:24:09,220
+ um which the board has granted in addition to a landscape area ratio of 17.38 where 50 is
+
+1035
+01:24:09,460 --> 01:24:21,100
+ the side yard setback on the other side would still be zero so the variance is
+
+1036
+01:24:21,100 --> 01:24:28,840
+ still there but the condition would be that the north side has a three feet
+
+1037
+01:24:28,840 --> 01:24:35,860
+ setback okay so the correction is the north side will have the setback and the
+
+1038
+01:24:35,860 --> 01:24:41,460
+ south side will have a zero-foot setback which required a variance with the board
+
+1039
+01:24:41,460 --> 01:24:45,000
+ approved. Board members, you heard the resolution, someone want to move it?
+
+1040
+01:24:45,000 --> 01:24:57,340
+ Gomez. Is there a second? Ms. Andrews. Ms. Andrews. Ms. Andrews, roll call please. Ms. Andrews? Yes. Ms. Gomez? Yes. Mr. Izzo? Yes. Mr. Skogno?
+
+1041
+01:24:57,340 --> 01:25:04,500
+ Mr. Epstein? Ms. Spinelli? Yes. Ms. Fernbach? Yes. And Chairman Sullivan? Yes.
+
+1042
+01:25:04,500 --> 01:25:12,740
+ I will attempt to get this one correct the first time.
+
+1043
+01:25:12,740 --> 01:25:18,960
+ This is granting a design waiver for a side yard setback, two feet where five is required.
+
+1044
+01:25:18,960 --> 01:25:25,540
+ This is 21 Stony Brook Drive, block 18044, lot 14.
+
+1045
+01:25:25,540 --> 01:25:30,500
+ The applicant has also agreed to the following conditions.
+
+1046
+01:25:30,500 --> 01:25:34,900
+ installment of a Belgian block curb relocating the roof leader and
+
+1047
+01:25:34,900 --> 01:25:44,060
+ extending the curb apron and depressed curb it's not a side yard setback it's
+
+1048
+01:25:44,060 --> 01:25:50,880
+ a design waiver from a five feet requirement to a fee two feet with that
+
+1049
+01:25:50,880 --> 01:26:20,280
+ was approved yes yes yes yes yes yes yes yes that's great having said that all
+
+1050
+01:26:20,280 --> 01:26:25,000
+ the resolutions are handled we have no public here for public comments i'd ask someone for
+
+1051
+01:26:25,000 --> 01:26:30,760
+ to move for an adjournment move is there a second second roll call miss andrews yes
+
+1052
+01:26:30,760 --> 01:26:37,960
+ miss gomez yes mr iso yes mr scogno yes mr finnelli yes mr fermbach yes chairman sullivan yes we stand
+
+1053
+01:26:37,960 --> 01:26:47,960
+ adjourned
+
+1054
+01:26:50,280 --> 01:27:20,260
+ Thank you.
+
+1055
+01:27:20,280 --> 01:27:30,840
+ Thank you.
+

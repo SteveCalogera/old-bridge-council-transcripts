@@ -64,7 +64,7 @@ Then run `./transcribe.sh --rename "meetings/Old Bridge Township Special Plannin
 - just before, Speaker 3: "…. Mr. Petty? Here. Ms. Macella, absent. Mr. McIsaac? Here. Mr. Brennan is absent. Mr. Ferrara? Here. And Chairman Laila?"
   - **[00:05:11]** "Yes, here. We have Mr. DeFazio tonight in for Mr. Cerdillo. Welcome. We're going to just take a little break. We're waiting for someone. So go back to whatever you were doing."
 
-## Speaker 17: Planning Board Engineer Rakesh Darji
+## Speaker 17: Board Engineer Rakesh Darji
 3.7 min of speech, 9 paragraphs, first at 00:29:21. Name source: names.json.
 
 - just before, Speaker 13: "…he all five tenants and then there will be go to a regional basin to the bottom page on the ring row and then ultimately"

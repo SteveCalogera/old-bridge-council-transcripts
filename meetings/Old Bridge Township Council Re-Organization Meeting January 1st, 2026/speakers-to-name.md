@@ -101,7 +101,7 @@ Then run `./transcribe.sh --rename "meetings/Old Bridge Township Council Re-Orga
 - just before, Speaker 13: "… the same that I will bear true faith and allegiance to the same and to the governments established in the United States"
   - **[00:10:18]** "and to the governments established in the United States and in this state and in this state under the authority of the people under the authority of the people and that I will faithfully and that I will faithfully impartially impartially and justly and justly perform all the duties of my"
 
-## Speaker 60: Nina Joknowitz (public comment)
+## Speaker 60: Nina Jochnowitz (public comment)
 2.4 min of speech, 3 paragraphs, first at 01:20:44. Name source: names.json.
 
 - just before, Speaker 38: "…I'll clean it up. Oh, oh, oh, oh."

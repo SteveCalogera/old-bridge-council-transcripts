@@ -55,10 +55,18 @@ Spell names the way they are said or spelled for the record. Where the transcrip
 
 ### Planning Board strings (learned December 2026)
 
-Planning Board Chairman Edward Lauer · Planning Board Vice Chair Barbara Cannon · Planning Board Member Daniel Renna / Joseph Pedi / Tina Masella / Keith McIsaac / Edward Ferrara / Gary Agopian (2025) · Councilman Erik DePalma · Mayor Debbie Walker · Public Works Director (Casey) · Planning Board Attorney Joseph Sordillo (heard as "Cedillo"; substitutes: Planning Board Attorney Pat Varga, Planning Board Attorney (Mr. DeFazio)) · Zoning Officer Daniel Holihan and Recording Secretary Maureen Porcelli (they call the roll) · Planning Board Engineer Rakesh Darji · Planning Board Landscape Architect (Tim) · Township Planner (Veena)
+Planning Board Chairman Edward Lauer · Planning Board Vice Chair Barbara Cannon · Planning Board Member Daniel Renna / Joseph Pedi / Tina Masella / Keith McIsaac / Edward Ferrara / Gary Agopian (2025) · Councilman Erik DePalma · Mayor Debbie Walker · Public Works Director (Casey) · Planning Board Attorney Joseph Sordillo (heard as "Cedillo"; substitutes: Board Attorney Pat Varga, Planning Board Attorney (Mr. DeFazio)) · Zoning Officer Daniel Holihan and Recording Secretary Maureen Porcelli (they call the roll) · Board Engineer Rakesh Darji · Planning Board Landscape Architect (Tim) · Township Planner (Veena)
 
 - Public Works Director (Casey) is Casey Lenning, the board's Secretary officer. Keep this string: it links his voice to Council meetings.
 - Recurring applicants' professionals: Peter Clauser, Kenneth Pape, Frank Petrino, Larry Calley, Lawrence Sachs and Matthew Posada (attorneys); Allison Coffin (planner); Frank Miskovich and Justin Taylor (traffic engineers); Scott Turner and Josh Seewald (engineers); Michael Testa (architect). Use the `, applicant's <role>` form.
+
+### Zoning Board strings (learned December 2026)
+
+Zoning Board Chairman James Sullivan · Zoning Board Vice Chairman Louis Izzo · Zoning Board Member Rosanne Andrews / Dolores Gomez / Carmela Spinelli / Leon Scogno / Charles Mannino / Devinder Singh / Catherine Furnbach · Zoning Board Attorney Joe McKeown, Zoning Board Attorney (Mr. Buckley) (Dasti firm stand-ins) · Recording Secretary Maureen Porcelli · Zoning Officer Daniel Holihan · Township Planner (Veena)
+
+- **Consultants who serve both boards get a board-neutral name**, so one voice keeps one label: Board Attorney Pat Varga (the regular Zoning attorney), Board Engineer Rakesh Darji, Board Engineer Ryan McCarthy, Board Traffic Engineer Paul Desi, Board Traffic Engineer (Mr. Tetreault), Board Planner (Mr. Van Buren) (swore in as "Pat Van Burnham"; spelling unsure).
+- Gomez and Spinelli are easy to swap. Check each against the voice library (centroid similarity), not only seating order.
+- Voice memory mislabels Izzo as "Planning Board Member Gary Agopian", and board members as "Christine Nazzaro-Cofone, applicant's planner" or "Township Clerk (Kate)". Check every pre-fill.
 
 ## Council
 
@@ -67,7 +75,7 @@ Planning Board Chairman Edward Lauer · Planning Board Vice Chair Barbara Cannon
 
 ## Recurring residents: use these spellings
 
-Steve Calogera · Joe Milo Russo · Nina Joknowitz · Lisa Pascarello · Theresa Burns · Paul Moravec · Catherine Whitley · Ruth · Enrique Mercado
+Steve Calogera · Joe Milo Russo · Nina Jochnowitz · Richard Pucciarelli · Barbara D'Amico · Doreen Chevalier · Lisa Pascarello · Theresa Burns · Paul Moravec · Catherine Whitley · Ruth · Enrique Mercado
 
 Some residents also sit on a board. Rosanne Andrews, Dolores Gomez and Carmela Spinelli are Zoning Board members. Label them by the role they're speaking in at that meeting.
 

@@ -161,7 +161,7 @@ Then run `./transcribe.sh --rename "meetings/Old Bridge Township Council Meeting
 - just before, Speaker 96: "…saving one child in our community. And saving a life, to me, is the utmost of importance. Thank you for listening to me."
   - **[02:26:35]** "I'm pretty tall, my bad. My name is Kaylee Henry. I am the Ecology Director for Climate Revolution Action Network. My whole fight for the past three months have been taking down data centers or proposing ordinances to different municipalities for them to pass and ban data centers. That is why I'm he"
 
-## Speaker 111: Nina Joknowitz (public comment)
+## Speaker 111: Nina Jochnowitz (public comment)
 3.0 min of speech, 1 paragraphs, first at 02:54:45. Name source: names.json.
 
 - just before, Speaker 110: "… the board that she gets her gas paid for by the township to drive to and from work and no one else does. So that's all."

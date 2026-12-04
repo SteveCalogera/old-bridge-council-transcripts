@@ -141,7 +141,7 @@ Then run `./transcribe.sh --rename "meetings/Old Bridge Township Council Meeting
 - just before, Speaker 28: "… of our community. Thank you, again, for allowing me to speak and exercise my First Amendment rights tonight. Thank you."
   - **[01:12:42]** "Good evening. Good evening. Hi. My name is Rashmi Khan Bhavsar, and I sincerely thank you, Council, for giving me an opportunity to speak here tonight. I would like to express my concerns about the proposed warehouse by HB Warehousing LLC in Lot 9. I'm a part of a residential community that borders "
 
-## Speaker 28: Nina Joknowitz (public comment)
+## Speaker 28: Nina Jochnowitz (public comment)
 2.3 min of speech, 1 paragraphs, first at 01:10:03. Name source: names.json.
 
 - just before, Speaker 27: "…re prepared to require them to follow the law, obtain warrants, and respect residents' constitutional rights. Thank you."

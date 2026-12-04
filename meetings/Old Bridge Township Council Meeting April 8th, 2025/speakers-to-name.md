@@ -65,7 +65,7 @@ Then run `./transcribe.sh --rename "meetings/Old Bridge Township Council Meeting
 - just before, Speaker 6: "…ut it does break out um insurance costs that are about 11 million and statutory expenditures okay thank you i was trying"
   - **[00:52:20]** "to find it on the high chart and do the math in my head thank you no problem okay i don't have any"
 
-## Speaker 18: Nina Joknowitz (public comment)
+## Speaker 18: Nina Jochnowitz (public comment)
 3.2 min of speech, 5 paragraphs, first at 01:23:02. Name source: names.json.
 
 - just before, Speaker 5: "…that way I have your contact and phone and things like that okay okay thank you okay good evening"

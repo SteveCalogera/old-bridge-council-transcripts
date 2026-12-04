@@ -7,7 +7,7 @@
 **Officials and others**, ordered by how much they spoke:
 - Sharif Ali, applicant's engineer (4,400 words)
 - Frank Petrino, applicant's attorney (2,694 words)
-- Planning Board Engineer Rakesh Darji (2,409 words)
+- Board Engineer Rakesh Darji (2,409 words)
 - Planning Board Attorney Joseph Sordillo (1,261 words)
 - Councilman Erik DePalma (861 words)
 - Public Works Director (Casey) (791 words)
@@ -200,7 +200,7 @@
 
 **[00:43:02](https://youtu.be/bAmFzVoy2cQ?t=2582) Sharif Ali, applicant's engineer:** - So, Mr. Chairman, I'll leave it up to you. I can go through the whole entire memo, or just pick on the one that we would like to discuss. The rest of them will comply.
 
-**[00:43:23](https://youtu.be/bAmFzVoy2cQ?t=2603) Planning Board Engineer Rakesh Darji:** I mean, I think the most efficient would be to just the comments that are giving you some heartburn. Let's discuss those. No heartburn. No heartburn. That's what I'd love to hear, Frank.
+**[00:43:23](https://youtu.be/bAmFzVoy2cQ?t=2603) Board Engineer Rakesh Darji:** I mean, I think the most efficient would be to just the comments that are giving you some heartburn. Let's discuss those. No heartburn. No heartburn. That's what I'd love to hear, Frank.
 
 **[00:43:34](https://youtu.be/bAmFzVoy2cQ?t=2614) Frank Petrino, applicant's attorney:** All right. So first comment is four on page three. I don't know if the board members have the report available to them, stated February 19th or February 20th.
 
@@ -208,11 +208,11 @@
 
 **[00:46:45](https://youtu.be/bAmFzVoy2cQ?t=2805) Frank Petrino, applicant's attorney:** my point of view one I don't think we need a variance because it's not a it's not a lot to be improved with a resonance and secondly it's an existing condition we're not going out there and removing material and somehow now not hitting the 65 percent so in the planning and engineering memo from ERI it says well you need a C1 or a C2 if we needed a variance it would be a C1 and it would be because of the existing condition and it really doesn't require any planning testimony it requires just a recognition and an understanding that it is an existing condition i i would tend to agree with mr
 
-**[00:47:38](https://youtu.be/bAmFzVoy2cQ?t=2858) Planning Board Engineer Rakesh Darji:** uh ali and with uh mr patrino on on that the the non-curricular area the intent of that uh requirement uh is really if we're creating a residential lot to make sure that uh the property owner isn't burdened with a non-usable area and there is enough room for actual you know use and further the area that we're talking about was the open space lot from it was called match bonix estates actually on the final flat so that was the open space lot that was that was there that was to be conveyed to the township it never was actually conveyed to the township and then that was combined with this property as part of that minor subdivision which was actually what was directed in the resolution of approval for uh match upon of the states so basically we took this piece which had a lot of or a large percentage of non-critical area made made it part of uh combined it with a couple of parcels that then reduced the non i'm sorry to increase the non-critical area percentage and now we're going back to again creating this lot which will have a large non-critical percentage at the end of the day it's it's sort of a shell game of sliding sliding the land around there's no change being made to actual non-critical area so I would tend to agree that it is it is a C1 and in this case it would really be more of an acknowledgement that there's no detriment that's that's actually created by the grant of that relief how's that
+**[00:47:38](https://youtu.be/bAmFzVoy2cQ?t=2858) Board Engineer Rakesh Darji:** uh ali and with uh mr patrino on on that the the non-curricular area the intent of that uh requirement uh is really if we're creating a residential lot to make sure that uh the property owner isn't burdened with a non-usable area and there is enough room for actual you know use and further the area that we're talking about was the open space lot from it was called match bonix estates actually on the final flat so that was the open space lot that was that was there that was to be conveyed to the township it never was actually conveyed to the township and then that was combined with this property as part of that minor subdivision which was actually what was directed in the resolution of approval for uh match upon of the states so basically we took this piece which had a lot of or a large percentage of non-critical area made made it part of uh combined it with a couple of parcels that then reduced the non i'm sorry to increase the non-critical area percentage and now we're going back to again creating this lot which will have a large non-critical percentage at the end of the day it's it's sort of a shell game of sliding sliding the land around there's no change being made to actual non-critical area so I would tend to agree that it is it is a C1 and in this case it would really be more of an acknowledgement that there's no detriment that's that's actually created by the grant of that relief how's that
 
 **[00:49:17](https://youtu.be/bAmFzVoy2cQ?t=2957) Planning Board Attorney Joseph Sordillo:** Mr. Chairman I agree as well on a legal basis I think it's important that the Board does act favorably on the application as granted as a variance, because while it may not be the intent, and I agree with everything that was stated on both sides of the table, but there is no differentiation in the ordinance itself, so it's really more of a technical variance that would be granted as part of this application.
 
-**[00:49:39](https://youtu.be/bAmFzVoy2cQ?t=2979) Planning Board Engineer Rakesh Darji:** Yeah, I agree. It is a variance. The one thing we'll disagree on, I think it is a variance, so yeah, I agree with Joe.
+**[00:49:39](https://youtu.be/bAmFzVoy2cQ?t=2979) Board Engineer Rakesh Darji:** Yeah, I agree. It is a variance. The one thing we'll disagree on, I think it is a variance, so yeah, I agree with Joe.
 
 **[00:49:50](https://youtu.be/bAmFzVoy2cQ?t=2990) Frank Petrino, applicant's attorney:** Sharif, yeah, we're up to page four.
 
@@ -220,43 +220,43 @@
 
 **[00:50:21](https://youtu.be/bAmFzVoy2cQ?t=3021) Frank Petrino, applicant's attorney:** Well, let me just stop you. But the ordinance is superseded by ORSIS.
 
-**[00:50:28](https://youtu.be/bAmFzVoy2cQ?t=3028) Planning Board Engineer Rakesh Darji:** I agree, but it's been the board's practice that they would have to actually entertain the waivers. So because it is in our ordinance, it is a requirement in our design standards, but it is superseded by the ORSIS. We wouldn't change our ordinance only because there are applications that come through that are not subject to ORSIS, right? So for that reason, we have it in our ordinance and it is a waiver. And your justification for the waiver is a good justification. There's a superseding regulation that says, no, this is what it should be. So I agree with you. Of the two waivers, and the same reasoning applies to six and seven, Mr. Chairman. Number eight isn't addressed by RSIS. My preference would be to go with a larger radius at the intersection to be consistent with the rest of the development, because I believe the rest of the development has at least 20-foot radii at the corners there.
+**[00:50:28](https://youtu.be/bAmFzVoy2cQ?t=3028) Board Engineer Rakesh Darji:** I agree, but it's been the board's practice that they would have to actually entertain the waivers. So because it is in our ordinance, it is a requirement in our design standards, but it is superseded by the ORSIS. We wouldn't change our ordinance only because there are applications that come through that are not subject to ORSIS, right? So for that reason, we have it in our ordinance and it is a waiver. And your justification for the waiver is a good justification. There's a superseding regulation that says, no, this is what it should be. So I agree with you. Of the two waivers, and the same reasoning applies to six and seven, Mr. Chairman. Number eight isn't addressed by RSIS. My preference would be to go with a larger radius at the intersection to be consistent with the rest of the development, because I believe the rest of the development has at least 20-foot radii at the corners there.
 
 **[00:51:19](https://youtu.be/bAmFzVoy2cQ?t=3079) Sharif Ali, applicant's engineer:** Yeah, I think you meant to say number seven.
 
-**[00:51:22](https://youtu.be/bAmFzVoy2cQ?t=3082) Planning Board Engineer Rakesh Darji:** - I'm sorry, I meant number seven, I apologize. Number six and eight are, per RSI is number seven is the radii at the intersection where the applicant's proposing 15 feet, our ordinance requires 20 feet, and the existing development in the neighborhood I believe might be 20 or 25. We want to be consistent with the rest of the development is the idea.
+**[00:51:22](https://youtu.be/bAmFzVoy2cQ?t=3082) Board Engineer Rakesh Darji:** - I'm sorry, I meant number seven, I apologize. Number six and eight are, per RSI is number seven is the radii at the intersection where the applicant's proposing 15 feet, our ordinance requires 20 feet, and the existing development in the neighborhood I believe might be 20 or 25. We want to be consistent with the rest of the development is the idea.
 
 **[00:51:43](https://youtu.be/bAmFzVoy2cQ?t=3103) Frank Petrino, applicant's attorney:** - Does exhibit A2 satisfy the board's engineer?
 
-**[00:51:52](https://youtu.be/bAmFzVoy2cQ?t=3112) Planning Board Engineer Rakesh Darji:** A2 is great, but again, we want to be consistent with the rest of the development.
+**[00:51:52](https://youtu.be/bAmFzVoy2cQ?t=3112) Board Engineer Rakesh Darji:** A2 is great, but again, we want to be consistent with the rest of the development.
 
 **[00:51:57](https://youtu.be/bAmFzVoy2cQ?t=3117) Sharif Ali, applicant's engineer:** Yeah, so we'll comply with that.
 
-**[00:52:00](https://youtu.be/bAmFzVoy2cQ?t=3120) Planning Board Engineer Rakesh Darji:** Did you increase the radii when you did A2? Yes. Is that what you did? Okay. Yeah. I apologize, Frank. I didn't realize that's what you were getting at.
+**[00:52:00](https://youtu.be/bAmFzVoy2cQ?t=3120) Board Engineer Rakesh Darji:** Did you increase the radii when you did A2? Yes. Is that what you did? Okay. Yeah. I apologize, Frank. I didn't realize that's what you were getting at.
 
 **[00:52:06](https://youtu.be/bAmFzVoy2cQ?t=3126) Sharif Ali, applicant's engineer:** Yeah, number seven will go to, as you recommended, 20 feet.
 
-**[00:52:10](https://youtu.be/bAmFzVoy2cQ?t=3130) Planning Board Engineer Rakesh Darji:** Okay, perfect. Thank you.
+**[00:52:10](https://youtu.be/bAmFzVoy2cQ?t=3130) Board Engineer Rakesh Darji:** Okay, perfect. Thank you.
 
 **[00:52:13](https://youtu.be/bAmFzVoy2cQ?t=3133) Frank Petrino, applicant's attorney:** So in number nine, Sharif, do we have two items to talk about, DNA?
 
 **[00:52:20](https://youtu.be/bAmFzVoy2cQ?t=3140) Sharif Ali, applicant's engineer:** number nine we always get in trouble on i think number nine is we'll work it out
 
-**[00:52:26](https://youtu.be/bAmFzVoy2cQ?t=3146) Planning Board Engineer Rakesh Darji:** yeah if the board acts favorably the lighting has to be consistent with the rest of the neighborhood
+**[00:52:26](https://youtu.be/bAmFzVoy2cQ?t=3146) Board Engineer Rakesh Darji:** yeah if the board acts favorably the lighting has to be consistent with the rest of the neighborhood
 
 **[00:52:30](https://youtu.be/bAmFzVoy2cQ?t=3150) Sharif Ali, applicant's engineer:** yes and we'll and we'll work that out yeah so um you just uh for the record um is that okay i continue oh yeah please please i just so for the record um number nine is it's mainly for residential areas that uh like woodhaven out there where you have condominiums you have uh apartments you have town homes and you have common parking lots so it was meant for that uh what we have here is a public future public uh right-of-way and if you read number nine if you go down to dne it talks about uh illumination of residential areas which is kind kind of like gives you like what are we gonna do the front yard and the side yard and the backyard when I obviously doing that so that's a reason we asking for a relief from that but
 
-**[00:53:23](https://youtu.be/bAmFzVoy2cQ?t=3203) Planning Board Engineer Rakesh Darji:** it's in the ordinance yeah my recommendation again should the board act favorably on the application would be to grant relief from the lighting standards to the extent that they can't comply but to the satisfaction of our our office and to miss Shapiro's office
+**[00:53:23](https://youtu.be/bAmFzVoy2cQ?t=3203) Board Engineer Rakesh Darji:** it's in the ordinance yeah my recommendation again should the board act favorably on the application would be to grant relief from the lighting standards to the extent that they can't comply but to the satisfaction of our our office and to miss Shapiro's office
 
 **[00:53:42](https://youtu.be/bAmFzVoy2cQ?t=3222) Sharif Ali, applicant's engineer:** number 10 on the same page we are we are confirming that the garage will be a minimum of 18 feet deep typically a garage is 22 but we are saying we will comply so for that and then on page page five well let me stop you for a second is 11 will comply 11 that's mmm and you've already done it in the EIS yes Yes, and I already put the testimony on that, that we are already in communication with Mr. Lobawa.
 
-**[00:54:26](https://youtu.be/bAmFzVoy2cQ?t=3266) Planning Board Engineer Rakesh Darji:** I think what we were asking is confirmation, because what you have is a 50 foot by 50 foot sample area, and what we're asking is for confirmation that the vegetation is consistent throughout the site, because the sample area is great if the vegetation is consistent, but if you have areas that are disparate, then you would need multiple sample areas. so what i'm asking is is the vegetation that's in the 50 foot by 50 foot sample area representative
+**[00:54:26](https://youtu.be/bAmFzVoy2cQ?t=3266) Board Engineer Rakesh Darji:** I think what we were asking is confirmation, because what you have is a 50 foot by 50 foot sample area, and what we're asking is for confirmation that the vegetation is consistent throughout the site, because the sample area is great if the vegetation is consistent, but if you have areas that are disparate, then you would need multiple sample areas. so what i'm asking is is the vegetation that's in the 50 foot by 50 foot sample area representative
 
 **[00:54:52](https://youtu.be/bAmFzVoy2cQ?t=3292) Frank Petrino, applicant's attorney:** of the entire site yes okay i think the right yeah in the environmental impacts they revised january 25 it okay it confirms perfect um yeah keep going just indicate uh we'll comply and then
 
 **[00:55:18](https://youtu.be/bAmFzVoy2cQ?t=3318) Sharif Ali, applicant's engineer:** it 12a will comply yeah so i'm as i'm skipping uh meaning that we will comply uh number 13 will um it talks about the uh that testimony to um uh as far as the solid waste this is a residential community and her pickup and a private hauler that's our testimony on that number 13 on page 5 thank you so your testimony is that it's
 
-**[00:55:50](https://youtu.be/bAmFzVoy2cQ?t=3350) Planning Board Engineer Rakesh Darji:** gonna be private hauler not yes okay
+**[00:55:50](https://youtu.be/bAmFzVoy2cQ?t=3350) Board Engineer Rakesh Darji:** gonna be private hauler not yes okay
 
 **[00:55:55](https://youtu.be/bAmFzVoy2cQ?t=3355) Sharif Ali, applicant's engineer:** Number 14, I think we touched base on that, number 14. So number 14 talks about the sign. And I labeled the exhibit as a color exhibit, and I labeled that as A3.
 
@@ -272,11 +272,11 @@
 
 **[00:57:58](https://youtu.be/bAmFzVoy2cQ?t=3478) Sharif Ali, applicant's engineer:** - Right, we were asked to provide a final plot. So the confusion there is that because we hear for preliminary or of our plans called preliminary measure subdivision, but because it's a final plot and we asked to provide it, so it says on a final plot, it is a final plot. So I'm just clarifying that.
 
-**[00:58:18](https://youtu.be/bAmFzVoy2cQ?t=3498) Planning Board Engineer Rakesh Darji:** So, you're only seeking preliminary approval this evening? Right. Okay.
+**[00:58:18](https://youtu.be/bAmFzVoy2cQ?t=3498) Board Engineer Rakesh Darji:** So, you're only seeking preliminary approval this evening? Right. Okay.
 
 **[00:58:23](https://youtu.be/bAmFzVoy2cQ?t=3503) Frank Petrino, applicant's attorney:** That's what our notice indicated.
 
-**[00:58:28](https://youtu.be/bAmFzVoy2cQ?t=3508) Planning Board Engineer Rakesh Darji:** Yeah, your application said and everything. The confusion was that since there was a final plat provided, I just wanted to make sure. Right. Well, we did review the final plat, so you have comments for when you do come in for final. That should be a really quick evening.
+**[00:58:28](https://youtu.be/bAmFzVoy2cQ?t=3508) Board Engineer Rakesh Darji:** Yeah, your application said and everything. The confusion was that since there was a final plat provided, I just wanted to make sure. Right. Well, we did review the final plat, so you have comments for when you do come in for final. That should be a really quick evening.
 
 **[00:58:39](https://youtu.be/bAmFzVoy2cQ?t=3519) Sharif Ali, applicant's engineer:** We'll definitely take care of it.
 
@@ -284,11 +284,11 @@
 
 **[00:59:13](https://youtu.be/bAmFzVoy2cQ?t=3553) Sharif Ali, applicant's engineer:** So number 49, it's recommended that the sidewalk to be on both sides. We have it on one side, and as I said before in my testimony that the four lots shoved to one side of the road. The other side of the road is environmentally sensitive area, and the permit that we obtained from the state for wetlands disturbance, one of the condition in the permit is that we have to do the minimum to disturb wetlands and associated buffers. So the minimum meaning if you're looking for a roadway and a curb to get the cars in and out, that's great, that's all you're gonna get. But unfortunately we have a sidewalk on one side, but that serves the purpose it's a short cul-de-sac it's only about 200 feet and all the residential lots on one side and that's what we have on the plan my my only comment on
 
-**[01:00:27](https://youtu.be/bAmFzVoy2cQ?t=3627) Planning Board Engineer Rakesh Darji:** that is if you look at an aerial view of the rest of the because really you're going to have your own sign which i kind of question why you would need a sign for for this little development when you you're in the center of existing development which i guess all of the board discuss that i don't think a sign is necessary but let's go back to talking about the sidewalk um the rest of the neighborhood has sidewalks on both sides of the road majority of the roads there's one road i think colorado might have might not have it because of the way the development laid out but the rest of the development does have a sidewalk on both sides of the road i think it's really important especially given the fact that you you might have entry parking uh so if someone's parking there they're going to want a sidewalk to get to where they need to go the fact that you already applied for a permit before you came to this board for approval it's not not that you know i'll let somebody else say it's not our problem but it's not our problem so uh-huh yes
+**[01:00:27](https://youtu.be/bAmFzVoy2cQ?t=3627) Board Engineer Rakesh Darji:** that is if you look at an aerial view of the rest of the because really you're going to have your own sign which i kind of question why you would need a sign for for this little development when you you're in the center of existing development which i guess all of the board discuss that i don't think a sign is necessary but let's go back to talking about the sidewalk um the rest of the neighborhood has sidewalks on both sides of the road majority of the roads there's one road i think colorado might have might not have it because of the way the development laid out but the rest of the development does have a sidewalk on both sides of the road i think it's really important especially given the fact that you you might have entry parking uh so if someone's parking there they're going to want a sidewalk to get to where they need to go the fact that you already applied for a permit before you came to this board for approval it's not not that you know i'll let somebody else say it's not our problem but it's not our problem so uh-huh yes
 
 **[01:01:29](https://youtu.be/bAmFzVoy2cQ?t=3689) Frank Petrino, applicant's attorney:** i'm sorry it's in front of every lot there's only a hundred feet missing
 
-**[01:01:34](https://youtu.be/bAmFzVoy2cQ?t=3694) Planning Board Engineer Rakesh Darji:** and then there'll be a crosswalk I wouldn't want a crosswalk where that where that sidewalk is ending in the middle of the road like that we wouldn't want to crosswalk 100 feet off of the road like that um so if there is one proposed which let me see I don't see it no there's no crosswalk it looks like there but um I mean my preference again would be to be consistent with the rest of the neighborhood we don't want this to be different than the rest of the neighborhood if if this is getting approved we want it to be consistent with the rest of this area right so we would want sidewalks on both sides of the road at least i would recommend it's up to the board
+**[01:01:34](https://youtu.be/bAmFzVoy2cQ?t=3694) Board Engineer Rakesh Darji:** and then there'll be a crosswalk I wouldn't want a crosswalk where that where that sidewalk is ending in the middle of the road like that we wouldn't want to crosswalk 100 feet off of the road like that um so if there is one proposed which let me see I don't see it no there's no crosswalk it looks like there but um I mean my preference again would be to be consistent with the rest of the neighborhood we don't want this to be different than the rest of the neighborhood if if this is getting approved we want it to be consistent with the rest of this area right so we would want sidewalks on both sides of the road at least i would recommend it's up to the board
 
 **[01:02:12](https://youtu.be/bAmFzVoy2cQ?t=3732) Sharif Ali, applicant's engineer:** they're the ones that decide um so sidewalk um you you i'm i'm assuming you're making a reference to or concrete sidewalk not just we can we can address the area with mulch is only 100 feet it's a pathway i mean you can a sidewalk yeah so it's not a sidewalk it's mulch so it's either
 
@@ -296,11 +296,11 @@
 
 **[01:02:57](https://youtu.be/bAmFzVoy2cQ?t=3777) Frank Petrino, applicant's attorney:** I got you. So, the 100 feet segment, if the sidewalk was, if the crosswalk was moved, I mean, again, it's, every lot has sidewalk in front of it.
 
-**[01:03:13](https://youtu.be/bAmFzVoy2cQ?t=3793) Planning Board Engineer Rakesh Darji:** The crosswalk isn't the issue, it's, first, you can't have a crosswalk 100 feet off of Colorado. that's actually a hazard for pedestrians so we wouldn't want that we want it to be considered them again when I say we I'm using the royal we I would recommend that it be consistent with the rest of the development that's that's basically
+**[01:03:13](https://youtu.be/bAmFzVoy2cQ?t=3793) Board Engineer Rakesh Darji:** The crosswalk isn't the issue, it's, first, you can't have a crosswalk 100 feet off of Colorado. that's actually a hazard for pedestrians so we wouldn't want that we want it to be considered them again when I say we I'm using the royal we I would recommend that it be consistent with the rest of the development that's that's basically
 
 **[01:03:34](https://youtu.be/bAmFzVoy2cQ?t=3814) Frank Petrino, applicant's attorney:** my point so you're asking that because there's this I'd walk over it permits be
 
-**[01:03:40](https://youtu.be/bAmFzVoy2cQ?t=3820) Planning Board Engineer Rakesh Darji:** modified if you can fit it within the existing disturbed area great if not then yeah you would have to modify the wetland permit at least that's what my recommendation would be again because you have sidewalk along Colorado as those folks are coming up you know again it makes sense that they would continue to sidewalk I'm surprised that it wasn't done that way
+**[01:03:40](https://youtu.be/bAmFzVoy2cQ?t=3820) Board Engineer Rakesh Darji:** modified if you can fit it within the existing disturbed area great if not then yeah you would have to modify the wetland permit at least that's what my recommendation would be again because you have sidewalk along Colorado as those folks are coming up you know again it makes sense that they would continue to sidewalk I'm surprised that it wasn't done that way
 
 **[01:04:04](https://youtu.be/bAmFzVoy2cQ?t=3844) Frank Petrino, applicant's attorney:** Sharif I think that was 49 we have 50 a but is a will comply 50 B you wanted to mentioned something all right in 51 the only the we do love the permit yeah we yeah you guys just provided that testimony right right yeah and the
 
@@ -310,23 +310,23 @@
 
 **[01:05:01](https://youtu.be/bAmFzVoy2cQ?t=3901) Planning Board Attorney Joseph Sordillo:** yeah if this if the board acts favorably on it on this application we would
 
-**[01:05:17](https://youtu.be/bAmFzVoy2cQ?t=3917) Planning Board Engineer Rakesh Darji:** expect those to be submitted as a condition of prior to signature final
+**[01:05:17](https://youtu.be/bAmFzVoy2cQ?t=3917) Board Engineer Rakesh Darji:** expect those to be submitted as a condition of prior to signature final
 
 **[01:05:21](https://youtu.be/bAmFzVoy2cQ?t=3921) Public Works Director (Casey):** flats basically thank you well it has to look at the plan it has to maintain the
 
 **[01:05:36](https://youtu.be/bAmFzVoy2cQ?t=3936) Frank Petrino, applicant's attorney:** open space lot it has to maintain the basin if there are any are there any off-site improvements no nothing in the right so it's basically the open space lot in the basin the the road is we're proposing the road as public so the HOA
 
-**[01:05:56](https://youtu.be/bAmFzVoy2cQ?t=3956) Planning Board Engineer Rakesh Darji:** would not be responsible for that if I may that's actually what that's me over here it's that's actually one of the things that we were asking with that comment mr. Lenning the just some clarification on what the HOA would mean would be responsible for particularly there's extensive drainage in these properties as far as there's in within the rear yards within the side yards there's pipes there's inlets there's strange manholes mr. Laney doesn't want any of that so we the H the HOA wants that is basically we're getting and we
+**[01:05:56](https://youtu.be/bAmFzVoy2cQ?t=3956) Board Engineer Rakesh Darji:** would not be responsible for that if I may that's actually what that's me over here it's that's actually one of the things that we were asking with that comment mr. Lenning the just some clarification on what the HOA would mean would be responsible for particularly there's extensive drainage in these properties as far as there's in within the rear yards within the side yards there's pipes there's inlets there's strange manholes mr. Laney doesn't want any of that so we the H the HOA wants that is basically we're getting and we
 
 **[01:06:32](https://youtu.be/bAmFzVoy2cQ?t=3992) Frank Petrino, applicant's attorney:** can draft it so they have we have the ability to go on right individual lots and maintain all components of the stormwater management system and that's that's the way it would be draped that's perfect that that's exactly what what I
 
-**[01:06:46](https://youtu.be/bAmFzVoy2cQ?t=4006) Planning Board Engineer Rakesh Darji:** was getting at and then the other like and this is language I think we'll have to work out should we get to that point with regard to fences and and things like that within these easements yes as a municipal engineer for a few towns one of my bigger headaches is arguing with a guy who just paid a million dollars for a house and telling them you can't put a fence in or girl mostly guys though so that's one of the things that we're going to need to discuss this is exactly you know what's going to be allowed on the easements and and and things of that nature but that's something we can probably do it fine you
+**[01:06:46](https://youtu.be/bAmFzVoy2cQ?t=4006) Board Engineer Rakesh Darji:** was getting at and then the other like and this is language I think we'll have to work out should we get to that point with regard to fences and and things like that within these easements yes as a municipal engineer for a few towns one of my bigger headaches is arguing with a guy who just paid a million dollars for a house and telling them you can't put a fence in or girl mostly guys though so that's one of the things that we're going to need to discuss this is exactly you know what's going to be allowed on the easements and and and things of that nature but that's something we can probably do it fine you
 
 **[01:07:22](https://youtu.be/bAmFzVoy2cQ?t=4042) Frank Petrino, applicant's attorney:** can we can work out the scope of all of the items at the HOA we need to know that because we have to prepare a budget yes so we need to know all those items I'm sorry 53 were will comply 54 see I think you want to talk about that I think
 
 **[01:07:48](https://youtu.be/bAmFzVoy2cQ?t=4068) Sharif Ali, applicant's engineer:** we already start talking about that okay talking about defense and recommendation to what's allowed in the with any easement that particular fence is related to the stormwater facility what we propose in see-through fins was landscaping massive landscaping in front of the fence between the fence and the between the fence and the four feet deep block wall in the stormwater facility so the condition out there to just so the the area I believe that we are talking about is lot 2915 and 2916 so the stormwater facility is taking sharing a common property line was 29 future 2916 and common property lines future 2915 so as we stated the the whole entire stormwater facility will be maintained by homeowners association as well as the access to get into it the basin is delineated with four foot high a wall which is pretty much standard landscaping wall it's not that more than four feet high because if it's more than four feet high then we call a structure wall but this is a landscaping wall typical walls that you see out there the fence is recommended because you have the drop-off in the basin area so the fence is four feet we're recommending shown on the plan for four foot high easy to uh to get in and out or a resident or someone in the area to can see through the fence they have someone down there for a safety purchase so that's the a reason that see-through, four feet high, and to give also some security and to address the area around the storm facility is that we have quite a bit of landscaping, overgreen landscaping to hide the fence and also hide the stormwater facility, just like a typical in your subdivision that you have in town so the mm-hmm so that's us that's what we have on a plan and I believe the recommendation is I don't think that it It is recommended the proposed fence to be provided as non-scalable fence.
 
-**[01:11:10](https://youtu.be/bAmFzVoy2cQ?t=4270) Planning Board Engineer Rakesh Darji:** Yeah, typically for drainage basins, what we would prefer is a split rail fence, whether it's PVC or, you know, probably HOA is going to maintain it. I would want PVC just because of longevity, PVC split rail fence with a mesh, a small mesh, so it prevents it from being climbed.
+**[01:11:10](https://youtu.be/bAmFzVoy2cQ?t=4270) Board Engineer Rakesh Darji:** Yeah, typically for drainage basins, what we would prefer is a split rail fence, whether it's PVC or, you know, probably HOA is going to maintain it. I would want PVC just because of longevity, PVC split rail fence with a mesh, a small mesh, so it prevents it from being climbed.
 
 **[01:11:35](https://youtu.be/bAmFzVoy2cQ?t=4295) Sharif Ali, applicant's engineer:** so take the recommendation and we will comply number 58 so 55 56 57 will comply yeah was given the meaning complying number 58 it talks about condition of Okay, so as taking back lot one, so we took the whole entire frontage along Colorado and Palomino. So with that said, any sidewalks or traffic devices along that entire frontage will address whether it's broken or splitting or we'll take care of that. So we are in agreement with that.
 
@@ -334,19 +334,19 @@
 
 **[01:12:31](https://youtu.be/bAmFzVoy2cQ?t=4351) Sharif Ali, applicant's engineer:** Within the right-of-way.
 
-**[01:12:32](https://youtu.be/bAmFzVoy2cQ?t=4352) Planning Board Engineer Rakesh Darji:** They're in the right-of-way.
+**[01:12:32](https://youtu.be/bAmFzVoy2cQ?t=4352) Board Engineer Rakesh Darji:** They're in the right-of-way.
 
 **[01:12:33](https://youtu.be/bAmFzVoy2cQ?t=4353) Frank Petrino, applicant's attorney:** All right. So you want us to do that work in the right-of-way? Correct. Okay.
 
 **[01:12:38](https://youtu.be/bAmFzVoy2cQ?t=4358) Sharif Ali, applicant's engineer:** They're all in good shape. Even with the snow cover out there, I see much panic associated.
 
-**[01:12:43](https://youtu.be/bAmFzVoy2cQ?t=4363) Planning Board Engineer Rakesh Darji:** I haven't been out there in a while, but it's been a while, yeah. But based off the street view, it seems like it's in pretty good shape. But that is a requirement that we have on most developments.
+**[01:12:43](https://youtu.be/bAmFzVoy2cQ?t=4363) Board Engineer Rakesh Darji:** I haven't been out there in a while, but it's been a while, yeah. But based off the street view, it seems like it's in pretty good shape. But that is a requirement that we have on most developments.
 
 **[01:12:57](https://youtu.be/bAmFzVoy2cQ?t=4377) Sharif Ali, applicant's engineer:** All right. so you asked us to put a testimony on it we uh we're good with that uh we already talked about item 59 on the same page page 8 the overhead wire and i said that that will be removed um
 
 **[01:13:18](https://youtu.be/bAmFzVoy2cQ?t=4398) Frank Petrino, applicant's attorney:** 60 61 or will approve i mean uh will comply yeah and 60 just to clarify there's a typograph there
 
-**[01:13:26](https://youtu.be/bAmFzVoy2cQ?t=4406) Planning Board Engineer Rakesh Darji:** It says parking is prohibited on both sides. It's actually parking is prohibited on one side because of the 28-foot width. Correct. Item 60. Item 60, yes.
+**[01:13:26](https://youtu.be/bAmFzVoy2cQ?t=4406) Board Engineer Rakesh Darji:** It says parking is prohibited on both sides. It's actually parking is prohibited on one side because of the 28-foot width. Correct. Item 60. Item 60, yes.
 
 **[01:13:39](https://youtu.be/bAmFzVoy2cQ?t=4419) Sharif Ali, applicant's engineer:** So we're up to 62? Yes. We almost heard, gentlemen. You know, I think I already covered 62, too. It's talking about probably an existing stop sign on the bar.
 
@@ -356,35 +356,35 @@
 
 **[01:14:47](https://youtu.be/bAmFzVoy2cQ?t=4487) Frank Petrino, applicant's attorney:** with that all right 69 through 76 we were on page 10 I will comply 77 we already talked about that so we yes we've met the DEP standards we we had to go through stormwater review to get the wetlands permit redeem did you already cover a b c and d i think you did in uh 77 uh yes we'll comply we already uh we already our our stormwater management system met the ep standards so yes one thing that it doesn't comply
 
-**[01:15:25](https://youtu.be/bAmFzVoy2cQ?t=4525) Planning Board Engineer Rakesh Darji:** with is the future storms we didn't see any calculations for the future storms and you do have to comply with that so that's that's something that we'll need yes uh so my
+**[01:15:25](https://youtu.be/bAmFzVoy2cQ?t=4525) Board Engineer Rakesh Darji:** with is the future storms we didn't see any calculations for the future storms and you do have to comply with that so that's that's something that we'll need yes uh so my
 
 **[01:15:37](https://youtu.be/bAmFzVoy2cQ?t=4537) Sharif Ali, applicant's engineer:** apology on that we already the the stormwater report keeps on getting bigger and bigger and and it's like by the time you just go halfway before you charge more to prepare those kind of reports so what we do as a consulting now is that right now we have like volume three it's like very very thick report so the the what we send your office is the future so you have the future storm we have we have current okay that we shared with the state so I will share that was just
 
-**[01:16:14](https://youtu.be/bAmFzVoy2cQ?t=4574) Planning Board Engineer Rakesh Darji:** share your share both the future and the current and and we meet all the
+**[01:16:14](https://youtu.be/bAmFzVoy2cQ?t=4574) Board Engineer Rakesh Darji:** share your share both the future and the current and and we meet all the
 
 **[01:16:17](https://youtu.be/bAmFzVoy2cQ?t=4577) Sharif Ali, applicant's engineer:** requirements okay so if it was in there I didn't see the future storms in the
 
-**[01:16:29](https://youtu.be/bAmFzVoy2cQ?t=4589) Planning Board Engineer Rakesh Darji:** report yeah that's actually I actually checked that personally yeah so we have
+**[01:16:29](https://youtu.be/bAmFzVoy2cQ?t=4589) Board Engineer Rakesh Darji:** report yeah that's actually I actually checked that personally yeah so we have
 
 **[01:16:35](https://youtu.be/bAmFzVoy2cQ?t=4595) Frank Petrino, applicant's attorney:** that that's not a problem so 78 through 82 is will comply yes then we're on page 11 item 83 but isn't that the same that it was reviewed and approved by DEP no
 
 **[01:16:53](https://youtu.be/bAmFzVoy2cQ?t=4613) Sharif Ali, applicant's engineer:** even say 82 right no 83 82 you said will comply so on my markup is 82 so 83 will comply that's not a problem they just change on you yeah 82 what we would like to get a relief from is that and I can put the testimony on that is the was asking of us is to since we discharging to an existing inlets on Colorado we we were asked to analyze the system downstream can you handle the capacity coming from the site and in my testimony I indicated that the rate peak for the two ten and a hundred it's been reduced for the two years reduced by 50% for the ten years reduced by 25% for a hundred year reduced by 20% meaning that what was going there and the pipes out in the street the flow is being reduced so what I'm asking for is a relief from going through the analysis because we already
 
-**[01:18:15](https://youtu.be/bAmFzVoy2cQ?t=4695) Planning Board Engineer Rakesh Darji:** put the analysis in a report with a decrease so your testimony is the is the analysis that we kind of need so i need that in the stormwater report the storm report didn't have the the drainage area maps that we we normally look for so if you could provide the drainage area maps and narrative that says here's how much water is going to this pipe segment in the existing condition and here's how much water is going to that pipe segment in the proposed condition then that that's the analysis we're looking at so your testimony and the required maps put in writing your testimony putting writing and the required maps are really what we're
+**[01:18:15](https://youtu.be/bAmFzVoy2cQ?t=4695) Board Engineer Rakesh Darji:** put the analysis in a report with a decrease so your testimony is the is the analysis that we kind of need so i need that in the stormwater report the storm report didn't have the the drainage area maps that we we normally look for so if you could provide the drainage area maps and narrative that says here's how much water is going to this pipe segment in the existing condition and here's how much water is going to that pipe segment in the proposed condition then that that's the analysis we're looking at so your testimony and the required maps put in writing your testimony putting writing and the required maps are really what we're
 
 **[01:18:51](https://youtu.be/bAmFzVoy2cQ?t=4731) Sharif Ali, applicant's engineer:** looking for right I guess the reason I want to talk about because I don't want
 
-**[01:18:58](https://youtu.be/bAmFzVoy2cQ?t=4738) Planning Board Engineer Rakesh Darji:** to keep on no I'd going for miles I'm with you know we're not looking for a analysis of yeah this this part of old bridge we're looking to make sure that the system that's in Palomino and the systems in Colorado absolutely can insufficiently handle the runoff, or really the change in runoff from your site. Sure. We could do that.
+**[01:18:58](https://youtu.be/bAmFzVoy2cQ?t=4738) Board Engineer Rakesh Darji:** to keep on no I'd going for miles I'm with you know we're not looking for a analysis of yeah this this part of old bridge we're looking to make sure that the system that's in Palomino and the systems in Colorado absolutely can insufficiently handle the runoff, or really the change in runoff from your site. Sure. We could do that.
 
 **[01:19:20](https://youtu.be/bAmFzVoy2cQ?t=4760) Frank Petrino, applicant's attorney:** So that was, was that '83, Sharif?
 
-**[01:19:26](https://youtu.be/bAmFzVoy2cQ?t=4766) Planning Board Engineer Rakesh Darji:** '84 is about the operation maintenance manual, which most of that's what's, you know, required.
+**[01:19:26](https://youtu.be/bAmFzVoy2cQ?t=4766) Board Engineer Rakesh Darji:** '84 is about the operation maintenance manual, which most of that's what's, you know, required.
 
 **[01:19:33](https://youtu.be/bAmFzVoy2cQ?t=4773) Frank Petrino, applicant's attorney:** '84 through '93 will comply. Yes. So now we are now on page 12 of the report.
 
 **[01:20:00](https://youtu.be/bAmFzVoy2cQ?t=4800) Sharif Ali, applicant's engineer:** All right. So 94 is more of a turny explanation, but I think it's -- it's number 94 page 12 it talks about the street lights and I think that's more of a condition of the final if the approval board include the condition of approval for installation of a street light on dedicated public street and it goes on and on at 50% of the dwellings 50% of the floor area ratio yeah I guess we'll be complying with that but though that becomes part of the final but
 
-**[01:20:41](https://youtu.be/bAmFzVoy2cQ?t=4841) Planning Board Engineer Rakesh Darji:** that's also the township standard for for accepting streetlights so yeah so do
+**[01:20:41](https://youtu.be/bAmFzVoy2cQ?t=4841) Board Engineer Rakesh Darji:** that's also the township standard for for accepting streetlights so yeah so do
 
 **[01:20:48](https://youtu.be/bAmFzVoy2cQ?t=4848) Frank Petrino, applicant's attorney:** you agree that's a condition of final yeah we can deal with that at final but
 
@@ -404,17 +404,17 @@
 
 **[01:23:14](https://youtu.be/bAmFzVoy2cQ?t=4994) Frank Petrino, applicant's attorney:** - Yes, that's at final.
 
-**[01:23:15](https://youtu.be/bAmFzVoy2cQ?t=4995) Planning Board Engineer Rakesh Darji:** that's actually at a time of construction we want the limits staked out now we're up
+**[01:23:15](https://youtu.be/bAmFzVoy2cQ?t=4995) Board Engineer Rakesh Darji:** that's actually at a time of construction we want the limits staked out now we're up
 
 **[01:23:23](https://youtu.be/bAmFzVoy2cQ?t=5003) Frank Petrino, applicant's attorney:** yeah well he wrote it uh 13 um um and number 100 do you have something you want to add to that or have you already testified to that that's temporary identification sign detail so
 
-**[01:23:45](https://youtu.be/bAmFzVoy2cQ?t=5025) Planning Board Engineer Rakesh Darji:** it's a temporary identification center so so basically we're talking about this is that this detail that's permanent this is a permanent that's a permanent sign i don't think we know can we talk about why you need a permanent sign it's uh ground mounted no i didn't ask what kind of sign it was i'm asking why you need it and the rest of the development yeah i mean it's a six slot i mean listen it's up to the board i'm just asking it seems kind of unnecessary unless the board really
+**[01:23:45](https://youtu.be/bAmFzVoy2cQ?t=5025) Board Engineer Rakesh Darji:** it's a temporary identification center so so basically we're talking about this is that this detail that's permanent this is a permanent that's a permanent sign i don't think we know can we talk about why you need a permanent sign it's uh ground mounted no i didn't ask what kind of sign it was i'm asking why you need it and the rest of the development yeah i mean it's a six slot i mean listen it's up to the board i'm just asking it seems kind of unnecessary unless the board really
 
 **[01:24:14](https://youtu.be/bAmFzVoy2cQ?t=5054) Frank Petrino, applicant's attorney:** wants one when my client says he doesn't need it if the board wants it will that's what we'll do whatever okay don't say now we're on page 13 101 to 110 i don't see any comments uh any issues with traffic i don't think so no no no the it's really more statement right and the administrative that are 108 to 110 they're all i assume future correct or final yes and mr chairman that's the end of our presentation
 
 **[01:25:04](https://youtu.be/bAmFzVoy2cQ?t=5104) Planning Board Chairman Edward Lauer:** well thank you i'm glad you only had one witness Okay, well, let's go to our professional first. Do you have any?
 
-**[01:25:17](https://youtu.be/bAmFzVoy2cQ?t=5117) Planning Board Engineer Rakesh Darji:** I'm really, for the first time in a while, I'm sort of done. We haven't really gone through one of my letters in a point-by-point fashion in a while. I do appreciate it. I don't have any specific questions for this applicant. I think we went through my memo, and they've provided the testimony that we've requested and agreed to compliance with just about all the comments in our memo. I'm happy to answer any questions that any board member may have, though.
+**[01:25:17](https://youtu.be/bAmFzVoy2cQ?t=5117) Board Engineer Rakesh Darji:** I'm really, for the first time in a while, I'm sort of done. We haven't really gone through one of my letters in a point-by-point fashion in a while. I do appreciate it. I don't have any specific questions for this applicant. I think we went through my memo, and they've provided the testimony that we've requested and agreed to compliance with just about all the comments in our memo. I'm happy to answer any questions that any board member may have, though.
 
 **[01:25:48](https://youtu.be/bAmFzVoy2cQ?t=5148) Councilman Erik DePalma:** So for the, going back to the memo, number nine, is the lighting? Yes. So, and maybe this is for the witness as well. So obviously I understand that the lighting that's within some of these ordinance are public areas, parking lots, and whatnot. but will the proposed lighting match what the current lighting is in that neighborhood?
 
@@ -422,7 +422,7 @@
 
 **[01:26:21](https://youtu.be/bAmFzVoy2cQ?t=5181) Unidentified:** - Okay, are you finished?
 
-**[01:26:22](https://youtu.be/bAmFzVoy2cQ?t=5182) Planning Board Engineer Rakesh Darji:** - I'm finished, like I said, I'm here all night if anybody has any questions.
+**[01:26:22](https://youtu.be/bAmFzVoy2cQ?t=5182) Board Engineer Rakesh Darji:** - I'm finished, like I said, I'm here all night if anybody has any questions.
 
 **[01:26:26](https://youtu.be/bAmFzVoy2cQ?t=5186) Planning Board Member Daniel Renna:** - Dan, do you have any? - I only had one comment relative to the position of the sign, and if it obstructed the view when you come to the corner.
 
@@ -446,7 +446,7 @@
 
 **[01:30:05](https://youtu.be/bAmFzVoy2cQ?t=5405) Frank Petrino, applicant's attorney:** - Right, if we get resolution compliance on final, we can't start construction.
 
-**[01:30:11](https://youtu.be/bAmFzVoy2cQ?t=5411) Planning Board Engineer Rakesh Darji:** - Yeah, if I may, that's exactly what would happen, is you would show the permit, I mean, you would show that sidewalk on the plans. If it can fit within your permit, great, you would just show it. If it's not and it requires an amended permit, You would label it on the final plans that you submit as pending any DEP permits so that I don't forget. And then the permit would be required prior to signature of the final plats. - Right.
+**[01:30:11](https://youtu.be/bAmFzVoy2cQ?t=5411) Board Engineer Rakesh Darji:** - Yeah, if I may, that's exactly what would happen, is you would show the permit, I mean, you would show that sidewalk on the plans. If it can fit within your permit, great, you would just show it. If it's not and it requires an amended permit, You would label it on the final plans that you submit as pending any DEP permits so that I don't forget. And then the permit would be required prior to signature of the final plats. - Right.
 
 **[01:30:41](https://youtu.be/bAmFzVoy2cQ?t=5441) Unidentified:** - So, if the DEP doesn't approve of the sidewalk, then we're happy.
 
@@ -454,13 +454,13 @@
 
 **[01:30:50](https://youtu.be/bAmFzVoy2cQ?t=5450) Unidentified:** - That's all bets are...
 
-**[01:30:51](https://youtu.be/bAmFzVoy2cQ?t=5451) Planning Board Engineer Rakesh Darji:** - Then the applicant would have to come back and amend their approval. - We'd have to come back for...
+**[01:30:51](https://youtu.be/bAmFzVoy2cQ?t=5451) Board Engineer Rakesh Darji:** - Then the applicant would have to come back and amend their approval. - We'd have to come back for...
 
 **[01:30:56](https://youtu.be/bAmFzVoy2cQ?t=5456) Councilman Erik DePalma:** I understand that there might be an additional cost when it comes to this, but as a person who lives in a neighborhood that had an extension of the neighborhood, in case you can see, for me, you want to try to keep it as consistent as possible, and having a sidewalk 100 feet off, and quite frankly, where the sidewalk ends right now doesn't even make any sense, right? It looks like, all right, well, we just stopped for whatever reason, right? So if you were to say, all right, well, we're putting it in front of all our lots, but then why continue it all the way around? But connecting it, there's children, people are going to be walking, Halloween I'm looking at, right? Like I said, when I look at my own personal neighborhood in Old Bridge, I wasn't living there when they did it, but when they did it, they conformed to make it look as close as possible to as if it was always contiguous.
 
 **[01:31:49](https://youtu.be/bAmFzVoy2cQ?t=5509) Sharif Ali, applicant's engineer:** So, gentlemen, what we'll do is that we'll go and reapply for the sidewalk with the state. Just to prepare you mentally on that, is that you would like to minimize the impact on wetlands and buffer. So, with that said, in a condition like this one here, they may ask us to eliminate the green buffer, the green buffer between the uh the curb and the sidewalk in a typical sidewalk out there meaning that uh they will force us to take the sidewalk in that area and shove it right against the curb which you see in a lot of areas in town but you will have your walk yeah you you would do it on
 
-**[01:32:30](https://youtu.be/bAmFzVoy2cQ?t=5550) Planning Board Engineer Rakesh Darji:** the one just the portion that you need to do it yeah so and the sidewalk would have to be at least
+**[01:32:30](https://youtu.be/bAmFzVoy2cQ?t=5550) Board Engineer Rakesh Darji:** the one just the portion that you need to do it yeah so and the sidewalk would have to be at least
 
 **[01:32:34](https://youtu.be/bAmFzVoy2cQ?t=5554) Sharif Ali, applicant's engineer:** five feet wide to minimize the impact on wetlands so just just in case if we go and come back again we already talked about it, most likely it's not going to be a green strip down.
 
@@ -476,7 +476,7 @@
 
 **[01:34:40](https://youtu.be/bAmFzVoy2cQ?t=5680) Sharif Ali, applicant's engineer:** yeah and uh to add to that is that most of the municipalities out there now they're practicing uh the same thing they changed their ordinance they don't want to take any detention basins anymore public works they hit them they feel that private uh companies they do you know better work they have the equipment they have the money they they'll go and do it right so most of the towns out there that now they gear in to remove it out of the ordinance, no more taking over detention base and give it to the homeowner and let him enjoy it.
 
-**[01:35:14](https://youtu.be/bAmFzVoy2cQ?t=5714) Planning Board Engineer Rakesh Darji:** And this particular development also has a manufactured treatment device.
+**[01:35:14](https://youtu.be/bAmFzVoy2cQ?t=5714) Board Engineer Rakesh Darji:** And this particular development also has a manufactured treatment device.
 
 **[01:35:18](https://youtu.be/bAmFzVoy2cQ?t=5718) Sharif Ali, applicant's engineer:** That is correct. So we also have an underground that manufacturing treatment device that it needs to be maintained. Public works is not going to maintain that. I'll tell you that. It's way above and beyond. They need to add more employees. It's just, it's not working anymore. So with the state new regulation, The green infrastructure is now, you find that most of the towns and the whole entire state now be removing that part from the ordinance, no more taking drainage basins.
 
@@ -484,7 +484,7 @@
 
 **[01:36:40](https://youtu.be/bAmFzVoy2cQ?t=5800) Frank Petrino, applicant's attorney:** be cleared well if it's a public street i assume that would be the town you don't want it no no the township all right well we'll we'll have a list of again a list of things that the hoa has to be responsible for and even though that's a public street and it's in a public right-of-way we can provide for the mate it's basically you know the
 
-**[01:37:04](https://youtu.be/bAmFzVoy2cQ?t=5824) Planning Board Engineer Rakesh Darji:** township and it's every town not it's not just old bridge they you know the sidewalk is in the public right-of-way but like the last two snowstorms I was out there with my snowblower cleaning my sidewalk and I think when mr. Lane's question is is the homeowners will clear sidewalk in front of their lots because that's what the township and every township requires but what about the side of the sidewalk that's along the open space lot and that would have be the
+**[01:37:04](https://youtu.be/bAmFzVoy2cQ?t=5824) Board Engineer Rakesh Darji:** township and it's every town not it's not just old bridge they you know the sidewalk is in the public right-of-way but like the last two snowstorms I was out there with my snowblower cleaning my sidewalk and I think when mr. Lane's question is is the homeowners will clear sidewalk in front of their lots because that's what the township and every township requires but what about the side of the sidewalk that's along the open space lot and that would have be the
 
 **[01:37:28](https://youtu.be/bAmFzVoy2cQ?t=5848) Frank Petrino, applicant's attorney:** owner of that lot which is the HOA again all they need is a list of things that the HOA needs to improve so we can produce a budget you know moving on so I see you
 
@@ -548,7 +548,7 @@
 
 **[01:46:44](https://youtu.be/bAmFzVoy2cQ?t=6404) Councilman Erik DePalma:** be completed no it has to be completed it would have to be completed yeah we
 
-**[01:46:50](https://youtu.be/bAmFzVoy2cQ?t=6410) Planning Board Engineer Rakesh Darji:** don't we don't release the I'm sorry mr. Councilman we don't we don't recommend release of the performance guarantees and until all the improvements are completed to township engineering department satisfaction and that means that all the construction has to be done and then it gets recommended to the council to release the performance guarantees and then it goes on maintenance bond and doesn't really officially think it doesn't become the township's headache until the maintenance bond is over I don't think the developer is
+**[01:46:50](https://youtu.be/bAmFzVoy2cQ?t=6410) Board Engineer Rakesh Darji:** don't we don't release the I'm sorry mr. Councilman we don't we don't recommend release of the performance guarantees and until all the improvements are completed to township engineering department satisfaction and that means that all the construction has to be done and then it gets recommended to the council to release the performance guarantees and then it goes on maintenance bond and doesn't really officially think it doesn't become the township's headache until the maintenance bond is over I don't think the developer is
 
 **[01:47:18](https://youtu.be/bAmFzVoy2cQ?t=6438) Councilman Erik DePalma:** going to want to put every machinery on a brand new asphalt as we all know what happens to our driveways when our car is parked there in the summer anybody else
 
