@@ -99,6 +99,8 @@ Claude can read this library directly from GitHub, so there's nothing to downloa
 
 ### Many meetings at once, with Google NotebookLM (free)
 
+NotebookLM is now called **Gemini Notebook**. If someone sent you a link to a ready-made meetings notebook, skip the steps below and read [Dig into Old Bridge: a guide to the meetings notebook](NOTEBOOK-GUIDE.md).
+
 NotebookLM is built for asking questions across a pile of documents, and it shows exactly which passage each answer came from.
 
 1. Download the ZIP, as in step 4, and unzip it.
