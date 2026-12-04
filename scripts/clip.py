@@ -319,13 +319,13 @@ def render(spec_path, clip_id):
     out = os.path.join(base, f"{clip_id} - {clip['name']}.mp4")
     fade = 0.3
     graph = (
-        f"[0:v]crop={side}:{side}:{cx}:{y0},scale={W}:{W}:flags=lanczos,unsharp=5:5:0.6,setsar=1[vid];"
+        f"[0:v]setpts=PTS-STARTPTS,crop={side}:{side}:{cx}:{y0},scale={W}:{W}:flags=lanczos,unsharp=5:5:0.6,setsar=1[vid];"
         f"[1:v][vid]overlay=0:{VIDEO_Y}:shortest=1[a];"
         f"[a][2:v]overlay=0:0[b];"
         f"[3:v]fps={FPS},format=rgba[cap];"
         f"[b][cap]overlay=0:0:eof_action=pass,format=yuv420p,"
-        f"fade=t=in:st=0:d={fade},fade=t=out:st={dur - fade:.3f}:d={fade}[v];"
-        f"[0:a]afade=t=in:st=0:d={fade},afade=t=out:st={dur - fade:.3f}:d={fade}[aud]"
+        f"fade=t=out:st={dur - fade:.3f}:d={fade}[v];"       # no fade-in: the first frame is the preview picture
+        f"[0:a]asetpts=PTS-STARTPTS,afade=t=in:st=0:d={fade},afade=t=out:st={dur - fade:.3f}:d={fade}[aud]"
     )
     run(["ffmpeg", "-nostdin", "-v", "error", "-y",
          "-ss", str(start), "-t", f"{dur:.3f}", "-i", spec["video"],
@@ -336,7 +336,22 @@ def render(spec_path, clip_id):
          "-t", f"{dur:.3f}", "-r", FPS,
          "-c:v", "libx264", "-preset", "medium", "-crf", "19", "-profile:v", "high",
          "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", out])
+    embed_cover(base, clip)
     print(out)
+
+
+def embed_cover(base, clip):
+    """Store the cover JPG inside the MP4 as its thumbnail (cover art), if both exist."""
+    mp4 = os.path.join(base, f"{clip['id']} - {clip['name']}.mp4")
+    jpg = os.path.join(base, f"{clip['id']} - {clip['name']} - cover.jpg")
+    if not (os.path.exists(mp4) and os.path.exists(jpg)):
+        return
+    tmp = mp4 + ".tmp.mp4"
+    run(["ffmpeg", "-nostdin", "-v", "error", "-y", "-i", mp4, "-i", jpg,
+         "-map", "0:v:0", "-map", "0:a:0", "-map", "1:v:0", "-c", "copy",
+         "-disposition:v:0", "default", "-disposition:v:1", "attached_pic",
+         "-movflags", "+faststart", tmp])
+    os.replace(tmp, mp4)
 
 
 # ---------- cover image (thumbnail) ----------
@@ -375,6 +390,7 @@ def cover(spec_path, clip_id):
     out = os.path.join(base, f"{clip_id} - {clip['name']} - cover.jpg")
     if not quote:
         im.convert("RGB").save(out, quality=92)
+        embed_cover(base, clip)
         print(out)
         return
     words_q = quote.upper().split()
@@ -409,6 +425,7 @@ def cover(spec_path, clip_id):
             x += wdt + space
     out = os.path.join(base, f"{clip_id} - {clip['name']} - cover.jpg")
     im.convert("RGB").save(out, quality=92)
+    embed_cover(base, clip)
     print(out)
 
 

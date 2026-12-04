@@ -20,3 +20,7 @@ meetings/*/* - Transcript.md
 
 # Downloads for Google NotebookLM (rebuilt by scripts/export_notebooklm.py)
 exports/
+
+# Steve's own research write-ups: kept on the Mac, not published
+reports/
+research_notes/
