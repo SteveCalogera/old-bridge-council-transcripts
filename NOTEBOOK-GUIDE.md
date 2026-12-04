@@ -1,6 +1,6 @@
 # Dig into Old Bridge: a guide to the meetings notebook
 
-You've been sent a link to a **Gemini Notebook** (Google's tool, which used to be called NotebookLM). Inside it is every word spoken at Old Bridge Township meetings for 2025 and 2026: the Township Council and the Planning Board, with the Zoning Board on the way. That's hundreds of hours of meetings that almost nobody has time to sit through.
+You've been sent a link to a **Gemini Notebook** (Google's tool, which used to be called NotebookLM). Inside it are written transcripts of every Old Bridge Township meeting from 2025 and 2026 that the township posted on YouTube: the Township Council and the Planning Board, with the Zoning Board on the way. The transcripts were made by a computer listening to the videos, so they're very close to what was said, but not perfect. That's hundreds of hours of meetings that almost nobody has time to sit through.
 
 You don't have to watch them. **You can just ask.**
 
