@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Old Bridge civic web</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:wght@400;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a clerk's register: calm, exact, every line footnoted to the record it came from.
+   IDEA: the township's docket book; each person, firm, lot or project is a ruled docket sheet.
+   PICTURE: the search line and the four ledgers it opens; on each sheet, the citation column.
+   COLOUR and TYPE: white paper, ink #14161a, deep teal #0b5d63 for links, amber only for "worth checking"; Libre Caslon titles, Inter text.
+   LAYOUT: one column up to 1100px; sticky top bar with search; sections as ruled tables that stack on phones. */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d1416);--ink:light-dark(#14161a,#e6eceb);--mut:light-dark(#5b636b,#9aa8a8);--rule:light-dark(#d9dde0,#26363a);--soft:light-dark(#f3f6f6,#132024);--teal:light-dark(#0b5d63,#6cc6c9);--warn:light-dark(#8a5a00,#f0c36a);--warnbg:light-dark(#fff6e0,#2a2312)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+a{color:var(--teal);text-underline-offset:2px}
+h1,h2{font-family:"Libre Caslon Text",Georgia,serif;font-weight:400;line-height:1.1;text-wrap:balance;margin:0}
+h1{font-size:clamp(30px,4.4vw,46px)}h2{font-size:24px;margin:34px 0 10px;padding-top:14px;border-top:2px solid var(--ink)}
+h3{font-size:16px;margin:20px 0 6px}h4{font-size:15px;margin:16px 0 4px}
+.top{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--rule)}
+.bar{max-width:1100px;margin:auto;padding:10px max(4vw,14px);display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center}
+.brand{font-family:"Libre Caslon Text",serif;font-size:19px;color:var(--ink);text-decoration:none;margin-right:auto}
+nav{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:15px}nav a{text-decoration:none;padding:6px 0}nav a.on{color:var(--ink);font-weight:600}
+.sbox{position:relative;flex:1 1 260px;max-width:420px}
+input[type=search],select{width:100%;font:inherit;font-size:16px;padding:9px 12px;border:1px solid var(--rule);border-radius:6px;background:var(--bg);color:var(--ink);min-height:44px}
+input:focus-visible,select:focus-visible,a:focus-visible,button:focus-visible{outline:2px solid var(--teal);outline-offset:2px}
+.drop{position:absolute;left:0;right:0;top:100%;margin-top:4px;background:var(--bg);border:1px solid var(--rule);border-radius:6px;box-shadow:0 8px 24px #0002;max-height:60vh;overflow:auto;display:none}
+.drop a{display:block;padding:8px 12px;text-decoration:none;color:var(--ink);border-bottom:1px solid var(--rule)}.drop a:hover,.drop a.sel{background:var(--soft)}
+.drop small{color:var(--mut);display:block}
+main{max-width:1100px;margin:auto;padding:26px max(4vw,14px) 80px}
+.kind{font-size:13px;color:var(--mut);margin:0 0 6px}
+.lede{font-size:17px;max-width:70ch;color:var(--ink)}
+.mut{color:var(--mut)}.sm{font-size:13px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0}.chip{font-size:13px;padding:2px 9px;border:1px solid var(--rule);border-radius:99px;color:var(--mut)}
+.facts{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:0;border-top:1px solid var(--rule);margin:16px 0}
+.facts div{padding:10px 12px 10px 0;border-bottom:1px solid var(--rule)}.facts b{display:block;font-size:20px;font-weight:500;font-variant-numeric:tabular-nums}.facts span{font-size:13px;color:var(--mut)}
+.note{border-left:3px solid var(--teal);background:var(--soft);padding:10px 14px;margin:12px 0;font-size:15px}
+.worth{border-left:3px solid var(--warn);background:var(--warnbg);padding:10px 14px;margin:12px 0;font-size:15px}
+.worth .lbl,.maybe .lbl{font-weight:600;color:var(--warn);font-size:13px;display:block}
+.maybe{border:1px dashed var(--rule);padding:8px 12px;margin:10px 0;font-size:15px}.maybe .lbl{color:var(--mut)}
+table{border-collapse:collapse;width:100%;font-size:14px;margin:6px 0}
+th{text-align:left;font-weight:600;font-size:13px;color:var(--mut);border-bottom:1px solid var(--ink);padding:6px 8px 6px 0}
+td{border-bottom:1px solid var(--rule);padding:7px 8px 7px 0;vertical-align:top}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+td.d{white-space:nowrap;font-variant-numeric:tabular-nums}
+.ev{font-size:13px;color:var(--mut)}
+details{margin:8px 0}summary{cursor:pointer;color:var(--teal);padding:6px 0;min-height:32px}
+button.more{font:inherit;font-size:14px;color:var(--teal);background:none;border:1px solid var(--rule);border-radius:6px;padding:8px 14px;cursor:pointer;margin:8px 0;min-height:44px}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:0;margin:22px 0;border-top:2px solid var(--ink)}
+.tiles a{display:block;padding:16px 16px 18px 0;border-bottom:1px solid var(--rule);text-decoration:none;color:var(--ink)}
+.tiles b{font-family:"Libre Caslon Text",serif;font-size:34px;font-weight:400;display:block;color:var(--teal)}
+.hero{display:grid;gap:18px;padding:10px 0 8px}
+.hero .big{max-width:640px}.hero .big input{font-size:18px;min-height:54px}
+.tour li{margin:6px 0}
+.filters{display:flex;flex-wrap:wrap;gap:10px;margin:12px 0}.filters>*{flex:1 1 220px;max-width:360px}
+.rep table{font-size:13px}
+pre,.scroll{overflow-x:auto}code{overflow-wrap:anywhere}html{scroll-padding-top:72px}
+.loading{padding:60px 0;color:var(--mut)}
+@media(max-width:600px){.top{position:static}table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--rule)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mut);font-size:12px}.stack td:empty{display:none}td.d,td.n{white-space:normal;text-align:start}}
+</style><script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<header class="top"><div class="bar">
+<a class="brand" href="#home">Old Bridge civic web</a>
+<nav id="nav"><a href="#people">People</a><a href="#firms">Firms</a><a href="#properties">Properties</a><a href="#projects">Projects</a><a href="#wider" id="navwider" style="display:none">Beyond the township</a><a href="#about">How to read</a></nav>
+<div class="sbox"><input id="q" type="search" placeholder="Search names, firms, block and lot, application no." autocomplete="off" aria-label="Search"><div class="drop" id="drop"></div></div>
+</div></header>
+<main id="main"><p class="loading" id="load">Loading the register…</p></main>
+<script>
+{
+const D={};const BY={};const FILES=['meta','people','firms','lots','projects','votes','gifts'];
+const e=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const okU=u=>/^https?:\/\//.test(u||'');
+const ext=(u,t)=>okU(u)?`<a href="${e(u)}" target="_blank" rel="noopener">${e(t)}</a>`:e(t);
+const money=a=>{const n=Number(a);return isFinite(n)&&String(a).trim()!==''?'$'+n.toLocaleString('en-US',{maximumFractionDigits:n%1?2:0}):''};
+const main=document.getElementById('main');
+const docLabel=(doc,pt)=>{if(!doc)return 'source';let f=doc.split('/').pop().replace(/\.md$/,'');if(/data\.json$/.test(doc))return 'ELEC';if(/boards\.json/.test(doc))return 'oldbridge.com roster';return f+(pt?(/:/.test(pt)?' at '+pt:' p.'+pt):'')};
+const src=(u,doc,pt)=>okU(u)?`<a href="${e(u)}" target="_blank" rel="noopener">${e(docLabel(doc,pt))}</a>`:`<span class="mut">${e(docLabel(doc,pt))}</span>`;
+const tbl=(heads,rows,cls='stack')=>rows.length?`<div class="scroll"><table class="${cls}"><thead><tr>${heads.map(h=>`<th${/^(Amount|Cost|Cap|Total|Lines|Units|Net value)/.test(h)?' class="n"':''}>${e(h)}</th>`).join('')}</tr></thead><tbody>${rows.join('')}</tbody></table></div>`:'<p class="mut sm">None found in the records read.</p>';
+const tr=cells=>'<tr>'+cells.map(c=>Array.isArray(c)?`<td class="${c[1]}">${c[0]}</td>`:`<td>${c}</td>`).join('')+'</tr>';
+const sec=(t,n,body,id)=>`<h2${id?` id="${id}"`:''}>${e(t)}${n!=null?` <span class="mut sm">(${n})</span>`:''}</h2>${body}`;
+const fold=(rows,limit,render)=>{if(rows.length<=limit)return render(rows);return render(rows.slice(0,limit))+`<details><summary>Show all ${rows.length}</summary>${render(rows.slice(limit))}</details>`};
+const pl=id=>{const p=BY.pid[id];return p?`<a href="#${e(p.h)}">${e(p.name)}</a>`:e(id)};
+const fl=id=>{const f=BY.fid[id];return f?`<a href="#${e(f.h)}">${e(f.name)}</a>`:e(id)};
+const uniq=a=>{const s=new Set();return a.filter(x=>{const k=x.toLowerCase().replace(/[^a-z0-9]/g,'');if(s.has(k))return false;s.add(k);return true})};
+const lotName=L=>`Block ${L.b} Lot ${L.l}`;
+const ll=pin=>{const L=BY.pin[pin];return L?`<a href="#${e(L.h)}">${e(lotName(L))}</a>`:e(pin.replace(/^1215_/,'Block ').replace('_',' Lot '))};
+const prl=h=>{const p=BY.h[h];return p?`<a href="#${e(h)}">${e(projTitle(p))}</a>`:e(h)};
+const projTitle=p=>p.k==='application'?`Application ${p.id}`+(p.app?` · ${p.app}`:''):p.k==='redevelopment area'?`${p.id} (redevelopment area)`:p.id;
+const decTxt=p=>p.dec?`${p.dec}${p.decd?' '+p.decd:''}`:(p.ls?`latest status: ${p.ls}${p.lsd?' '+p.lsd:''}`:'no outcome in the records read');
+let SUR={};
+const voterLinks=s=>(s||'').split(/;\s*/).filter(Boolean).map(n=>SUR[n.toLowerCase()]?`<a href="#${e(BY.pid[SUR[n.toLowerCase()]].h)}">${e(n)}</a>`:e(n)).join(', ');
+const voteRow=i=>{const v=D.votes[i];return tr([[e(v.d),'d'],e((v.t==='O'?'Ord. ':'Res. ')+v.n),e(v.ti.length>220?v.ti.slice(0,220)+'…':v.ti),e(v.r),ext(v.u,'minutes p.'+v.pg)])};
+const voteTbl=idx=>tbl(['Date','No.','Title as recorded','Result','Source'],idx.map(voteRow));
+const giftRow=(i,who)=>{const g=D.gifts[i];const donor=g.by?pl(g.by):g.f&&g.fb==='firm gift'?fl(g.f):e(g.donor);const to=g.to_p?pl(g.to_p):e(g.to);return tr([[e(g.d),'d'],who==='to'?to:donor,[money(g.amt),'n'],e(g.el),ext(g.u,'ELEC record')])};
+
+/* ---------- views */
+const V={};let PUB=false;
+V.pubhome=()=>{const c=D.meta.counts;return `<div class="hero"><p class="kind">Public edition · built ${e(D.meta.built)} from the township's public records</p><h1>Who Old Bridge hired, what it paid them, and what came before its boards</h1>
+<p class="lede">Open any firm or project and see what the public record attaches to it: appointments and contracts, Council roll calls, payments in the bill lists, campaign gifts tied to the firm, and every hearing of a business's application. Every line links to where it came from.</p>
+<div class="big sbox"><input id="q2" type="search" placeholder="Try “Roselli”, “ERI”, “42-2021PA”, “2022-14”, “Runyon”" aria-label="Search"><div class="drop" id="drop2"></div></div></div>
+<div class="tiles"><a href="#firms"><b>${c.firms}</b>firms and businesses</a><a href="#projects"><b>${c.applications}</b>applications by businesses to the Planning and Zoning Boards</a><a href="#projects"><b>${c.ordinances+c.resolutions}</b>Council ordinances and resolutions</a><a href="#projects"><b>${c.plans+c.areas}</b>redevelopment plans, studies and areas</a></div>
+${sec('Start here',null,`<ul class="tour"><li>${fl('f-eri')}: the Planning Board's engineer every year 2016–2026.</li><li>${fl('f-roselli')}: the township attorney's firm: appointments and bill-list payments.</li><li>${prl('app-42-2021PA')}: the Glenwood warehouse application.</li><li>${prl('ord-2022-14')}: the Segme financial agreement (PILOT) and each Council member's vote.</li><li>${prl('area-jake-brown-road-us-9-white-oak-lane')}: every record naming this redevelopment area.</li></ul>`)}
+${sec('Before you rely on a line',null,`<p>Facts only, from public records. Records were read by text and speech recognition, so check names and numbers against the linked page. <b>Matched by name</b> marks a payment or mention tied to a firm by its printed name. <a href="#about">How to read this</a>.</p>`)}`};
+V.home=()=>{if(PUB)return V.pubhome();const c=D.meta.counts;return `<div class="hero"><p class="kind">Private research copy · built ${e(D.meta.built)} from Sprints 1–3</p><h1>Who served, who was hired, who gave, and what came before the boards in Old Bridge</h1>
+<p class="lede">Open any person, firm, property or project and see everything the records collected so far attach to it. Every line links to where it came from: a page of the township's minutes, an ELEC record, a state permit record or a moment in a meeting video.</p>
+<div class="big sbox"><input id="q2" type="search" placeholder="Try “Roselli”, “ERI”, “7000 4.11”, “42-2021PA”, “2022-14”" aria-label="Search the register"><div class="drop" id="drop2"></div></div></div>
+<div class="tiles"><a href="#people"><b>${c.people}</b>people: officials, board members, professionals, donors</a><a href="#firms"><b>${c.firms}</b>firms and businesses</a><a href="#properties"><b>${c.lots}</b>lots that came before a board or the Council</a><a href="#projects"><b>${c.applications+c.ordinances+c.resolutions+c.plans+c.areas}</b>projects: applications, ordinances, plans, areas</a></div>
+${sec('Start here',null,`<ul class="tour">
+<li>${fl('f-eri')}: the Planning Board's engineer every year 2016–2026, its contracts, payments and gifts, with a “worth checking” note.</li>
+<li>${ll('1215_7000_4.11')}: the busiest lot before the boards, inside the Jake Brown Road / US 9 redevelopment area and the Segme PILOT.</li>
+<li>${prl('app-42-2021PA')}: the Glenwood warehouse: records, hearings and the permits that followed.</li>
+<li>${prl('ord-2022-14')}: the Segme financial agreement (PILOT): roll calls, lots, related ordinances.</li>
+<li>${pl('p-anita-greenberg-belli')}: a Council member's roles, roll-call record, motions and campaign money received.</li>${D.wider?`<li><a href="#wider">Beyond the township</a>: Sprint 5's wider sources: the register firms' campaign gifts anywhere in New Jersey, Zoning, MUA and Redevelopment members in ELEC, the Board of Education, Fire District 3, county items and lawsuits.</li>`:''}</ul>`)}
+${sec('Before you rely on a line',null,`<p>Facts only. Labels you'll see: <b>may be the same as</b> (a same-name record that is kept separate), <b>matched by name</b> (a payment or mention tied to a firm by its printed name), and <b>worth checking</b> (a lead from the sprint reports, not a finding). Records were read by text and speech recognition, so check names and numbers against the linked page. <a href="#about">How to read this register</a>.</p>`)}`};
+
+V.about=()=>`<p class="kind">How to read</p><h1>How this register was built, and its limits</h1>${PUB?`<div class="note">This is the public edition: firm and project pages only. It leaves out pages about individual people and properties, the names of individual campaign donors, applications by private individuals, and research leads not yet checked.</div>`:''}
+<p class="lede">Built from the private Sprint 1–3 files in <code>private/civic-web/</code> by <code>site/build_site.py</code>. No new web collecting.</p>
+${sec('Sources',null,`<ul><li><b>People and firms:</b> the Sprint 1 register (Council minutes 2020–2026, Planning, Zoning and Redevelopment Agency records 2016–2026, transcripts, ELEC gifts 2016–2025 to Old Bridge candidates and party committees).</li>
+<li><b>Council roll calls:</b> <code>boards/council/votes.csv</code>, 2020–September 2026, each linked to its minutes page.</li>
+<li><b>Payments:</b> the township's Council bill lists 2016–2020, the Redevelopment Agency's bill lists 2019–2026 (scans; lower limits), the MUA's yearly “$17,500 or more” vendor lists (names only), and the bid portal (winners named only to 2021). Payments are tied to firms by the printed vendor name: “matched by name”.</li>
+<li><b>Land:</b> the Sprint 3 files: applications by block and lot from the boards' records, the state's construction permits (data.nj.gov, mostly 2020–2026), redevelopment and PILOT instruments, and tax-list values (Rutgers MOD-IV).</li>
+<li><b>Hearings:</b> the Planning and Zoning application indexes (application number heard in a video), plus an automatic search of the transcripts for each business applicant's name (“name found in a transcript”).</li></ul>`)}
+${sec('What it does not do',null,`<ul>${PUB?'<li>Gifts by individuals (for example a firm\'s employees) are shown without the donor\'s name. The ELEC record linked on each line is public.</li>':''}<li>It never merges two records on a name alone. Same-name records show as “may be the same as”.</li><li>Amounts in appointments are contract caps, not payments. Bill-list sums are what was read, not audited totals.</li><li>“Worth checking” items come from the sprint reports and are leads, not findings of wrongdoing. Each may have a simple answer.</li><li>No owner names or owner mailing addresses are shown. For residential lots, and for applications by private individuals, the street address, sale prices and the individual's name are left off (Daniel's Law). Application 35-2025Z keeps a blank block and lot, as the township published it.</li></ul>`)}`;
+
+const filterView=(title,kind,lede,items,cols,rowFn,extra='')=>{
+  return `<p class="kind">${e(kind)}</p><h1>${e(title)}</h1><p class="lede">${lede}</p>${extra}<div class="filters"><input type="search" id="flt" placeholder="Filter this list" aria-label="Filter this list"></div><div id="lst"></div>`};
+const mountList=(items,cols,rowFn,textFn,sel)=>{let lim=200;const draw=()=>{const q=(document.getElementById('flt').value||'').toLowerCase().trim();const s=sel?sel.value:'';const f=items.filter(x=>(!q||textFn(x).includes(q))&&(!s||(x._grp||[]).includes(s)));document.getElementById('lst').innerHTML=`<p class="mut sm">${f.length} shown</p>`+tbl(cols,f.slice(0,lim).map(rowFn))+(f.length>lim?`<button class="more" id="more">Show ${Math.min(200,f.length-lim)} more</button>`:'');const m=document.getElementById('more');if(m)m.onclick=()=>{lim+=200;draw()}};document.getElementById('flt').oninput=()=>{lim=200;draw()};if(sel)sel.onchange=()=>{lim=200;draw()};draw()};
+
+V.people=()=>{const tags=[...new Set(D.people.flatMap(p=>p.tags))].sort();main.innerHTML=filterView('People','Index',`${D.people.length} people from the Sprint 1 register. Each has a stable ID; same-name records are kept apart.`)+'';const fl_=main.querySelector('.filters');fl_.insertAdjacentHTML('beforeend',`<select id="sel" aria-label="Kind"><option value="">Everyone</option>${tags.map(t=>`<option>${e(t)}</option>`).join('')}</select>`);D.people.forEach(p=>p._grp=p.tags);mountList(D.people,['Name','What the records show','Sources'],p=>tr([`<a href="#${e(p.h)}">${e(p.name)}</a>`,e(p.tags.join(' · ')),[String(p.roles.length+p.given.length+p.recv.length),'n']]),p=>(p.name+' '+p.sp.join(' ')+' '+p.id).toLowerCase(),document.getElementById('sel'));return null};
+V.firms=()=>{main.innerHTML=filterView('Firms and businesses','Index',`${D.firms.length} firms: professionals hired by the township and its boards, and businesses that gave to Old Bridge campaigns.`);const kinds=[...new Set(D.firms.map(f=>f.kind))].sort();main.querySelector('.filters').insertAdjacentHTML('beforeend',`<select id="sel" aria-label="Kind"><option value="">All kinds</option><option>Both gave and got work</option>${kinds.map(t=>`<option>${e(t)}</option>`).join('')}</select>`);D.firms.forEach(f=>f._grp=[f.kind].concat(f.both?['Both gave and got work']:[]));mountList(D.firms,['Firm','Kind','Appointments','Gifts (ELEC)'],f=>tr([`<a href="#${e(f.h)}">${e(f.name)}</a>`,e(f.kind),[String(f.appts.length),'n'],[money(f.gt),'n']]),f=>(f.name+' '+f.sp.join(' ')+' '+f.id).toLowerCase(),document.getElementById('sel'));return null};
+V.properties=()=>{main.innerHTML=filterView('Properties with board activity','Index',`${D.lots.length} lots (block and lot as the state writes it, <code>1215_block_lot</code>) that came before the Planning or Zoning Board or are named in a Council redevelopment or PILOT instrument. Residential lots show no street address.`);main.querySelector('.filters').insertAdjacentHTML('beforeend',`<select id="sel" aria-label="Kind"><option value="">All lots</option><option>In a redevelopment area or PILOT</option><option>Has applications</option><option>Not on the state's parcel map</option></select>`);D.lots.forEach(L=>L._grp=[].concat(L.areas||L.pilot?['In a redevelopment area or PILOT']:[],+L.napps?['Has applications']:[],L.on_map!=='yes'?["Not on the state's parcel map"]:[]));mountList(D.lots,['Lot','Location','Applications','Permits','Declared cost','Redevelopment / PILOT'],L=>tr([`<a href="#${e(L.h)}">${e(lotName(L))}</a>`,L.loc?e(L.loc):`<span class="mut">${L.residential?'residential':''}</span>`,[e(L.napps||'0'),'n'],[String(L.permits.length),'n'],[money(L.pcost),'n'],e([L.areas,L.pilot].filter(Boolean).join(' · '))]),L=>(lotName(L)+' '+L.b+' '+L.l+' '+L.pin+' '+L.loc+' '+L.areas).toLowerCase(),document.getElementById('sel'));return null};
+V.projects=()=>{main.innerHTML=filterView('Projects','Index',(PUB?'Planning and Zoning Board applications by businesses':'Planning and Zoning Board applications')+' (2016–2026 records), Council ordinances (2020–2026 roll calls), redevelopment and PILOT resolutions, plans and studies, and redevelopment areas.');main.querySelector('.filters').insertAdjacentHTML('beforeend',`<select id="sel" aria-label="Kind"><option value="">All kinds</option>${['application','ordinance','resolution','plan or study','redevelopment area'].map(k=>`<option>${k}</option>`).join('')}</select>`);const it=D.projects.slice().sort((a,b)=>(b.fs||b.d||'').localeCompare(a.fs||a.d||''));it.forEach(p=>p._grp=[p.k]);mountList(it,['Project','Kind','Outcome or subject'],p=>tr([`<a href="#${e(p.h)}">${e(p.k==='application'?p.id:p.id)}</a>${p.app?' · '+e(p.app):''}`,e(p.k+(p.board?' ('+p.board+')':'')),e(p.k==='application'?decTxt(p):(p.title||p.areas&&p.areas.join(', ')||'').slice(0,160))]),p=>(p.id+' '+(p.app||'')+' '+(p.title||'')+' '+(p.areas||[]).join(' ')+' '+(p.addr||'')).toLowerCase(),document.getElementById('sel'));return null};
+
+/* ---------- Sprint 5: beyond the township (private edition only; data/wider.json) */
+const STRONG=/^(own committee \(Old|name \+)/;
+const WHERE=['Old Bridge','Middlesex County','Middlesex town','State office','Elsewhere in NJ','PAC / party / other'];
+const cut=(s,n)=>{s=String(s??'');return s.length>n?s.slice(0,n)+'…':s};
+const bmRow=g=>tr([[e(g.d||g.y),'d'],e(g.donor)+(g.city?`<div class="ev">${e(g.city)}${g.emp?' · '+e(g.emp):''}</div>`:''),e(g.to)+`<div class="ev">${e([g.off,g.pl].filter(Boolean).join(' · '))}</div>`,[money(g.a),'n'],`<span class="ev">${e(g.m)}</span>`,ext(g.u,'ELEC record')]);
+const BMH=['Date','Donor as filed','To','Amount','Match','Source'];
+const wPerson=p=>{const w=D.wider&&D.wider.person[p.id];if(!w)return '';const bm=w.bm||[];const s=bm.filter(g=>STRONG.test(g.m)),wk=bm.filter(g=>!STRONG.test(g.m));
+ const comm=w.bms&&w.bms.comm?w.bms.comm.split('; ').map(c=>{const m=c.match(/^(.*) (https?:\S+)$/);const far=/OLD BRIDGE|12TH LEGISLATIVE|MIDDLESEX/i.test(c)?'':' <span class="mut">(not an Old Bridge-area race: probably a different person)</span>';return (m?ext(m[2],m[1]):e(c))+far}).join('<br>'):'';
+ return sec('Wider ELEC search (Sprint 5)',bm.length,`<p class="sm mut">ELEC searched statewide${w.bms?' as '+e(w.bms.as):''}, 2016–2026: campaign committees in this name, the gifts they received, and gifts filed under this name. These are name matches: the “Match” column says what else matched (an Old Bridge-area town, an Old Bridge recipient, an Old Bridge race).</p>`+(comm?`<p class="sm"><b>Committees in this name:</b><br>${comm}</p>`:'')
+  +(s.length?tbl(BMH,s.map(bmRow)):'<p class="mut sm">No gift with a second matching fact.</p>')+(wk.length?`<details><summary>Weaker matches (${wk.length}): same name in another town, or surname only. Probably other people.</summary>${tbl(BMH,wk.map(bmRow))}</details>`:''))};
+const swRow=g=>tr([[e(g.d),'d'],e(g.donor)+(g.emp&&g.how!=='firm is the donor'?`<div class="ev">employer: ${e(g.emp)}</div>`:''),e(g.to)+`<div class="ev">${e([g.off,g.pty,g.pl].filter(Boolean).join(' · '))}</div>`,[money(g.a),'n'],`<span class="ev">${e(g.how)}${g.m?' · '+e(g.m):''}</span>`,e(g.w.split(' (')[0]),ext(g.u,'ELEC record')]);
+const SWH=['Date','Donor as filed','To','Amount','How tied','Where','Source'];
+const gTbl=(rs,cols,lim=60)=>{if(!rs.length)return '<p class="mut sm">None.</p>';cols=(cols||Object.keys(rs[0])).filter(c=>rs.some(r=>r[c]));
+ const cell=(c,v)=>{v=String(v??'');if(okU(v))return ext(v,/page=/.test(v)?'PDF page '+v.split('page=').pop():'source');if(/^date|_date$|^year$/.test(c))return [e(v),'d'];if(/amount|total|budget|levy/.test(c))return [e(/^[\d.]+$/.test(v)?money(v):v),'n'];return /evidence|title|words|subject|purpose/.test(c)?`<span class="ev">${e(cut(v,320))}</span>`:e(cut(v,200))};
+ return fold(rs,lim,r=>tbl(cols.map(c=>c.replace(/_/g,' ').replace(/^./,x=>x.toUpperCase())),r.map(x=>tr(cols.map(c=>cell(c,x[c]))))))};
+const boeRow=b=>tr([[e(b.d),'d'],e([b.ty,b.n].filter(Boolean).join(' ')),`<span class="ev">${e(cut(b.ti,260))}</span>`,e(b.v),[e(/^[\d.]+$/.test(b.a)?money(b.a):b.a),'n'],e(b.r)+(b.no?`<div class="ev">no: ${e(b.no)}</div>`:''),ext(b.u,'minutes page')]);
+const BOEH=['Date','No.','Title as recorded','Vendor or firm','Amount','Result','Source'];
+const wFirm=f=>{const w=D.wider&&D.wider.firm[f.id];if(!w)return '';let h='';const P5=D.wider.pages;
+ if(w.sw){const by={};w.sw.forEach(g=>{const k=g.w.split(' (')[0];by[k]=(by[k]||0)+(g.a||0)});const tot=w.sw.reduce((s,g)=>s+(g.a||0),0);const mx=w.sw.filter(g=>/^Middlesex/.test(g.w));const LIM=400;
+  h+=sec('Gifts anywhere in New Jersey (ELEC, 2016–2026)',w.sw.length,`<p class="sm mut">Sprint 5 searched ELEC statewide for this firm as a donor, for donors who list it as employer, and for people the township's records name with it. Gifts by employees are not gifts by the firm under the pay-to-play law; “How tied” says which. “Where” comes from ELEC's own location code for the recipient.</p><div class="facts"><div><b>${money(Math.round(tot))}</b><span>${w.sw.length} gifts in all</span></div>${WHERE.filter(k=>by[k]).map(k=>`<div><b>${money(Math.round(by[k]))}</b><span>${e(k)}</span></div>`).join('')}</div>`
+   +(mx.length?`<h3>To Middlesex County offices, committees and towns (${mx.length})</h3>`+fold(mx,25,r=>tbl(SWH,r.map(swRow))):'<p class="sm mut">None of these gifts went to a Middlesex County office, committee or town.</p>')
+   +`<details><summary>All ${w.sw.length} gifts, newest first${w.sw.length>LIM?` (first ${LIM} shown; the rest are in <code>wider/elec/firm-gifts-statewide.csv</code>)`:''}</summary>${tbl(SWH,w.sw.slice(0,LIM).map(swRow))}</details>`)}
+ if(w.be)h+=sec('Pay-to-play filings (ELEC Form BE)',w.be.length,'<p class="sm mut">Rows from the ELEC files Steve downloaded that name this firm, as filed.</p>'+tbl(['File','Row','As filed'],w.be.map(b=>tr([e(b.f),e(b.r),`<span class="ev">${e(cut(Object.entries(b.x).filter(([k,v])=>v).map(([k,v])=>k+': '+v).join(' · '),600))}</span>`]))));
+ if(w.boe)h+=sec('Board of Education votes naming the firm',w.boe.length,'<p class="sm mut">From the school board minutes (matched by name).</p>'+tbl(BOEH,w.boe.map(i=>boeRow(P5.boe[i]))));
+ if(w.boea)h+=sec('Board of Education appointments naming the firm',w.boea.length,gTbl(w.boea.map(i=>P5.boe_appts[i])));
+ if(w.fd4)h+=sec('Fire district records naming the firm',w.fd4.length,gTbl(w.fd4.map(i=>P5.fd4[i])));
+ if(w.law)h+=sec('Lawsuits: township records naming the firm',w.law.length,gTbl(w.law.map(i=>P5.law[i]),['date','case_name_as_written','docket_number','action','amount_if_stated','body','link','evidence']));
+ return h};
+V.wider=()=>{if(!D.wider)return '<h1>Not in this edition</h1>';const W5=D.wider,P5=W5.pages,c=W5.meta.counts;
+ const sw=Object.entries(W5.firm).filter(([k,v])=>v.sw).map(([k,v])=>{const s={id:k,n:v.sw.length,t:0,ob:0,mc:0,mt:0};v.sw.forEach(g=>{s.t+=g.a||0;if(g.w==='Old Bridge')s.ob+=g.a||0;else if(g.w==='Middlesex County')s.mc+=g.a||0;else if(/^Middlesex town/.test(g.w))s.mt+=g.a||0});return s}).sort((a,b)=>b.t-a.t);
+ const bm=Object.entries(W5.person).flatMap(([pid,v])=>(v.bm||[]).filter(g=>STRONG.test(g.m)).map(g=>({pid,g})));
+ let h=`<p class="kind">Sprint 5 · private</p><h1>Beyond the township</h1><p class="lede">Sources outside the township's own records: ELEC statewide (board members and the register firms), the Board of Education, Fire District 3 (District 4's website forbids AI tools), Middlesex County items in the Council's votes, and lawsuits named in the minutes. Every line links to its source. Folder: <code>private/civic-web/wider/</code>.</p>`;
+ h+=`<div class="facts"><div><b>${c.members_searched}</b><span>Zoning, MUA and Redevelopment members searched in ELEC</span></div><div><b>${c.firm_statewide_gifts}</b><span>gifts by register firms and their people, anywhere in NJ</span></div><div><b>${c.boe_votes}</b><span>school board votes on contracts and appointments</span></div><div><b>${c.fd4_rows}</b><span>fire district records</span></div><div><b>${c.county_rows}</b><span>Council votes with Middlesex County</span></div><div><b>${c.lawsuit_rows}</b><span>lawsuit mentions</span></div></div>`;
+ h+=sec('Register firms: gifts anywhere in New Jersey',sw.length,'<p class="sm mut">Totals by where the money went. Includes gifts by employees and named people (see each firm page for how each gift is tied). Open a firm for the gift list.</p>'+fold(sw,40,r=>tbl(['Firm','Gifts','Total','Old Bridge','Middlesex County','Other Middlesex towns'],r.map(s=>tr([fl(s.id),[String(s.n),'n'],[money(Math.round(s.t)),'n'],[money(Math.round(s.ob)),'n'],[money(Math.round(s.mc)),'n'],[money(Math.round(s.mt)),'n']])))));
+ h+=sec('Zoning, MUA and Redevelopment members: ELEC matches with a second fact',bm.length,'<p class="sm mut">Name matches backed by an Old Bridge-area town, an Old Bridge recipient or an Old Bridge race. Weaker matches are on each person\'s page.</p>'+tbl(['Member','Date','Donor as filed','To','Amount','Match','Source'],bm.map(({pid,g})=>tr([pl(pid),[e(g.d||g.y),'d'],e(g.donor),e(g.to)+`<div class="ev">${e([g.off,g.pl].filter(Boolean).join(' · '))}</div>`,[money(g.a),'n'],`<span class="ev">${e(g.m)}</span>`,ext(g.u,'ELEC record')]))));
+ if(P5.boe_totals&&P5.boe_totals.length)h+=sec('Board of Education: district totals',P5.boe_totals.length,'<p class="sm mut">From the state Department of Education\'s user-friendly budgets and the district\'s audited annual financial reports (district 3845).</p>'+gTbl(P5.boe_totals,null,40));
+ if(P5.boe_appts&&P5.boe_appts.length)h+=sec('Board of Education: professional appointments',P5.boe_appts.length,gTbl(P5.boe_appts,null,60));
+ if(P5.boe&&P5.boe.length)h+=sec('Board of Education: votes on contracts, vendors and appointments',P5.boe.length,'<p class="sm mut">Read from the board minutes; scans were read by text recognition, so check names and amounts on the linked page.</p>'+fold(P5.boe,60,r=>tbl(BOEH,r.map(boeRow))));
+ if(P5.fd4_comm&&P5.fd4_comm.length)h+=sec('Fire districts: commissioners',P5.fd4_comm.length,gTbl(P5.fd4_comm,null,40));
+ if(P5.fd4&&P5.fd4.length)h+=sec('Fire districts: contracts, purchases and appointments',P5.fd4.length,gTbl(P5.fd4,null,60));
+ if(P5.fd_budget&&P5.fd_budget.length)h+=sec('Fire districts: budgets',P5.fd_budget.length,gTbl(P5.fd_budget,null,40));
+ if(P5.county&&P5.county.length)h+=sec('Middlesex County in the Council\'s votes',P5.county.length,'<p class="sm mut">Council roll calls 2020–2026 whose title names Middlesex County as a party. The kind is a rough automatic label; titles as recorded can run into the next item. The county\'s own site refuses automated tools: see <code>wider/county/README.md</code> for what to look up by hand.</p>'+gTbl(P5.county,['date','number','kind','county_words','result','pdf_page'],60));
+ if(P5.law_cases&&P5.law_cases.length)h+=sec('Lawsuits named in the records: by case',P5.law_cases.length,gTbl(P5.law_cases,null,60));
+ if(P5.law&&P5.law.length)h+=sec('Lawsuits: every mention',P5.law.length,gTbl(P5.law,['date','case_name_as_written','docket_number','court','subject','body','action','amount_if_stated','link','evidence'],40));
+ if(P5.fds&&P5.fds.length)h+=sec('Financial disclosure statements saved by Steve',P5.fds.length,gTbl(P5.fds));
+ h+=sec('Still to download by hand',null,'<p>ELEC\'s pay-to-play filings (Form BE) and the officials\' financial disclosure statements sit behind “checking your browser” screens, so they are not collected automatically. Steps for Steve are in <code>wider/incoming/HOW-TO-DOWNLOAD.md</code>; the people to look up are in <code>wider/disclosures-lookup-list.csv</code>.</p>');
+ return h};
+
+/* ---------- person */
+const personView=p=>{let h=`<p class="kind">Person · <code>${e(p.id)}</code></p><h1>${e(p.name)}</h1><div class="chips">${p.tags.map(t=>`<span class="chip">${e(t)}</span>`).join('')}</div>`;
+ if(p.sp.length>1)h+=`<p class="sm mut">Spellings seen: ${e(uniq(p.sp).join('; '))}</p>`;
+ if(p.may.length)h+=p.may.map(m=>`<div class="maybe"><span class="lbl">May be the same as (not merged)</span>${pl(m.id)} <span class="mut sm">(${e(m.why)})</span></div>`).join('');
+ const back=D.people.filter(x=>x.may.some(m=>m.id===p.id));if(back.length)h+=back.map(x=>`<div class="maybe"><span class="lbl">May be the same as (not merged)</span>${pl(x.id)}</div>`).join('');
+ if(p.notes)h+=`<div class="note sm">${e(p.notes)}</div>`;
+ const tot=a=>a.reduce((s,i)=>s+D.gifts[i].amt,0);
+ h+=`<div class="facts"><div><b>${p.roles.length}</b><span>roles and mentions</span></div>${p.vote?`<div><b>${(D.votes.filter(v=>has(v,p.vote)).length)}</b><span>Council roll calls named in</span></div>`:''}${p.given.length?`<div><b>${money(tot(p.given))}</b><span>given, ${p.given.length} ELEC gifts</span></div>`:''}${p.recv.length?`<div><b>${money(tot(p.recv))}</b><span>received, ${p.recv.length} ELEC gifts</span></div>`:''}${p.firms.length?`<div><b>${p.firms.length}</b><span>firm link${p.firms.length>1?'s':''}</span></div>`:''}</div>`;
+ if(p.firms.length)h+=sec('Firms',p.firms.length,'<p>'+p.firms.map(fl).join(' · ')+'</p>');
+ const rs=p.roles.slice().sort((a,b)=>(a.s||'9').localeCompare(b.s||'9'));
+ h+=sec('Roles, terms and appearances',rs.length,fold(rs,60,r=>tbl(['Role','Body','From','To','Source','Words in the record'],r.map(x=>tr([e(x.role),e(x.body),[e(x.s),'d'],[e(x.e),'d'],src(x.u,x.doc,x.pt),`<span class="ev">${e(x.ev)}</span>`])))));
+ if(p.vote)h+=votesFor(p);
+ if(p.given.length)h+=sec('Campaign money given (ELEC)',p.given.length,'<p class="sm mut">Gifts filed under a name matching this person. Same-name donors elsewhere are not added.</p>'+tbl(['Date','To','Amount','Election','Source'],p.given.map(i=>giftRow(i,'to'))));
+ else if(p.elec_row)h+=sec('Campaign money given (ELEC)',null,`<p>${e(p.elec_row.ev)} ${ext(p.elec_row.u,'ELEC record')}</p>`);
+ const W5p=wPerson(p);
+ if(p.recv.length){const byKind={};p.recv.forEach(i=>{const k=D.gifts[i].kind||'not stated';byKind[k]=(byKind[k]||0)+D.gifts[i].amt});
+  h+=sec('Campaign money received (ELEC)',p.recv.length,`<p class="sm">${Object.entries(byKind).sort((a,b)=>b[1]-a[1]).map(([k,v])=>`${e(k)}: ${money(v)}`).join(' · ')}</p>`+fold(p.recv.slice().sort((a,b)=>D.gifts[b].amt-D.gifts[a].amt),40,r=>tbl(['Date','From','Amount','Election','Source'],r.map(i=>giftRow(i,'from')))))}
+ return h+W5p};
+const has=(v,s)=>{const re=new RegExp('(^|;\\s*)'+s.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+'(\\s*;|$)','i');return re.test(v.a)||re.test(v.no)||re.test(v.ab)||re.test(v.x)};
+const inList=(l,s)=>(l||'').split(/;\s*/).some(n=>n.toLowerCase()===s.toLowerCase());
+const votesFor=p=>{const s=p.vote;const all=D.votes.map((v,i)=>i);const ay=all.filter(i=>inList(D.votes[i].a,s)),no=all.filter(i=>inList(D.votes[i].no,s)),ab=all.filter(i=>inList(D.votes[i].ab,s)),ax=all.filter(i=>inList(D.votes[i].x,s));const mv=all.filter(i=>new RegExp('\\b'+s+'\\b','i').test(D.votes[i].m)),sc=all.filter(i=>new RegExp('\\b'+s+'\\b','i').test(D.votes[i].s));
+ return sec('Council roll calls, 2020–2026',null,`<p class="sm mut">From <code>boards/council/votes.csv</code>, matched on the surname “${e(s)}” as the minutes print it. Each line links to the minutes page.</p><div class="facts"><div><b>${ay.length}</b><span>voted yes</span></div><div><b>${no.length}</b><span>voted no</span></div><div><b>${ab.length}</b><span>abstained</span></div><div><b>${ax.length}</b><span>absent</span></div><div><b>${mv.length}</b><span>made the motion</span></div><div><b>${sc.length}</b><span>seconded</span></div></div>`
+ +`<h3>Voted no (${no.length})</h3>${fold(no,50,voteTbl)}<h3>Abstained (${ab.length})</h3>${fold(ab,50,voteTbl)}<details><summary>Motions made (${mv.length})</summary>${voteTbl(mv)}</details><details><summary>Seconded (${sc.length})</summary>${voteTbl(sc)}</details><details><summary>Absent (${ax.length})</summary>${voteTbl(ax)}</details>`)};
+
+/* ---------- firm */
+const firmView=f=>{let h=`<p class="kind">Firm · <code>${e(f.id)}</code> · ${e(f.kind)}</p><h1>${e(f.name)}</h1>`;
+ if(f.sp.length>1)h+=`<p class="sm mut">Spellings seen: ${e(uniq(f.sp).join('; '))}</p>`;
+ if(f.notes)h+=`<div class="note sm">${e(f.notes)}</div>`;
+ f.worth.forEach(w=>h+=`<div class="worth"><span class="lbl">Worth checking (a lead from the Sprint 1 report, not a finding)</span>${w}</div>`);
+ const P=f.pay||{};const sum=a=>(a||[]).reduce((s,r)=>s+r.a,0);
+ h+=`<div class="facts"><div><b>${f.appts.length}</b><span>appointment and contract records</span></div><div><b>${money(f.gt)||'$0'}</b><span>ELEC gifts tied to it</span></div>${(P.twp||[]).length?`<div><b>${money(Math.round(sum(P.twp)))}</b><span>Council bill lists 2016–2020</span></div>`:''}${(P.rda||[]).length?`<div><b>${money(Math.round(sum(P.rda)))}</b><span>Redevelopment Agency bills read (lower limit)</span></div>`:''}${(P.mua||[]).length?`<div><b>${P.mua.reduce((s,m)=>s+m.yrs.length,0)}</b><span>years on MUA $17,500+ lists</span></div>`:''}</div>`;
+ const ap=f.appts.slice().sort((a,b)=>(a.d||a.y).localeCompare(b.d||b.y));
+ h+=sec('Appointments and contracts',ap.length,`<p class="sm mut">“Process as written” is what the record says. “Not stated” does not mean the fair and open process was skipped. Amounts are not-to-exceed caps.</p>`+fold(ap,80,r=>tbl(['Date','Body','Role','Process as written','Cap','Res. / contract','Source'],r.map(a=>tr([[e(a.d||a.y),'d'],e(a.body),e(a.role)+(a.per?`<div class="ev">${e(a.per)}</div>`:'')+(a.act&&a.act!=='award'?`<div class="ev">${e(a.act)}</div>`:''),e(a.aw),[money(a.amt),'n'],e([a.res,a.cn].filter(Boolean).join(' · ')),src(a.u,a.doc,a.pg)])))));
+ if(f.roles.length)h+=sec('Other mentions',f.roles.length,tbl(['Role','Body','From','To','Source','Words in the record'],f.roles.map(x=>tr([e(x.role),e(x.body),[e(x.s),'d'],[e(x.e),'d'],src(x.u,x.doc,x.pt),`<span class="ev">${e(x.ev)}</span>`]))));
+ if(f.votes.length)h+=sec('Council roll calls naming the firm',f.votes.length,'<p class="sm mut">Resolutions and ordinances whose recorded title contains the firm\'s name (matched by name).</p>'+fold(f.votes,40,voteTbl));
+ let pay='';
+ if((P.twp||[]).length)pay+=`<h3>Council bill lists, 2016–2020 (${P.twp.length} lines, ${money(Math.round(sum(P.twp)))})</h3>`+fold(P.twp,25,r=>tbl(['List date','Vendor as printed','Amount','Source'],r.map(x=>tr([[e(x.d),'d'],e(x.v),[money(x.a),'n'],ext(x.u,'bill list p.'+x.pg)]))));
+ if((P.rda||[]).length)pay+=`<h3>Redevelopment Agency bill lists, 2019–2026 (${P.rda.length} lines read)</h3><p class="sm mut">Scans read by text recognition; about a fifth of printed dollars could not be read, so this is a lower limit.</p>`+fold(P.rda,25,r=>tbl(['Date','Vendor as printed','Amount','Source'],r.map(x=>tr([[e(x.d),'d'],e(x.v),[money(x.a),'n'],ext(x.u,'bill list p.'+x.pg)]))));
+ if((P.mua||[]).length)pay+=`<h3>MUA “vendors paid $17,500 or more” lists</h3><p class="sm mut">The lists give names only, no amounts. Fiscal years end May 31.</p>`+P.mua.map(m=>`<p>${e(m.v)}: ${m.yrs.map(y=>ext(y.u,'FYE '+y.y)).join(', ')}</p>`).join('');
+ if((P.bids||[]).length)pay+=`<h3>Bid portal: named under “Awarded To”</h3><p class="sm mut">For requests for qualifications the portal often lists several firms in one entry; the full entry is shown.</p>`+tbl(['Opened','Contract','Title','Awarded To (as listed)','Source'],P.bids.map(x=>tr([[e(x.d),'d'],e(x.no),e(x.ti),`<span class="ev">${e(x.v)}</span>`,ext(x.u,'bids.oldbridge.com')])));
+ h+=sec('Payments found',null,pay?`<p class="sm mut">Matched by the vendor name as printed${P.names&&P.names.length?': '+e(P.names.slice(0,12).join('; ')):''}. Check the page before relying on a match.</p>`+pay:'<p class="mut sm">No payment line matched this firm\'s name in the bill lists read (Council 2016–2020; Redevelopment Agency 2019–2026), the MUA lists or the bid portal. Council bill lists from 2021 on are not online.</p>');
+ if(f.gifts.length){const gs=f.gifts.slice().sort((a,b)=>D.gifts[a].d.localeCompare(D.gifts[b].d));h+=sec('Campaign gifts tied to the firm (ELEC)',gs.length,`<p class="sm mut">${PUB?'Individual donors\' names are left off this edition; each ELEC record is linked. ':''}Gifts by employees are not gifts by the firm under the pay-to-play law; the “How tied” column says which.</p>`+tbl(['Date','Donor as filed','To','Amount','How tied','Source'],gs.map(i=>{const g=D.gifts[i];return tr([[e(g.d),'d'],g.by?pl(g.by):e(g.donor),g.to_p?pl(g.to_p):e(g.to),[money(g.amt),'n'],`<span class="ev">${e(g.fb)}</span>`,ext(g.u,'ELEC record')])})))}
+ if(f.people.length)h+=sec('People linked to the firm',f.people.length,'<p>'+f.people.map(pl).join(' · ')+'</p>');
+ const pr=(f.apps||[]).concat(f.proj||[]);if(pr.length)h+=sec('Applications and ordinances naming the firm',pr.length,'<p class="sm mut">The applicant or the recorded title contains the firm\'s name (matched by name).</p><ul>'+pr.map(x=>`<li>${prl(x)}</li>`).join('')+'</ul>');
+ h+=wFirm(f);
+ if(f.rep)h+=sec('From the Sprint 1 report',null,`<details class="rep"><summary>Firm-by-firm notes from <code>firm-money-join.md</code></summary>${f.rep}</details>`);
+ return h};
+
+/* ---------- lot */
+const lotView=L=>{let h=`<p class="kind">Property · <code>${e(L.pin)}</code></p><h1>${e(lotName(L))}</h1>`;
+ h+=L.loc?`<p class="lede">${e(L.loc)}${L.fac?' · '+e(L.fac):''}</p>`:(L.residential?`<p class="note sm">Residential lot: street address, sale prices and tax-list history are left off (Daniel's Law).</p>`:`<p class="note sm">Street address left off: an application on this lot was made by a private individual.</p>`);
+ h+=`<div class="facts"><div><b>${e(L.clsd||L.cls||'—')}</b><span>tax class</span></div>${!L.residential&&L.nv16?`<div><b>${money(L.nv16)}</b><span>net assessed value 2016</span></div>`:''}${!L.residential&&L.nv25?`<div><b>${money(L.nv25)}</b><span>net assessed value 2025</span></div>`:''}${L.ac?`<div><b>${e(L.ac)}</b><span>acres</span></div>`:''}${L.zone?`<div><b>${e(L.zone)}</b><span>zoning on the tax record</span></div>`:''}${L.pub?`<div><b>${e(L.pub)}</b><span>public owner</span></div>`:''}<div><b>${L.permits.length}</b><span>construction permits</span></div></div>`;
+ if(L.on_map!=='yes')h+=`<p class="note sm">Not on the state's current parcel map (likely split or merged since the county last updated it).</p>`;
+ L.find.forEach(f=>h+=`<div class="${f.w?'worth':'note'}">${f.w?'<span class="lbl">Worth checking (a lead, not a finding)</span>':''}${f.html}<div class="ev">${e(f.src)}</div></div>`);
+ h+=sec('Applications',L.apps.length,tbl(['Application','Board','Outcome','Source'],L.apps.map(a=>{const p=BY.h[a];return tr([prl(a),e(p.board),e(decTxt(p)),ext(p.decu,'decision record')])})));
+ if(L.redev.length)h+=sec('Redevelopment and PILOT records naming this lot',L.redev.length,'<p class="sm mut">“Named in” is not the same as “inside”: plans and studies also name neighbouring and earlier lots. The words around the lot number are shown.</p>'+tbl(['Instrument','Area','Action','Date','Source','Words around the lot number'],L.redev.map(r=>tr([prl(r.h),r.area?`<a href="#area-${slugify(r.area)}">${e(r.area)}</a>`:'',e(r.act),[e(r.d),'d'],ext(r.u,'PDF page'),`<span class="ev">${e((r.ctx||'').slice(0,260))}</span>`]))));
+ if(L.votes.length)h+=sec('Council roll calls naming this block and lot',L.votes.length,voteTbl(L.votes));
+ h+=sec('Construction permits (data.nj.gov)',L.permits.length,`<p class="sm mut">Mostly 2020–2026. Cost is what the applicant declared. No street address or contractor in the state data.</p>`+fold(L.permits,40,r=>tbl(['Date','Permit','Type','Use','Declared cost','Units','Source'],r.map(x=>tr([[e(x.d),'d'],e(x.no),e(x.ty),e(x.ug||x.cd),[money(x.c),'n'],[x.un?String(x.un):'','n'],ext(x.u,'state record')])))));
+ if(L.hist.length)h+=sec('Tax-list history (Rutgers MOD-IV)',L.hist.length,'<p class="sm mut">Sale prices are the latest deed on each year\'s list; a non-usable code means the state excludes it from market statistics. Check the deed before quoting a price.</p>'+tbl(['Year','Class','Net value','Deed date','Price','Code','Deed book/page'],L.hist.map(x=>tr([e(x.y),e(x.cls),[money(x.nv),'n'],[e(x.dd),'d'],[money(x.pr),'n'],e(x.nu),e(x.bk?x.bk+'/'+x.pg:'')]))));
+ return h};
+const slugify=s=>String(s).toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
+
+/* ---------- project */
+const projView=p=>{let h='';
+ if(p.k==='application'){h+=`<p class="kind">Project · ${e(p.board)} Board application</p><h1>Application ${e(p.id)}</h1>`;
+  h+=p.app?`<p class="lede">${e(p.app)}${p.addr?' · '+e(p.addr):''}</p>`:`<p class="note sm">Applicant is a private individual: name and address are left off this page. The township's record linked below has them.</p>`;
+  h+=`<div class="facts"><div><b>${e(p.dec||'—')}</b><span>decision${p.decd?' '+e(p.decd):''} ${p.decu?ext(p.decu,'source'):''}</span></div>${p.ls?`<div><b>${e(p.ls)}</b><span>latest status ${e(p.lsd)}</span></div>`:''}<div><b>${e(p.fs)}</b><span>first in the records</span></div><div><b>${e(p.lsn)}</b><span>last in the records</span></div></div>`;
+  if(p.note)h+=`<div class="note sm">${e(p.note)}</div>`;
+  p.find.forEach(f=>h+=`<div class="${f.w?'worth':'note'}">${f.w?'<span class="lbl">Worth checking (a lead, not a finding)</span>':''}${f.html}<div class="ev">${e(f.src)}</div></div>`);
+  h+=sec('Lots',p.lots.length,p.lots.length?'<ul>'+p.lots.map(x=>`<li>${ll(x.pin)} <span class="ev">(${e(x.match)}; ${x.n} record${x.n==='1'?'':'s'} give it${x.src?', '+ext(x.src,'first source'):''})</span></li>`).join('')+'</ul>':'<p class="mut sm">'+(p.id==='35-2025Z'?'The township left the block and lot off its agenda for this application. Left blank on purpose.':'No block and lot in any record read.')+'</p>');
+  h+=sec('Official records that mention it',p.recs.length,fold(p.recs,40,r=>tbl(['Date','Record','Outcome printed','Source'],r.map(x=>tr([[e(x.d),'d'],e(x.kind),e(x.dec),src(x.u,x.doc)])))));
+  h+=sec('Hearings in meeting videos',p.idx.length+(p.tr||[]).length,(p.idx.length?`<h3>Application number heard (${p.idx.length})</h3>`+tbl(['Date','Meeting','Moment','Speaker','Words'],p.idx.map(x=>tr([[e(x.d),'d'],e(x.mt),ext(x.u,x.ts)+(x.more?` <span class="ev">+${e(x.more)} more</span>`:''),e(x.sp),`<span class="ev">${e(x.q)}</span>`]))):'<p class="sm mut">The application number is not in the transcript indexes (videos cover only some meetings; numbers can be misheard).</p>')+((p.tr||[]).length?`<h3>Applicant's name found in a transcript (${p.tr_meet} meeting${p.tr_meet>1?'s':''})</h3><p class="sm mut">Automatic search for “${e(p.tr_terms)}”, up to two moments per meeting. A name match, not proof it is this application.</p>`+fold(p.tr,15,r=>tbl(['Date','Meeting','Moment','Speaker','Words'],r.map(x=>tr([[e(x.d),'d'],e(x.mt),ext(x.u,x.ts),e(x.sp),`<span class="ev">${e(x.q)}</span>`])))):''));
+  if(p.related.length)h+=sec('Related redevelopment and PILOT records',p.related.length,'<ul>'+p.related.map(x=>`<li>${prl(x)}</li>`).join('')+'</ul>');
+  if(p.firms.length)h+=sec('Firms in the register with this name',p.firms.length,'<p class="sm mut">Matched by name.</p><p>'+p.firms.map(fl).join(' · ')+'</p>');
+  return h}
+ if(p.k==='redevelopment area'){h+=`<p class="kind">Project · redevelopment area</p><h1>${e(p.id)}</h1><p class="lede">Every instrument naming this area, the lots they name, and the board applications on those lots.</p>`;
+  h+=sec('Ordinances, resolutions, plans and studies',p.inst.length,'<ul>'+p.inst.map(x=>`<li>${prl(x)}${BY.h[x]&&BY.h[x].title?` <span class="ev">${e(BY.h[x].title.slice(0,150))}</span>`:''}</li>`).join('')+'</ul>');
+  h+=sec('Lots named',p.lots.length,'<p class="sm mut">Named in these records; not all are inside the area.</p><p>'+p.lots.map(ll).join(' · ')+'</p>'+(p.lots_off.length?`<p class="sm mut">Also named, but not matched to a lot in this register: ${e(p.lots_off.join(', '))}</p>`:''));
+  h+=sec('Board applications on those lots',p.apps.length,tbl(['Application','Board','Outcome'],p.apps.map(a=>{const q=BY.h[a];return tr([prl(a),e(q.board),e(decTxt(q))])})));return h}
+ h+=`<p class="kind">Project · ${e(p.k)}</p><h1>${e(p.id)}</h1>${p.title?`<p class="lede">${e(p.title)}</p>`:''}`;
+ p.find.forEach(f=>h+=`<div class="${f.w?'worth':'note'}">${f.w?'<span class="lbl">Worth checking (a lead, not a finding)</span>':''}${f.html}<div class="ev">${e(f.src)}</div></div>`);
+ if(p.areas.length)h+=`<p>Area: ${p.areas.map(a=>`<a href="#area-${slugify(a)}">${e(a)}</a>`).join(' · ')}</p>`;
+ if(p.k!=='plan or study')h+=sec('Council roll calls',p.votes.length,p.votes.length?tbl(['Date','Result','Moved','Seconded','Yes','No','Abstain','Absent','Source'],p.votes.map(i=>{const v=D.votes[i];return tr([[e(v.d),'d'],e(v.r),e(v.m),e(v.s),voterLinks(v.a),voterLinks(v.no),voterLinks(v.ab),voterLinks(v.x),ext(v.u,'minutes p.'+v.pg)])})):'<p class="mut sm">No roll call with this number in the Council votes file (2020–September 2026). It may be in minutes not yet in the library.</p>');
+ if(p.rows.length){const seen=new Set();const rs=p.rows.filter(r=>{const k=r.pin+r.u+r.act;if(seen.has(k))return false;seen.add(k);return true});
+  h+=sec('What the document says, lot by lot',rs.length,'<p class="sm mut">From the Sprint 3 redevelopment file. Words around each lot number are shown so you can judge whether the lot is inside the area.</p>'+fold(rs,40,r=>tbl(['Lot','Action','Date','Source','Words around the lot number'],r.map(x=>tr([x.pin?ll(x.pin):e([x.b,x.l].filter(Boolean).join(' ')),e(x.act)+(x.ent?`<div class="ev">${e(x.ent)}</div>`:''),[e(x.d),'d'],ext(x.u,'PDF page')+(x.ocr==='yes'?' <span class="ev">(scan)</span>':''),`<span class="ev">${e((x.ctx||'').slice(0,260))}</span>`])))))}
+ if(p.lots.length)h+=sec(PUB?'Lots named':'Lots in this register',p.lots.length,'<p>'+p.lots.map(ll).join(' · ')+'</p>');
+ if(p.firms.length)h+=sec('Firms named',p.firms.length,'<p class="sm mut">The recorded title or entity contains the firm\'s name (matched by name).</p><p>'+p.firms.map(fl).join(' · ')+'</p>');
+ return h};
+
+/* ---------- search */
+let IDX=[];
+const buildIdx=()=>{IDX=[];D.people.forEach(p=>IDX.push({h:p.h,t:p.name,s:'Person · '+p.tags.slice(0,3).join(', '),k:(p.name+' '+p.sp.join(' ')+' '+p.id).toLowerCase()}));D.firms.forEach(f=>IDX.push({h:f.h,t:f.name,s:'Firm · '+f.kind,k:(f.name+' '+f.sp.join(' ')+' '+f.id).toLowerCase()}));D.lots.forEach(L=>IDX.push({h:L.h,t:lotName(L),s:'Property'+(L.loc?' · '+L.loc:''),k:(lotName(L)+' '+L.b+' '+L.l+' '+L.b+'/'+L.l+' '+L.pin+' '+L.loc).toLowerCase()}));D.projects.forEach(p=>IDX.push({h:p.h,t:projTitle(p),s:'Project · '+p.k+(p.title?' · '+p.title.slice(0,80):''),k:(p.id+' '+(p.app||'')+' '+(p.title||'')+' '+(p.addr||'')).toLowerCase()}))};
+const search=q=>{q=q.toLowerCase().trim();if(q.length<2)return[];const ws=q.split(/\s+/);const out=[];for(const x of IDX){if(ws.every(w=>x.k.includes(w))){const sc=(x.t.toLowerCase().startsWith(q)?0:x.t.toLowerCase().includes(q)?1:2);out.push([sc,x])}}return out.sort((a,b)=>a[0]-b[0]||a[1].t.localeCompare(b[1].t)).slice(0,40).map(a=>a[1])};
+const wireSearch=(inp,drop)=>{let sel=-1,res=[];const draw=()=>{drop.innerHTML=res.map((x,i)=>`<a href="#${e(x.h)}" class="${i===sel?'sel':''}">${e(x.t)}<small>${e(x.s)}</small></a>`).join('')||(inp.value.trim().length>1?'<a class="mut">Nothing found. Try a surname, part of a firm name, or a block number.</a>':'');drop.style.display=drop.innerHTML?'block':'none'};
+ inp.addEventListener('input',()=>{res=search(inp.value);sel=-1;draw()});inp.addEventListener('keydown',ev=>{if(ev.key==='ArrowDown'){sel=Math.min(sel+1,res.length-1);draw();ev.preventDefault()}else if(ev.key==='ArrowUp'){sel=Math.max(sel-1,0);draw();ev.preventDefault()}else if(ev.key==='Enter'&&res.length){location.hash=res[Math.max(sel,0)].h;drop.style.display='none';inp.blur()}else if(ev.key==='Escape'){drop.style.display='none'}});
+ drop.addEventListener('click',()=>{drop.style.display='none'});document.addEventListener('click',ev=>{if(!inp.contains(ev.target)&&!drop.contains(ev.target))drop.style.display='none'})};
+
+/* ---------- router */
+const route=()=>{const h=decodeURIComponent(location.hash.slice(1))||'home';const sect={people:/^(people|person-)/,firms:/^firms?(-|$)/,properties:/^(properties|lot-)/,projects:/^(projects|app-|ord-|res-|doc-|area-)/,wider:/^wider/,about:/^about$/};document.querySelectorAll('#nav a').forEach(a=>{const k=a.getAttribute('href').slice(1);a.classList.toggle('on',sect[k].test(h))});
+ let html=null;
+ if(V[h]){html=V[h]();}
+ else if(BY.h[h]){const x=BY.h[h];html=h.startsWith('person-')?personView(x):h.startsWith('firm-')?firmView(x):h.startsWith('lot-')?lotView(x):projView(x);}
+ else html=`<h1>Not found</h1><p>No page called “${e(h)}”. <a href="#home">Back to the start</a>.</p>`;
+ if(html!==null)main.innerHTML=html;
+ if(h==='home'){wireSearch(document.getElementById('q2'),document.getElementById('drop2'))}
+ window.scrollTo(0,0)};
+
+const load=async()=>{const el=document.getElementById('load');let got=0;
+ await Promise.all(FILES.map(async n=>{const r=await fetch('data/'+n+'.json');if(!r.ok)throw new Error(n+': '+r.status);const reader=r.body.getReader();const parts=[];for(;;){const {done,value}=await reader.read();if(done)break;parts.push(value);got+=value.length;el.textContent=`Loading the register… ${(got/1e6).toFixed(1)} MB`}const txt=await new Blob(parts).text();D[n]=JSON.parse(txt)}));
+ PUB=!!D.meta.public;if(PUB){document.querySelectorAll('#nav a[href="#people"],#nav a[href="#properties"]').forEach(a=>a.remove());document.title='Old Bridge firms and projects';document.querySelector('.brand').textContent='Old Bridge firms and projects';document.getElementById('q').placeholder='Search firms, application or ordinance no.'}
+ if(!PUB){try{const r=await fetch('data/wider.json');if(r.ok){D.wider=await r.json();document.getElementById('navwider').style.display=''}}catch(_){}}
+ BY.h={};BY.pid={};BY.fid={};BY.pin={};
+ D.people.forEach(p=>{BY.h[p.h]=p;BY.pid[p.id]=p;if(p.vote)SUR[p.vote.toLowerCase()]=p.id});D.firms.forEach(f=>{BY.h[f.h]=f;BY.fid[f.id]=f});D.lots.forEach(L=>{BY.h[L.h]=L;BY.pin[L.pin]=L});D.projects.forEach(p=>BY.h[p.h]=p);
+ buildIdx();wireSearch(document.getElementById('q'),document.getElementById('drop'));addEventListener('hashchange',route);route()};
+load().catch(err=>{main.innerHTML=`<h1>Could not load the register</h1><p class="mut">${e(err.message)}</p>`});
+}
+</script>
+</body>
+</html>

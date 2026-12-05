@@ -31,6 +31,7 @@ Steve (an Old Bridge resident, not technical) uses this folder to research Old B
 - `boards/<board>/<year>/`: the library. Every record of a meeting side by side, named `YYYY-MM-DD <Meeting type> - <Document>.md` (Transcript, Minutes, Agenda, Summary of Action). Each board folder also has `README.md` (every meeting and its records) and, where built, `votes.md` (Council) or `applications.md` (Planning, Zoning).
 - `pdfs/`: the township's original PDFs, kept on this Mac only (gitignored); the library stores their text and links to the township's copy.
 - `land/`: lots keyed by block and lot (`1215_<block>_<lot>`): parcels, building permits, Planning/Zoning applications by lot with decisions, redevelopment and PILOT instruments, tax-list history 2016–2025. See `land/README.md` for sources and cautions. Public copy: no owners' mailing addresses or private applicants' names; don't add them.
+- `civic-web/`: firms and projects: the public edition of the civic-web site (`site/`) and its tables (`data/`: firms, appointments, gifts tied to firms with individuals' names left off, payments matched to firms, bids). Built by `private/civic-web/site/build_site.py --export-repo`; the private edition (people and property pages) stays in `private/`. Don't add individual donors' or private applicants' names.
 - `meetings/`: working files per meeting (`names.json` holds the speaker names).
 - `config/boards.json`: the boards, their YouTube playlists and member lists.
 - `config/voices.json`: remembered voices.
