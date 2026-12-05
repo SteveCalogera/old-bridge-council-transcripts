@@ -60,7 +60,7 @@ Official outcomes are in the township's minutes, resolutions and Summaries of Ac
 |---|---|
 | `boards/<board>/` | **The library.** A folder per year; every record of a meeting side by side (`2026-06-23 Council Meeting - Transcript.md`, `… - Minutes.md`). Plus each board's meeting list, the Council's vote table, and the Planning and Zoning application indexes |
 | `land/` | Lots, building permits, board applications by lot, redevelopment and PILOT instruments, and tax-list history (CSV files you can open in Excel). Owners' mailing addresses and private applicants' names are left out |
-| `civic-web/` | **Old Bridge firms and projects:** a browsable site (one page per firm and per project, every line linked to its source) and the tables behind it: professional appointments and contracts 2016–2026, payments in the bill lists, campaign gifts tied to firms (individuals' names left off), and the bid portal. See [civic-web/README.md](civic-web/README.md) |
+| `civic-web/` | **Old Bridge firms and projects:** a browsable site ([open it](https://stevecalogera.github.io/old-bridge-public-meetings/civic-web/site/)) (one page per firm and per project, every line linked to its source) and the tables behind it: professional appointments and contracts 2016–2026, payments in the bill lists, campaign gifts tied to firms (individuals' names left off), and the bid portal. See [civic-web/README.md](civic-web/README.md) |
 | `meetings/` | Working files for each meeting (speaker names, raw speech-recognition output) |
 | `scripts/`, `*.sh`, `config/` | The tool that makes the transcripts. See [docs/how-the-tool-works.md](docs/how-the-tool-works.md); adding a board or date range: [docs/process.md](docs/process.md) |
 

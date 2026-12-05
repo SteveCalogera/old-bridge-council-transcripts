@@ -3,7 +3,7 @@
 Who Old Bridge Township and its boards hired, what the records show they were paid, what campaign gifts are tied to them, and what came before the Planning Board, the Zoning Board and the Council. Built 4 December 2026 from the township's public records, the state's ELEC campaign filings and the library in `boards/`. Every line links to where it came from.
 
 **Two ways to use it:**
-- **Browse the pages.** `site/` is a small website: one page per firm and per project (business applications, Council ordinances and resolutions, redevelopment plans, studies and areas), with indexes and a search box. Every line links to its source: a page of a township PDF, an ELEC record, or a moment in a meeting video.
+- **Browse the pages** at **https://stevecalogera.github.io/old-bridge-public-meetings/civic-web/site/**. `site/` is a small website: one page per firm and per project (business applications, Council ordinances and resolutions, redevelopment plans, studies and areas), with indexes and a search box. Every line links to its source: a page of a township PDF, an ELEC record, or a moment in a meeting video.
 - **Open the tables.** `data/` holds the spreadsheets behind the firm pages (CSV files that open in Excel or Google Sheets).
 
 The land side (lots, permits, applications by block and lot, redevelopment and PILOT records, tax-list history) is in [`land/`](../land/README.md).
@@ -45,4 +45,4 @@ Pages about individual people and properties, the names of private individuals (
 
 ## How it's built
 
-`scripts/build_site.py` builds the site and these tables from the research files (kept off the repository, like the land scripts' raw downloads), so it documents how the files were made rather than running as it is. `scripts/app.html` is the page itself. To view the site on your own computer, download the `civic-web/site/` folder and open it through a local web server (for example, `python3 -m http.server` inside that folder, then visit http://localhost:8000), since browsers won't load its data files from a double-clicked file.
+`scripts/build_site.py` builds the site and these tables from the research files (kept off the repository, like the land scripts' raw downloads), so it documents how the files were made rather than running as it is. `scripts/app.html` is the page itself. The website address above is served by GitHub Pages from this folder, so it updates whenever the folder changes on GitHub. To view the site on your own computer instead, download the `civic-web/site/` folder and open it through a local web server (for example, `python3 -m http.server` inside that folder, then visit http://localhost:8000), since browsers won't load its data files from a double-clicked file.
