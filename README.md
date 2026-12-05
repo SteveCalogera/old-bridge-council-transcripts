@@ -21,6 +21,7 @@ Old Bridge Township (NJ) public meetings in one place, filed by board in `boards
 - **Each board's page** (links in the table below) lists every meeting with its transcript, minutes and video side by side. A blank cell means that record isn't available.
 - **Council votes.** [boards/council/votes.md](boards/council/votes.md) lists every roll-call vote recorded in the minutes, with split votes in bold and a link to the page.
 - **Planning and Zoning applications.** Each of these boards has an application index listing every application number mentioned and the moment it came up.
+- **Land and property.** [land/](land/README.md) ties every Old Bridge lot (block and lot) to its building permits, its Planning and Zoning applications, the redevelopment plans and PILOT agreements that name it, and its tax-list values and sales from 2016 to 2025.
 - **Search on GitHub.** Press `/` on this page, or use the search box, and choose "In this repository".
   To look within a single meeting, open it and use your browser's find (⌘F).
   Names are sometimes misheard; [config/aliases.md](config/aliases.md) lists known misspellings worth searching too.
@@ -58,6 +59,7 @@ Official outcomes are in the township's minutes, resolutions and Summaries of Ac
 | Folder | Contents |
 |---|---|
 | `boards/<board>/` | **The library.** A folder per year; every record of a meeting side by side (`2026-06-23 Council Meeting - Transcript.md`, `… - Minutes.md`). Plus each board's meeting list, the Council's vote table, and the Planning and Zoning application indexes |
+| `land/` | Lots, building permits, board applications by lot, redevelopment and PILOT instruments, and tax-list history (CSV files you can open in Excel). Owners' mailing addresses and private applicants' names are left out |
 | `meetings/` | Working files for each meeting (speaker names, raw speech-recognition output) |
 | `scripts/`, `*.sh`, `config/` | The tool that makes the transcripts. See [docs/how-the-tool-works.md](docs/how-the-tool-works.md); adding a board or date range: [docs/process.md](docs/process.md) |
 
