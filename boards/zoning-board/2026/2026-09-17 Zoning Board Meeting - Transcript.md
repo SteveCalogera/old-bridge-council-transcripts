@@ -2,6 +2,8 @@
 
 **Zoning Board of Adjustment.** **Transcript with speakers.** Status: Speakers named. Video: [YouTube](https://www.youtube.com/watch?v=Q0Cm-8ZKVzQ). Speech runs from 00:06:00 to 00:41:30; click any timestamp to open the video at that moment.
 
+**Official records of this meeting:** [Minutes](2026-09-17%20Zoning%20Board%20Meeting%20-%20Minutes.md) · [Agenda](2026-09-17%20Zoning%20Board%20Meeting%20-%20Agenda.md) · [Summary of Action](2026-09-17%20Zoning%20Board%20Meeting%20-%20Summary%20of%20Action.md). The township's documents are the official record of motions and votes.
+
 ## Speakers
 
 **Officials and others**, ordered by how much they spoke:

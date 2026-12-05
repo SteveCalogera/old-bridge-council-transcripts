@@ -1,0 +1,59 @@
+# Library Board: Agenda, Library Board Meeting of 2020-06-10
+
+- **Official document:** [PDF on oldbridge.com](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/35f50939-3ebc-49ef-b436-39676b7728d1/06_10_2020_Library_Board_Agenda.pdf.pdf?disposition=inline) (1 pages)
+- **Text:** copied from the PDF's own text layer.
+- This is the township's record, converted to text unchanged. Each page heading links to that page of the PDF.
+
+## [Page 1](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/35f50939-3ebc-49ef-b436-39676b7728d1/06_10_2020_Library_Board_Agenda.pdf.pdf?disposition=inline#page=1)
+
+Old Bridge Public Library
+Board of Trustees Meeting
+
+June 10, 2020
+
+7:00 P.M.
+
+I.
+Call to Order and Sunshine Law Statement: “The meeting has been advertised
+and will be conducted in accordance with the Sunshine Law.”
+
+II.
+Roll Call
+
+III.
+Salute to Flag
+
+IV.
+Minutes
+a. Approval of Regular Board Minutes of May 13, 2020.
+Motion Required
+
+V.
+Old Business
+a. Maintenance Mart Billing for March and April 2020
+
+VI.
+New Business
+
+VII.
+Director’s Report
+
+VIII.
+Committee Reports
+a. Building & Grounds
+b. Finance
+c. Outreach/Marketing
+d. Personnel/Negotiations
+e. Policy
+f. Technology
+
+IX.
+Finance
+a. Action on June 10, 2020 bill listing in the amount of $.  Motion
+Required
+
+X.
+Public Comments
+
+XI.
+Adjournment – Next Meeting: July 8, 2020

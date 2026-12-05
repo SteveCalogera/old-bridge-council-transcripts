@@ -1,6 +1,8 @@
 # Old Bridge Township Planning Board Meeting November 12th, 2026
 
 **Planning Board.** **Transcript with speakers.** Status: Speakers named. Video: [YouTube](https://www.youtube.com/watch?v=zGp5fJhs_HI). Speech runs from 00:03:29 to 02:57:46; click any timestamp to open the video at that moment.
+
+**Official records of this meeting:** [Agenda](2026-11-12%20Planning%20Board%20Meeting%20-%20Agenda.md) · [Summary of Action](2026-11-12%20Planning%20Board%20Meeting%20-%20Summary%20of%20Action.md). The township's documents are the official record of motions and votes.
 No speech from 01:25:13 to 01:30:53 (for example, a closed executive session).
 
 ## Speakers

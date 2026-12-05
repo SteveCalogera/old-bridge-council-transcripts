@@ -1,6 +1,8 @@
 # Old Bridge Township Council Meeting May 19th, 2026
 
 **Township Council.** **Transcript with speakers.** Status: Speakers named. Video: [YouTube](https://www.youtube.com/watch?v=7Bs63XTm3f0). Speech runs from 00:00:00 to 01:43:49; click any timestamp to open the video at that moment.
+
+**Official records of this meeting:** [Agenda](2026-05-19%20Council%20Meeting%20-%20Agenda.md). The township's documents are the official record of motions and votes.
 No speech from 01:30:58 to 01:42:11 (for example, a closed executive session).
 
 ## Speakers

@@ -1,6 +1,8 @@
 # Old Bridge Township Zoning Board Meeting August 6th, 2026
 
 **Zoning Board of Adjustment.** **Transcript with speakers.** Status: Speakers named. Video: [YouTube](https://www.youtube.com/watch?v=k-z0roEH-K4). Speech runs from 00:03:30 to 02:40:16; click any timestamp to open the video at that moment.
+
+**Official records of this meeting:** [Minutes](2026-08-06%20Zoning%20Board%20Meeting%20-%20Minutes.md) · [Agenda](2026-08-06%20Zoning%20Board%20Meeting%20-%20Agenda.md) · [Summary of Action](2026-08-06%20Zoning%20Board%20Meeting%20-%20Summary%20of%20Action.md). The township's documents are the official record of motions and votes.
 No speech from 00:50:20 to 00:58:14 (for example, a closed executive session).
 
 ## Speakers

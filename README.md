@@ -36,13 +36,21 @@ Official outcomes are in the township's minutes, resolutions and Summaries of Ac
 ## Meetings
 
 <!-- meetings:start -->
-81 meetings across 3 boards.
+899 meetings across 11 boards.
 
 | Board | Meetings | From | To | Transcripts | Minutes | Other records | |
 |---|---|---|---|---|---|---|---|
-| **Township Council** | 42 | 2025-01-07 | 2026-12-01 | 38 | 18 | 0 | [Open](boards/council/README.md) · [Votes](boards/council/votes.md) |
-| **Planning Board** | 26 | 2025-01-23 | 2026-11-12 | 26 | 0 | 0 | [Open](boards/planning-board/README.md) · [Applications](boards/planning-board/applications.md) |
-| **Zoning Board of Adjustment** | 13 | 2026-05-07 | 2026-12-03 | 13 | 0 | 0 | [Open](boards/zoning-board/README.md) · [Applications](boards/zoning-board/applications.md) |
+| **Township Council** | 139 | 2020-01-01 | 2026-12-01 | 38 | 133 | 142 | [Open](boards/council/README.md) · [Votes](boards/council/votes.md) |
+| **Planning Board** | 146 | 2016-01-05 | 2026-12-10 | 26 | 72 | 275 | [Open](boards/planning-board/README.md) · [Applications](boards/planning-board/applications.md) |
+| **Zoning Board of Adjustment** | 219 | 2016-01-07 | 2026-12-03 | 13 | 97 | 389 | [Open](boards/zoning-board/README.md) · [Applications](boards/zoning-board/applications.md) |
+| **Library Board** | 137 | 2015-02-10 | 2026-12-09 | 0 | 128 | 126 | [Open](boards/library-board/README.md) |
+| **Environmental Commission** | 70 | 2016-01-06 | 2026-12-02 | 0 | 51 | 61 | [Open](boards/environmental-commission/README.md) |
+| **Ethics Board** | 15 | 2022-08-04 | 2026-04-09 | 0 | 5 | 11 | [Open](boards/ethics-board/README.md) |
+| **Human Relations Council** | 3 | 2021-01-20 | 2021-03-10 | 0 | 2 | 3 | [Open](boards/human-relations-council/README.md) |
+| **Open Space Committee** | 15 | 2023-04-05 | 2026-12-02 | 0 | 7 | 15 | [Open](boards/open-space-committee/README.md) |
+| **Recreation Advisory Board** | 7 | 2016-01-28 | 2017-11-29 | 0 | 7 | 0 | [Open](boards/recreation-advisory-board/README.md) |
+| **Redevelopment Agency** | 112 | 2016-02-03 | 2026-10-22 | 0 | 110 | 104 | [Open](boards/redevelopment-agency/README.md) |
+| **Shade Tree Commission** | 36 | 2015-12-16 | 2026-01-28 | 0 | 29 | 17 | [Open](boards/shade-tree-commission/README.md) |
 <!-- meetings:end -->
 
 ## What's in this repository

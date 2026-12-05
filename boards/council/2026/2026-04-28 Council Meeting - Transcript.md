@@ -2,7 +2,7 @@
 
 **Township Council.** **Transcript with speakers.** Status: Speakers named. Video: [YouTube](https://www.youtube.com/watch?v=8TM4OEgbmak). Speech runs from 00:05:30 to 03:00:20; click any timestamp to open the video at that moment.
 
-**Official records of this meeting:** [Minutes](2026-04-28%20Council%20Meeting%20-%20Minutes.md). The township's documents are the official record of motions and votes.
+**Official records of this meeting:** [Minutes](2026-04-28%20Council%20Meeting%20-%20Minutes.md) · [Agenda](2026-04-28%20Council%20Meeting%20-%20Agenda.md). The township's documents are the official record of motions and votes.
 No speech from 01:04:00 to 02:21:45 (for example, a closed executive session).
 
 ## Speakers

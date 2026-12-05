@@ -1,0 +1,142 @@
+# Planning Board: Agenda, Planning Board Meeting of 2017-11-06
+
+- **Official document:** [PDF on oldbridge.com](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/12f81fe6-6f9d-4f18-abc3-1d00331867b9/11_06_17_Planning_Board_Agenda.pdf?disposition=inline) (2 pages)
+- **Text:** copied from the PDF's own text layer.
+- This is the township's record, converted to text unchanged. Each page heading links to that page of the PDF.
+
+## [Page 1](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/12f81fe6-6f9d-4f18-abc3-1d00331867b9/11_06_17_Planning_Board_Agenda.pdf?disposition=inline#page=1)
+
+Old Bridge Planning Board Agenda
+
+Page 1
+November 6, 2017
+
+Department of Community  Development
+Planning Department
+                  One Old Bridge Plaza
+                  Old Bridge, NJ 08857
+
+Katherine F. O’Kane, PP; AICP
+Township Planner
+
+ (732)721-5600 extension 2365
+Fax: (732) 607-7941
+
+TOWNSHIP   OF   OLD   BRIDGE
+
+AGENDA
+
+PLANNING BOARD MEETING
+
+Monday, November 6, 2017 at 7:30PM
+Second Floor Conference Room 201
+
+THE CHAIRMAN RESERVES THE RIGHT TO REVISE THE ORDER OF THE AGENDA AS NEEDED
+Please be advised that formal action may or may not be taken on any and/or all items on this agenda
+
+SALUTE TO FLAG:
+
+ROLL CALL:
+
+Essam Abbas, Barbara Cannon,  Laurie Anne Coletti,  Richard Dunn, Mayor Owen Henry, Edward Lauer, Kasey
+Lenning, Dean Marucci, Joseph Mollis, Martin Pinck, Ernest Schmitz
+
+MINUTES:
+September 19, 2017
+October 3, 2017
+
+October 10, 2017
+
+RESOLUTION:
+
+#40-16P
+
+Amboy/Foxborough Village
+
+Minor Subdivision with C Variance
+
+DISCUSSION:
+
+2018 Planning Board Meeting Dates
+
+COMPLETENESS WAIVERS:
+
+#39-17P
+The Oaks Development
+
+Completeness Waivers:
+
+Block:  9000    Lot:  42.12
+
+requesting plan size of 30” x 42”; and scale of plat
+
+Jake Brown Road
+
+1” = 200’ scale;
+
+School site and vacant land
+
+Minor Subdivision
+
+Zone:  R120
+
+Mr. McGowan, Esquire
+
+## [Page 2](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/12f81fe6-6f9d-4f18-abc3-1d00331867b9/11_06_17_Planning_Board_Agenda.pdf?disposition=inline#page=2)
+
+Old Bridge Planning Board Agenda
+
+Page 2
+November 6, 2017
+
+TENTATIVE:   WAIVER OF SITE PLAN:
+
+#40-17PW
+Farid Farkouh
+
+Waiver of Site Plan
+
+Block:  1051  Lot:  30.11
+
+Industrial Drive
+
+Interior renovations for an
+
+Automotive repair station
+
+Zone: SD-1
+
+APPLICATIONS:
+
+#29-17P
+Texas Road Plaza III, LLC
+
+Major Site Plan Preliminary and Final
+
+Block:  20001     Lots:  5, 16 and 18
+
+(Residential  and Non-Residential)
+
+Texas Road
+
+with C Variance
+
+Proposing 15,000 s. f. of retail;
+
+Certified Complete:
+07/28/2017
+
+35,000 s.f. of office; 250 age-
+
+Expiration Date:
+11/27/2017
+
+restricted multi-family units
+
+A10/3/17;
+
+Zone:  PD
+
+Ronald Shimanowitz, Esquire
+
+PUBLIC COMMENT:

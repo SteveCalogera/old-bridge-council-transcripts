@@ -1,6 +1,8 @@
 # Old Bridge Township Special Planning Board Meeting July 29th, 2025
 
 **Planning Board.** **Transcript with speakers.** Status: Speakers named. Video: [YouTube](https://www.youtube.com/watch?v=EyyDcMI7oEg). Speech runs from 00:04:00 to 01:47:33; click any timestamp to open the video at that moment.
+
+**Official records of this meeting:** [Minutes](2025-07-29%20Special%20Planning%20Board%20Meeting%20-%20Minutes.md) · [Agenda](2025-07-29%20Special%20Planning%20Board%20Meeting%20-%20Agenda.md) · [Summary of Action](2025-07-29%20Planning%20Board%20Meeting%20-%20Summary%20of%20Action.md). The township's documents are the official record of motions and votes.
 No speech from 00:05:38 to 00:10:58 (for example, a closed executive session).
 
 ## Speakers

@@ -1,6 +1,8 @@
 # Old Bridge Township Special Council Meeting December 30th, 2025
 
 **Township Council.** **Transcript with speakers.** Status: Speakers named. Video: [YouTube](https://www.youtube.com/watch?v=nD9MJaHgtoA). Speech runs from 00:05:00 to 01:18:54; click any timestamp to open the video at that moment.
+
+**Official records of this meeting:** [Minutes](2025-12-30%20Special%20Council%20Meeting%20-%20Minutes.md) · [Agenda](2025-12-30%20Council%20Meeting%20-%20Agenda.md). The township's documents are the official record of motions and votes.
 No speech from 00:08:27 to 01:15:40 (for example, a closed executive session).
 
 ## Speakers

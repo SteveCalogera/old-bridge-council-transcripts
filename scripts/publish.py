@@ -63,7 +63,7 @@ def board_of(folder, title, boards):
             return key
     # council last: other boards' titles never say "Council", but check them first anyway
     for key in sorted(boards, key=lambda k: k == "council"):
-        if re.search(boards[key]["title_match"], title, re.I):
+        if boards[key].get("title_match") and re.search(boards[key]["title_match"], title, re.I):
             return key
     return None
 
@@ -109,6 +109,24 @@ def documents(board_dir):
         m = DOC_RE.match(f.name)
         if m:
             docs[(m.group(1), m.group(2))][m.group(3)] = f
+    # The township sometimes labels one meeting two ways ("Special Council Meeting" on the agenda,
+    # "Council Meeting" on the minutes). Merge such pairs on the same date into one meeting, keeping
+    # the transcript's label (else the more specific one). Different meetings (e.g. a Budget
+    # Subcommittee the same day) and pairs that both have the same document stay apart.
+    plain = lambda k: re.sub(r"\b(Special|Reorganization|Re-Organization)\b\s*", "", k).strip()
+    for date in sorted({d for d, _ in docs}):
+        kinds = [k for d, k in docs if d == date]
+        for a in kinds:
+            for b in kinds:
+                if a == b or (date, a) not in docs or (date, b) not in docs or plain(b) == b:
+                    continue
+                if not (plain(b) == a or (plain(b) == "Meeting" and plain(a) == a)):
+                    continue  # b is "Special X" / "X Reorganization ..."; a must be plain "X"
+                da, db = docs[(date, a)], docs[(date, b)]
+                if set(da) & set(db):
+                    continue
+                keep, drop = (a, b) if "Transcript" in da else (b, a)
+                docs[(date, keep)].update(docs.pop((date, drop)))
     return docs
 
 
